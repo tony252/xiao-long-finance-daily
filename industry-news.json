@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/29 04:30:45",
+ "generated_at": "2026/11/29 05:17:38",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "pubDate": "Sat, 28 Nov 2026 20:45:00 +0000",
+     "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+     "source": "TechCrunch AI",
+     "zh": "Anthropic denies that Claude is ‘trained to sabotage work’"
+    },
     {
      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
@@ -239,14 +247,6 @@
      "summary": "你还记得高中地理课上的晨昏线吗？这个寻常的物理现象，在数学家眼中却是极具挑战的几何谜题。如果这颗星球不是完美",
      "source": "新智元",
      "zh": "Gemini 4 Carbon点亮8颗太阳！70年几何悬案告破，只用6页神级证明"
-    },
-    {
-     "title": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745406&idx=1&sn=478c549c3277053997cc115dbce4d4fc",
-     "pubDate": "Fri, 27 Nov 2026 11:29:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸"
     }
    ]
   },
@@ -1737,12 +1737,36 @@
    "total": 18,
    "items": [
     {
+     "title": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)",
+     "link": "https://www.wired.com/story/hexclad-black-friday-sale-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 21:01:24 +0000",
+     "summary": "My go-to frying pan, a deep sauté pan for one-pot dinners, and a countertop-worthy pepper mill are all on sale for Black Friday.",
+     "source": "WIRED",
+     "zh": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)"
+    },
+    {
+     "title": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
+     "link": "https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 21:00:00 +0000",
+     "summary": "It’s not often that buying the newest tech is also the better bargain. This is one of those times.",
+     "source": "WIRED",
+     "zh": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)"
+    },
+    {
      "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
      "link": "https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/",
      "pubDate": "Sat, 28 Nov 2026 20:19:56 +0000",
      "summary": "Black Friday sales are still going strong on our favorite air purifiers from Coway, Levoit, Air Doctor, and more.",
      "source": "WIRED",
      "zh": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)"
+    },
+    {
+     "title": "Show HN: I made a tiny live replica of SFO",
+     "link": "https://tinysfo.com/",
+     "pubDate": "Sat, 28 Nov 2026 20:19:37 +0000",
+     "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay oma",
+     "source": "Hacker News",
+     "zh": "Show HN: I made a tiny live replica of SFO"
     },
     {
      "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
@@ -1756,9 +1780,17 @@
      "title": "Gmail \"Send as\" ends January 2027",
      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
      "pubDate": "Sat, 28 Nov 2026 20:07:37 +0000",
-     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 84 # Comments: 44",
      "source": "Hacker News",
      "zh": "Gmail \"Send as\" ends January 2027"
+    },
+    {
+     "title": "Language Modeling Is Compression [pdf]",
+     "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+     "pubDate": "Sat, 28 Nov 2026 20:03:12 +0000",
+     "summary": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 13 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Language Modeling Is Compression [pdf]"
     },
     {
      "title": "The Best Black Friday Action Camera Deals (2026)",
@@ -1767,14 +1799,6 @@
      "summary": "Action cameras are perfect for capturing travel adventures, recording social media vlogs, and more. Grab one for less today with these Black Friday deals.",
      "source": "WIRED",
      "zh": "The Best Black Friday Action Camera Deals (2026)"
-    },
-    {
-     "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
-     "link": "https://elliotbonneville.com/a-715-painting/",
-     "pubDate": "Sat, 28 Nov 2026 19:55:00 +0000",
-     "summary": "Article URL: https://elliotbonneville.com/a-715-painting/ Comments URL: https://news.ycombinator.com/item?id=50681407 Points: 14 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code"
     },
     {
      "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
@@ -1793,26 +1817,18 @@
      "zh": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More"
     },
     {
-     "title": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More",
-     "link": "https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/",
-     "pubDate": "Sat, 28 Nov 2026 18:30:00 +0000",
-     "summary": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit.",
-     "source": "WIRED",
-     "zh": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More"
-    },
-    {
-     "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
-     "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
-     "pubDate": "Sat, 28 Nov 2026 18:15:00 +0000",
-     "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-     "source": "WIRED",
-     "zh": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
+     "title": "\"This message has been on the screen for almost two hours now.\"",
+     "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+     "pubDate": "Sat, 28 Nov 2026 18:57:47 +0000",
+     "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 9 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "\"This message has been on the screen for almost two hours now.\""
     },
     {
      "title": "5.0 Earthquake West of LA",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
      "pubDate": "Sat, 28 Nov 2026 17:53:53 +0000",
-     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 63 # Comments: 22",
+     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 86 # Comments: 34",
      "source": "Hacker News",
      "zh": "5.0 Earthquake West of LA"
     },
@@ -1820,25 +1836,9 @@
      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
      "pubDate": "Sat, 28 Nov 2026 17:53:02 +0000",
-     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 312 # Comments: 58",
+     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 363 # Comments: 81",
      "source": "Hacker News",
      "zh": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
-    },
-    {
-     "title": "Patrick Collison you are wrong about street furniture!",
-     "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-     "pubDate": "Sat, 28 Nov 2026 17:49:13 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 96 # Comments: 78",
-     "source": "Hacker News",
-     "zh": "Patrick Collison you are wrong about street furniture!"
-    },
-    {
-     "title": "The race is not inevitable",
-     "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
-     "pubDate": "Sat, 28 Nov 2026 17:45:23 +0000",
-     "summary": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 114 # Comments: 81",
-     "source": "Hacker News",
-     "zh": "The race is not inevitable"
     },
     {
      "title": "Trump-backed World Liberty&apos;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
@@ -1985,6 +1985,38 @@
    "total": 7,
    "items": [
     {
+     "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra",
+     "link": "https://www.gsmarena.com/deal_black_friday_brings_even_bigger_discounts_for_the_galaxy_z_fold8_and_galaxy_z_fold8_ultra-news-75673.php",
+     "pubDate": "Sat, 28 Nov 2026 22:09:02 +0100",
+     "summary": "As part of our coverage of Amazon’s Black Friday week, we already looked at the Galaxy Z Fold8 Ultra and S26 Ultra and the Galaxy Z Fold8. Now we have to take another look at the two foldables since their discounts just increased. Originally, both Z Fold8 models (and the S26 Ultra) were $350 off. Sa",
+     "source": "GSMArena",
+     "zh": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra"
+    },
+    {
+     "title": "Infinity Vision vs. IMAX: what's the difference?",
+     "link": "https://www.engadget.com/2326046/infinity-vision-vs-imax-whats-the-difference-comparison/",
+     "pubDate": "Sat, 28 Nov 2026 21:00:00 +0000",
+     "summary": "Infinity Vision is a theater certification program rather than a specific camera or film type.",
+     "source": "Engadget",
+     "zh": "Infinity Vision vs. IMAX: what's the difference?"
+    },
+    {
+     "title": "6 emergency gadgets you should keep in your car this winter",
+     "link": "https://www.engadget.com/2326043/emergency-car-gadgets-winter-essentials/",
+     "pubDate": "Sat, 28 Nov 2026 20:45:00 +0000",
+     "summary": "Having your car break down in the winter is never fun. Here are some things to keep in your ride to keep things charged, inflated, safe and warm.",
+     "source": "Engadget",
+     "zh": "6 emergency gadgets you should keep in your car this winter"
+    },
+    {
+     "title": "What is the globe icon on your MacBook keyboard used for?",
+     "link": "https://www.engadget.com/2326040/what-is-macbook-keyboard-globe-icon/",
+     "pubDate": "Sat, 28 Nov 2026 20:30:00 +0000",
+     "summary": "Wondering what the Globe key on your MacBook keyboard actually does? Learn how to use this powerful button for window tiling, emojis and hidden Mac shortcuts.",
+     "source": "Engadget",
+     "zh": "What is the globe icon on your MacBook keyboard used for?"
+    },
+    {
      "title": "The Steam Deck's price in 2022 vs. 2026 has nearly doubled: here's why",
      "link": "https://www.engadget.com/2326036/steam-deck-price-comparison-2022-vs-2026/",
      "pubDate": "Sat, 28 Nov 2026 20:15:00 +0000",
@@ -2015,30 +2047,6 @@
      "summary": "I’ve been a loving user of the iPhone Duo since it launched just over a month ago. That said, it isn’t perfect. Over the same period of time, I’ve also had the opportunity to try out the Galaxy Z Fold 8 , and while I’m certainly not a fan of OneUI, there’s a lot this phone does well that’s worth app",
      "source": "9to5Mac",
      "zh": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better"
-    },
-    {
-     "title": "How you can spot and avoid scam ads on social media",
-     "link": "https://www.engadget.com/2326025/spot-and-avoid-social-media-scam-ads/",
-     "pubDate": "Sat, 28 Nov 2026 19:30:00 +0000",
-     "summary": "When you see a social media ad that seems too good to be true, a few checks can help you avoid an expensive mistake.",
-     "source": "Engadget",
-     "zh": "How you can spot and avoid scam ads on social media"
-    },
-    {
-     "title": "5 Android Auto navigation apps you could be using instead of Google Maps",
-     "link": "https://www.engadget.com/2326024/android-auto-navigation-apps-could-be-using-not-google-maps/",
-     "pubDate": "Sat, 28 Nov 2026 19:15:00 +0000",
-     "summary": "Google Maps isn't the only way to get around. Here are five navigation apps worth trying on Android Auto, whether you're commuting or heading somewhere new.",
-     "source": "Engadget",
-     "zh": "5 Android Auto navigation apps you could be using instead of Google Maps"
-    },
-    {
-     "title": "These settings can adjust your Samsung phone's display to your liking",
-     "link": "https://www.engadget.com/2326026/adjust-samsung-phone-display-settings/",
-     "pubDate": "Sat, 28 Nov 2026 19:00:00 +0000",
-     "summary": "Samsung makes great displays, but Galaxy phones ship with display settings throttled. You can adjust settings to maximize performance or battery life.",
-     "source": "Engadget",
-     "zh": "These settings can adjust your Samsung phone's display to your liking"
     },
     {
      "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version",
@@ -2215,14 +2223,6 @@
      "summary": "除了软件服务，这个黑五还有这些硬件值得一看。 查看全文",
      "source": "少数派",
      "zh": "「黑五」值得买：不容错过的数码硬件优惠"
-    },
-    {
-     "title": "The name of OnePlus' next tablet leaks along with its launch date",
-     "link": "https://www.gsmarena.com/the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681.php",
-     "pubDate": "Sat, 28 Nov 2026 04:04:02 +0100",
-     "summary": "The OnePlus Pad Go 2 was launched in December of last year and now the company is allegedly preparing to unveil a new member of this family. According to a tipster on X, OnePlus is currently putting the finishing touches on the OnePlus Pad Go 2r. This device will apparently be launching in India on ",
-     "source": "GSMArena",
-     "zh": "The name of OnePlus' next tablet leaks along with its launch date"
     }
    ]
   },
@@ -2233,12 +2233,36 @@
    "total": 13,
    "items": [
     {
+     "title": "AI或已在密码学领域取得重大突破 专家警告全球安全风险",
+     "link": "http://finance.eastmoney.com/news/1354,202611293942415376.html",
+     "pubDate": "Sun, 29 Nov 2026 04:30:00 +0800",
+     "summary": "多位顶尖专家认为，前沿 人工智能 （AI）公司可能已经在密码学领域取得尚未公开的 重大突破 ，而这些突破最快可能在几个月内动摇 银行 和政府机构的安全基石。 著名理论 计算机 科学家斯科特·阿伦森（Scott Aaronson）对媒体透露，有“得到多方可靠消息佐证的传闻”称，强大的AI模型已在一些存在数十年、涉及全球秘密信息加密方式的数学难题上取得 突破性进展 。 视具体研究成果而定，黑客及其他人士可能很快就能更加轻易地破解全球机密 通信 ，包括 银行 交易信息、外交电报和私人 电子 邮件等。 如果这种情况发生，情报机构、政府、 银行 和私营企业可能被迫在极短时间内更新其 通信 系统的底层安全",
+     "source": "东方财富股票",
+     "zh": "AI或已在密码学领域取得重大突破 专家警告全球安全风险"
+    },
+    {
+     "title": "胡塞武装称对沙特多地目标实施打击",
+     "link": "http://finance.eastmoney.com/news/11790,202611293942415118.html",
+     "pubDate": "Sun, 29 Nov 2026 03:54:16 +0800",
+     "summary": "当地时间28日晚间，也门胡塞武装发表声明称，在过去48小时内针对沙特实施了5次军事行动，分别针对沙特首都利雅得的哈立德国王国际 机场 ；艾卜哈和海米斯穆谢特两地的雷达设施；吉赞的炼油厂；沙特东部省哈萨地区南部的 天然气 设施，以及舒盖格和吉赞的两座发电站。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "胡塞武装称对沙特多地目标实施打击"
+    },
+    {
      "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
      "link": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 28 Nov 2026 14:39:10 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
+    },
+    {
+     "title": "美国肯塔基州路易斯维尔发生枪击事件 7人受伤",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942415226.html",
+     "pubDate": "Sun, 29 Nov 2026 03:16:02 +0800",
+     "summary": "当地时间11月27日晚，美国肯塔基州路易斯维尔市梅尔伍德艺术中心发生枪击事件，造成7人受伤，其中包括两名青少年。警方初步判断，事发时现场正在举行生日聚会。当晚约10时40分，警方接到多人中枪的报警后赶赴现场。路易斯维尔警方表示，7名伤者均被紧急送医，预计均无生命危险。初步调查显示，聚会期间有人发生争执，随后响起枪声。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国肯塔基州路易斯维尔发生枪击事件 7人受伤"
     },
     {
      "title": "大洗牌！2026世界一二线城市又变了",
@@ -2281,36 +2305,12 @@
      "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
     },
     {
-     "title": "美股强劲反弹后何去何从？华尔街多维度研判后市",
-     "link": "http://stock.eastmoney.com/news/11228,202611293942414881.html",
-     "pubDate": "Sun, 29 Nov 2026 02:10:20 +0800",
-     "summary": "在经历上周的剧烈抛售后，美股本周迎来强劲反弹。不过，对于这轮反弹能否持续、此前的回调是否会进一步演变为熊市，华尔街分析师看法不一。 历史经验表明，快速回调后的市场反弹未必意味着下跌行情已经结束，但当前宏观经济和货币政策环境也与以往多数熊市存在明显差异。 本周，标普500指数累计上涨5.6%，创下2025年4月以来最大单周涨幅，纳指和道指分别上涨6.68%和5.46%。截至周五收盘，标普500指数报7297.49点，较10月创下的历史收盘高位低约6.7%，已走出回调区间。 上周五（11月20日），标普500指数收于6910.39点，较10月6日创下的收盘历史高位累计下跌11.6%，自2025年4",
-     "source": "东方财富股票",
-     "zh": "美股强劲反弹后何去何从？华尔街多维度研判后市"
-    },
-    {
      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
      "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
      "pubDate": "Sat, 28 Nov 2026 18:03:00 GMT",
      "summary": "“Retirement is a financial status, not an age.”",
      "source": "MarketWatch",
      "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
-    },
-    {
-     "title": "美国加州发生4.7级地震",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942414772.html",
-     "pubDate": "Sun, 29 Nov 2026 01:55:50 +0800",
-     "summary": "美东时间11月28日12时30分，据美国地质调查局测定，美国加利福尼亚州曼哈顿比奇西南偏西6公里处发生4.7级地震，震源深度12.2公里。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "美国加州发生4.7级地震"
-    },
-    {
-     "title": "俄方称卢甘斯克地区民用设施遭袭 致3死3伤",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942414678.html",
-     "pubDate": "Sun, 29 Nov 2026 01:41:13 +0800",
-     "summary": "俄罗斯方面任命的卢甘斯克地区领导人帕谢奇尼克11月28日通报称，乌军当天晚高峰时段袭击了该地区东部的购物中心、咖啡馆、 快递 取货点附近区域。初步消息显示，袭击造成3人身亡、3人受伤，伤者包括未成年人。 乌克兰方面目前对此暂无回应。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "俄方称卢甘斯克地区民用设施遭袭 致3死3伤"
     },
     {
      "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
