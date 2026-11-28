@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 05:50:16",
+ "generated_at": "2026/11/29 06:25:22",
  "recent_days": 7,
  "industries": [
   {
@@ -90,14 +90,6 @@ window.INDUSTRY_DATA = {
      "zh": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token"
     },
     {
-     "title": "机器人挑战中式刀工天花板！拿下名菜“蓑衣黄瓜”",
-     "link": "https://zhidx.com/p/614041.html",
-     "pubDate": "Sat, 28 Nov 2026 12:46:00 +0800",
-     "summary": "智东西 作者 | 周加琦 编辑 | 漠影 先来看一段视频。 机器人拿着菜刀，对一根黄瓜连续下刀。切完一面，它又自主翻转黄瓜，重新定位，完成另一面的切割。 这可不是一次普通的切黄瓜，而是一道连老师傅都要反复练习才能切好的蓑衣黄瓜。 蓑衣黄瓜是中式凉菜里的经典刀工菜，因切好后能像蓑衣一样层层展开而得名。因对刀工要求高蓑衣黄瓜常被当作检验刀工基本功的项目：手稳不稳、对力气的分寸拿不拿得准，几刀就看得出来。 智东西11月28日报道，这段视频来自 老板电器 。在这个过程中，机器人能够根据食材的接触反馈调整力度，还能通过视觉感知识别食材状态，完成翻转后的重新定位。 在面对真实食材时，它做到了像厨师一样进行",
-     "source": "智东西",
-     "zh": "机器人挑战中式刀工天花板！拿下名菜“蓑衣黄瓜”"
-    },
-    {
      "title": "Astra、Fable轮番没拿下的题，Carbon一个提示，103分钟交出43页证明",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745576&idx=3&sn=a49245a39f77280484e491ad288684d2",
      "pubDate": "Sat, 28 Nov 2026 12:06:00 +0800",
@@ -154,36 +146,12 @@ window.INDUSTRY_DATA = {
      "zh": "Blending Unsupervised Clustering Tasks with Scikit-LLM"
     },
     {
-     "title": "颤抖吧剪辑师！你豆姐能直接操控剪映了！",
-     "link": "https://zhidx.com/p/615139.html",
-     "pubDate": "Fri, 27 Nov 2026 21:08:20 +0800",
-     "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西11月27日报道，今天， 豆包工作宣布接入剪映官方插件 ，支持通过自然语言完成视频剪辑、多轮修改和多轨编辑。 用户只需要提供素材，再用一句话描述剪辑需求，豆包工作就能 调用剪映完成相关操作 ，还可以直接打开剪映草稿进行后续调整。 此外，此次接入还支持调用剪映Hub， 将文稿、代码、脚本或商品图转化为科普动画、知识短视频、短漫剧 等内容。 为了看看这套功能究竟好不好用，智东西准备了 口播、古风短视频、纪录片、二次元动漫和长视频 等不同类型的素材，让豆包工作直接完成剪辑。 一、实测一句话剪视频：口播表现最好，古风短视频",
-     "source": "智东西",
-     "zh": "颤抖吧剪辑师！你豆姐能直接操控剪映了！"
-    },
-    {
      "title": "10 GitHub Repositories to Master AI Decision Models",
      "link": "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models",
      "pubDate": "Fri, 27 Nov 2026 13:00:00 +0000",
      "summary": "Explore 10 GitHub repositories to learn how to build, train, fine-tune, deploy, and evaluate AI decision models that make faster, more efficient decisions.",
      "source": "KDnuggets",
      "zh": "10 GitHub Repositories to Master AI Decision Models"
-    },
-    {
-     "title": "Hugging Face工程师新研究：20美元，让多智能体协同任务成功率大涨11倍",
-     "link": "https://zhidx.com/p/615054.html",
-     "pubDate": "Fri, 27 Nov 2026 20:20:11 +0800",
-     "summary": "&nbsp; 智东西 作者 | 孙小雯 编辑 | 云鹏 4个智能体组队，就一定比各自独立工作更强吗？答案未必。 智东西11月27日消息，近日，开源社区Hugging Face公布一项多智能体训练实验及其复现教程，探索如何让智能体在组队后学会有效配合。 ▲Hugging Face多智能体训练博客页面（图源：Hugging Face） 研究人员让4个智能体共用阿里6亿参数模型Qwen3-0.6B，学习交换各自掌握的信息。经过75次训练更新，四个智能体组成的团队在训练任务中的成功率从6.56%升至82.34%，每次团队尝试平均生成的Token数量减少37.4%。 实验中，4个智能体各自拥有独立上下文",
-     "source": "智东西",
-     "zh": "Hugging Face工程师新研究：20美元，让多智能体协同任务成功率大涨11倍"
-    },
-    {
-     "title": "3万+付费商家！有赞龙虾干了5000万次任务，对话CEO白鸦",
-     "link": "https://zhidx.com/p/615061.html",
-     "pubDate": "Fri, 27 Nov 2026 20:11:48 +0800",
-     "summary": "智东西 作者 | 李水青 编辑 | 云鹏 智东西11月27日报道，今日，在港股SaaS企业 有赞 十四周年大会上，有赞 创始人兼CEO白鸦 公布了一系列AI落地成果。 经营Agent 有赞龙虾 上线以来，已经服务 3万多 家付费商家、 10万多 名付费用户，累计完成 5000万次 任务； AI客户运营产品「一客一策」 帮助商家将客户回复率平均提升至群发的 10倍 以上； AI客销 则开始承接咨询接待与销售转化，在医疗健康、母婴、消费电子等行业形成可复用的应用场景。 当天，有赞还宣布 开源全平台商品库和交易支付能力 ，进一步向AI创业者开放经营基础设施。 从消费者决策到商家日常经营，再到企业内部",
-     "source": "智东西",
-     "zh": "3万+付费商家！有赞龙虾干了5000万次任务，对话CEO白鸦"
     },
     {
      "title": "NeurIPS 2026｜基模告别重训！港科大、混元开源Rosetta：终结基模「学新忘旧」",
@@ -200,22 +168,6 @@ window.INDUSTRY_DATA = {
      "summary": "一目科技战略升级：基于触觉感知，构建机器人灵巧操作生态",
      "source": "机器之心",
      "zh": "具身智能新一局，这家公司「出手」了"
-    },
-    {
-     "title": "同道猎聘宣布招聘智能体Lily上线，联手清华发布AI组织研究报告",
-     "link": "https://zhidx.com/p/614742.html",
-     "pubDate": "Fri, 27 Nov 2026 15:51:57 +0800",
-     "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西11月27日报道，11月20日，“非凡2026”智能经济论坛在清华大学举行。现场，同道猎聘集团董事会主席兼CEO戴科彬宣布，猎聘招聘智能体Lily作为独立产品正式上线。论坛同时发布《AI转型与碳硅能力——“非凡2026”调研报告》。 “非凡2026”智能经济论坛由清华大学经管学院人工智能与管理研究中心、清华大学可持续社会价值研究院和同道猎聘集团联合举办。 猎聘非凡雇主活动始于2015年，秉承“Work Different——因不同，而非凡”的理念，持续关注组织创新、人才价值与职场生态变化。“非凡2026”是猎聘与清华两家研究机构联合发起的“人工",
-     "source": "智东西",
-     "zh": "同道猎聘宣布招聘智能体Lily上线，联手清华发布AI组织研究报告"
-    },
-    {
-     "title": "DeepSeek的账本来了！聊天多少钱，一目了然",
-     "link": "https://zhidx.com/p/614968.html",
-     "pubDate": "Fri, 27 Nov 2026 14:18:17 +0800",
-     "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 DeepSeek：些许风霜罢了。 智东西11月27日报道，昨晚，DeepSeek App推送了新版本，有用户发现，更新后的DeepSeek在对话结束后会有一个很小的标识， 点击后可以查看“本轮消耗额度” ，也即该轮免费对话按API定价计算的花费。 不过，这个额度查询右侧会显示“免费”，意思就是 给你看看免费对话如果要收费的话需要多少钱 。 这个新功能的出现，确实是很耐人寻味，因为近期 关于DeepSeek的额度和收费问题，在互联网上引起了巨大的争议 ，文游玩家、打击反代的正义人士、主张DS无罪的网友、常用API的开发者，",
-     "source": "智东西",
-     "zh": "DeepSeek的账本来了！聊天多少钱，一目了然"
     },
     {
      "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
@@ -248,6 +200,54 @@ window.INDUSTRY_DATA = {
      "summary": "你还记得高中地理课上的晨昏线吗？这个寻常的物理现象，在数学家眼中却是极具挑战的几何谜题。如果这颗星球不是完美",
      "source": "新智元",
      "zh": "Gemini 4 Carbon点亮8颗太阳！70年几何悬案告破，只用6页神级证明"
+    },
+    {
+     "title": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745406&idx=1&sn=478c549c3277053997cc115dbce4d4fc",
+     "pubDate": "Fri, 27 Nov 2026 11:29:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸"
+    },
+    {
+     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+     "link": "https://huggingface.co/blog/video-trainium3",
+     "pubDate": "Fri, 27 Nov 2026 00:00:00 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
+    },
+    {
+     "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
+     "link": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
+     "pubDate": "Thu, 26 Nov 2026 22:06:40 +0000",
+     "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
+     "source": "MarkTechPost",
+     "zh": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano"
+    },
+    {
+     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+     "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+     "pubDate": "Thu, 26 Nov 2026 20:03:54 +0000",
+     "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+     "source": "TechCrunch AI",
+     "zh": "Nvidia hits pause on chip shipments to Southeast Asia"
+    },
+    {
+     "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+     "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+     "pubDate": "Thu, 26 Nov 2026 16:00:00 +0000",
+     "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+     "source": "TechCrunch AI",
+     "zh": "Grand Theft Auto VI proves why efficiency isn’t a virtue"
+    },
+    {
+     "title": "How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work",
+     "link": "https://www.kdnuggets.com/how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work",
+     "pubDate": "Thu, 26 Nov 2026 15:00:00 +0000",
+     "summary": "The skills that keep you irreplaceable when AI handles the boilerplate.",
+     "source": "KDnuggets",
+     "zh": "How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work"
     }
    ]
   },
@@ -330,22 +330,6 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
-     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
-     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
-     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
-     "source": "Electronics Weekly",
-     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
-    },
-    {
-     "title": "Struggling Celerons",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
-     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Struggling Celerons"
-    },
-    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -368,38 +352,6 @@ window.INDUSTRY_DATA = {
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
-    },
-    {
-     "title": "Kontron KBox industrial computer platform targets robotics and AI",
-     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
-     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
-    },
-    {
-     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
-     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
-     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
-     "source": "Electronics Weekly",
-     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
-    },
-    {
-     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
-     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
-    },
-    {
-     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
-     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
-     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -496,6 +448,46 @@ window.INDUSTRY_DATA = {
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
+    },
+    {
+     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
+     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
+     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
+     "source": "Semiconductor Today",
+     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
+    },
+    {
+     "title": "Why AI Struggles To Reuse Chip Designs",
+     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
+     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Why AI Struggles To Reuse Chip Designs"
+    },
+    {
+     "title": "AI Vs. High-Level Synthesis",
+     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
+     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Vs. High-Level Synthesis"
+    },
+    {
+     "title": "AI Can Read The Code, But Can It Understand The Chip?",
+     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
+     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
+    },
+    {
+     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
+     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
+     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
+     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -842,6 +834,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
+     "link": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
+     "pubDate": "Sat, 28 Nov 2026 16:00:00 -0600",
+     "summary": "The U.S. power grids fail to keep up with surging electricity demand from AI and data centers, industry, and electrification. The grid bottleneck in power transmission is so extreme that it risks undermining America’s grid resilience and economy, and reducing competitiveness and energy affordability",
+     "source": "OilPrice",
+     "zh": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand"
+    },
+    {
      "title": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
      "link": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
      "pubDate": "Sat, 28 Nov 2026 14:00:00 -0600",
@@ -976,14 +976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Coweta County voters will decide in a Jan. 12 special election whether to repeal the rezoning for Project Sail, a $17 billion data center campus on more than 800 rural acres about 45 miles southwest of Atlanta that county commissioners approved 3-2 in April. Probate Judge Carrie B. Markham ordered t",
      "source": "OilPrice",
      "zh": "Georgia Voters to Decide Fate of $17 Billion Data Center Megaproject"
-    },
-    {
-     "title": "OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html",
-     "pubDate": "Fri, 27 Nov 2026 11:30:00 -0600",
-     "summary": "Iraq is negotiating with OPEC for permission to produce more oil, Oil Minister Basim Mohammed Khudair said Friday, arguing that the country needs a higher production ceiling to develop its energy infrastructure. The request comes ahead of Sunday's OPEC+ meetings on production policy for 2027. For no",
-     "source": "OilPrice",
-     "zh": "OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota"
     },
     {
      "title": "Co-locating solar and storage integral to minimise ‘disruptive’ impacts on Central and Eastern European grids",
@@ -1738,6 +1730,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+     "link": "https://trost.co/venndetta/",
+     "pubDate": "Sat, 28 Nov 2026 21:47:13 +0000",
+     "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC",
+     "source": "Hacker News",
+     "zh": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data"
+    },
+    {
      "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
      "link": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
      "pubDate": "Sat, 28 Nov 2026 21:30:00 +0000",
@@ -1754,14 +1754,6 @@ window.INDUSTRY_DATA = {
      "zh": "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)"
     },
     {
-     "title": "U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury",
-     "link": "https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/",
-     "pubDate": "Sat, 28 Nov 2026 21:16:20 +0000",
-     "summary": "Article URL: https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/ Comments URL: https://news.ycombinator.com/item?id=50682114 Points: 10 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury"
-    },
-    {
      "title": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)",
      "link": "https://www.wired.com/story/hexclad-black-friday-sale-11-28-2026/",
      "pubDate": "Sat, 28 Nov 2026 21:01:24 +0000",
@@ -1776,6 +1768,14 @@ window.INDUSTRY_DATA = {
      "summary": "It’s not often that buying the newest tech is also the better bargain. This is one of those times.",
      "source": "WIRED",
      "zh": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)"
+    },
+    {
+     "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+     "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+     "pubDate": "Sat, 28 Nov 2026 20:47:38 +0000",
+     "summary": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html Comments URL: https://news.ycombinator.com/item?id=50681878 Points: 3 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Werner Vogels' Tech predictions for 2027 and beyond"
     },
     {
      "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
@@ -1805,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Gmail \"Send as\" ends January 2027",
      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
      "pubDate": "Sat, 28 Nov 2026 20:07:37 +0000",
-     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 128 # Comments: 81",
+     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 151 # Comments: 105",
      "source": "Hacker News",
      "zh": "Gmail \"Send as\" ends January 2027"
     },
@@ -1813,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Language Modeling Is Compression [pdf]",
      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
      "pubDate": "Sat, 28 Nov 2026 20:03:12 +0000",
-     "summary": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 21 # Comments: 5",
+     "summary": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 29 # Comments: 5",
      "source": "Hacker News",
      "zh": "Language Modeling Is Compression [pdf]"
     },
@@ -1837,17 +1837,9 @@ window.INDUSTRY_DATA = {
      "title": "\"This message has been on the screen for almost two hours now.\"",
      "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
      "pubDate": "Sat, 28 Nov 2026 18:57:47 +0000",
-     "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 20 # Comments: 9",
+     "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 38 # Comments: 25",
      "source": "Hacker News",
      "zh": "\"This message has been on the screen for almost two hours now.\""
-    },
-    {
-     "title": "5.0 Earthquake West of LA",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-     "pubDate": "Sat, 28 Nov 2026 17:53:53 +0000",
-     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 98 # Comments: 38",
-     "source": "Hacker News",
-     "zh": "5.0 Earthquake West of LA"
     },
     {
      "title": "Trump-backed World Liberty&apos;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
@@ -1986,6 +1978,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "The important iCloud security settings you should be using",
+     "link": "https://www.engadget.com/2326056/icloud-security-settings-most-important-use/",
+     "pubDate": "Sat, 28 Nov 2026 22:00:00 +0000",
+     "summary": "iCloud is the key to your digital life, if you're an Apple user. Here's how to make sure only you can use it.",
+     "source": "Engadget",
+     "zh": "The important iCloud security settings you should be using"
+    },
+    {
+     "title": "The risks of using alcohol wipes on your laptop screen",
+     "link": "https://www.engadget.com/2326053/using-alcohol-wipes-on-laptop-screen-risks/",
+     "pubDate": "Sat, 28 Nov 2026 21:45:00 +0000",
+     "summary": "Fingerprints on your laptop screen are a pain to clean. Before you reach for an alcohol wipe, see what the top laptop makers recommend and what to avoid.",
+     "source": "Engadget",
+     "zh": "The risks of using alcohol wipes on your laptop screen"
+    },
+    {
      "title": "How far can you track a Samsung SmartTag?",
      "link": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/",
      "pubDate": "Sat, 28 Nov 2026 21:30:00 +0000",
@@ -2026,20 +2034,12 @@ window.INDUSTRY_DATA = {
      "zh": "6 emergency gadgets you should keep in your car this winter"
     },
     {
-     "title": "What is the globe icon on your MacBook keyboard used for?",
-     "link": "https://www.engadget.com/2326040/what-is-macbook-keyboard-globe-icon/",
+     "title": "Indie App Spotlight: ‘Misma’ is a gamified savings app that helps you reach your goals",
+     "link": "https://9to5mac.com/2026/11/28/indie-app-spotlight-misma-is-a-gamified-savings-app-that-helps-you-reach-your-goals/",
      "pubDate": "Sat, 28 Nov 2026 20:30:00 +0000",
-     "summary": "Wondering what the Globe key on your MacBook keyboard actually does? Learn how to use this powerful button for window tiling, emojis and hidden Mac shortcuts.",
-     "source": "Engadget",
-     "zh": "What is the globe icon on your MacBook keyboard used for?"
-    },
-    {
-     "title": "The Steam Deck's price in 2022 vs. 2026 has nearly doubled: here's why",
-     "link": "https://www.engadget.com/2326036/steam-deck-price-comparison-2022-vs-2026/",
-     "pubDate": "Sat, 28 Nov 2026 20:15:00 +0000",
-     "summary": "The Steam Deck was a great deal when it launched, but even the entry-level model comes at a steep price now.",
-     "source": "Engadget",
-     "zh": "The Steam Deck's price in 2022 vs. 2026 has nearly doubled: here's why"
+     "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Everyone ideally wants to save more of their hard earned money, but it isn’t always easy to. Misma takes",
+     "source": "9to5Mac",
+     "zh": "Indie App Spotlight: ‘Misma’ is a gamified savings app that helps you reach your goals"
     },
     {
      "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
@@ -2138,14 +2138,6 @@ window.INDUSTRY_DATA = {
      "zh": "Telegram issues security warning to iPhone users running older iOS versions"
     },
     {
-     "title": "Apple @ Work: Apple quietly fixes the Rosetta problem it created in Golden Gate",
-     "link": "https://9to5mac.com/2026/11/28/apple-quietly-fixes-the-rosetta-problem-it-created-in-golden-gate/",
-     "pubDate": "Sat, 28 Nov 2026 14:33:00 +0000",
-     "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organ",
-     "source": "9to5Mac",
-     "zh": "Apple @ Work: Apple quietly fixes the Rosetta problem it created in Golden Gate"
-    },
-    {
      "title": "With the way things are going, you’ll probably never get this $699 Samsung Tab S11 deal again",
      "link": "https://9to5google.com/2026/11/28/samsung-galaxy-tab-s11-black-friday-deal-2026/",
      "pubDate": "Sat, 28 Nov 2026 14:17:41 +0000",
@@ -2234,6 +2226,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+     "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 22:15:00 GMT",
+     "summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
+     "source": "MarketWatch",
+     "zh": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?"
+    },
+    {
+     "title": "持续创新，绿电应用再扩大",
+     "link": "http://finance.eastmoney.com/news/11219,202611293942416028.html",
+     "pubDate": "Sun, 29 Nov 2026 05:41:46 +0800",
+     "summary": "广东佛山，一家 汽车 装饰公司产能扩大，用电需求增长，电费高企。引进光伏产品布设于厂房屋顶上后，年均发电量约299万千瓦时，满足自用之外，还能上网卖电，降低生产成本。 今年7月， 光伏超越煤电，成为我国装机规模最大的电源品类 。这是我国能源绿色低碳转型进程中具有里程碑意义的事件。如何进一步扩大绿电应用，赋能更多行业、地区走上低碳可持续发展道路？ 28.29%，单结晶硅 太阳能 电池 效率；35.5%，晶硅—钙钛矿叠层 电池 转换效率 。两条技术路线，两项年内刷新的纪录。 “数字的提升，意味着吸收同样的光，能发出更多电。” 隆基绿能 科技股份有限公司董事长、总经理钟宝申说，技术创新能持续降低度电",
+     "source": "东方财富股票",
+     "zh": "持续创新，绿电应用再扩大"
+    },
+    {
+     "title": "6000亿元活水精准滴灌 \r\n\t\t\t\t\t\t 京东供应链金融科技服务超200万家实体企业",
+     "link": "http://finance.eastmoney.com/news/11231,202611293942415739.html",
+     "pubDate": "Sun, 29 Nov 2026 05:41:44 +0800",
+     "summary": "11月26日，2026年 京东 供应链金融科技大会在北京举办。大会披露， 京东 供应链金融科技依托 京东 生态内真实交易数据，服务半径从产业链采购、仓储与回款延伸至算力等新场景；近一年来，为产业链上下游企业提供 融资6000亿元 ， 服务实体企业超过200万家 ，承接消费补贴订单近2亿笔。 向“新”而行：一笔“Token贷”，解科创企业燃眉之急 当前，不少科创企业因“轻资产、少抵押、难评估”的特性时常遭遇融资难题，甚至错失创新发展的窗口期。 面对这一痛点，京东供应链金融科技旗下“京保贝”近日落地首单“Token贷”业务：基于某AI算力服务企业真实的算力服务应收账款，为其提供 超7000万元融资",
+     "source": "东方财富股票",
+     "zh": "6000亿元活水精准滴灌 \r\n\t\t\t\t\t\t 京东供应链金融科技服务超200万家实体企业"
+    },
+    {
      "title": "借势APEC合作机遇 深圳能源亮相高交会加速海外业务布局",
      "link": "http://stock.eastmoney.com/news/11215,202611283942400026.html",
      "pubDate": "Sun, 29 Nov 2026 05:41:00 +0800",
@@ -2274,28 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI或已在密码学领域取得重大突破 专家警告全球安全风险"
     },
     {
-     "title": "胡塞武装称对沙特多地目标实施打击",
-     "link": "http://finance.eastmoney.com/news/11790,202611293942415118.html",
-     "pubDate": "Sun, 29 Nov 2026 03:54:16 +0800",
-     "summary": "当地时间28日晚间，也门胡塞武装发表声明称，在过去48小时内针对沙特实施了5次军事行动，分别针对沙特首都利雅得的哈立德国王国际 机场 ；艾卜哈和海米斯穆谢特两地的雷达设施；吉赞的炼油厂；沙特东部省哈萨地区南部的 天然气 设施，以及舒盖格和吉赞的两座发电站。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "胡塞武装称对沙特多地目标实施打击"
-    },
-    {
      "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
      "link": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 28 Nov 2026 14:39:10 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
-    },
-    {
-     "title": "美国肯塔基州路易斯维尔发生枪击事件 7人受伤",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942415226.html",
-     "pubDate": "Sun, 29 Nov 2026 03:16:02 +0800",
-     "summary": "当地时间11月27日晚，美国肯塔基州路易斯维尔市梅尔伍德艺术中心发生枪击事件，造成7人受伤，其中包括两名青少年。警方初步判断，事发时现场正在举行生日聚会。当晚约10时40分，警方接到多人中枪的报警后赶赴现场。路易斯维尔警方表示，7名伤者均被紧急送医，预计均无生命危险。初步调查显示，聚会期间有人发生争执，随后响起枪声。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国肯塔基州路易斯维尔发生枪击事件 7人受伤"
     },
     {
      "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
@@ -2408,14 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "11月27日召开的国务院常务会议研究持续深化资本市场投融资 综合 改革工作。证监会同日传达学习国常会精神，从完善稳市机制、壮大中长期投资力量、防范输入性风险、深化资本市场改革、强化全链条监管等方面部署落实。 政策端与资金端同向发力 ，成为观察下一阶段市场运行的重要线索。 下周政策接力落地信号明确：融资交易保证金比例调整周一实施。 中国证券报记者获悉，为持续丰富场外中低波动产品供给，吸引更多中长期资金入市，证监会近期将推出首批场外股债恒定比例指数基金。首批产品将优先面向中小基金公司，支持其特色化、差异化发展。下周，证监会将组织首批基金公司上报产品，加快推动产品落地，并有序实现产品的常态化注册。 ",
      "source": "东方财富资讯",
      "zh": "国常会定调后 资本市场持续回暖有望获支撑"
-    },
-    {
-     "title": "What’s the most tax-efficient way to donate to charity?",
-     "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 14:27:00 GMT",
-     "summary": "How to make your donations beneficial for both you and the recipient",
-     "source": "MarketWatch",
-     "zh": "What’s the most tax-efficient way to donate to charity?"
     },
     {
      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
