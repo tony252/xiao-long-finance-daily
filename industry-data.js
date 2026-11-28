@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 05:17:38",
+ "generated_at": "2026/11/29 05:50:16",
  "recent_days": 7,
  "industries": [
   {
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+     "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+     "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
+     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo… The post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission"
+    },
+    {
      "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
      "link": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
      "pubDate": "Sat, 28 Nov 2026 20:00:00 +0000",
@@ -1520,14 +1528,6 @@ window.INDUSTRY_DATA = {
      "summary": "The report’s top recommendation to Congress is to designate space-based systems as the 17th critical infrastructure sector. The post Report Urges Congress to Designate Space as Critical Infrastructure appeared first on Payload .",
      "source": "Payload",
      "zh": "Report Urges Congress to Designate Space as Critical Infrastructure"
-    },
-    {
-     "title": "Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits",
-     "link": "https://www.nasaspaceflight.com/2026/11/northrop-sixth-f9-cygnus-antares-waits/",
-     "pubDate": "Mon, 23 Nov 2026 23:28:00 +0000",
-     "summary": "Northrop Grumman has contracted a sixth Falcon 9 launch for its Cygnus resupply spacecraft, extending… The post Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits"
     }
    ]
   },
@@ -1738,6 +1738,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
+     "link": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 21:30:00 +0000",
+     "summary": "For Black Friday, Shop.com has deals on WIRED-tested favorites, including an expandable carry-on, a camera backpack that doubles as a laptop bag, and stretchy mesh packing cubes.",
+     "source": "WIRED",
+     "zh": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com"
+    },
+    {
+     "title": "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)",
+     "link": "https://www.techmeme.com/261128/p10#a261128p10",
+     "pubDate": "Sat, 28 Nov 2026 16:20:01 -0500",
+     "summary": "Washington Post : Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program &nbsp; &mdash;&nbsp; In the early days of the Iran war, Musk was furious to learn of violations of his satellite internet ",
+     "source": "Techmeme",
+     "zh": "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)"
+    },
+    {
+     "title": "U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury",
+     "link": "https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/",
+     "pubDate": "Sat, 28 Nov 2026 21:16:20 +0000",
+     "summary": "Article URL: https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/ Comments URL: https://news.ycombinator.com/item?id=50682114 Points: 10 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury"
+    },
+    {
      "title": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)",
      "link": "https://www.wired.com/story/hexclad-black-friday-sale-11-28-2026/",
      "pubDate": "Sat, 28 Nov 2026 21:01:24 +0000",
@@ -1781,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Gmail \"Send as\" ends January 2027",
      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
      "pubDate": "Sat, 28 Nov 2026 20:07:37 +0000",
-     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 84 # Comments: 44",
+     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 128 # Comments: 81",
      "source": "Hacker News",
      "zh": "Gmail \"Send as\" ends January 2027"
     },
@@ -1789,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Language Modeling Is Compression [pdf]",
      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
      "pubDate": "Sat, 28 Nov 2026 20:03:12 +0000",
-     "summary": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 13 # Comments: 1",
+     "summary": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 21 # Comments: 5",
      "source": "Hacker News",
      "zh": "Language Modeling Is Compression [pdf]"
     },
@@ -1810,18 +1834,10 @@ window.INDUSTRY_DATA = {
      "zh": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)"
     },
     {
-     "title": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More",
-     "link": "https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/",
-     "pubDate": "Sat, 28 Nov 2026 19:00:00 +0000",
-     "summary": "It’s our favorite portable Bluetooth speaker for three reasons—namely portability, durability, and sound quality.",
-     "source": "WIRED",
-     "zh": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More"
-    },
-    {
      "title": "\"This message has been on the screen for almost two hours now.\"",
      "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
      "pubDate": "Sat, 28 Nov 2026 18:57:47 +0000",
-     "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 9 # Comments: 3",
+     "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 20 # Comments: 9",
      "source": "Hacker News",
      "zh": "\"This message has been on the screen for almost two hours now.\""
     },
@@ -1829,17 +1845,9 @@ window.INDUSTRY_DATA = {
      "title": "5.0 Earthquake West of LA",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
      "pubDate": "Sat, 28 Nov 2026 17:53:53 +0000",
-     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 86 # Comments: 34",
+     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 98 # Comments: 38",
      "source": "Hacker News",
      "zh": "5.0 Earthquake West of LA"
-    },
-    {
-     "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-     "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-     "pubDate": "Sat, 28 Nov 2026 17:53:02 +0000",
-     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 363 # Comments: 81",
-     "source": "Hacker News",
-     "zh": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
     },
     {
      "title": "Trump-backed World Liberty&apos;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
@@ -1968,14 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Joel Khalili / Wired : Q&A with Q.ANT CEO Michael F&ouml;rtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more &nbsp; &mdash;&nbsp; German company Q.ANT is trying to cut the amount of energy required to run AI models by us",
      "source": "Techmeme",
      "zh": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)"
-    },
-    {
-     "title": "韩国总理韩成淑敦促三星、SK 海力士扩大招聘，提供更多实习与实操机会",
-     "link": "https://www.ithome.com/1/034/020.htm",
-     "pubDate": "Sat, 28 Nov 2026 14:32:29 GMT",
-     "summary": "IT之家 11 月 28 日消息，据韩联社 11 月 28 日报道，韩国国务总理韩成淑当日在首尔广津区出席第一届“青年未来演唱会”（就业・创业篇）， 要求三星电子、SK 海力士等大企业扩大招聘 。 IT之家从报道获悉，韩成淑走访了现场 34 家机构的招聘咨询展位。她向三星电子有关负责人询问明年计划招聘多少新员工，并表示“ 三星是大家都想去的公司，请多招一些人 ”，还希望三星在实习等环节提供更多实际工作体验的机会。 对 SK 海力士，她询问明年招聘计划是否已经确定，并称“多招一些会更好”；对 NAVER，她表示“明年也请认真准备”。 在与青年的对话环节，韩成淑表示，企业今后恐怕不会再花时间培训员",
-     "source": "IT之家",
-     "zh": "韩国总理韩成淑敦促三星、SK 海力士扩大招聘，提供更多实习与实操机会"
     }
    ]
   },
@@ -1985,6 +1985,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How far can you track a Samsung SmartTag?",
+     "link": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/",
+     "pubDate": "Sat, 28 Nov 2026 21:30:00 +0000",
+     "summary": "Samsung's SmartTag3 promises a longer tracking range than past models. Here's what that means when your stuff is nearby and when it's long gone.",
+     "source": "Engadget",
+     "zh": "How far can you track a Samsung SmartTag?"
+    },
+    {
+     "title": "These budget-friendly security cameras don't have a monthly subscription fee",
+     "link": "https://www.engadget.com/2326050/budget-friendly-home-security-cameras-dont-have-monthly-subscription-fee/",
+     "pubDate": "Sat, 28 Nov 2026 21:15:00 +0000",
+     "summary": "There are lots of options if you don't to pay for monthly cloud storage.",
+     "source": "Engadget",
+     "zh": "These budget-friendly security cameras don't have a monthly subscription fee"
+    },
     {
      "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra",
      "link": "https://www.gsmarena.com/deal_black_friday_brings_even_bigger_discounts_for_the_galaxy_z_fold8_and_galaxy_z_fold8_ultra-news-75673.php",
@@ -2024,22 +2040,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Steam Deck was a great deal when it launched, but even the entry-level model comes at a steep price now.",
      "source": "Engadget",
      "zh": "The Steam Deck's price in 2022 vs. 2026 has nearly doubled: here's why"
-    },
-    {
-     "title": "Using your phone to scan a barcode and identify products is surprisingly easy",
-     "link": "https://www.engadget.com/2326033/use-phone-scan-barcode-identify-products-surprisingly-easy/",
-     "pubDate": "Sat, 28 Nov 2026 20:00:00 +0000",
-     "summary": "Barcodes are tied to databases, so they offer reliable product details. You can scan barcodes on both Android and iPhone.",
-     "source": "Engadget",
-     "zh": "Using your phone to scan a barcode and identify products is surprisingly easy"
-    },
-    {
-     "title": "5 noteworthy iOS 27 features you can't get on older iPhones",
-     "link": "https://www.engadget.com/2326029/ios-27-features-not-on-older-iphones/",
-     "pubDate": "Sat, 28 Nov 2026 19:45:00 +0000",
-     "summary": "From Siri AI to camera tools, some features are restricted to newer models.",
-     "source": "Engadget",
-     "zh": "5 noteworthy iOS 27 features you can't get on older iPhones"
     },
     {
      "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
@@ -2234,6 +2234,38 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "借势APEC合作机遇 深圳能源亮相高交会加速海外业务布局",
+     "link": "http://stock.eastmoney.com/news/11215,202611283942400026.html",
+     "pubDate": "Sun, 29 Nov 2026 05:41:00 +0800",
+     "summary": "APEC领导人非正式会议在深圳举办后，能源安全与绿色低碳合作成为区域协作的重要议题。在2026年中国国际高新技术成果交易会（高交会）上， 深圳能源 借力海外供需对接平台，集中展出“深能魔方”、1100吨级生活垃圾智能焚烧成套装备、深圳会展中心“光储充放检”示范项目及“橙途N3”智能环卫设备。截至2026年6月， 深圳能源 总资产1703.9亿元，可控装机2663.2万千瓦，清洁能源装机占比突破77% 。依托国内已验证的技术，公司正加快海外尤其是亚太市场的拓展。 光储充装备瞄准离网场景 “深能魔方”是本届展区重点展示的产品。该产品集成24.8kW伸展式光伏、209kWh储能、 充电桩 与微网管理",
+     "source": "东方财富股票",
+     "zh": "借势APEC合作机遇 深圳能源亮相高交会加速海外业务布局"
+    },
+    {
+     "title": "艾森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942415554.html",
+     "pubDate": "Sun, 29 Nov 2026 05:30:13 +0800",
+     "summary": "获以色列总统授权组阁的正直党领导人艾森科特28日晚回应看守政府总理内塔尼亚胡的轮值提议，邀请内塔尼亚胡及其团队于当晚会面，就内塔尼亚胡此前未回应的问题进行谈判。 艾森科特表示，近三周来利库德集团多次拒绝和回避谈判，如果其真愿意团结，他将在接下来的24小时内评估其诚意。 据以色列媒体报道，利库德集团称，内塔尼亚胡和艾森科特将于29日上午会面，就组建联合政府进行直接谈判。 内塔尼亚胡当晚稍早时发表声明称，愿与艾森科特在拟议的联合政府中轮流担任总理，且由艾森科特先出任。他呼吁双方立即启动真诚、高效的谈判，并表示希望艾森科特也能有“类似的妥协和让步意愿”，以组建一个能够抵御危机、确保以色列安全和未来的",
+     "source": "东方财富股票",
+     "zh": "艾森科特回应“轮值总理”提议 邀内塔尼亚胡面谈"
+    },
+    {
+     "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+     "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+     "pubDate": "Sat, 28 Nov 2026 21:25:53 GMT",
+     "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+     "source": "CNBC",
+     "zh": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%"
+    },
+    {
+     "title": "美国加州发生4.7级地震",
+     "link": "http://finance.eastmoney.com/news/11790,202611293942415472.html",
+     "pubDate": "Sun, 29 Nov 2026 04:50:49 +0800",
+     "summary": "美东时间11月28日12时30分，据美国地质调查局测定，美国加利福尼亚州曼哈顿比奇西南偏西6公里处发生4.7级地震，震源深度12.2公里。 据美国方面消息，洛杉矶消防局表示，暂未收到建筑结构受损或人员受伤的报告，已组织全市106个消防站的人员开展排查。美国国家海啸预警中心表示，此次地震没有引发海啸的危险。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国加州发生4.7级地震"
+    },
+    {
      "title": "AI或已在密码学领域取得重大突破 专家警告全球安全风险",
      "link": "http://finance.eastmoney.com/news/1354,202611293942415376.html",
      "pubDate": "Sun, 29 Nov 2026 04:30:00 +0800",
@@ -2264,30 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "当地时间11月27日晚，美国肯塔基州路易斯维尔市梅尔伍德艺术中心发生枪击事件，造成7人受伤，其中包括两名青少年。警方初步判断，事发时现场正在举行生日聚会。当晚约10时40分，警方接到多人中枪的报警后赶赴现场。路易斯维尔警方表示，7名伤者均被紧急送医，预计均无生命危险。初步调查显示，聚会期间有人发生争执，随后响起枪声。 （文章来源：财联社）",
      "source": "东方财富股票",
      "zh": "美国肯塔基州路易斯维尔发生枪击事件 7人受伤"
-    },
-    {
-     "title": "大洗牌！2026世界一二线城市又变了",
-     "link": "http://finance.eastmoney.com/news/1352,202611283942394079.html",
-     "pubDate": "Sun, 29 Nov 2026 03:06:31 +0800",
-     "summary": "世界一二线城市，揭榜。 日前，世界知名评级机构 GaWC发布《世界城市名册2026》 ，为全球城市进行分级。 根据在全球网络的位置和能级，GaWC将世界城市分为Alpha（一线）、Beta（二线）、Gamma（三线）、Sufficiency（四线）四大层级。 在全球300多座入选城市中， 中国共有45座城市跻身其中 ，包括6座Alpha级、17座Beta级、5座Gamma级，以及17座Sufficiency级。 从全球看中国城市，谁是真正的世界城市？ 01 世界一二线城市，又变了。 GaWC世界城市衡量城市的全球连通度，诉诸在全球城市网络中的位置，而非单纯以GDP论英雄。 简而言之，谁的高端服",
-     "source": "东方财富股票",
-     "zh": "大洗牌！2026世界一二线城市又变了"
-    },
-    {
-     "title": "新疆和田地区皮山县发生3.8级地震 震源深度15公里",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942414992.html",
-     "pubDate": "Sun, 29 Nov 2026 02:50:37 +0800",
-     "summary": "中国地震台网正式测定：11月29日2时19分，在新疆和田地区皮山县（北纬37.26度，东经78.86度）发生3.8级地震，震源深度15公里。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "新疆和田地区皮山县发生3.8级地震 震源深度15公里"
-    },
-    {
-     "title": "超万亿资金 流向了哪里？",
-     "link": "http://stock.eastmoney.com/news/11215,202611283942402053.html",
-     "pubDate": "Sun, 29 Nov 2026 02:30:18 +0800",
-     "summary": "11月27日举行的国务院常务会议，听取推动高质量发展 综合 督查情况汇报，研究持续深化资本市场投融资 综合 改革工作等。据新华社报道，会议释放明确“资本市场事关经济发展大局”；“谋划出台增量政策”；“国家队”要加力；中长期资金怎么稳得到明确回应；“加强输入性风险防范应对”等五大鲜明信号。相关利好消息牵动市场神经，A股迎来大幅放量反弹。 今年7月以来，A股市场经历调整，审视ETF资金动向可见，7月以来各类机构及个人投资者净流入股票型ETF的金额已超过万亿元，“越跌越买”特征鲜明。 万亿资金“越跌越买” Wind数据显示，7月1日至11月27日，全部股票型ETF累计净流入 近1.2万亿元 。同期，",
-     "source": "东方财富股票",
-     "zh": "超万亿资金 流向了哪里？"
     },
     {
      "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
@@ -2410,20 +2418,20 @@ window.INDUSTRY_DATA = {
      "zh": "What’s the most tax-efficient way to donate to charity?"
     },
     {
+     "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+     "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+     "pubDate": "Sat, 28 Nov 2026 14:06:43 GMT",
+     "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
+     "source": "CNBC",
+     "zh": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls"
+    },
+    {
      "title": "AI data center boom strains construction labor across the U.S.",
      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
      "pubDate": "Sat, 28 Nov 2026 14:00:01 GMT",
      "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
      "source": "CNBC",
      "zh": "AI data center boom strains construction labor across the U.S."
-    },
-    {
-     "title": "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims",
-     "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-     "pubDate": "Sat, 28 Nov 2026 13:46:46 GMT",
-     "summary": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
-     "source": "CNBC",
-     "zh": "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims"
     },
     {
      "title": "AI视频应用赛道再现大额融资 能否驱动AI短剧制作成本下降？",
@@ -2464,14 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "尚界表示后续将推出多款新车型。其中，中大型SUV尚界Z9已完成公示，车长超5.1米、轴距超3米，提供双电机及5/6座可选布局。渠道方面，尚界将推进专网建设。",
      "source": "经济观察网",
      "zh": "尚界Z7T星野套装亮相广州车展"
-    },
-    {
-     "title": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级",
-     "link": "http://www.eeo.com.cn/2026/1128/1106812.shtml",
-     "pubDate": "Sat, 28 Nov 2026 20:45:20 +0800",
-     "summary": "长安汽车表示，未来将持续推进L3、L4级自动驾驶牌照申报，并加速新能源“香格里拉”计划、全球化“海纳百川”计划落地。",
-     "source": "经济观察网",
-     "zh": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级"
     }
    ]
   },
