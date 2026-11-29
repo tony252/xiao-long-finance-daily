@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 03:24:08",
+ "generated_at": "2026/11/30 04:49:41",
  "recent_days": 7,
  "industries": [
   {
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Falklands Oil Boom Reignites Tensions Between Britain and Argentina",
+     "link": "https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html",
+     "pubDate": "Sun, 29 Nov 2026 14:00:00 -0600",
+     "summary": "The United Kingdom and Argentina have reignited a long-standing dispute over the Falkland Islands following the announcement of an Israeli-U.K. venture to conduct oil exploration off the island’s coast. Argentina has launched legal action against the project over environmental concerns related to th",
+     "source": "OilPrice",
+     "zh": "Falklands Oil Boom Reignites Tensions Between Britain and Argentina"
+    },
+    {
      "title": "Tesla Self-Driving Visualization Now GTA 6 Live",
      "link": "https://cleantechnica.com/2026/11/29/tesla-self-driving-visualization-now-gta-6-live/",
      "pubDate": "Sun, 29 Nov 2026 19:13:42 +0000",
@@ -928,14 +936,6 @@ window.INDUSTRY_DATA = {
      "summary": "The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel. The largest conventional uranium mill in the country is gearing up to launch a major uranium processing campaign next month, pushing to process a whopping one million po",
      "source": "OilPrice",
      "zh": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign"
-    },
-    {
-     "title": "New York Bets $228 Million on the Future of Offshore Wind",
-     "link": "https://oilprice.com/Alternative-Energy/Wind-Power/New-York-Bets-228-Million-on-the-Future-of-Offshore-Wind.html",
-     "pubDate": "Sat, 28 Nov 2026 10:00:00 -0600",
-     "summary": "New York plans to invest in its port infrastructure as part of long-term plans to develop offshore wind. Preparing the region’s ports will help facilitate offshore wind activities in the future. In November, New York’s Governor Kathy Hochul announced that the state would be investing more than $228 ",
-     "source": "OilPrice",
-     "zh": "New York Bets $228 Million on the Future of Offshore Wind"
     },
     {
      "title": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
@@ -1290,6 +1290,22 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+     "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+     "pubDate": "Sun, 29 Nov 2026 20:17:39 +0000",
+     "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carry",
+     "source": "NASA",
+     "zh": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25"
+    },
+    {
+     "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
+     "link": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
+     "pubDate": "Sun, 29 Nov 2026 20:00:00 +0000",
+     "summary": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and it's just $221 this Cyber Monday but you'll have to hurry.",
+     "source": "Space.com",
+     "zh": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting"
+    },
+    {
      "title": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
      "link": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
      "pubDate": "Sun, 29 Nov 2026 18:30:00 +0000",
@@ -1328,14 +1344,6 @@ window.INDUSTRY_DATA = {
      "summary": "I love this Astronaut Galaxy Star Projector's spaceman design, making it double as a fun toy. Now it's even cheaper in Amazon's Black Friday sale with 20% off.",
      "source": "Space.com",
      "zh": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems"
-    },
-    {
-     "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
-     "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
-     "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
-     "summary": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
-     "source": "Space.com",
-     "zh": "Jupiter and the moon will look spectacular together before dawn Nov. 30"
     },
     {
      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
@@ -1432,14 +1440,6 @@ window.INDUSTRY_DATA = {
      "summary": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
      "source": "NASA",
      "zh": "APOD: 2026 November 27 – The Moon Watchers"
-    },
-    {
-     "title": "Shivelyuch Socked In",
-     "link": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-     "pubDate": "Fri, 27 Nov 2026 05:01:00 +0000",
-     "summary": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
-     "source": "NASA",
-     "zh": "Shivelyuch Socked In"
     },
     {
      "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
@@ -1738,12 +1738,60 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "Internal OpenAI doc: ~15% of ChatGPT chats are about life advice, nearly half on interpersonal issues, and its relationship advice can inflame users&apos; emotions (Kashmir Hill/New York Times)",
+     "title": "197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs",
+     "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
+     "pubDate": "Sun, 29 Nov 2026 20:35:24 +0000",
+     "summary": "Here are the best Black Friday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
+     "source": "WIRED",
+     "zh": "197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs"
+    },
+    {
+     "title": "Is the newsletter business slowing down?",
+     "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+     "pubDate": "Sun, 29 Nov 2026 20:20:12 +0000",
+     "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+     "source": "TechCrunch",
+     "zh": "Is the newsletter business slowing down?"
+    },
+    {
+     "title": "The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+     "link": "https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/",
+     "pubDate": "Sun, 29 Nov 2026 19:58:15 +0000",
+     "summary": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
+     "source": "WIRED",
+     "zh": "The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off"
+    },
+    {
+     "title": "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)",
+     "link": "https://www.techmeme.com/261129/p14#a261129p14",
+     "pubDate": "Sun, 29 Nov 2026 14:55:02 -0500",
+     "summary": "Luke Fountain / CNBC : SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service &nbsp; &mdash;&nbsp; Elon Musk's SpaceX on Sunday denied a Washington Post report that said Iranian forces used the compa",
+     "source": "Techmeme",
+     "zh": "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)"
+    },
+    {
+     "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+     "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+     "pubDate": "Sun, 29 Nov 2026 19:46:59 +0000",
+     "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+     "source": "TechCrunch",
+     "zh": "SpaceX denies that Starlink was used by Iranian military against U.S."
+    },
+    {
+     "title": "A look at curbs on smart glasses like Meta&apos;s, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans (Matt Burgess/Wired)",
+     "link": "https://www.techmeme.com/261129/p13#a261129p13",
+     "pubDate": "Sun, 29 Nov 2026 14:30:02 -0500",
+     "summary": "Matt Burgess / Wired : A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans &nbsp; &mdash;&nbsp; Don't want some creep filming you with smart glasses?&nbsp; You're not alone.&nbsp; From the US to",
+     "source": "Techmeme",
+     "zh": "A look at curbs on smart glasses like Meta&apos;s, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans (Matt Burgess/Wired)"
+    },
+    {
+     "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
      "link": "https://www.techmeme.com/261129/p12#a261129p12",
      "pubDate": "Sun, 29 Nov 2026 13:50:01 -0500",
-     "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats are about life advice, nearly half on interpersonal issues, and its relationship advice can inflame users' emotions &nbsp; &mdash;&nbsp; Kyle wanted to meet the woman he could spend the rest of his life with.&nbsp; He thought",
+     "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern &ldquo;interpersonal challenges&rdquo;, and relationship advice can inflame user emotions &nbsp; &mdash;&nbsp; Kyle wanted to meet the woman he could spend the rest of his life with.&nb",
      "source": "Techmeme",
-     "zh": "Internal OpenAI doc: ~15% of ChatGPT chats are about life advice, nearly half on interpersonal issues, and its relationship advice can inflame users&apos; emotions (Kashmir Hill/New York Times)"
+     "zh": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)"
     },
     {
      "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
@@ -1760,14 +1808,6 @@ window.INDUSTRY_DATA = {
      "summary": "The WLFI token has fallen more than 90% from its all-time high.",
      "source": "TechCrunch",
      "zh": "Trump-backed crypto token takes another dive"
-    },
-    {
-     "title": "Why I can't sell you a €1 email inbox",
-     "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-     "pubDate": "Sun, 29 Nov 2026 18:35:02 +0000",
-     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 18 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Why I can't sell you a €1 email inbox"
     },
     {
      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
@@ -1802,44 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe"
     },
     {
-     "title": "Microplastics in Household Dust",
-     "link": "https://idw-online.de/en/news881452",
-     "pubDate": "Sun, 29 Nov 2026 17:48:42 +0000",
-     "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 47 # Comments: 54",
-     "source": "Hacker News",
-     "zh": "Microplastics in Household Dust"
-    },
-    {
      "title": "Leopold Aschenbrenner&apos;s leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
      "link": "https://www.techmeme.com/261129/p10#a261129p10",
      "pubDate": "Sun, 29 Nov 2026 12:35:01 -0500",
      "summary": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more &nbsp; &mdash;&nbsp; Leopold Aschenbrenner's Q3 letter to investors, which was leaked on X, is roiling",
      "source": "Techmeme",
      "zh": "Leopold Aschenbrenner&apos;s leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)"
-    },
-    {
-     "title": "Nearly 2B credentials exposed in a publicly accessible database",
-     "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-     "pubDate": "Sun, 29 Nov 2026 17:26:09 +0000",
-     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 61 # Comments: 24",
-     "source": "Hacker News",
-     "zh": "Nearly 2B credentials exposed in a publicly accessible database"
-    },
-    {
-     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-     "link": "https://arxiv.org/abs/2611.27425",
-     "pubDate": "Sun, 29 Nov 2026 17:12:02 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 111 # Comments: 44",
-     "source": "Hacker News",
-     "zh": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming"
-    },
-    {
-     "title": "If you want failover to work well, use it often",
-     "link": "https://bencane.com/posts/2026-11-25-failover-often/",
-     "pubDate": "Sun, 29 Nov 2026 17:02:54 +0000",
-     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 100 # Comments: 26",
-     "source": "Hacker News",
-     "zh": "If you want failover to work well, use it often"
     },
     {
      "title": "Substack&apos;s revenue growth is slowing and 2026 saw CFO, product lead, others depart; investor note: Beehiiv missed Q3 sales target and sign-ups were down 20%+ (Wall Street Journal)",
@@ -1858,20 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "华住和锦江，差距到底有多大？"
     },
     {
-     "title": "Cyber Monday Deals, Curated Live By Our Experts (2026)",
+     "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
      "link": "https://www.wired.com/live/cyber-monday-live-2026/",
      "pubDate": "Sun, 29 Nov 2026 16:41:29 +0000",
      "summary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
      "source": "WIRED",
-     "zh": "Cyber Monday Deals, Curated Live By Our Experts (2026)"
-    },
-    {
-     "title": "Spectral imaging through time – Elad Orbach",
-     "link": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
-     "pubDate": "Sun, 29 Nov 2026 16:37:15 +0000",
-     "summary": "Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/ Comments URL: https://news.ycombinator.com/item?id=50689523 Points: 10 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Spectral imaging through time – Elad Orbach"
+     "zh": "Cyber Monday Deals, Curated Live by Our Experts (2026)"
     },
     {
      "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
@@ -1904,14 +1904,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示， 他们对这款游戏的开发进展感到满意 。 IT之家从原报道获悉，陶德表示：“我们每天都在开发这款游戏。这是目前工作的重心。工作室的大多数成员都在参与其中。…… 我们正在以非常好的速度完成大量开发工作，每天都会实际游玩它。” 本月早些时候，B 社终于公布了《上古卷轴 6》的副标题“哨兵”，并暗示游戏以落锤省为背景。 陶德补充道：“我们很早以前就已经确定，游戏的背景设定在落锤省，也确定了游戏的整体方向、主题和故事。我们始终从世",
      "source": "IT之家",
      "zh": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实"
-    },
-    {
-     "title": "The best gadgets to gift the readers in your life this holiday season",
-     "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
-     "pubDate": "Sun, 29 Nov 2026 15:04:15 +0000",
-     "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
-     "source": "TechCrunch",
-     "zh": "The best gadgets to gift the readers in your life this holiday season"
     },
     {
      "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
@@ -1954,28 +1946,36 @@ window.INDUSTRY_DATA = {
      "zh": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码"
     },
     {
-     "title": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs",
-     "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
-     "pubDate": "Sun, 29 Nov 2026 14:16:10 +0000",
-     "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-     "source": "WIRED",
-     "zh": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs"
-    },
-    {
-     "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
-     "link": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26/",
-     "pubDate": "Sun, 29 Nov 2026 13:15:04 +0000",
-     "summary": "If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.",
-     "source": "WIRED",
-     "zh": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off"
-    },
-    {
      "title": "天文学家在月球表面下发现巨大隧道证据",
      "link": "https://www.solidot.org/story?sid=86022",
      "pubDate": "Sun, 29 Nov 2026 20:44:08 +0800",
      "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据识别了四个候选目标——一个位于月球最大蜿蜒月谷 Vallis Schröteri；一个位于月谷 Rima Mairan；",
      "source": "Solidot",
      "zh": "天文学家在月球表面下发现巨大隧道证据"
+    },
+    {
+     "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+     "link": "https://www.solidot.org/story?sid=86021",
+     "pubDate": "Sun, 29 Nov 2026 20:00:22 +0800",
+     "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 ",
+     "source": "Solidot",
+     "zh": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持"
+    },
+    {
+     "title": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？",
+     "link": "https://www.baijing.cn/question/639055",
+     "pubDate": "Sun, 29 Nov 2026 09:39:18 +0000",
+     "summary": "我们做南非独立站，主卖手机配件，团队6人，月投放预算约1.2万美元，Google和Meta都跑，最近CPA从90兰特涨到180兰特，转化率从2.1%掉到1.3%。排查下来发现约翰内斯堡和开普敦以外订单的签收时长普遍要9-12天，客户在结账页看到预计送达就直接跳出。已经试过换本地仓和改运费门槛，但本地仓只覆盖豪登省，其他区域还是慢。现在卡在是继续加预算压CPA，还是先砍掉偏远地区投放保时效口碑，这个取舍的判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？"
+    },
+    {
+     "title": "ATT 弹窗后买量归因掉了一半，北美 6 人小团队该怎么排投放节奏？",
+     "link": "https://www.baijing.cn/question/639054",
+     "pubDate": "Sun, 29 Nov 2026 09:16:08 +0000",
+     "summary": "我们是一款在北美（美国 / 加拿大）上线的 SLG 手游，目前处于起量阶段，投放和运营一共 6 个人，其中专门盯买量的只有 2 人，月投放预算大概 15 万美元，主要跑 Meta 和 Google UAC，归因用 AppsFlyer。iOS 端 ATT 弹窗上线后，我们观察到归因回传的安装数比 SKAdNetwork 侧低了约 40%，两边对不上，导致优化师每天要花大量时间手动核对，原本计划的一周两次素材迭代也排不出来。我们试过在 ATT 弹窗前置加引导页、把预算往安卓倾斜，也试过让优化师只看 SKAN 的粗粒度回传，但安卓量级撑不起整体回收，SKAN 又看不到关键行为，卡在不知道该按哪套口径",
+     "source": "白鲸出海",
+     "zh": "ATT 弹窗后买量归因掉了一半，北美 6 人小团队该怎么排投放节奏？"
     }
    ]
   },
@@ -1986,36 +1986,52 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
-     "title": "How to set an iPhone charging limit to 80% (and why you might want to)",
-     "link": "https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent/",
-     "pubDate": "Sun, 29 Nov 2026 19:00:00 +0000",
-     "summary": "Charging your iPhone to 100 percent all the time isn't good for its long-term health, but Apple gives you options to work around this.",
+     "title": "How to check and fix your PlayStation Network connectivity issues",
+     "link": "https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity/",
+     "pubDate": "Sun, 29 Nov 2026 20:15:00 +0000",
+     "summary": "When your PS5 can't get online, you can find out whether it's an issue with PSN or something on your end.",
      "source": "Engadget",
-     "zh": "How to set an iPhone charging limit to 80% (and why you might want to)"
+     "zh": "How to check and fix your PlayStation Network connectivity issues"
     },
     {
-     "title": "11 Googlebook settings you may want to change after setting it up",
-     "link": "https://www.engadget.com/2326411/googlebook-settings-to-change-after-setup/",
-     "pubDate": "Sun, 29 Nov 2026 18:45:00 +0000",
-     "summary": "There are so many ways to make your new Googlebook yours and ease transition from other platforms. Start with these settings.",
+     "title": "Security camera vs. video doorbell: Which is the better fit for your home?",
+     "link": "https://www.engadget.com/2326616/security-camera-vs-video-doorbell-home-needs-comparison/",
+     "pubDate": "Sun, 29 Nov 2026 20:00:00 +0000",
+     "summary": "Security cameras and video doorbells have a lot of the same features. Which is best for your home depends on a few factors.",
      "source": "Engadget",
-     "zh": "11 Googlebook settings you may want to change after setting it up"
+     "zh": "Security camera vs. video doorbell: Which is the better fit for your home?"
     },
     {
-     "title": "How to change the default browser on your Mac and stop any reverts",
-     "link": "https://www.engadget.com/2326408/how-to-change-default-browser-mac-stop-reverts/",
-     "pubDate": "Sun, 29 Nov 2026 18:30:00 +0000",
-     "summary": "If your chosen browser isn't sticking, here are a few things you can try.",
+     "title": "Is the Mac mini a good pick for local AI?",
+     "link": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
+     "pubDate": "Sun, 29 Nov 2026 19:45:00 +0000",
+     "summary": "It's not the best performer out there, but it offers pretty solid bang for the buck.",
      "source": "Engadget",
-     "zh": "How to change the default browser on your Mac and stop any reverts"
+     "zh": "Is the Mac mini a good pick for local AI?"
     },
     {
-     "title": "When is it worth investing in a graphics card repair vs. buying a new one?",
-     "link": "https://www.engadget.com/2326228/graphics-card-repair-vs-new-purchase/",
-     "pubDate": "Sun, 29 Nov 2026 18:15:00 +0000",
-     "summary": "A problematic graphics card doesn't necessarily mean you have to rush out and buy a replacement, as some issues are reasonably easy and cheap to fix.",
+     "title": "Why you probably shouldn't use your old Apple AirPort Express",
+     "link": "https://www.engadget.com/2326550/why-shouldnt-use-apple-airport-express/",
+     "pubDate": "Sun, 29 Nov 2026 19:30:00 +0000",
+     "summary": "It's been almost a decade since Apple last sold one of these things.",
      "source": "Engadget",
-     "zh": "When is it worth investing in a graphics card repair vs. buying a new one?"
+     "zh": "Why you probably shouldn't use your old Apple AirPort Express"
+    },
+    {
+     "title": "Starlink was reportedly used in Iran's drone attacks against the US",
+     "link": "https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/",
+     "pubDate": "Sun, 29 Nov 2026 19:24:12 +0000",
+     "summary": "A report reveals two new instances of unauthorized Starlink usage for wartime purposes.",
+     "source": "Engadget",
+     "zh": "Starlink was reportedly used in Iran's drone attacks against the US"
+    },
+    {
+     "title": "Your Apple TV 4K may be making your movies look worse, but this setting helps",
+     "link": "https://www.engadget.com/2326245/apple-tv-4k-movies-look-worse-setting-fix/",
+     "pubDate": "Sun, 29 Nov 2026 19:15:00 +0000",
+     "summary": "If movies just don't look right on your Apple TV 4K, don't worry; you're not imagining it. The streaming box's default settings aren't ideal for movies.",
+     "source": "Engadget",
+     "zh": "Your Apple TV 4K may be making your movies look worse, but this setting helps"
     },
     {
      "title": "What was the best phone of 2026? Vote for your favorites",
@@ -2024,22 +2040,6 @@ window.INDUSTRY_DATA = {
      "summary": "We handed out the GSMArena End-of-Year Awards – we selected the best phones in multiple categories based on our experiences while reviewing them and our expert panel of judges decided on the winners. Now it’s your turn – which phones do you think were the standouts this year? We picked out the most ",
      "source": "GSMArena",
      "zh": "What was the best phone of 2026? Vote for your favorites"
-    },
-    {
-     "title": "Which Amazon Kindle models are good for reading manga and comics?",
-     "link": "https://www.engadget.com/2326387/amazon-kindle-models-good-for-reading-magna-comics/",
-     "pubDate": "Sun, 29 Nov 2026 18:00:00 +0000",
-     "summary": "The rise of color E Ink screens has made reading comics on a Kindle better than ever.",
-     "source": "Engadget",
-     "zh": "Which Amazon Kindle models are good for reading manga and comics?"
-    },
-    {
-     "title": "How to tell if a USB-C port is damaged",
-     "link": "https://www.engadget.com/2326375/how-to-tell-usb-c-port-damaged/",
-     "pubDate": "Sun, 29 Nov 2026 17:45:00 +0000",
-     "summary": "Learn how to tell if your USB-C port is damaged, spot common warning signs and rule out cables and debris as the cause of charging and connection issues.",
-     "source": "Engadget",
-     "zh": "How to tell if a USB-C port is damaged"
     },
     {
      "title": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
@@ -2234,6 +2234,86 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "马斯克：我们正在修复X软件中的一个漏洞，该漏洞导致iOS上的视频停留时间被重复计算",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942559523.html",
+     "pubDate": "Mon, 30 Nov 2026 04:39:09 +0800",
+     "summary": "马斯克：我们正在修复X软件中的一个漏洞，该漏洞导致iOS上的视频停留时间被重复计算。这应会减少你看到的低质视频。不便之处，敬请谅解。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "马斯克：我们正在修复X软件中的一个漏洞，该漏洞导致iOS上的视频停留时间被重复计算"
+    },
+    {
+     "title": "西班牙保守派人民党在议会选举中获得30.5%的选票，社会党以30.25%的得票率位居第二",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942559460.html",
+     "pubDate": "Mon, 30 Nov 2026 04:28:31 +0800",
+     "summary": "西班牙保守派人民党在议会选举中获得30.5%的选票，社会党以30.25%的得票率位居第二，目前约20%的选票已统计完毕。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "西班牙保守派人民党在议会选举中获得30.5%的选票，社会党以30.25%的得票率位居第二"
+    },
+    {
+     "title": "官方数据显示，在约20%的选票统计完毕后，西班牙保守派人民党得票率反超社会党",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942559348.html",
+     "pubDate": "Mon, 30 Nov 2026 04:28:30 +0800",
+     "summary": "官方数据显示，在约20%的选票统计完毕后，西班牙保守派人民党得票率反超社会党。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "官方数据显示，在约20%的选票统计完毕后，西班牙保守派人民党得票率反超社会党"
+    },
+    {
+     "title": "伊朗革命卫队称，一艘“违规”油轮在霍尔木兹海峡附近触雷后起火",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942559172.html",
+     "pubDate": "Mon, 30 Nov 2026 04:20:32 +0800",
+     "summary": "伊朗革命卫队称，一艘“违规”油轮在霍尔木兹海峡附近触雷后起火。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "伊朗革命卫队称，一艘“违规”油轮在霍尔木兹海峡附近触雷后起火"
+    },
+    {
+     "title": "以色列外交部：将继续就所有涉及加沙的问题与美国及和平委员会合作",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942559091.html",
+     "pubDate": "Mon, 30 Nov 2026 04:19:57 +0800",
+     "summary": "以色列外交部：将继续就所有涉及加沙的问题与美国及和平委员会合作。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "以色列外交部：将继续就所有涉及加沙的问题与美国及和平委员会合作"
+    },
+    {
+     "title": "以色列外交部：以色列正努力满足加沙平民的需求，包括卫生设施，并为冬季做准备",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942558917.html",
+     "pubDate": "Mon, 30 Nov 2026 04:19:57 +0800",
+     "summary": "以色列外交部：以色列正努力满足加沙平民的需求，包括卫生设施，并为冬季做准备。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "以色列外交部：以色列正努力满足加沙平民的需求，包括卫生设施，并为冬季做准备"
+    },
+    {
+     "title": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+     "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+     "pubDate": "Sun, 29 Nov 2026 20:10:34 GMT",
+     "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+     "source": "CNBC",
+     "zh": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
+    },
+    {
+     "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
+     "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+     "pubDate": "Sun, 29 Nov 2026 20:05:52 GMT",
+     "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+     "source": "CNBC",
+     "zh": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington"
+    },
+    {
+     "title": "&apos;Hunger Games&apos; feasts at lackluster Thanksgiving box office",
+     "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+     "pubDate": "Sun, 29 Nov 2026 19:55:37 GMT",
+     "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+     "source": "CNBC",
+     "zh": "&apos;Hunger Games&apos; feasts at lackluster Thanksgiving box office"
+    },
+    {
+     "title": "‘Hunger Games’ leads Thanksgiving box office as holiday ticket sales fall 25%",
+     "link": "https://seekingalpha.com/news/4677145-hunger-games-leads-thanksgiving-box-office-as-holiday-ticket-sales-fall-25-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 29 Nov 2026 14:39:50 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "‘Hunger Games’ leads Thanksgiving box office as holiday ticket sales fall 25%"
+    },
+    {
      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
      "pubDate": "Sun, 29 Nov 2026 19:15:00 GMT",
@@ -2258,36 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
     },
     {
-     "title": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-     "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-     "pubDate": "Sun, 29 Nov 2026 18:46:46 GMT",
-     "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
-     "source": "CNBC",
-     "zh": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
-    },
-    {
-     "title": "多维发力更好吸引外资来华投资创新",
-     "link": "http://finance.eastmoney.com/news/1352,202611303942550624.html",
-     "pubDate": "Mon, 30 Nov 2026 02:24:00 +0800",
-     "summary": "外资对华投资正呈现清晰的结构性新变化。商务部新闻发言人近日表示，高技术产业吸收外资持续增长、占比稳步提升，体现了外国投资者更加看重中国创新生态、产业链优势和长期发展机遇。随着中国新质生产力的不断发展， 到中国创新、去中国研发 已成为外资企业投资中国的新趋势。 商务部日前披露的前10个月外资运行数据显示，从行业上看， 高技术产业实际使用外资同比增长31.3%，占全国实际使用外资的41.7% 。这为市场观察外资在华布局偏好提供了新视角。中国丰富的应用场景、完整的制造业体系和快速成长的AI产业生态，正吸引越来越多的外资加码本土研发、技术共创，部分本土科创企业也得以依托联合创新，加速推动自研技术走向全",
-     "source": "东方财富股票",
-     "zh": "多维发力更好吸引外资来华投资创新"
-    },
-    {
      "title": "Newsletter platforms face growth test as AI, competition intensify",
      "link": "https://seekingalpha.com/news/4677143-newsletter-platforms-face-growth-test-as-ai-competition-intensify?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 13:15:55 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Newsletter platforms face growth test as AI, competition intensify"
-    },
-    {
-     "title": "受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举",
-     "link": "http://finance.eastmoney.com/news/11790,202611303942556959.html",
-     "pubDate": "Mon, 30 Nov 2026 02:04:17 +0800",
-     "summary": "厄瓜多尔29日提前举行原定于明年初的地方选举，选举将产生23名省长、222名市长及地方各级议会议员等，本次选举还将选出7名厄公民参与和社会监督委员会成员。选举结果将于当天投票结束后陆续公布。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举"
     },
     {
      "title": "GE HealthCare seeks FDA clearance for expanded brain MRI analysis tools",
@@ -2330,28 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本"
     },
     {
-     "title": "西班牙内政部初步数据显示：截至下午6点 西班牙大选投票率为67.7%",
-     "link": "http://finance.eastmoney.com/news/1438,202611303942553630.html",
-     "pubDate": "Mon, 30 Nov 2026 01:52:21 +0800",
-     "summary": "西班牙内政部初步数据显示，截至下午6点，西班牙大选投票率为67.7%，而2023年同期为53.1%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "西班牙内政部初步数据显示：截至下午6点 西班牙大选投票率为67.7%"
-    },
-    {
      "title": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路",
      "link": "http://www.eeo.com.cn/2026/1130/1107743.shtml",
      "pubDate": "Mon, 30 Nov 2026 01:52:16 +0800",
      "summary": "11月27日，中国期货业协会副会长巫伟斐在“2026证券市场年会”上表示，期货和衍生品是市场经济发展到一定阶段的产物，其本质是为实体经济的价格发现、风险管理和资源配置需求提供专业化服务。近些年，期货行业推动期货和衍生品市场建设取得积极成效。 一是品种体系不断健全。目前，我国期货市场已上市170多个期货期权品种，广泛覆盖能源化工、农副产品、黑色金属、有色金属、金融等国民经济主要领域。我国已成为除美国以...",
      "source": "经济观察网",
      "zh": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路"
-    },
-    {
-     "title": "厦门航空开通至埃塞俄比亚航线",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942551032.html",
-     "pubDate": "Mon, 30 Nov 2026 01:42:14 +0800",
-     "summary": "由厦门航空执飞的MF807航班28日自厦门高崎国际 机场 起飞，于29日凌晨降落在埃塞俄比亚首都亚的斯亚贝巴。这是厦航开辟的首条非洲航线，架起联通中非的“空中丝路”新通道。 航班落地后，亚的斯亚贝巴博莱国际 机场 以“水门仪式”迎接飞机，欢迎旅客的到来。 厦门是21世纪海上丝绸之路重要支点城市，厦门－亚的斯亚贝巴航线的开通，是共建“ 一带一路 ”互联互通的又一新举措。该航线将赋能中非人员和经贸往来，助力中国东南沿海地区优势产业开拓非洲市场，推动非洲特色产品便捷进入中国大市场，为双方投资合作、项目落地、产业链对接提供坚实支撑。 据介绍，厦航厦门－亚的斯亚贝巴航线采用 波音 787梦想飞机执飞，每",
-     "source": "东方财富股票",
-     "zh": "厦门航空开通至埃塞俄比亚航线"
     },
     {
      "title": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats",
@@ -2362,36 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats"
     },
     {
-     "title": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942546696.html",
-     "pubDate": "Mon, 30 Nov 2026 01:29:31 +0800",
-     "summary": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会"
-    },
-    {
-     "title": "缅甸中部一客车侧翻坠入山谷 致22死14伤",
-     "link": "http://finance.eastmoney.com/news/11790,202611303942545248.html",
-     "pubDate": "Mon, 30 Nov 2026 01:22:30 +0800",
-     "summary": "缅甸消防部门29日晚发布消息称，当日19时50分曼德勒省彬乌伦镇路段发生一起长途客车侧翻坠入山谷事故，已造成22人死亡、14人受伤。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "缅甸中部一客车侧翻坠入山谷 致22死14伤"
-    },
-    {
      "title": "White House signals tighter chip controls as Nvidia faces congressional scrutiny",
      "link": "https://seekingalpha.com/news/4677138-white-house-signals-tighter-chip-controls-as-nvidia-faces-congressional-scrutiny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 12:10:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "White House signals tighter chip controls as Nvidia faces congressional scrutiny"
-    },
-    {
-     "title": "OPEC+ delays capacity review as oil quota dispute clouds 2027 outlook",
-     "link": "https://seekingalpha.com/news/4677137-opec-delays-capacity-review-as-oil-quota-dispute-clouds-2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 12:01:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "OPEC+ delays capacity review as oil quota dispute clouds 2027 outlook"
     },
     {
      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
@@ -2456,22 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "上周，AI相关个股剧烈波动，牵动着全球投资者情绪。进入本周，市场焦点转向美国月度就业报告，以及该数据对美联储加息路径的潜在影响。 北京时间周五（12月4日）晚间，美国将公布11月非农就业报告。这份报告将是美联储12月8日至9日政策会议前最受关注的经济数据。若数据显示经济日益过热，可能促使美联储更偏鹰派，从而给本已受挫的股市再添压力。 非农数据成关键变量 Wealth Enhancement高级投资策略师Ayako Yoshioka表示，强劲的增长背景只会给美联储另一个更有信心加息的理由。“因此，对股市而言，这是一把双刃剑。” 根据LSEG的调查，经济学家预计，美国11月非农就业人数将增加9万，",
      "source": "东方财富资讯",
      "zh": "美联储加息大消息！重大节点即将来袭！"
-    },
-    {
-     "title": "Netflix&apos;s gaming strategy is maturing. Will it pay off?",
-     "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
-     "pubDate": "Sun, 29 Nov 2026 13:00:01 GMT",
-     "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
-     "source": "CNBC",
-     "zh": "Netflix&apos;s gaming strategy is maturing. Will it pay off?"
-    },
-    {
-     "title": "Europe needs to learn to choose greed over fear",
-     "link": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
-     "pubDate": "Sun, 29 Nov 2026 13:00:00 GMT",
-     "summary": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
-     "source": "Financial Times",
-     "zh": "Europe needs to learn to choose greed over fear"
     }
    ]
   },
