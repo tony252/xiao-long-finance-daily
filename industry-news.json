@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/30 03:10:11",
+ "generated_at": "2026/11/30 03:24:08",
  "recent_days": 7,
  "industries": [
   {
@@ -361,6 +361,22 @@
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
+     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
+     "source": "Electronics Weekly",
+     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
+    },
+    {
+     "title": "Struggling Celerons",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
+     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Struggling Celerons"
+    },
+    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -375,6 +391,38 @@
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
+    },
+    {
+     "title": "Kontron KBox industrial computer platform targets robotics and AI",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
+     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
+    },
+    {
+     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
+     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
+     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
+     "source": "Electronics Weekly",
+     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
+    },
+    {
+     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
+     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
+    },
+    {
+     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
+     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
+     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -447,46 +495,6 @@
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
-    },
-    {
-     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
-     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
-     "source": "Semiconductor Today",
-     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
-    },
-    {
-     "title": "Why AI Struggles To Reuse Chip Designs",
-     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
-     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Why AI Struggles To Reuse Chip Designs"
-    },
-    {
-     "title": "AI Vs. High-Level Synthesis",
-     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
-     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Vs. High-Level Synthesis"
-    },
-    {
-     "title": "AI Can Read The Code, But Can It Understand The Chip?",
-     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
-     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
-    },
-    {
-     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
-     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
-     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
-     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -833,6 +841,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Tesla Self-Driving Visualization Now GTA 6 Live",
+     "link": "https://cleantechnica.com/2026/11/29/tesla-self-driving-visualization-now-gta-6-live/",
+     "pubDate": "Sun, 29 Nov 2026 19:13:42 +0000",
+     "summary": "Tesla has rolled out a huge update to its self-driving visualization. It now essentially looks like you are driving in GTA 6*, and one would not blame some grandmas and grandpas for thinking the visualization is a live view of the real world from a drone. Even for those of ... [continued] The post T",
+     "source": "CleanTechnica",
+     "zh": "Tesla Self-Driving Visualization Now GTA 6 Live"
+    },
+    {
      "title": "After Flopping in Cars, Hydrogen Gets a Second Shot on German Farms",
      "link": "https://oilprice.com/Energy/Energy-General/After-Flopping-in-Cars-Hydrogen-Gets-a-Second-Shot-on-German-Farms.html",
      "pubDate": "Sun, 29 Nov 2026 12:00:00 -0600",
@@ -911,14 +927,6 @@
      "summary": "The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel. The largest conventional uranium mill in the country is gearing up to launch a major uranium processing campaign next month, pushing to process a whopping one million po",
      "source": "OilPrice",
      "zh": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign"
-    },
-    {
-     "title": "First Look: Can the Fanttik Cruise V11 APEX Keep an EV and RV Clean on the Road?",
-     "link": "https://cleantechnica.com/2026/11/28/first-look-can-the-fanttik-cruise-v11-apex-keep-an-ev-and-rv-clean-on-the-road/",
-     "pubDate": "Sat, 28 Nov 2026 16:00:35 +0000",
-     "summary": "Anyone who spends a lot of time road-tripping, camping, or traveling with pets knows how fast dirt, sand, and crumbs take over a vehicle cabin, a tent, or the inside of a travel trailer. Dragging a full-size shop vac out to the driveway works fine at home, but when you’re ... [continued] The post Fi",
-     "source": "CleanTechnica",
-     "zh": "First Look: Can the Fanttik Cruise V11 APEX Keep an EV and RV Clean on the Road?"
     },
     {
      "title": "New York Bets $228 Million on the Future of Offshore Wind",
@@ -1321,12 +1329,12 @@
      "zh": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems"
     },
     {
-     "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
-     "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
+     "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
+     "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
      "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
-     "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
+     "summary": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
      "source": "Space.com",
-     "zh": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more"
+     "zh": "Jupiter and the moon will look spectacular together before dawn Nov. 30"
     },
     {
      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
@@ -1753,6 +1761,14 @@
      "zh": "Trump-backed crypto token takes another dive"
     },
     {
+     "title": "Why I can't sell you a €1 email inbox",
+     "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+     "pubDate": "Sun, 29 Nov 2026 18:35:02 +0000",
+     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 18 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Why I can't sell you a €1 email inbox"
+    },
+    {
      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
      "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
      "pubDate": "Sun, 29 Nov 2026 18:23:27 +0000",
@@ -1788,7 +1804,7 @@
      "title": "Microplastics in Household Dust",
      "link": "https://idw-online.de/en/news881452",
      "pubDate": "Sun, 29 Nov 2026 17:48:42 +0000",
-     "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 44 # Comments: 34",
+     "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 47 # Comments: 54",
      "source": "Hacker News",
      "zh": "Microplastics in Household Dust"
     },
@@ -1804,23 +1820,15 @@
      "title": "Nearly 2B credentials exposed in a publicly accessible database",
      "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
      "pubDate": "Sun, 29 Nov 2026 17:26:09 +0000",
-     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 52 # Comments: 18",
+     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 61 # Comments: 24",
      "source": "Hacker News",
      "zh": "Nearly 2B credentials exposed in a publicly accessible database"
-    },
-    {
-     "title": "Building an Unpopular World",
-     "link": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
-     "pubDate": "Sun, 29 Nov 2026 17:19:13 +0000",
-     "summary": "Article URL: https://www.writingruxandrabio.com/p/building-an-unpopular-world Comments URL: https://news.ycombinator.com/item?id=50689977 Points: 29 # Comments: 26",
-     "source": "Hacker News",
-     "zh": "Building an Unpopular World"
     },
     {
      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
      "link": "https://arxiv.org/abs/2611.27425",
      "pubDate": "Sun, 29 Nov 2026 17:12:02 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 100 # Comments: 41",
+     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 111 # Comments: 44",
      "source": "Hacker News",
      "zh": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming"
     },
@@ -1828,7 +1836,7 @@
      "title": "If you want failover to work well, use it often",
      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
      "pubDate": "Sun, 29 Nov 2026 17:02:54 +0000",
-     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 88 # Comments: 19",
+     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 100 # Comments: 26",
      "source": "Hacker News",
      "zh": "If you want failover to work well, use it often"
     },
@@ -1860,7 +1868,7 @@
      "title": "Spectral imaging through time – Elad Orbach",
      "link": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
      "pubDate": "Sun, 29 Nov 2026 16:37:15 +0000",
-     "summary": "Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/ Comments URL: https://news.ycombinator.com/item?id=50689523 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/ Comments URL: https://news.ycombinator.com/item?id=50689523 Points: 10 # Comments: 0",
      "source": "Hacker News",
      "zh": "Spectral imaging through time – Elad Orbach"
     },
@@ -2225,6 +2233,14 @@
    "total": 13,
    "items": [
     {
+     "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+     "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+     "pubDate": "Sun, 29 Nov 2026 19:15:00 GMT",
+     "summary": "“My wife stopped working outside the home in 1970.”",
+     "source": "MarketWatch",
+     "zh": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?"
+    },
+    {
      "title": "Nvidia faces congressional scrutiny as Huang returns, China chip questions persist",
      "link": "https://seekingalpha.com/news/4677144-nvidia-faces-congressional-scrutiny-as-huang-returns-china-chip-questions-persist?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 14:01:35 -0500",
@@ -2281,12 +2297,52 @@
      "zh": "GE HealthCare seeks FDA clearance for expanded brain MRI analysis tools"
     },
     {
+     "title": "“T类份额”落地 基金投顾走向服务定价",
+     "link": "http://www.eeo.com.cn/2026/1130/1107747.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:34 +0800",
+     "summary": "日前，基金公司密集发布公告，自11月30日起对旗下部分基金增加针对基金投资顾问业务、为个人投资者设立的T类基金份额（专属于投顾业务的份额类别）。 在受访机构人士看来，“T类份额”落地带来的变化不仅是在收费结构层面，更意味着基金投顾将逐步跳出规模扩张、佣金导向的旧路径，转向比拼资产配置、账户陪伴与长期客户价值的新赛道，买方投顾的信义根基由此进一步夯实。 增设公告密集发布 11月初，中国证券...",
+     "source": "经济观察网",
+     "zh": "“T类份额”落地 基金投顾走向服务定价"
+    },
+    {
+     "title": "央企董事会建设持续做强做优",
+     "link": "http://www.eeo.com.cn/2026/1130/1107746.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:31 +0800",
+     "summary": "“定战略、作决策、防风险、强监督”——近日，国务院国资委举办中央企业董事会工作专题研讨班，对中央企业董事会更好发挥功能作用作出新部署。 作为完善中国特色现代企业制度的重要一环，董事会建设历来是国有企业改革的重要内容之一，其既要解决“有没有”的覆盖问题，更要回答“好不好”的实效问题。 《证券日报》记者从国务院国资委了解到，截至目前，中央企业集团层面已全面建立外部董事占多数的董事会，因企...",
+     "source": "经济观察网",
+     "zh": "央企董事会建设持续做强做优"
+    },
+    {
+     "title": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身",
+     "link": "http://www.eeo.com.cn/2026/1130/1107745.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:24 +0800",
+     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，泰信基金董事长李高峰围绕“技术平权与基金业的百花齐放”发表了主旨演讲。贯穿其发言的一条主线，正是技术平权如何改变公募基金行业的竞争基础。 在李高峰看来，近三年技术层面出现两大值得重视的趋势：人工智能与线上营销。二者看似分属不同领域，却指向同一个结果——技术平权。所谓技术平权，是指算力可以租、模型可以买、平台可以接入，技术手...",
+     "source": "经济观察网",
+     "zh": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身"
+    },
+    {
+     "title": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本",
+     "link": "http://www.eeo.com.cn/2026/1130/1107744.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:22 +0800",
+     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，信达澳亚基金总经理方敬发表题为《让“长钱”成为“长资本”——金融机构如何做强耐心资本》的主旨演讲。 方敬认为，公募基金是连接居民财富与实体经济的重要桥梁，也是长期资金入市的重要载体。做强耐心资本，既是行业服务国家战略的责任所在，也是行业自身高质量发展的现实需要。展望未来，公募基金管理人可从五个方面持续探索。 一是优化...",
+     "source": "经济观察网",
+     "zh": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本"
+    },
+    {
      "title": "西班牙内政部初步数据显示：截至下午6点 西班牙大选投票率为67.7%",
      "link": "http://finance.eastmoney.com/news/1438,202611303942553630.html",
      "pubDate": "Mon, 30 Nov 2026 01:52:21 +0800",
      "summary": "西班牙内政部初步数据显示，截至下午6点，西班牙大选投票率为67.7%，而2023年同期为53.1%。 （文章来源：财联社）",
      "source": "东方财富股票",
      "zh": "西班牙内政部初步数据显示：截至下午6点 西班牙大选投票率为67.7%"
+    },
+    {
+     "title": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路",
+     "link": "http://www.eeo.com.cn/2026/1130/1107743.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:16 +0800",
+     "summary": "11月27日，中国期货业协会副会长巫伟斐在“2026证券市场年会”上表示，期货和衍生品是市场经济发展到一定阶段的产物，其本质是为实体经济的价格发现、风险管理和资源配置需求提供专业化服务。近些年，期货行业推动期货和衍生品市场建设取得积极成效。 一是品种体系不断健全。目前，我国期货市场已上市170多个期货期权品种，广泛覆盖能源化工、农副产品、黑色金属、有色金属、金融等国民经济主要领域。我国已成为除美国以...",
+     "source": "经济观察网",
+     "zh": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路"
     },
     {
      "title": "厦门航空开通至埃塞俄比亚航线",
@@ -2377,12 +2433,12 @@
      "zh": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
     },
     {
-     "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-     "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-     "pubDate": "Sun, 29 Nov 2026 14:00:00 GMT",
-     "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
-     "source": "MarketWatch",
-     "zh": "A stock-market bottom could be forming — but the Fed remains a wild card"
+     "title": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张",
+     "link": "http://www.eeo.com.cn/2026/1129/1107733.shtml",
+     "pubDate": "Sun, 29 Nov 2026 22:26:12 +0800",
+     "summary": "近日，多家媒体报道，番茄小说背后的影视主体番茄好故事（北京）影视有限公司（以下简称“番茄好故事”）11月份在海南、四川、浙江新设3家全资影视子公司。 公开信息显示，截至目前，番茄好故事旗下存续区域影视主体共6家，分布于江苏南京、湖北武汉、海南、上海、四川成都、浙江杭州，叠加北京总部，覆盖华北、长三角、华中、西南及海南自贸港，基本完成国内核心影视文创产业带布局。 值得一提的是，番茄好故事与...",
+     "source": "经济观察网",
+     "zh": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张"
     },
     {
      "title": "A股现7亿元物理AI算力大单 具身智能算力需求开始放量？",
@@ -2415,54 +2471,6 @@
      "summary": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
      "source": "Financial Times",
      "zh": "Europe needs to learn to choose greed over fear"
-    },
-    {
-     "title": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连",
-     "link": "https://wallstreetcn.com/articles/3786940",
-     "pubDate": "Sun, 29 Nov 2026 20:38:21 +0800",
-     "summary": "德国软件巨头SAP证实遭遇网络安全事件，黑客利用窃取的员工凭证入侵其GitHub开发环境，复制并篡改源代码。SAP在其企业资料中称，全球最大的100家企业中有99家运行其软件，此次事件波及范围之广引发高度关注。 SAP在上周五（11月27日）发给BleepingComputer的声明中表示， “根据我们迄今为止的调查，我们未发现客户业务数据遭到未经授权访问的证据” ，并称公司已检测到可疑活动，并采取紧急措施保护客户。但SAP发言人拒绝透露哪些系统受到波及，也未说明从其GitHub代码库拉取代码的客户是否需要采取任何行动。 据德国《明镜》周刊（Der Spiegel）援引内部备忘录及公司内部人士",
-     "source": "华尔街见闻",
-     "zh": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连"
-    },
-    {
-     "title": "明日起 两融账户融资空间多出25% 投资者该如何用好“稳市组合拳”？",
-     "link": "http://finance.eastmoney.com/news/1345,202611293942504052.html",
-     "pubDate": "Sun, 29 Nov 2026 20:28:54 +0800",
-     "summary": "同样是100万 元保 证金，明日起，投资者最多可以多融资买入25万元证券。 11月30日，沪深北交易所将融资保证金比例下限由100%调回80%，100万元可用保证金对应的最高融资买入额将从100万元增至125万元。目前，各家证券公司已做好准备，包括 中信证券 、 广发证券 、银河证券等已发布相关公告。 11月以来稳市政策接连出台，11月2日部署优化两项结构性货币政策工具，到6日国常会定调“完善稳市机制”，再到22日三大举措落地，27日国常会研究深化资本市场投融资 综合 改革，要求落实存量政策、谋划增量政策，加力发挥“国家队”稳市作用，优化中央汇金类“平准基金”功能，稳市政策已连成一套组合拳。 ",
-     "source": "东方财富资讯",
-     "zh": "明日起 两融账户融资空间多出25% 投资者该如何用好“稳市组合拳”？"
-    },
-    {
-     "title": "AI化产能溢出 中国短剧“席卷”海外市场 头部企业生态初建下步谋盈利",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942508866.html",
-     "pubDate": "Sun, 29 Nov 2026 20:19:00 +0800",
-     "summary": "中国短剧的工业化产能正外溢至全球市场。新加坡研究机构Media Partners Asia（MPA）预计， 2026年中国以外微短剧市场规模约36亿美元，到2031年预计进一步达到95亿美元 ，五年复合增速约21%。这其中，中国厂商拿走了绝大多数市场份额。 但这背后，一个更现实的问题浮出水面：AI把制作成本打了下来，投流获客却越来越贵；App端流水在涨，钱却没赚到。出海下半场，盈利拐点何时出现？增量空间在哪里？行业格局将如何演变？ 财联社采访多位业内人士获悉，目前国内短剧出海虽未实现全面盈利，但经过前期的重资产投入、沉淀自有用户，头部企业的海外短剧基础设施建设初步建成，完整产业生态基本成型；未",
-     "source": "东方财富资讯",
-     "zh": "AI化产能溢出 中国短剧“席卷”海外市场 头部企业生态初建下步谋盈利"
-    },
-    {
-     "title": "Democrats to target tax loophole beloved by US tech billionaires",
-     "link": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
-     "pubDate": "Sun, 29 Nov 2026 12:01:40 GMT",
-     "summary": "Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down",
-     "source": "Financial Times",
-     "zh": "Democrats to target tax loophole beloved by US tech billionaires"
-    },
-    {
-     "title": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
-     "link": "https://wallstreetcn.com/articles/3786939",
-     "pubDate": "Sun, 29 Nov 2026 19:56:21 +0800",
-     "summary": "随着韩国股市经历剧烈波动，韩国金融业正考虑大幅增加资金承诺， 韩国股市救市基金规模有望翻倍至约20万亿韩元（约合150亿美元） 。 据彭博社11月29日报道，韩联社援引行业消息人士报道， 韩国五大金融集团正考虑将各自对稳定基金的承诺出资额度提高至最高2万亿韩元 。加上其他贷款机构、保险公司和证券公司的资金承诺，这一举措将使该基金目前10.76万亿韩元的承诺资本规模接近翻倍。 这一救市举措的酝酿背景是韩国基准股指Kospi在2026年经历了罕见的暴涨与暴跌。在创纪录的 1540亿美元外资流出 的冲击下，该指数在抹去由全球人工智能交易热潮带来的大部分涨幅后，引发了市场对2027年前景的担忧。 韩国",
-     "source": "华尔街见闻",
-     "zh": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元"
-    },
-    {
-     "title": "11月29日晚间沪深上市公司重大事项公告最新快递",
-     "link": "http://finance.eastmoney.com/news/1345,202611293942501211.html",
-     "pubDate": "Sun, 29 Nov 2026 19:32:23 +0800",
-     "summary": "沪深两市多家上市公司11月29日晚间发布公司公告，以下为重要公告汇总。 【品大事】 光弘科技 ：正积极评估在区内新设生产场地的可行性 有投资者在互动平台向 光弘科技 (300735)提问：据了解， 光弘科技 拟在广东惠州新添一个生产基地，未来可专门用于算力相关产品的生产，公司是否正在筹备这一事项，未来算力业务的增量是否巨大？对此，光弘科技11月29日回复，随着算力时代硬件需求的不断提升，尤其是国产算力产业链的发展，公司正大力推动算力相关业务的产能建设。公司已在惠州大亚湾和深圳坪山为相关业务预留了较大的空间，但可以预见，随着客户产品品类和订单量的增加，未来两到三年内，公司仍需更大的场地方可满足客",
-     "source": "东方财富资讯",
-     "zh": "11月29日晚间沪深上市公司重大事项公告最新快递"
     }
    ]
   },
