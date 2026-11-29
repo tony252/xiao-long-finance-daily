@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 18:58:14",
+ "generated_at": "2026/11/29 19:06:15",
  "recent_days": 7,
  "industries": [
   {
@@ -1290,6 +1290,22 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
+     "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+     "pubDate": "Sun, 29 Nov 2026 11:00:00 +0000",
+     "summary": "A SpaceX Falcon 9 rocket will launch Northrop Grumman's robotic Cygnus XL to the International Space Station today (Nov. 29), and you can watch the action live.",
+     "source": "Space.com",
+     "zh": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live"
+    },
+    {
+     "title": "Want to explore the cosmos from your backyard? Our best budget telescope is $75 off this Black Friday weekend",
+     "link": "https://www.space.com/stargazing/skywatching-kit/want-to-explore-the-cosmos-from-your-backyard-our-best-budget-telescope-is-usd75-off-this-black-friday-weekend",
+     "pubDate": "Sun, 29 Nov 2026 11:00:00 +0000",
+     "summary": "Our expert thinks the Celestron StarSense Explorer DX 130AZ is the best budget telescope for galaxies, star clusters and other cosmic wonders. Now it's even cheaper with this Black Friday deal.",
+     "source": "Space.com",
+     "zh": "Want to explore the cosmos from your backyard? Our best budget telescope is $75 off this Black Friday weekend"
+    },
+    {
      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
      "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
      "pubDate": "Sun, 29 Nov 2026 05:05:00 +0000",
@@ -1336,22 +1352,6 @@ window.INDUSTRY_DATA = {
      "summary": "The high cost of building on the moon has led to wide-ranging research on how to make use of the moon's most plentiful resource: the dusty regolith that covers its surface.",
      "source": "Space.com",
      "zh": "How moon dust and recycled cardboard could help NASA build its lunar base"
-    },
-    {
-     "title": "Looking for your first drone? This DJI Mini 3 bundle has everything you need for $420 this Thanksgiving weekend",
-     "link": "https://www.space.com/stargazing/skywatching-kit/looking-for-your-first-drone-this-dji-mini-3-bundle-has-everything-you-need-for-420-dollars-this-black-friday-weekend",
-     "pubDate": "Sat, 28 Nov 2026 14:45:00 +0000",
-     "summary": "This DJI drone has 4K video, automatic flying features, landing gear and spare propellers — what more do you need to get flying? And now you can save $64 this weekend.",
-     "source": "Space.com",
-     "zh": "Looking for your first drone? This DJI Mini 3 bundle has everything you need for $420 this Thanksgiving weekend"
-    },
-    {
-     "title": "On this day in space! Nov. 28, 1967: Astronomers Jocelyn Bell and Antony Hewish disover the 1st pulsar with Little Green Men 1 signal",
-     "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-28-2026",
-     "pubDate": "Sat, 28 Nov 2026 14:33:34 +0000",
-     "summary": "On November 28, 1967, astronomers found the first pulsar and they called the signal Little Green Men 1. Here's why it mattered.",
-     "source": "Space.com",
-     "zh": "On this day in space! Nov. 28, 1967: Astronomers Jocelyn Bell and Antony Hewish disover the 1st pulsar with Little Green Men 1 signal"
     },
     {
      "title": "SpaceX scrubs launch for U.S. Space Force’s data network",
@@ -1714,6 +1714,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "AI时代的十种破局模式",
+     "link": "https://www.huxiu.com/article/4909317.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 18:56:04 +0800",
+     "summary": "本文来自： 孤独大脑 ，题图来自：视觉中国 关于赚钱，要问自己两个问题：天上为什么掉馅饼？馅饼凭什么砸在我的头上？ 现在的 AI 犹如魔法，它就相当于这个时代掉下来的最大馅饼。但是很多人没有回答好第二个问题：凭啥是你靠AI赚钱呢？ 以下是AI时代的十种模式： 1、卖铲子。英伟达截至今年 1 月的财年，净利润约 1200 亿美元。这张牌桌普通人上不去，但牌桌旁边还是有饭碗的，德州的 AI 数据中心抢电工，时薪开到了 35 美元。 2、给老产品加上 AI，向手里的老客户收钱。微软在 Office 里加了 AI，每人每月 30 美元，付费席位超过 3000 万。 3、给干活的人卖工具。Genspar",
+     "source": "虎嗅",
+     "zh": "AI时代的十种破局模式"
+    },
+    {
      "title": "NixOS 26.11 系统发布：搭载 GNOME 51、KDE Plasma 6.8",
      "link": "https://www.ithome.com/1/034/197.htm",
      "pubDate": "Sun, 29 Nov 2026 10:46:46 GMT",
@@ -1866,14 +1874,6 @@ window.INDUSTRY_DATA = {
      "zh": "上海街超：让生活在大都市的人，都能找到自己的主队"
     },
     {
-     "title": "周末两条刷屏内容都关于Anthropic，人类工作终结：AI 股神的50条暴论，冯骥的全民分红",
-     "link": "https://www.huxiu.com/article/4909301.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 17:08:53 +0800",
-     "summary": "本文来自微信公众号： 每日天使 ，作者：克克，原文标题：《周末两条刷屏内容都关于 Anthropic ，人类工作终结：AI 股神的 50 条暴论，冯骥的全民分红》 2026年11月的最后一个星期，太平洋两岸各出了一份文本。 11月24日，旧金山，一封167页的对冲基金投资人信流出，作者Leopold Aschenbrenner，25岁，三个月前刚爆仓过。11月27日，杭州，游戏科学创始人冯骥在个人公众号发出8000字长文《后AI时代最重要的问题》。 中文世界把这两份东西分开读了：投资圈传Leopold，内容圈传冯骥。但把它们放在一起，会发现一个有点吓人的事——这是同一份讣告的两半。Leopol",
-     "source": "虎嗅",
-     "zh": "周末两条刷屏内容都关于Anthropic，人类工作终结：AI 股神的50条暴论，冯骥的全民分红"
-    },
-    {
      "title": "欧洲本地支付回款周期拖到T+7，物流时效和现金流怎么平衡？",
      "link": "https://www.baijing.cn/question/639053",
      "pubDate": "Sun, 29 Nov 2026 08:54:57 +0000",
@@ -1961,6 +1961,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "These are the best new emulators for Android in 2026",
+     "link": "https://www.androidauthority.com/best-new-emulators-for-android-in-2026-3738319/",
+     "pubDate": "Sun, 29 Nov 2026 11:00:53 +0000",
+     "summary": "From original Xbox and PS2 to PS3 and PC, there was no shortage of quality apps released this year.",
+     "source": "Android Authority",
+     "zh": "These are the best new emulators for Android in 2026"
+    },
     {
      "title": "Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground",
      "link": "https://www.gsmarena.com/weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658.php",
@@ -2192,14 +2200,6 @@ window.INDUSTRY_DATA = {
      "summary": "Robot vacuums and mops have come a long way from that old Roomba you’ve been using, and having tested a lot of different options, the Narwal Freo 20 lands the title of my favorite options this year thanks to its thoughtful design, excellent performance, and solid value – and Black Friday makes it an",
      "source": "9to5Google",
      "zh": "Narwal Freo 20 is my favorite robot vacuum + mop, and its sale price makes it even better"
-    },
-    {
-     "title": "Save $800 on Sony’s BRAVIA Theater Trio home theater system at an all-time low",
-     "link": "https://www.androidauthority.com/sony-bravia-theater-trio-deal-3740575/",
-     "pubDate": "Sat, 28 Nov 2026 12:32:42 +0000",
-     "summary": "Sony's three-piece BRAVIA Theater Trio is 36% off on Amazon, marking its lowest price, with Dolby Atmos and DTS:X.",
-     "source": "Android Authority",
-     "zh": "Save $800 on Sony’s BRAVIA Theater Trio home theater system at an all-time low"
     }
    ]
   },
@@ -2209,6 +2209,14 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "韩国金融业拟启动10.76万亿韩元股市稳定基金",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942492457.html",
+     "pubDate": "Sun, 29 Nov 2026 18:53:13 +0800",
+     "summary": "据报道，韩国金融业已就缴纳此前承诺的10.76万亿韩元股市稳定基金（证券市场稳定基金）出资款达成共识，并正加快基金启动准备工作。韩国股市稳定基金出资机构的投资管理委员会29日在首尔召开会议，决定对原定10.76万亿韩元的出资承诺启动资本催缴（Capital Call），要求相关机构实际缴纳资金。会议还讨论了调整基金启动条件。该基金此前在2020年新冠疫情期间制定的投资指引规定，韩国 综合 股价指数（KOSPI）跌破1500点时启动。由于目前KOSPI指数水平较当时明显提高，启动门槛也需要相应上调，具体调整方案尚未公开。 报道还称，韩国五大金融集团正在考虑将原有出资承诺额最多提高至两倍，使基金规",
+     "source": "东方财富资讯",
+     "zh": "韩国金融业拟启动10.76万亿韩元股市稳定基金"
+    },
     {
      "title": "野村下调英伟达Rubin今年出货预期19%，SpaceX撑起明年增长",
      "link": "https://wallstreetcn.com/articles/3786932",
@@ -2306,14 +2314,6 @@ window.INDUSTRY_DATA = {
      "zh": "“广货行天下”冬季行动启幕，21个地市特色年货齐亮相"
     },
     {
-     "title": "泽连斯基：乌克兰愿意沿当前战线停火、启动外交谈判",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942469575.html",
-     "pubDate": "Sun, 29 Nov 2026 15:54:58 +0800",
-     "summary": "当地时间29日，乌克兰总统泽连斯基表示，乌克兰愿意沿当前战线停火、启动外交谈判，并称这一提议是乌方作出的“非常大的妥协”。 泽连斯基称，由于俄方拒绝从乌克兰领土撤军，基辅提议双方在现有阵地停止军事行动，通过外交途径解决冲突。他强调，沿当前战线停火并开启谈判，是乌克兰作出的重大让步。 （文章来源：央视新闻）",
-     "source": "东方财富资讯",
-     "zh": "泽连斯基：乌克兰愿意沿当前战线停火、启动外交谈判"
-    },
-    {
      "title": "专访国际劳工组织首席宏观经济学家恩斯特：全球就业结构在变化，应优先降低青年失业率",
      "link": "http://www.eeo.com.cn/2026/1129/1107417.shtml",
      "pubDate": "Sun, 29 Nov 2026 15:38:00 +0800",
@@ -2394,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’"
     },
     {
-     "title": "重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶",
-     "link": "http://www.eeo.com.cn/2026/1129/1107136.shtml",
-     "pubDate": "Sun, 29 Nov 2026 12:13:13 +0800",
-     "summary": "建设现场。受访单位...",
-     "source": "经济观察网",
-     "zh": "重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶"
-    },
-    {
      "title": "高盛交易员：市场等着“沃什救市”",
      "link": "https://wallstreetcn.com/articles/3786926",
      "pubDate": "Sun, 29 Nov 2026 11:34:07 +0800",
@@ -2448,6 +2440,14 @@ window.INDUSTRY_DATA = {
      "summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
      "source": "MarketWatch",
      "zh": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?"
+    },
+    {
+     "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
+     "link": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 14:39:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
     }
    ]
   },
@@ -2457,6 +2457,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "New images reveal stadium-size crater on asteroid flattened by NASA's DART mission",
+     "link": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
+     "pubDate": "Sun, 29 Nov 2026 11:00:00 +0000",
+     "summary": "Debut images from ESA's Hera mission show a stadium-size crater and hundreds of new boulders in orbit around asteroid Dimorphos, which NASA attacked with its DART spacecraft in 2022.",
+     "source": "Live Science",
+     "zh": "New images reveal stadium-size crater on asteroid flattened by NASA's DART mission"
+    },
     {
      "title": "Why does holding a magnet near a candle make the flame move?",
      "link": "https://www.livescience.com/physics-mathematics/why-does-holding-a-magnet-near-a-candle-make-the-flame-move",
@@ -2544,14 +2552,6 @@ window.INDUSTRY_DATA = {
      "summary": "The James Webb Space Telescope has spotted a tiny, extremely red object in the infant universe. It may be one of the earliest black holes, but researchers can't yet rule out a very different explanation.",
      "source": "Live Science",
      "zh": "James Webb telescope discovers mysterious red object just 450 million years after the Big Bang — and it could be a baby black hole"
-    },
-    {
-     "title": "DARPA is assessing Microsoft's controversial quantum computing technology. What will happen if the Majorana 2 platform is vindicated?",
-     "link": "https://www.livescience.com/technology/quantum/darpa-is-assessing-microsofts-controversial-quantum-computing-technology-what-will-happen-if-the-majorana-2-platform-is-vindicated",
-     "pubDate": "Fri, 27 Nov 2026 10:00:00 +0000",
-     "summary": "Microsoft has doubled down on its Majorana 2 quantum computing platform despite pushback from the physics community, with DARPA researchers now set to evaluate the bold claims.",
-     "source": "Live Science",
-     "zh": "DARPA is assessing Microsoft's controversial quantum computing technology. What will happen if the Majorana 2 platform is vindicated?"
     },
     {
      "title": "Engineering antibiotics could expand the pool of new drug candidates",
