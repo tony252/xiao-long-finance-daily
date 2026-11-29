@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 10:43:59",
+ "generated_at": "2026/11/29 11:12:08",
  "recent_days": 7,
  "industries": [
   {
@@ -26,60 +26,12 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
     },
     {
-     "title": "200亿美元…史上最贵AI自媒体",
-     "link": "https://www.qbitai.com/2026/11/513577.html",
-     "pubDate": "Sat, 28 Nov 2026 14:38:56 +0000",
-     "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-     "source": "量子位",
-     "zh": "200亿美元…史上最贵AI自媒体"
-    },
-    {
-     "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-     "link": "https://www.qbitai.com/2026/11/513555.html",
-     "pubDate": "Sat, 28 Nov 2026 14:29:15 +0000",
-     "summary": "这两天转投Gemini的有福了！",
-     "source": "量子位",
-     "zh": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则"
-    },
-    {
-     "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-     "link": "https://www.qbitai.com/2026/11/513535.html",
-     "pubDate": "Sat, 28 Nov 2026 14:12:50 +0000",
-     "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-     "source": "量子位",
-     "zh": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开"
-    },
-    {
      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
      "source": "TechCrunch AI",
      "zh": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security"
-    },
-    {
-     "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-     "link": "https://www.qbitai.com/2026/11/513507.html",
-     "pubDate": "Sat, 28 Nov 2026 12:53:02 +0000",
-     "summary": "这还只是热身",
-     "source": "量子位",
-     "zh": "xAI联创张国栋戴自航创业，90天搓出互联网时光机"
-    },
-    {
-     "title": "最新：黎曼猜想证明通过独立验证！",
-     "link": "https://www.qbitai.com/2026/11/513484.html",
-     "pubDate": "Sat, 28 Nov 2026 12:42:37 +0000",
-     "summary": "六种检查全通过",
-     "source": "量子位",
-     "zh": "最新：黎曼猜想证明通过独立验证！"
-    },
-    {
-     "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-     "link": "https://www.qbitai.com/2026/11/513463.html",
-     "pubDate": "Sat, 28 Nov 2026 12:25:48 +0000",
-     "summary": "为了证明黎曼猜想，他已经准备了十几年",
-     "source": "量子位",
-     "zh": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁"
     },
     {
      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
@@ -248,6 +200,54 @@ window.INDUSTRY_DATA = {
      "summary": "你还记得高中地理课上的晨昏线吗？这个寻常的物理现象，在数学家眼中却是极具挑战的几何谜题。如果这颗星球不是完美",
      "source": "新智元",
      "zh": "Gemini 4 Carbon点亮8颗太阳！70年几何悬案告破，只用6页神级证明"
+    },
+    {
+     "title": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745406&idx=1&sn=478c549c3277053997cc115dbce4d4fc",
+     "pubDate": "Fri, 27 Nov 2026 11:29:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸"
+    },
+    {
+     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+     "link": "https://huggingface.co/blog/video-trainium3",
+     "pubDate": "Fri, 27 Nov 2026 00:00:00 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
+    },
+    {
+     "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
+     "link": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
+     "pubDate": "Thu, 26 Nov 2026 22:06:40 +0000",
+     "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
+     "source": "MarkTechPost",
+     "zh": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano"
+    },
+    {
+     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+     "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+     "pubDate": "Thu, 26 Nov 2026 20:03:54 +0000",
+     "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+     "source": "TechCrunch AI",
+     "zh": "Nvidia hits pause on chip shipments to Southeast Asia"
+    },
+    {
+     "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+     "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+     "pubDate": "Thu, 26 Nov 2026 16:00:00 +0000",
+     "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+     "source": "TechCrunch AI",
+     "zh": "Grand Theft Auto VI proves why efficiency isn’t a virtue"
+    },
+    {
+     "title": "How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work",
+     "link": "https://www.kdnuggets.com/how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work",
+     "pubDate": "Thu, 26 Nov 2026 15:00:00 +0000",
+     "summary": "The skills that keep you irreplaceable when AI handles the boilerplate.",
+     "source": "KDnuggets",
+     "zh": "How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work"
     }
    ]
   },
@@ -1738,6 +1738,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "6 款充电宝存在安全隐患，品胜主动召回近 1.2 万个 PISEN 牌移动电源",
+     "link": "https://www.ithome.com/1/034/072.htm",
+     "pubDate": "Sun, 29 Nov 2026 02:48:07 GMT",
+     "summary": "IT之家 11 月 29 日消息，日前，广东品胜电子股份有限公司按照《消费品召回管理暂行规定》的要求，主动向深圳市市场监督管理局报告了召回计划，将自即日起，召回 2025 年 5 月 1 日至 2026 年 7 月 31 日期间制造的部分 PISEN 牌移动电源， 六款产品共计 11,860 个 。 IT之家了解到，本次召回范围内的移动电源，由于部分产品设计裕度不足、生产制造偏差等原因， 极少数产品在使用过程中可能出现过热现象 ，极端场景下存在安全隐患。 广东品胜电子股份有限公司将指导消费者做无害化处理并退款或为消费者退货退款 2 种处理方式，以消除安全隐患。 用户可登录广东品胜电子股份有限公",
+     "source": "IT之家",
+     "zh": "6 款充电宝存在安全隐患，品胜主动召回近 1.2 万个 PISEN 牌移动电源"
+    },
+    {
+     "title": "非洲短剧本地化：同一剧本在尼日利亚和肯尼亚的素材接受度差在哪？",
+     "link": "https://www.baijing.cn/question/639038",
+     "pubDate": "Sun, 29 Nov 2026 02:45:18 +0000",
+     "summary": "我们做短剧出海，主攻尼日利亚和肯尼亚，团队8人，月投放预算约3万美元，主要跑TikTok和Meta。同一部豪门复仇题材，尼日利亚的素材完播率能到28%，肯尼亚只有11%，付费转化也差了一倍多。试过换本地演员配音、把斯瓦希里语字幕前置、调整前3秒冲突点，肯尼亚这边起色不大。现在卡在判断到底是题材本身不吃，还是素材剪辑节奏的问题。想直接问：同一剧本跨这两个市场，你们一般靠什么指标判断该换素材还是换题材？",
+     "source": "白鲸出海",
+     "zh": "非洲短剧本地化：同一剧本在尼日利亚和肯尼亚的素材接受度差在哪？"
+    },
+    {
+     "title": "科学家研发月壤气凝胶，有望用于月球基地保温隔热",
+     "link": "https://www.ithome.com/1/034/071.htm",
+     "pubDate": "Sun, 29 Nov 2026 02:43:54 GMT",
+     "summary": "IT之家 11 月 29 日消息，在月球建造设施成本高昂，因此学界正在广泛研究如何利用月球储量最丰富的资源 —— 覆盖地表的月尘，也就是月壤。 目前，往月球运送物资的成本大约为每公斤 120 万美元 （IT之家注：现汇率约合 801 万元人民币） ，所以宇航员如果能就地取材制造物资，将大幅降低开销。 科学家此前已经提出设想，利用月壤 3D 打印砖块、制作太阳能板，甚至当作栽培土豆的基质。如今，印第安纳州普渡大学的一支研究团队，使用模拟月壤研制出气凝胶材料，用来给月球居住舱隔热。 普渡大学詹姆斯 · 塔波二世与玛格丽特 · 塔波化学系的魏教授在 11 月 19 日的声明中表示：“想要在月球长期驻",
+     "source": "IT之家",
+     "zh": "科学家研发月壤气凝胶，有望用于月球基地保温隔热"
+    },
+    {
      "title": "Frontier LLMs&apos; code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison&apos;s Weblog)",
      "link": "https://www.techmeme.com/261128/p11#a261128p11",
      "pubDate": "Sat, 28 Nov 2026 21:40:09 -0500",
@@ -1752,6 +1776,30 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 2026年11月24日，德国北部城市埃姆登，约4500名大众员工及当地支持者走上街头。有人抬着黑色棺材，上面写着“未来”和“信任”。 当天，大众管理层与德国金属工会（IG Metall）举行新一轮集体劳动协议谈判。大众要求员工未来两年不加薪，取消部分津贴和福利，并改变每周35小时工作制。工会拒绝接受这些要求，谈判仅持续约一个半小时。 同一天，德国联邦经济部、德国工业联合会（BDI）和德国金属工会在柏林联合举办工业大会。 基尔世界经济研究所所长莫里茨·舒拉里克（Moritz Schularick）在发言中说：“如果我们把",
      "source": "虎嗅",
      "zh": "把大众卖给中国人，是个馊主意吗"
+    },
+    {
+     "title": "重返中国市场！《愤怒的小鸟：经典归来》上架苹果 App Store，预计 12 月 30 日推出",
+     "link": "https://www.ithome.com/1/034/070.htm",
+     "pubDate": "Sun, 29 Nov 2026 02:32:58 GMT",
+     "summary": "IT之家 11 月 29 日消息，苹果 App Store 商店显示，游戏《愤怒的小鸟：经典归来》已上架， 预计 2026 年 12 月 30 日推出 。 IT之家附游戏简介如下： 《愤怒的小鸟：经典归来》作为史上最大移动游戏《愤怒的小鸟 2》的重续新篇， 即将重回中国市场 ！ 游戏由 Rovio 官方原班团队打造， 中国大陆地区由金山世游代理发行 ，旨在将弹弓弹射玩法进化到 20 时代， 它继承了简单有趣的触屏操作方式 ，但通过 3D 引擎技术、动态随机关卡、新角色和新魔法道具，带来了更丰富的策略性和破坏乐趣。 战斗模式全面升级， 玩家可以自由选择小鸟的出战顺序，制定个性化的攻击策略 ，填满",
+     "source": "IT之家",
+     "zh": "重返中国市场！《愤怒的小鸟：经典归来》上架苹果 App Store，预计 12 月 30 日推出"
+    },
+    {
+     "title": "未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心",
+     "link": "https://www.ithome.com/1/034/069.htm",
+     "pubDate": "Sun, 29 Nov 2026 02:27:12 GMT",
+     "summary": "IT之家 11 月 29 日消息，据法新社报道，当地时间 28 日，谷歌宣布，因未取得符合要求的规划许可，公司按照比利时地方政府的要求 暂停当地一座数据中心的建设工程 。 谷歌发言人向法新社回应称：“我们按照地方政府的要求暂停施工，等待进一步指示。谷歌在比利时经营超过 15 年，始终致力于遵守当地法律。” 当地时间 26 日，比利时有关部门透露，谷歌的数据中心项目位于比利时南部沙勒罗瓦附近一处占地 50 公顷的原矿区。由于谷歌未取得规划许可，当局要求公司停工。 瓦隆大区政府发言人尼古拉 · 耶尔诺此前指出， 谷歌非法建造一座占地 3 公顷的建筑，属于 严重违法行为 。谷歌申请变更规划许可后，这",
+     "source": "IT之家",
+     "zh": "未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心"
+    },
+    {
+     "title": "Attention Kmart shoppers – music played over the store PA",
+     "link": "https://www.attentionshoppers.net/",
+     "pubDate": "Sun, 29 Nov 2026 02:24:23 +0000",
+     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 8 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Attention Kmart shoppers – music played over the store PA"
     },
     {
      "title": "2026年三季度私募基金评级——债券型基金管理能力明显提升",
@@ -1834,14 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "过去五年A股一级行业市销率（PS）估值的变化趋势与周期规律"
     },
     {
-     "title": "“武祖”接棒“炎帝”：国漫《武动乾坤》第七季今日首播，三集连发",
-     "link": "https://www.ithome.com/1/034/065.htm",
-     "pubDate": "Sun, 29 Nov 2026 02:03:17 GMT",
-     "summary": "IT之家 11 月 29 日消息，国漫《武动乾坤》官方微博今日宣布，“武祖”林动接棒“炎帝”萧炎， 新番今日开播，首播 3 集连发 。 《武动乾坤》第七季终极 PV： IT之家注：动漫版《武动乾坤》改编自天蚕土豆同名小说，第一季已于 2019 年 1 月播出，今年已经是连载的第七个年头。原著小说讲述了落魄林氏子弟林动，在小貂帮助下踏上修行一途为父复仇，后闯荡天玄大陆，最终踏入祖境（武祖）护佑苍生迎战异魔皇的故事。 根据原作走向，动漫第七季将迎来一段高燃剧情。同时宗派大赛结束后，主角林动三兄弟还将遭遇生死危机，并会开启“乱魔海”篇章，同时也会引出小说中的核心反派阵营“异魔族”。 以道宗之名出征宗",
-     "source": "IT之家",
-     "zh": "“武祖”接棒“炎帝”：国漫《武动乾坤》第七季今日首播，三集连发"
-    },
-    {
      "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
      "link": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
      "pubDate": "Sun, 29 Nov 2026 02:00:38 +0000",
@@ -1866,28 +1906,12 @@ window.INDUSTRY_DATA = {
      "zh": "价值判断：涨停板的投资机会和风险提示（11月27日）｜上市公司观察"
     },
     {
-     "title": "《GTA 6》每种物品交互都有三套动画，R 星游戏玩法动画总监直呼“做起来太麻烦”",
-     "link": "https://www.ithome.com/1/034/064.htm",
-     "pubDate": "Sun, 29 Nov 2026 01:52:57 GMT",
-     "summary": "IT之家 11 月 29 日消息，历经两次跳票，《GTA 6》终于于 11 月 19 日发售，R 星此前给出的延期理由是需要多花几个月打磨游戏。R 星游戏玩法动画总监迈克 · 琼斯近日分享的开发细节，让外界得以一窥开发团队究竟在哪些地方下了功夫。 假设露西娅刚完成一场抢劫，一手拎着旅行袋，一手拿着霰弹枪，遇到一扇紧闭的门该怎么办？如果手里拿的是饮料和三明治，又该怎么掏手机、拿其他东西？据琼斯透露， 光是解决这类问题，开发团队就花了好几个月 。 琼斯在接受 GamesRadar+ 采访时提到，开发团队甚至会琢磨角色 手里拿着饮料时该怎么开门 。比如，露西娅腾不出手时，可以背过身去，用臀部轻轻顶开",
-     "source": "IT之家",
-     "zh": "《GTA 6》每种物品交互都有三套动画，R 星游戏玩法动画总监直呼“做起来太麻烦”"
-    },
-    {
      "title": "北美站广告只有一个人盯，ACOS 从 28% 涨到 47% 该先砍词还是先调结构？",
      "link": "https://www.baijing.cn/question/639036",
      "pubDate": "Sun, 29 Nov 2026 01:52:41 +0000",
      "summary": "我们做宠物用品，北美（美国站为主、加拿大站同步），现在起量阶段，月广告预算 3 万美元左右。团队一共 6 个人，广告这块就 1 个运营兼着，每天只能抽 1 小时看后台，周末基本不看。上个月 ACOS 从 28% 涨到 47%，我发现是几个大词竞价被自动广告带起来了，但手动广告的否定词一周才更新一次，等排到时间已经烧掉不少。已经试过把自动广告预算压到 30%、加了分时段调价，效果一般，卡在没人力做每日否词和搜索词报告逐条筛。像这种人手和排期都紧的情况，是该先把高 ACOS 的词直接暂停止损，还是先重构广告组结构、把自动和手动的预算比例调过来？",
      "source": "白鲸出海",
      "zh": "北美站广告只有一个人盯，ACOS 从 28% 涨到 47% 该先砍词还是先调结构？"
-    },
-    {
-     "title": "微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）",
-     "link": "https://www.ithome.com/1/034/063.htm",
-     "pubDate": "Sun, 29 Nov 2026 01:51:30 GMT",
-     "summary": "IT之家 11 月 29 日消息，微信鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 8.0.24.37 (8394789) 版本尝鲜升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/11/28-2026/12/28。 IT之家注意到，和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶、MeoW 整理，8.0.24 版本的微信新增了如下特性： 1.设置＞朋友权限变更为通讯录权限； 2.我＞收藏＞笔记点击右上角三点新增小图模式、大图模式切换； 3.视频号＞发起直播＞更多＞互动与变现新增奖品； 4.视频号评论区左上角新增「问小微」入口（逐",
-     "source": "IT之家",
-     "zh": "微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）"
     },
     {
      "title": "Anthropic上市历险记 ——一场AI资产的公开定价实验",
@@ -1904,14 +1928,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，题图来自：视觉中国 前段时间，有一位读者，在后台给我发了很长一段私信。 他说自己今年三十七岁，在一家不大不小的公司做运营。这些年，他一直是个很靠谱的员工。写文案，做活动，对供应商，偶尔帮老板改改汇报材料也行。按理说，是一个挺&ldquo;全面&rdquo;的职场人了。 但最近公司业务调整，他也出去看了几轮机会，陷入了一种前所未有的慌乱。 面试官问他：&ldquo;你觉得自己最核心的竞争力是什么？&rdquo; 他有点愣住了。他说，那一刻脑子里闪过了很多词，执行力强、配合度高、学习能力不错、什么都能挺快上手。话到嘴边，",
      "source": "虎嗅",
      "zh": "你需要尽快培养一个自己的招牌技能"
-    },
-    {
-     "title": "分析师估算《GTA 6》发售一周多销量达 5300 万份，逼近游戏史销量前十",
-     "link": "https://www.ithome.com/1/034/062.htm",
-     "pubDate": "Sun, 29 Nov 2026 01:41:53 GMT",
-     "summary": "IT之家 11 月 29 日消息，一名游戏数据分析师发布消息称，《GTA 6》发售仅一周多就卖出 5300 万份，距离跻身游戏历史最高销量榜单已经非常接近。 R 星这部重磅新作发售刚过一周多，就印证了大家的预期，成为现象级大作，也创下了史上规模最大的娱乐产品首发纪录。 大家原本就预料《GTA 6》首发日销量会打破纪录，但真正的疑问在于，其能否在首发之后持续保持热度。还需要一段时间才能判断其能不能像《GTA 5》那样长期霸占销量榜单，不过一份新报告显示，发售首周过后其销量依旧强劲，距离一个里程碑节点越来越近。 X 平台上，阿利尼亚分析公司（Alinea Analytics）市场分析主管里斯 · ",
-     "source": "IT之家",
-     "zh": "分析师估算《GTA 6》发售一周多销量达 5300 万份，逼近游戏史销量前十"
     },
     {
      "title": "肯尼亚 M-Pesa 收款对接卡在验证，备货和退货怎么算？",
@@ -1941,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
      "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
      "pubDate": "Sun, 29 Nov 2026 00:57:07 +0000",
-     "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882 Points: 34 # Comments: 10",
+     "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882 Points: 39 # Comments: 21",
      "source": "Hacker News",
      "zh": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter"
     },
@@ -1949,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Lua as a Query Language",
      "link": "https://remy.wang/blog/lua-ql.html",
      "pubDate": "Sun, 29 Nov 2026 00:09:06 +0000",
-     "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 27 # Comments: 7",
+     "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 37 # Comments: 9",
      "source": "Hacker News",
      "zh": "Lua as a Query Language"
     },
@@ -1960,22 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
      "source": "WIRED",
      "zh": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
-    },
-    {
-     "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-     "link": "https://github.com/Zabaca/peat",
-     "pubDate": "Sat, 28 Nov 2026 22:39:20 +0000",
-     "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 42 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19"
-    },
-    {
-     "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
-     "link": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
-     "pubDate": "Sat, 28 Nov 2026 22:33:42 +0000",
-     "summary": "For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite (and tested) products through November 30.",
-     "source": "WIRED",
-     "zh": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off"
     }
    ]
   },
@@ -2026,6 +2026,14 @@ window.INDUSTRY_DATA = {
      "zh": "11 handy ways you can reuse your old iPad"
     },
     {
+     "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for",
+     "link": "https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php",
+     "pubDate": "Sun, 29 Nov 2026 01:09:02 +0100",
+     "summary": "According to a tipster from South Korea, Apple isn't planning the big upgrades for the iPhone Air 2 everyone is anticipating. Earlier rumors suggested that the company is planning to cram in a second speaker and make the phone even thinner, but the most recent report claims that none of these will a",
+     "source": "GSMArena",
+     "zh": "The iPhone Air 2 won't bring the upgrades everyone is hoping for"
+    },
+    {
      "title": "I love my Govee Permanent Outdoor Lights, and now they’re down to $125",
      "link": "https://9to5google.com/2026/11/28/govee-permanent-outdoor-lights-black-friday-cyber-monday-2026-deal/",
      "pubDate": "Sun, 29 Nov 2026 00:05:55 +0000",
@@ -2058,6 +2066,14 @@ window.INDUSTRY_DATA = {
      "zh": "Anker’s 10K MagGo 2 Pro with 25W MagSafe and kickstand is discounted for Black Friday"
     },
     {
+     "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra",
+     "link": "https://www.gsmarena.com/deal_black_friday_brings_even_bigger_discounts_for_the_galaxy_z_fold8_and_galaxy_z_fold8_ultra-news-75673.php",
+     "pubDate": "Sat, 28 Nov 2026 22:09:02 +0100",
+     "summary": "As part of our coverage of Amazon’s Black Friday week, we already looked at the Galaxy Z Fold8 Ultra and S26 Ultra and the Galaxy Z Fold8. Now we have to take another look at the two foldables since their discounts just increased. Originally, both Z Fold8 models (and the S26 Ultra) were $350 off. Sa",
+     "source": "GSMArena",
+     "zh": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra"
+    },
+    {
      "title": "Indie App Spotlight: ‘Misma’ is a gamified savings app that helps you reach your goals",
      "link": "https://9to5mac.com/2026/11/28/indie-app-spotlight-misma-is-a-gamified-savings-app-that-helps-you-reach-your-goals/",
      "pubDate": "Sat, 28 Nov 2026 20:30:00 +0000",
@@ -2072,6 +2088,14 @@ window.INDUSTRY_DATA = {
      "summary": "I’ve been a loving user of the iPhone Duo since it launched just over a month ago. That said, it isn’t perfect. Over the same period of time, I’ve also had the opportunity to try out the Galaxy Z Fold 8 , and while I’m certainly not a fan of OneUI, there’s a lot this phone does well that’s worth app",
      "source": "9to5Mac",
      "zh": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better"
+    },
+    {
+     "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version",
+     "link": "https://www.gsmarena.com/report_apple_to_offer_the_iphone_20_pro_in_a_special_ceramic_version-news-75686.php",
+     "pubDate": "Sat, 28 Nov 2026 19:09:02 +0100",
+     "summary": "According to a tipster on Weibo, Apple is preparing to go all out on the new iPhone 20 Pro. The manufacturer will reportedly delay the release of the standard version once again, likely pushing the release time frame to 2028, so that it can pour its efforts and resources into the anniversary iPhone ",
+     "source": "GSMArena",
+     "zh": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version"
     },
     {
      "title": "Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend",
@@ -2130,6 +2154,14 @@ window.INDUSTRY_DATA = {
      "zh": "A UK macro and wildlife specialist makes the case for protecting native species"
     },
     {
+     "title": "Deal: the Apple AirPods Pro 3 are 40% off, the Samsung Galaxy Buds4 Pro are 32% off",
+     "link": "https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_40_off_the_samsung_galaxy_buds4_pro_are_32_off-news-75674.php",
+     "pubDate": "Sat, 28 Nov 2026 16:09:02 +0100",
+     "summary": "The Apple AirPods Pro 3 were a significant upgrade over the Pro 2 with double the ANC performance, deeper bass and longer battery life. The Samsung Galaxy Buds4 Pro come with a redesigned case that makes it easier to store and retrieve the buds. The buds themselves have 20% larger speakers than the ",
+     "source": "GSMArena",
+     "zh": "Deal: the Apple AirPods Pro 3 are 40% off, the Samsung Galaxy Buds4 Pro are 32% off"
+    },
+    {
      "title": "With the way things are going, you’ll probably never get this $699 Samsung Tab S11 deal again",
      "link": "https://9to5google.com/2026/11/28/samsung-galaxy-tab-s11-black-friday-deal-2026/",
      "pubDate": "Sat, 28 Nov 2026 14:17:41 +0000",
@@ -2170,6 +2202,14 @@ window.INDUSTRY_DATA = {
      "zh": "Save $800 on Sony’s BRAVIA Theater Trio home theater system at an all-time low"
     },
     {
+     "title": "Apple HomePod mini 2's (Product) Red version surfaces ahead of rumored launch",
+     "link": "https://www.gsmarena.com/apple_homepod_mini_2_product_red_images-news-75687.php",
+     "pubDate": "Sat, 28 Nov 2026 13:03:04 +0100",
+     "summary": "Apple announced the HomePod mini 2 in October, which comes in five colors: white, blue, green, pink, and midnight. We recently heard that Apple is planning to launch a (Product) Red version of the HomePod mini 2 on December 1, adding a new color to the lineup. There's no confirmation from Apple yet,",
+     "source": "GSMArena",
+     "zh": "Apple HomePod mini 2's (Product) Red version surfaces ahead of rumored launch"
+    },
+    {
      "title": "As an Android user, these are the first 5 settings I changed on the iPhone 18 Pro",
      "link": "https://www.androidauthority.com/iphone-18-pro-settings-for-android-users-3738127/",
      "pubDate": "Sat, 28 Nov 2026 12:00:20 +0000",
@@ -2178,52 +2218,12 @@ window.INDUSTRY_DATA = {
      "zh": "As an Android user, these are the first 5 settings I changed on the iPhone 18 Pro"
     },
     {
-     "title": "「黑五」值得买：不容错过的数码硬件优惠",
-     "link": "https://sspai.com/post/119651",
-     "pubDate": "Sat, 28 Nov 2026 11:30:00 +0800",
-     "summary": "除了软件服务，这个黑五还有这些硬件值得一看。 查看全文",
-     "source": "少数派",
-     "zh": "「黑五」值得买：不容错过的数码硬件优惠"
-    },
-    {
-     "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
-     "link": "https://sspai.com/post/119686",
-     "pubDate": "Sat, 28 Nov 2026 08:47:47 +0800",
-     "summary": "以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！> ... 查看全文",
-     "source": "少数派",
-     "zh": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限"
-    },
-    {
-     "title": "Google still doesn’t have a new Nest Hub to sell me, and I’m pretty tempted by Amazon’s Echo Show deals",
-     "link": "https://9to5google.com/2026/11/27/amazon-echo-show-black-friday-google-nest-hub/",
-     "pubDate": "Fri, 27 Nov 2026 22:05:00 +0000",
-     "summary": "It’s infuriating that Google still hasn’t released a new Nest Hub, and it makes Amazon’s Black Friday discounts for Echo Show smart displays pretty darn tempting. more…",
-     "source": "9to5Google",
-     "zh": "Google still doesn’t have a new Nest Hub to sell me, and I’m pretty tempted by Amazon’s Echo Show deals"
-    },
-    {
-     "title": "Black Friday 2026: photo gear and software deals that are actually worth checking out",
-     "link": "https://www.dpreview.com/news/black-friday-2026-photo-gear-and-software-deals-that-are-actually-worth-checking-out/",
-     "pubDate": "Fri, 27 Nov 2026 18:44:24 +0000",
-     "summary": "Some Black Friday deals started early, and some aren't as good as they look. Here are the ones worth buying, checked against past prices.",
-     "source": "DPReview",
-     "zh": "Black Friday 2026: photo gear and software deals that are actually worth checking out"
-    },
-    {
-     "title": "本周看什么 | 最近值得一看的 8 部作品",
-     "link": "https://sspai.com/post/119658",
-     "pubDate": "Fri, 27 Nov 2026 16:32:46 +0800",
-     "summary": "☕️TL;DR近期佳作推荐：[电影]泥面人、[电影]峡湾、[电影]童话继姊妹、[英剧]警之光第四季、[加拿大]槲寄生谋杀案第三季、[国产]今天是太阳雨、[纪录片]一切如你所见、[真人秀]魔鬼的计谋：死 ... 查看全文",
-     "source": "少数派",
-     "zh": "本周看什么 | 最近值得一看的 8 部作品"
-    },
-    {
-     "title": "「黑五」值得买：不容错过的 App 和服务优惠",
-     "link": "https://sspai.com/post/119601",
-     "pubDate": "Fri, 27 Nov 2026 11:48:17 +0800",
-     "summary": "先预祝大家买得愉快、用得舒心。 查看全文",
-     "source": "少数派",
-     "zh": "「黑五」值得买：不容错过的 App 和服务优惠"
+     "title": "Deal: the Apple AirPods Pro 3 are 32% off for Amazon Germany's Black Friday week",
+     "link": "https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_32_off_for_amazon_germanys_black_friday_week-news-75668.php",
+     "pubDate": "Sat, 28 Nov 2026 10:06:03 +0100",
+     "summary": "The Apple AirPods Pro 3 were unveiled about a year ago with double the ANC performance, plus improved sound with a wider soundstage and deeper bass compared to the previous generation. Apple AirPods Pro 3 Battery life is 33% better than the Pro 2 buds to boot, lasting up to 8 hours with ANC enabled.",
+     "source": "GSMArena",
+     "zh": "Deal: the Apple AirPods Pro 3 are 32% off for Amazon Germany's Black Friday week"
     }
    ]
   },
@@ -2234,12 +2234,12 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Anthropic投资人被曝资助《纽约时报》专栏作者 关联媒体曾要求黄仁勋辞职",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942437126.html",
-     "pubDate": "Sun, 29 Nov 2026 10:31:47 +0800",
-     "summary": "北京时间11月29日，据美国媒体ZeroHedge报道，《 纽约时报 》新聘任的AI专栏作者贾斯敏·孙（Jasmine Sun）被曝曾接受 Anthropic 投资方及相关慈善机构的资金资助，但《 纽约时报 》在 Anthropic 首次公开募股（IPO）定价当天刊登其评论文章时， 并未披露上述资金关系 ，引发外界对AI新闻报道独立性的质疑。 报道称，2026年上半年，贾斯敏·孙参加了由eBay创始人皮埃尔·奥米迪亚（Pierre Omidyar）旗下慈善机构Omidyar Network设立的驻场记者项目，获得总计 5万美元 的资助。与此同时，该机构也是 Anthropic 的投资方之一，其",
-     "source": "东方财富股票",
-     "zh": "Anthropic投资人被曝资助《纽约时报》专栏作者 关联媒体曾要求黄仁勋辞职"
+     "title": "谷歌被勒令停止在比利时建设数据中心",
+     "link": "http://www.eeo.com.cn/2026/1129/1107034.shtml",
+     "pubDate": "Sun, 29 Nov 2026 10:52:11 +0800",
+     "summary": "中新经纬11月29日电 法新社28日消息，谷歌周六表示，由于比利时地方政府裁定其数据中心缺乏规划许可，该公司已停止在比利时建设数据中心。 谷歌发言人表示，已根据指示暂停施工，并等待进一步的指导。 比利时当局周五表示，他们已告知这家美国科技巨头停止进行施工，因为谷歌没有获得规划许可。 据报道，谷歌曾申请修改其规划许可条款，提议将风冷改成液冷系统，从附近河流抽取水源散热，并将小型数据中心合...",
+     "source": "经济观察网",
+     "zh": "谷歌被勒令停止在比利时建设数据中心"
     },
     {
      "title": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？",
@@ -2250,36 +2250,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？"
     },
     {
-     "title": "张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域",
-     "link": "http://finance.eastmoney.com/news/11231,202611293942437290.html",
-     "pubDate": "Sun, 29 Nov 2026 10:31:04 +0800",
-     "summary": "在2026关注流舞蹈盛典上， 搜狐 创始人、董事局主席兼首席执行官张朝阳回应了 搜狐 不做大模型的选择。他表示，2022年大模型取得新技术突破之后，所有企业都在进入，我们庆幸当时没有进场。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。 他表示，如果投入进去，钱很快就烧完了。也正是因此， 搜狐 将资源集中在社交领域，从产品研发、线下活动、创作者扶持多管齐下打磨“关注流”。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域"
-    },
-    {
-     "title": "603228，加码投资高端PCB",
-     "link": "http://finance.eastmoney.com/news/11216,202611293942437090.html",
-     "pubDate": "Sun, 29 Nov 2026 10:28:40 +0800",
-     "summary": "11月27日晚间， 景旺电子 （603228）公告，公司拟投资 26.80亿元 ，建设 高阶mSAP精密线路板项目 ，主要面向800G、1.6T和3.2T光模块等应用市场，项目预计建设期为24个月。 景旺电子 表示，此次投资旨在顺应 人工智能 算力产业高速增长趋势，抢抓高端 PCB 市场发展机遇，持续扩充mSAP先进制程产能，深化与全球头部客户的战略协同，全面提升公司高端 PCB 业务的 综合 竞争力与盈利能力。 具体来看， 景旺电子 本次拟建设的mSAP项目定位于AI算力基础设施领域高端 PCB 产品，公司已在珠海金湾基地建成 5条mSAP产线 ，厂房硬件条件、工艺路线及材料供应链均已通过大",
-     "source": "东方财富股票",
-     "zh": "603228，加码投资高端PCB"
-    },
-    {
-     "title": "空中慧眼、钢铁铠甲、远程排爆……高原作战变身“智能”打法",
-     "link": "http://finance.eastmoney.com/news/1348,202611293942436856.html",
-     "pubDate": "Sun, 29 Nov 2026 10:27:19 +0800",
-     "summary": "◎ 科技日报记者 张强 通讯员 蔡从润 韩刚 “各组注意！敌情不明，无人侦察小组立即前出侦察！”近日，陆军第77集团军某旅将部队拉至高原地域，一场以 新型智能装备 为牵引的实战化应急处置演练随即展开。 图为人机协同作战。韩刚 摄 硝烟弥漫中，各无人作战模块闻令而动。 演练全程紧贴实战，整合侦察、突击、救援、排爆等多个环节，以科技优势破解高寒缺氧、地形复杂等作战难题，推动部队全域作战能力迭代升级。 此次 综合 性实战演练，是该旅深化科技练兵、推进新装备实战化运用的生动实践，更是部队高原智能化作战保障能力的集中检验。 近年来，该旅聚焦高原作战痛点难点，陆续列装一批智能化、专业化、轻量化的新型装备，",
-     "source": "东方财富股票",
-     "zh": "空中慧眼、钢铁铠甲、远程排爆……高原作战变身“智能”打法"
-    },
-    {
-     "title": "韩国加密货币账户数量超1100万",
-     "link": "http://stock.eastmoney.com/news/1439,202611293942437678.html",
-     "pubDate": "Sun, 29 Nov 2026 10:25:00 +0800",
-     "summary": "据韩联社11月29日消息，行业数据显示，韩国五大加密货币交易所的加密货币账户数量已突破1100万。尽管韩国国内加密货币市场规模可观，但该国 区块链 技术能力与产业基础设施仍相对落后。 （文章来源：财闻）",
-     "source": "东方财富股票",
-     "zh": "韩国加密货币账户数量超1100万"
+     "title": "AI时代文娱走向两极分化？冯骥这样说！",
+     "link": "http://www.eeo.com.cn/2026/1129/1107006.shtml",
+     "pubDate": "Sun, 29 Nov 2026 10:26:13 +0800",
+     "summary": "上证报中国证券网讯（记者 罗茂林）11月27日，游戏科学创始人、CEO冯骥开通了个人微信公众号，并发布首篇文章《后AI时代最重要的问题》。文中他直言，此轮AI崛起的真正意义，在于令“智力在历史上第一次脱离肉身，从劳动要素变成了资本要素”。值得一提的是，作为国内知名游戏制作人，此次他也分享了自己对文化产业未来发展的观点。他以近期上线即爆火全球的游戏《GTA6》为例，坦言自己感受到了空前的“撕裂与两极分化”：一边是经...",
+     "source": "经济观察网",
+     "zh": "AI时代文娱走向两极分化？冯骥这样说！"
     },
     {
      "title": "广东半个月连发两份“十五五”规划：智算冲刺4000EFlops 词元交易进入规划视野",
@@ -2304,6 +2280,14 @@ window.INDUSTRY_DATA = {
      "summary": "在单季净值暴跌65%、管理规模从约400亿美元高点急速缩水之后，25岁的Leopold Aschenbrenner没有写一封简短的道歉信，而是交出了一份167页的投资者信。据彭博和华尔街日报此前报道，其掌舵的Situational Awareness基金第三季度净值下跌65%，7月单月净跌67%。这封信没有回避亏损数字，但也没有下调任何预测——恰恰相反，基金越小，预测越大。 信中核心判断是： 超级智能将在2028年到来，AI实验室到明年年底的年化收入将超过1万亿美元，标普500中约400家成分股最终价值趋近于零，债券将崩盘，房地产将崩塌，黄金则因机器人开采小行星而在2030年代初失去稀缺性。 ",
      "source": "华尔街见闻",
      "zh": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力"
+    },
+    {
+     "title": "市场频频过山车 韩国散户惊魂",
+     "link": "http://www.eeo.com.cn/2026/1129/1106948.shtml",
+     "pubDate": "Sun, 29 Nov 2026 09:25:00 +0800",
+     "summary": "在这轮大起大落中，股市中的投资者，无论是被动套牢，还是止损离场，曾经的账面财富都已如泡沫幻灭",
+     "source": "经济观察网",
+     "zh": "市场频频过山车 韩国散户惊魂"
     },
     {
      "title": "美国近两年规模最大银行破产案曝出！FDIC宣布关闭联合忠诚银行",
@@ -2360,6 +2344,22 @@ window.INDUSTRY_DATA = {
      "summary": "11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 首先是议息前的非农数据。 美国11月非农下周五揭晓，新增就业预期由16.5万降至9万，失业率预计持平4.1%，这是12月议息会议前最后一份就业报告；美联储已进入静默期。此外，中国11月官方制造业PMI也将出炉，前值49.3，关注景气度是否回升。 其次关注黄仁勋与英伟达。 黄仁勋将出席参议院银行委员会听证，围绕“保护美国AI优势：监督出口管制”作证，此前先接受众议院闭门问询； 同周英伟达GTC华盛顿AI大会、亚马逊AWS re:Invent大会、硅谷人形机器人峰会同启，GTC主题演讲改由Ian",
      "source": "华尔街见闻",
      "zh": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会"
+    },
+    {
+     "title": "心理学真相：家里最爱指责、批评、抱怨的人，才是问题的根源",
+     "link": "http://www.eeo.com.cn/2026/1129/1104946.shtml",
+     "pubDate": "Sun, 29 Nov 2026 08:50:01 +0800",
+     "summary": "很多家庭，在教育孩子时，总是习惯批评和指责。 总觉得孩子不够好，孩子有问题，所以就更加管控，想要改造孩子。 结果就是，孩子要么变得沉默、退缩，把什么都憋在心里；要么孩子变得对抗、逆反，你说什么他都不听。 最终，亲子关系越来越远，家里的气氛越来越紧，问题不但没解决，反而越管越多。 ...",
+     "source": "经济观察网",
+     "zh": "心理学真相：家里最爱指责、批评、抱怨的人，才是问题的根源"
+    },
+    {
+     "title": "比亚迪海洋网发布第五大IP海鲸 30万级家用MPV赛道再添变量",
+     "link": "http://www.eeo.com.cn/2026/1129/1106896.shtml",
+     "pubDate": "Sun, 29 Nov 2026 08:41:14 +0800",
+     "summary": "对于海洋网而言，海鲸的战略意义在于将年销规模已逾800万辆的用户基盘向MPV品类延伸，并为9系序列确立旗舰而非走量的产品调性。",
+     "source": "经济观察网",
+     "zh": "比亚迪海洋网发布第五大IP海鲸 30万级家用MPV赛道再添变量"
     },
     {
      "title": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days",
