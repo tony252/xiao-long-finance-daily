@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/1 07:40:19",
+ "generated_at": "2026/12/1 07:47:42",
  "recent_days": 7,
  "industries": [
   {
@@ -1738,6 +1738,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Anthropic&apos;s breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes (Peter Hall/Scientific American)",
+     "link": "https://www.techmeme.com/261130/p50#a261130p50",
+     "pubDate": "Mon, 30 Nov 2026 18:40:00 -0500",
+     "summary": "Peter Hall / Scientific American : Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes &nbsp; &mdash;&nbsp; After days of speculation about AI breaking encryption, Anthropic has revealed a br",
+     "source": "Techmeme",
+     "zh": "Anthropic&apos;s breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes (Peter Hall/Scientific American)"
+    },
+    {
+     "title": "一个简单但非常顶级的社交原则",
+     "link": "https://www.huxiu.com/article/4909709.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 07:39:52 +0800",
+     "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston 快下班了，一位不算熟的同事，溜达到你工位旁边，长叹一口气：“哎呀，这个汇总表太复杂了，我折腾了一下午都没搞定，今晚还得交，头都大了。” 他没开口求你帮忙，只是站着不走，眼神有意无意往你屏幕上瞟。你心里莫名升起一阵局促。还没等大脑想明白，嘴巴先一步接了话：“发我看看吧，我顺手帮你弄一下。” 结果是，你多加了一个小时班。弄完发过去，对方轻飘飘一句“哇你效率真高，谢谢啦”，连个正式的人情都没欠你。 如果你是那种不太会拒绝的人，这样的场景应该会经常发生。 而我最近注意到一个听起来很简单、很朴素，但用起来威力惊人的社交原则。它",
+     "source": "虎嗅",
+     "zh": "一个简单但非常顶级的社交原则"
+    },
+    {
+     "title": "全球航司破产潮，国内航司大合并？",
+     "link": "https://www.huxiu.com/article/4909723.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 07:39:25 +0800",
+     "summary": "本文来自微信公众号： 旅界 ，作者：theodore熙少 航空公司们的至暗一冬。 01 2026年末，全球航司的生存警报在各大洲接连拉响。 上周四，主打跨大西洋廉价航线的挪威大西洋航空宣布全面停飞，次日挪威运营主体向法院提交破产申请。 该航司旗下全部12架波音787客机随即收到租赁商的退租通知，逾千名员工的生计骤然停摆。 挪威大西洋航空并非个例，今年2月以来，欧洲已有12家航空公司陷入停运或者破产重组的困境。 西班牙航司Plus Ultra和AlbaStar在11月先后停航，伦敦高等法院也对英国初创企业Global Airlines发出了清盘令。 拉脱维亚载旗航司波罗的海航空早在9月便赴美申请",
+     "source": "虎嗅",
+     "zh": "全球航司破产潮，国内航司大合并？"
+    },
+    {
+     "title": "中国药王的诞生，还差最后一步",
+     "link": "https://www.huxiu.com/article/4909722.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 07:35:30 +0800",
+     "summary": "本文来自微信公众号： 医曜 ，作者：李景易 11月30日，美股盘前，Summit Therapeutics（SMMT）一度暴涨约70%。 原因很直接：它和康方生物联合开发的依沃西（ivonescimab），在全球III期HARMONi-3的鳞癌队列里，头对头打赢了帕博利珠单抗，读出了PFS阳性。 帕博利珠单抗，K药，是现在全球卖得最好的药，年销售额超过250亿美元。行业里叫它“药王”。 依沃西是康方生物自主研发的PD-1/VEGF双抗，一款中国药，它打赢K药已经不是第一次。2025年，依沃西单药在另一项III期研究HARMONi-2里，头对头击败过K药，并据此在中国获批一线治疗PD-L1阳性非",
+     "source": "虎嗅",
+     "zh": "中国药王的诞生，还差最后一步"
+    },
+    {
      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
      "pubDate": "Mon, 30 Nov 2026 23:29:26 +0000",
@@ -1944,38 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "From a brand-new metallic Kindle to Alexa-powered smart speakers, these are the Amazon device Cyber Monday sales you won’t want to miss.",
      "source": "WIRED",
      "zh": "Best Amazon Device Cyber Monday Deals I’ve Found (2026): Kindles, Echo Speakers"
-    },
-    {
-     "title": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
-     "link": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/",
-     "pubDate": "Mon, 30 Nov 2026 21:27:32 +0000",
-     "summary": "I know you said you were done shopping, but hear me out.",
-     "source": "WIRED",
-     "zh": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)"
-    },
-    {
-     "title": "Writing a paper is no longer a signal",
-     "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-     "pubDate": "Mon, 30 Nov 2026 21:27:13 +0000",
-     "summary": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 104 # Comments: 100",
-     "source": "Hacker News",
-     "zh": "Writing a paper is no longer a signal"
-    },
-    {
-     "title": "Apple launches its first (RED) products in three years",
-     "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-     "pubDate": "Mon, 30 Nov 2026 21:27:12 +0000",
-     "summary": "(RED) Apple products return for World AIDS day.",
-     "source": "Ars Technica",
-     "zh": "Apple launches its first (RED) products in three years"
-    },
-    {
-     "title": "Usb2shell: Root on Linux from a USB Plug-In",
-     "link": "https://usb2shell.com/",
-     "pubDate": "Mon, 30 Nov 2026 21:26:04 +0000",
-     "summary": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 68 # Comments: 17",
-     "source": "Hacker News",
-     "zh": "Usb2shell: Root on Linux from a USB Plug-In"
     }
    ]
   },
@@ -1992,6 +1992,14 @@ window.INDUSTRY_DATA = {
      "summary": "Users in the US looking to expand their digital movie and TV show collections can now take advantage of this year’s holiday promotion in the Apple TV app, with a different deal every day for the next 18 days. Here are the details. more…",
      "source": "9to5Mac",
      "zh": "Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion"
+    },
+    {
+     "title": "Apple's Spotlight can do a lot more than just search for apps",
+     "link": "https://www.engadget.com/2328187/apple-spotlight-search-capabilities/",
+     "pubDate": "Mon, 30 Nov 2026 23:30:00 +0000",
+     "summary": "Spotlight can search the corners of your Apple devices quickly and fetch information online, all in one place.",
+     "source": "Engadget",
+     "zh": "Apple's Spotlight can do a lot more than just search for apps"
     },
     {
      "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving",
@@ -2154,14 +2162,6 @@ window.INDUSTRY_DATA = {
      "zh": "Apple Calendar users are getting two new features with iOS 27.3"
     },
     {
-     "title": "Google is adding a new way to opt out of its AI training programs",
-     "link": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
-     "pubDate": "Mon, 30 Nov 2026 20:57:05 +0000",
-     "summary": "Keep your search history without giving Google yet more data.",
-     "source": "Engadget",
-     "zh": "Google is adding a new way to opt out of its AI training programs"
-    },
-    {
      "title": "Deals: here are the top smartphone offers from Amazon's Cyber Monday",
      "link": "https://www.gsmarena.com/deals_here_are_the_top_smartphone_offers_from_amazons_cyber_monday-news-75700.php",
      "pubDate": "Mon, 30 Nov 2026 21:01:02 +0100",
@@ -2234,52 +2234,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "国际油价11月暴跌近21%",
-     "link": "http://finance.eastmoney.com/news/1356,202612013943407370.html",
-     "pubDate": "Tue, 01 Dec 2026 07:28:17 +0800",
-     "summary": "近期中东地区原油供应回升，国际能源署预计，最快本季度就可能出现供应过剩。 11月30日国际油价涨跌不一。截至当天收盘，纽约商品交易所明年1月交货的轻质原油 期货 价格收于每桶82.40美元，跌幅为0.82%；明年1月交货的伦敦布伦特原油 期货 价格收于每桶95.66美元，涨幅为0.23%。 回顾11月，纽约商品交易所轻质原油 期货 主力合约价格 累计下跌近21% ，创下2020年3月以来最大月度跌幅，布伦特原油期货价格也累计下跌超过18%。 11月30日，受美元走强及美联储加息预期升温等因素影响， 国际金价、银价下跌 。截至当天收盘，纽商所明年2月交割的 黄金 期货价格报每盎司3665.80美",
-     "source": "东方财富股票",
-     "zh": "国际油价11月暴跌近21%"
+     "title": "Golden Pass LNG Train 2 unlikely to meet year-end completion target - Reuters",
+     "link": "https://seekingalpha.com/news/4677579-golden-pass-lng-train-2-unlikely-to-meet-year-end-completion-target-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 18:38:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Golden Pass LNG Train 2 unlikely to meet year-end completion target - Reuters"
     },
     {
-     "title": "AWS推出Quick AI原生办公工具，新增文档、表格及演示文稿功能",
-     "link": "http://finance.eastmoney.com/news/1354,202612013943406953.html",
-     "pubDate": "Tue, 01 Dec 2026 07:26:17 +0800",
-     "summary": "当地时间11月30日， 亚马逊 云科技（AWS）宣布升级AI办公平台AWS Quick，推出AI原生文档、表格和演示文稿工具 Quick Docs、Quick Sheets及Quick Slides ，并新增行业专用AI资源目录、主动式助手和语音交互功能，进一步整合企业日常办公应用与 AI智能体 。 Quick Docs预计12月开放预览，Quick Sheets和Quick Slides计划于2027年1月开放预览。 此外，AWS与 惠普 合作，计划于2027年在部分 惠普 AI PC上推出Quick，通过 云端与本地混合AI处理任务 ，以提高运行效率、减少Token消耗并加强数据隐私保护。",
+     "title": "国茂股份：融资净买入339.28万元，融资余额2.47亿元",
+     "link": "http://stock.eastmoney.com/news/1697,202612013943447110.html",
+     "pubDate": "Tue, 01 Dec 2026 07:38:16 +0800",
+     "summary": "交易所最新数据显示，国茂股份于2026年11月30日获融资买入1414.45万元，融资偿还1075.16万元， 当日融资净买入339.28万元。 目前，该股融资余额2.47亿，占流通市值比例为2.65%。 该股当日融券卖出5100股，融券偿还1.97万股， 融券净偿还1.46万股。 目前，该股融券余量10.96万股，融券余额155.52万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而",
      "source": "东方财富股票",
-     "zh": "AWS推出Quick AI原生办公工具，新增文档、表格及演示文稿功能"
+     "zh": "国茂股份：融资净买入339.28万元，融资余额2.47亿元"
     },
     {
-     "title": "人形机器人量产预期升温  A股产业链公司加速卡位",
-     "link": "http://stock.eastmoney.com/news/11134,202612013943330621.html",
-     "pubDate": "Tue, 01 Dec 2026 07:26:00 +0800",
-     "summary": "11月30日，A股人形 机器人 板块走出集中爆发行情。 恒而达 、 兆丰股份 、 拓斯达 、 三未信安 、 胜蓝股份 、 智明达 、 雷迪克 等均以20%幅度涨停， 埃夫特-U 、 绿的谐波 收盘涨幅超过18%， 浙江荣泰 、 模塑科技 走出6天3板， 光洋股份 6天4板。 消息面上， 特斯拉 CEO埃隆·马斯克近日密集释放Optimus人形 机器人 的量产与智能化进展，叠加三星、 优必选 等国内外厂商新品与落地节奏加快， 人形 机器人 产业化预期骤然升温 。 Optimus量产有望提速 美国东部时间12月3日下午， 特斯拉 2026年年度股东大会将在得克萨斯州奥斯汀得州超级工厂举行。市场密切",
+     "title": "珀莱雅：融资净买入1135.92万元，融资余额6.91亿元",
+     "link": "http://stock.eastmoney.com/news/1697,202612013943446972.html",
+     "pubDate": "Tue, 01 Dec 2026 07:38:15 +0800",
+     "summary": "交易所最新数据显示，珀莱雅于2026年11月30日获融资买入3170.97万元，融资偿还2035.05万元， 当日融资净买入1135.92万元。 目前，该股融资余额6.91亿，占流通市值比例为3.68%。 该股当日融券卖出2.15万股，融券偿还1.04万股， 融券净卖出1.11万股。 目前，该股融券余量18.04万股，融券余额855.13万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容",
      "source": "东方财富股票",
-     "zh": "人形机器人量产预期升温  A股产业链公司加速卡位"
+     "zh": "珀莱雅：融资净买入1135.92万元，融资余额6.91亿元"
     },
     {
-     "title": "刚刚，集体飙涨！外围突传利多！伊朗两地传出爆炸声！特朗普，最新表态！",
-     "link": "http://finance.eastmoney.com/news/11215,202612013943406623.html",
-     "pubDate": "Tue, 01 Dec 2026 07:25:33 +0800",
-     "summary": "早上好，先来关注下国际市场。 11月30日晚，美股三大指数高开高走，截至收盘， 纳指涨1.45% ，11月累跌3.77%； 标普500指数涨0.65% ，11月累跌3.11%； 道指涨0.1% ，11月累跌1.83%。 费城 半导体 指数涨2.74% ，11月累跌11.7%。 个股方面， 英伟达 涨超1% ，11月累跌超25%， 创2022年4月以来最大单月跌幅 。 存储芯片 股大涨 ，但11月仍是以大跌为主。 西部数据 涨超10%，11月累跌12.15%； 希捷科技 涨超10%，11月累跌12.56%； 美光科技 涨超6%，11月累跌21.96%； SK海力士 涨超6%，11月累跌14.58",
+     "title": "申华控股：融资净买入36.78万元，融资余额8525.15万元",
+     "link": "http://stock.eastmoney.com/news/1697,202612013943446522.html",
+     "pubDate": "Tue, 01 Dec 2026 07:38:15 +0800",
+     "summary": "交易所最新数据显示，申华控股于2026年11月30日获融资买入280.63万元，融资偿还243.85万元， 当日融资净买入36.78万元。 目前，该股融资余额8525.15万，占流通市值比例为3.02%。 该股当日融券卖出1500股，融券偿还800股， 融券净卖出700股。 目前，该股融券余量4.05万股，融券余额5.87万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担",
      "source": "东方财富股票",
-     "zh": "刚刚，集体飙涨！外围突传利多！伊朗两地传出爆炸声！特朗普，最新表态！"
+     "zh": "申华控股：融资净买入36.78万元，融资余额8525.15万元"
     },
     {
-     "title": "美国国防部长赫格塞思谈土耳其：特朗普总统创造了一个独特的机会，让美土两国能够在多个层面深化合作",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943407170.html",
-     "pubDate": "Tue, 01 Dec 2026 07:25:08 +0800",
-     "summary": "美国国防部长赫格塞思谈土耳其：特朗普总统创造了一个独特的机会，让美土两国能够在多个层面深化合作。我们期待加强这一伙伴关系。 （文章来源：新浪财经快讯）",
+     "title": "上海医药：融资净买入3287.11万元，融资余额7.39亿元",
+     "link": "http://stock.eastmoney.com/news/1697,202612013943446481.html",
+     "pubDate": "Tue, 01 Dec 2026 07:38:15 +0800",
+     "summary": "交易所最新数据显示，上海医药于2026年11月30日获融资买入5872.84万元，融资偿还2585.73万元， 当日融资净买入3287.11万元。 目前，该股融资余额7.39亿，占流通市值比例为1.63%。 该股当日融券卖出2.77万股，融券偿还1.01万股， 融券净卖出1.76万股。 目前，该股融券余量27.12万股，融券余额440.43万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内",
      "source": "东方财富股票",
-     "zh": "美国国防部长赫格塞思谈土耳其：特朗普总统创造了一个独特的机会，让美土两国能够在多个层面深化合作"
+     "zh": "上海医药：融资净买入3287.11万元，融资余额7.39亿元"
     },
     {
-     "title": "AI算力服务器走向“多元化” 华为昇腾算力链加速突围、补链",
-     "link": "http://stock.eastmoney.com/news/11134,202612013943330874.html",
-     "pubDate": "Tue, 01 Dec 2026 07:25:00 +0800",
-     "summary": "“以往，不少下游厂商需求的算力资源以海外先进芯片为主，国产芯片主要用于 数据中心 、 信创 等领域。近来，越来越多下游厂商出于供应链安全及国产芯片性能提升考虑，纷纷加大比重采用 华为昇腾 等国产芯片，且反响不错。”11月30日，一位算力行业人士在接受上海证券报记者采访时表示。 11月中旬，美国商务部发布 《限制远程获取先进 半导体 》临时最终规则 ，将新加坡、泰国、马来西亚、印尼和巴西纳入先进 半导体 出口许可范围，并收紧晶圆代工与 先进封装 的许可推定。 开源证券认为，海外先进GPU管制进一步收紧或将加剧高性能算力供给短缺，一方面引导国内算力相关资本开支流向国产算力芯片，另一方面或倒逼国产算",
+     "title": "巍华新材：融资净买入348.38万元，融资余额9221.25万元",
+     "link": "http://stock.eastmoney.com/news/1697,202612013943446250.html",
+     "pubDate": "Tue, 01 Dec 2026 07:38:15 +0800",
+     "summary": "交易所最新数据显示，巍华新材于2026年11月30日获融资买入650.69万元，融资偿还302.31万元， 当日融资净买入348.38万元。 目前，该股融资余额9221.25万，占流通市值比例为3.98%。 该股当日无融券交易。目前，该股融券余量1.73万股，融券余额20.67万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财",
      "source": "东方财富股票",
-     "zh": "AI算力服务器走向“多元化” 华为昇腾算力链加速突围、补链"
+     "zh": "巍华新材：融资净买入348.38万元，融资余额9221.25万元"
+    },
+    {
+     "title": "江淮汽车：融资净买入5662.72万元，融资余额45.96亿元",
+     "link": "http://stock.eastmoney.com/news/1697,202612013943445893.html",
+     "pubDate": "Tue, 01 Dec 2026 07:38:07 +0800",
+     "summary": "交易所最新数据显示， 江淮汽车 于2026年11月30日获融资买入2.26亿元，融资偿还1.69亿元， 当日融资净买入5662.72万元。 目前，该股融资余额45.96亿，占流通市值比例为10.96%。 该股当日融券卖出8600股，融券偿还1.08万股， 融券净偿还2200股。 目前，该股融券余量21.36万股，融券余额397.51万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部",
+     "source": "东方财富股票",
+     "zh": "江淮汽车：融资净买入5662.72万元，融资余额45.96亿元"
     },
     {
      "title": "ONE Gas guides FY 2027 earnings above consensus, lifts long-term EPS growth target",
@@ -2288,6 +2296,14 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "ONE Gas guides FY 2027 earnings above consensus, lifts long-term EPS growth target"
+    },
+    {
+     "title": "清晨直线拉升！一则消息突然引爆！",
+     "link": "http://stock.eastmoney.com/news/11228,202612013943405831.html",
+     "pubDate": "Tue, 01 Dec 2026 07:20:40 +0800",
+     "summary": "AI交易卷土重来！ 北京时间12月1日清晨，美国三大股指全线收涨，纳指涨1.45%，标普500指数涨0.65%，道指涨0.10%。 AI硬件股集体拉升 ，存储、光 通信 等方向领涨，费城 半导体 指数涨2.74%。 个股方面， 西部数据 、 希捷科技 涨超10%，Coherent涨超8%，Lumentum涨超7%， 美光科技 、 SK海力士 涨超6%， 闪迪 涨超5%， 康宁 、 迈威尔科技 等涨超3%。AI新型云服务企业股价也大幅走高，IREN涨超9%，CoreWeave涨超8%，NEBIUS涨超6%。 英伟达 尾盘直线拉升 ，最终收涨1.37%，盘中一度跌超2%。投资者继续权衡这家 AI芯",
+     "source": "东方财富资讯",
+     "zh": "清晨直线拉升！一则消息突然引爆！"
     },
     {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月1日",
@@ -2344,14 +2360,6 @@ window.INDUSTRY_DATA = {
      "summary": "全球AI算力股在经历剧烈震荡后出现技术性反弹，但市场普遍对这一走势的可持续性存疑。 据高盛分析， 过去数月量化基金主导的系统性卖盘规模已达2850亿美元，预计在12月初基本告一段落，届时买盘力量或将逆转为市场顺风。与此同时，韩国股市跌幅之深已将大量利空消化在价格之中，半导体板块估值触及历史极低水平。 然而，AI资本支出、融资结构及投资回报的核心争议悬而未决，市场底部是否真正确立仍无定论。 市场对本轮反弹持明显保守态度。据彭博报道， 对冲基金上周对英伟达历史性单日涨幅的追涨意愿有限，整体反弹被普遍定性为\"技术性驱动而非基本面驱动\"。 摩根士丹利方面的调研同样印证了这一判断：投资者对美联储鹰派立场",
      "source": "华尔街见闻",
      "zh": "高盛：量化2850亿美元抛售近尾声，美股或迎年末反弹"
-    },
-    {
-     "title": "Alvopetro amends terms of  $20M loan",
-     "link": "https://seekingalpha.com/news/4677569-alvopetro-amends-terms-of-20m-loan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 17:52:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Alvopetro amends terms of  $20M loan"
     },
     {
      "title": "AI争夺优质内容！新闻和出版概念股迎版权授权变现 多股今年净利有望增长(名单)",
@@ -2440,14 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "美股市场： 美股三大指数11月30日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨48.79点，收于50823.73点，涨幅为0.1%； 标准普尔 500种股票指数上涨47.24点，收于7344.73点，涨幅为0.65%； 纳斯达克 综合 指数上涨349.71点，收于24479.21点，涨幅为1.45%。11月，纳指累跌3.77%，标普500指数累跌3.10%，道指累跌1.83%，纳指月线2连跌， 标普500指数 月线3连跌 。 “科技七巨头”整体上涨，内部走势分化。 谷歌-A 涨7.35%， 特斯拉 涨3.43%， 亚马逊 涨1.82%， 英伟达 涨1.37%，Meta涨0.72",
      "source": "东方财富资讯",
      "zh": "全球市场：美股三大指数收涨 纳指涨超1% Anthropic大涨15.86%"
-    },
-    {
-     "title": "“AI股神”激进预言 马斯克回应：超级智能将超越人类 但投资时机至关重要",
-     "link": "http://simujigou.eastmoney.com/news/11065,202611303943073893.html",
-     "pubDate": "Tue, 01 Dec 2026 06:13:40 +0800",
-     "summary": "马斯克围绕AI发展方向及投资决策连续发表评论。 当地时间11月29日， 特斯拉 CEO埃隆·马斯克围绕投资机构“态势感知”（Situational Awareness LP，简称SALP）及其创始人利奥波德·阿申布伦纳（Leopold Aschenbrenner）发表多条评论。这场讨论涉及该基金 第三季度的巨额亏损 、阿申布伦纳对AI发展的激进预测，以及 超级智能可能给传统企业带来的冲击 。 公开信息显示，阿申布伦纳曾任职OpenAI，2024年创立SALP，因激进的超级智能预判被称作 “AI股神”，该基金主打AI多空交易。 马斯克起初回应了一位X用户于11月28日发布的一条帖子。该用户提到，",
-     "source": "东方财富资讯",
-     "zh": "“AI股神”激进预言 马斯克回应：超级智能将超越人类 但投资时机至关重要"
     },
     {
      "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
