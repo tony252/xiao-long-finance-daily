@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 18:20:42",
+ "generated_at": "2026/11/30 18:33:06",
  "recent_days": 7,
  "industries": [
   {
@@ -349,7 +349,7 @@ window.INDUSTRY_DATA = {
      "title": "Samsung to launch humanoid robot at CES",
      "link": "https://www.electronicsweekly.com/news/business/samsung-tolaunch-humanoid-robot-at-ces-2026-11/",
      "pubDate": "Mon, 30 Nov 2026 06:15:04 +0000",
-     "summary": "Last Thursday, Samsung had a board presentation of its humanoid robot which it intends to launch at CES in January. Samsung co-CEO TM Roh attended the demo which showed off […] The post Samsung to launch humanoid robot at CES appeared first on Electronics Weekly .",
+     "summary": "Last Thursday, Samsung had a board presentation of its humanoid robot, which it intends to launch at CES in January. Samsung co-CEO TM Roh attended the demo, which showed off the robot’s […] The post Samsung to launch humanoid robot at CES appeared first on Electronics Weekly .",
      "source": "Electronics Weekly",
      "zh": "Samsung to launch humanoid robot at CES"
     },
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Zeekr rolls out 1 millionth production vehicle as deliveries nearly double this year",
+     "link": "https://cnevpost.com/2026/11/30/zeekr-rolls-out-1-millionth-production-vehicle/",
+     "pubDate": "Mon, 30 Nov 2026 10:25:32 +0000",
+     "summary": "Zeekr has reached the production milestone of 1 million vehicles about 5 years after beginning deliveries in 2021. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "Zeekr rolls out 1 millionth production vehicle as deliveries nearly double this year"
+    },
+    {
      "title": "Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only",
      "link": "https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live/",
      "pubDate": "Mon, 30 Nov 2026 08:01:41 +0000",
@@ -696,14 +704,6 @@ window.INDUSTRY_DATA = {
      "summary": "The latest milestone means that at least 3,162 units of the L60 were delivered in the first 29 days of November. For details, please visit CnEVPost (cnev.co).",
      "source": "CnEVPost",
      "zh": "Nio Onvo L60 hits 120,000 deliveries, with latest 10,000 taking about 3 months"
-    },
-    {
-     "title": "BYD kicks off local assembly plans in Malaysia with Shark 6 pickup as first model",
-     "link": "https://cnevpost.com/2026/11/30/byd-kicks-off-assembly-plans-malaysia-shark-6-first/",
-     "pubDate": "Mon, 30 Nov 2026 01:40:48 +0000",
-     "summary": "BYD will leverage the existing manufacturing facilities of Sime Motors' Inokom to assemble the Shark 6, with the production start date yet to be announced. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "BYD kicks off local assembly plans in Malaysia with Shark 6 pickup as first model"
     },
     {
      "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
@@ -850,6 +850,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "VinEnergo breaks ground on 126MWp Philippines solar project",
+     "link": "https://www.pv-tech.org/vinenergo-breaks-ground-126mw-philippines-solar-project/",
+     "pubDate": "Mon, 30 Nov 2026 10:29:29 +0000",
+     "summary": "VinEnergo has broken ground on a 126MWp solar power project in Sagay City, Negros Occidental, the Philippines.",
+     "source": "PV Tech",
+     "zh": "VinEnergo breaks ground on 126MWp Philippines solar project"
+    },
+    {
+     "title": "India installs 35.2 GW of solar in first nine months of 2026",
+     "link": "https://www.pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026/",
+     "pubDate": "Mon, 30 Nov 2026 10:22:59 +0000",
+     "summary": "India installed 24.4 GW of utility-scale solar and 9.8 GW of rooftop PV capacity in the first nine months of 2026, according to JMK Research. The analysts expect the country to add another 19.5 GW over the next two quarters. The post India installs 35.2 GW of solar in first nine months of 2026 appea",
+     "source": "pv magazine",
+     "zh": "India installs 35.2 GW of solar in first nine months of 2026"
+    },
+    {
      "title": "Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale",
      "link": "https://www.pv-magazine.com/2026/11/30/pacific-hydro-puts-2-3-gw-australian-renewables-portfolio-up-for-sale/",
      "pubDate": "Mon, 30 Nov 2026 10:15:00 +0000",
@@ -914,12 +930,12 @@ window.INDUSTRY_DATA = {
      "zh": "The best battery site in Spain already has a solar plant on it"
     },
     {
-     "title": "Learning from circular economy failures: Tyre recycling in South Africa and clothes recycling in Europe",
-     "link": "https://cleantechnica.com/2026/11/30/learning-from-circular-economy-failures-tyre-recycling-in-south-africa-and-clothes-recycling-in-europe/",
+     "title": "Learning from circular economy failures: Recycling tyres in South Africa and clothes in Europe",
+     "link": "https://cleantechnica.com/2026/11/30/learning-from-circular-economy-failures/",
      "pubDate": "Mon, 30 Nov 2026 09:31:32 +0000",
      "summary": "In South Africa, a recycling scheme called REDISA diverted 306,000 tonnes of waste tyres,[1] raised the tyre recycling rate from 4% to 55%, created over 3,000 jobs and supported over 200 SMEs.[2] Then it failed. In Europe, an innovation project called EcoProFabrics created a new Infinity polyester y",
      "source": "CleanTechnica",
-     "zh": "Learning from circular economy failures: Tyre recycling in South Africa and clothes recycling in Europe"
+     "zh": "Learning from circular economy failures: Recycling tyres in South Africa and clothes in Europe"
     },
     {
      "title": "European power suppliers call for lower taxes on electricity bills",
@@ -968,14 +984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Four years ago, Kevin Malone and his wife bought a 100-year-old home in Attleboro, Massachusetts. It came with an oil-burning heating system that had years of life left in it. After paying last winter’s skyrocketing heating oil prices, however, the couple decided the oil system was simply too expens",
      "source": "Canary Media",
      "zh": "Record oil prices boost heat pumps in New England"
-    },
-    {
-     "title": "Study shows ‘catastrophic structural failure’ of HDPE floats at Brazilian floating PV plants",
-     "link": "https://www.pv-magazine.com/2026/11/30/study-shows-catastrophic-structural-failure-of-hdpe-floats-at-brazilian-floating-pv-plants/",
-     "pubDate": "Mon, 30 Nov 2026 08:28:00 +0000",
-     "summary": "Brazilian researchers have analyzed HDPE floats from two floating solar plants after five years of operation, identifying significant differences in molecular architecture, oxidative stability, and mechanical performance. Their findings could help improve material selection and long-term reliability",
-     "source": "pv magazine",
-     "zh": "Study shows ‘catastrophic structural failure’ of HDPE floats at Brazilian floating PV plants"
     },
     {
      "title": "PetroChina Bets $6.3 Billion on Ethylene Despite Global Supply Glut",
@@ -1080,14 +1088,6 @@ window.INDUSTRY_DATA = {
      "summary": "Australia opens 5GW renewable energy tender with new developer assessment and First Nations participation requirements.",
      "source": "PV Tech",
      "zh": "Australia opens 5GW renewable energy tender under Capacity Investment Scheme"
-    },
-    {
-     "title": "Q3 2026 was highest on record for Indian rooftop solar additions, says Mercom",
-     "link": "https://www.pv-tech.org/q3-2026-was-highest-on-record-for-indian-rooftop-solar-additions-says-mercom/",
-     "pubDate": "Fri, 27 Nov 2026 12:01:36 +0000",
-     "summary": "India added 4.7GW of new rooftop solar PV capacity in Q3 2026, more than double the figure added in the same period last year, according to figures from Mercom India.",
-     "source": "PV Tech",
-     "zh": "Q3 2026 was highest on record for Indian rooftop solar additions, says Mercom"
     }
    ]
   },
@@ -1722,6 +1722,94 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "OpenAI 在印度打官司：在海外训练 AI 模型，是否侵犯印度版权法？",
+     "link": "https://www.ithome.com/1/034/651.htm",
+     "pubDate": "Mon, 30 Nov 2026 10:21:21 GMT",
+     "summary": "IT之家 11 月 30 日消息，据路透社今天报道，OpenAI 已请求印度法院裁定， 印度版权法不适用于海外服务器进行的人工智能模型训练 。 IT之家从原报道获悉，此案将成为印度最受关注的 AI 版权纠纷之一，因为它涉及全球 AI 企业都在努力应对的问题：出版商究竟能否在聊天机器人被使用的国家提起诉讼，还是只能在 AI 模型开发和训练所在地提起诉讼？ 如果 OpenAI 在印度胜诉，该公司可能获得有利局面。印度是 ChatGPT 用户数量最多的市场之一，当地出版商届时可能无法通过印度法院，质疑自身内容被用于海外训练 AI 模型的方式。 今年 4 月，印度本土新闻机构 ANI 曾起诉 Open",
+     "source": "IT之家",
+     "zh": "OpenAI 在印度打官司：在海外训练 AI 模型，是否侵犯印度版权法？"
+    },
+    {
+     "title": "珂芝 GT68HE 全铝有线磁轴键盘现货开售：0.001mm 精度，双灯位，到手价 449 元",
+     "link": "https://www.ithome.com/1/034/648.htm",
+     "pubDate": "Mon, 30 Nov 2026 10:15:13 GMT",
+     "summary": "IT之家 11 月 30 日消息，珂芝 (Kzzi) 即将于今晚 20:00 现货开售磁轴键盘新品 GT68HE。其可选梦幻蓝 / 动力银 / 缎碳黑金 / 冰莓粉 4 种配色， 到手价 449 元 。 IT之家了解到，该键盘机身为 CNC + 阳极氧化铝合金，搭配机甲风格侧板、碳纤维纹理前铲、 后置 RGB 电气灯箱 ；选用环诺星瞳磁轴；具备 8kHz 回报率， 全段 Rapid Trigger 精度 0.001mm ，支持 0.08ms 超低延迟。 其内部为多层填充的 Tray Mount“船壳”结构，搭配铝合金定位板； PCB 键位上下均配备灯珠 ；配套原厂 (CHERRY) 高度 PC",
+     "source": "IT之家",
+     "zh": "珂芝 GT68HE 全铝有线磁轴键盘现货开售：0.001mm 精度，双灯位，到手价 449 元"
+    },
+    {
+     "title": "荣耀 MagicOS 十二月更新内容公布：新增丢失智能保护与远程锁定等功能",
+     "link": "https://www.ithome.com/1/034/647.htm",
+     "pubDate": "Mon, 30 Nov 2026 10:15:11 GMT",
+     "summary": "IT之家 11 月 30 日消息，荣耀产品维护与升级 @荣耀小芳哥 今日公布了荣耀 MagicOS 十二月更新内容。 UX 美学与交互 ：锁屏歌词沉浸显示，冬日主题上新，桌面 4×7 布局 荣耀 AI &amp; YOYO ：公交地铁实时导航上线，AI 记账支持账单一键导入 安全与性能优化 ：新增丢失智能保护与远程锁定，系统性能持续优化 据介绍，没有升级 11 月特性的第二、三批 MagicOS 11 机型，12 月版本统一推送。 IT之家获悉，MagicOS 11 机型 12 月上旬开启逐步推送，MagicOS 10 机型 12 月中旬开启逐步推送。具体机型名单见下：",
+     "source": "IT之家",
+     "zh": "荣耀 MagicOS 十二月更新内容公布：新增丢失智能保护与远程锁定等功能"
+    },
+    {
+     "title": "我们仍处于冯骥AI社会主义初级阶段",
+     "link": "https://www.huxiu.com/article/4909599.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 18:14:59 +0800",
+     "summary": "本文来自微信公众号： 游戏寿司 ，作者：何北航 最近，冯骥的一篇关于AI与人类未来的文章引起了不少讨论。 文章提出了一个颇为宏大的问题：当人工智能在生产端大规模取代人类劳动之后，整个社会应该如何重新看待人的价值？ 他的设想相当美好。 AI的能力来自整个人类文明数千年来的共同积累，因此，AI创造的生产力不应该成为少数科技巨头的私人财产，而应该通过某种公共分配机制，让每一个人都能分享技术进步带来的红利。 当机器接管绝大多数生产工作，人类便不必再为了生存而终日奔波。人可以选择继续创造、探索未知，也可以陪伴家人、打打游戏，甚至什么都不做。一个人的价值不再取决于他能创造多少经济效益，而是仅仅因为他是一个",
+     "source": "虎嗅",
+     "zh": "我们仍处于冯骥AI社会主义初级阶段"
+    },
+    {
+     "title": "咖啡店都开始卷时间了",
+     "link": "https://www.tmtpost.com/8223133.html",
+     "pubDate": "Mon, 30 Nov 2026 18:13:19 +0800",
+     "summary": "卖凌晨5点的早咖，是一门怎样的生意？",
+     "source": "钛媒体",
+     "zh": "咖啡店都开始卷时间了"
+    },
+    {
+     "title": "买份炸鸡结果号没了，谷歌封号“乌龙”引马斯克怒批",
+     "link": "https://www.tmtpost.com/8223066.html",
+     "pubDate": "Mon, 30 Nov 2026 18:13:15 +0800",
+     "summary": "谷歌刚支棱一点，好感瞬间就败光了。",
+     "source": "钛媒体",
+     "zh": "买份炸鸡结果号没了，谷歌封号“乌龙”引马斯克怒批"
+    },
+    {
+     "title": "用一次非劣效试验，GSK重塑IL-5赛道竞争门槛",
+     "link": "https://www.tmtpost.com/8223101.html",
+     "pubDate": "Mon, 30 Nov 2026 18:13:09 +0800",
+     "summary": "沉寂十年的IL-5赛道，终于在最近一年迎来连续突破。",
+     "source": "钛媒体",
+     "zh": "用一次非劣效试验，GSK重塑IL-5赛道竞争门槛"
+    },
+    {
+     "title": "《流浪地球2》背后的机器人公司IPO ，90 后博士干出全球第一",
+     "link": "https://www.tmtpost.com/8222972.html",
+     "pubDate": "Mon, 30 Nov 2026 18:13:04 +0800",
+     "summary": "优艾智合通过港交所聆讯。",
+     "source": "钛媒体",
+     "zh": "《流浪地球2》背后的机器人公司IPO ，90 后博士干出全球第一"
+    },
+    {
+     "title": "用AI短剧做投教，国金证券们忙着“打捞海水过滤器”",
+     "link": "https://www.tmtpost.com/8223090.html",
+     "pubDate": "Mon, 30 Nov 2026 18:12:59 +0800",
+     "summary": "比研报更有效。",
+     "source": "钛媒体",
+     "zh": "用AI短剧做投教，国金证券们忙着“打捞海水过滤器”"
+    },
+    {
+     "title": "AI泡沫监测·之四：稀缺的总赌注——一份九千亿的合同，和一笔十天的断供账",
+     "link": "https://www.tmtpost.com/8222879.html",
+     "pubDate": "Mon, 30 Nov 2026 18:12:55 +0800",
+     "summary": "Anthropic按\"算力稀缺\"签了9009亿美元的长期合同，美国用一纸规则把稀缺变成了国家安全资产——断供窗口的十天里，两本账同时开记：中国那边付迁移和工期，美国这边付租金、库存、贷款和股价。伤在补丁上的扛得住，伤在底盘上的扛不住；而赌注的对面，坐着一群赌算力终将便宜的人。本期把合同侧、执行侧、对手侧三张表，第一次摆进同一个台账。",
+     "source": "钛媒体",
+     "zh": "AI泡沫监测·之四：稀缺的总赌注——一份九千亿的合同，和一笔十天的断供账"
+    },
+    {
+     "title": "物理AI火热带飞500亿机器人配件龙头，两日大涨36%",
+     "link": "https://www.huxiu.com/article/4909596.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 18:11:45 +0800",
+     "summary": "本文来自微信公众号： 和讯 ，作者：康嘉林 近日，绿的谐波再度成为机器人板块的情绪风向标。早在11月23日，物理AI概念火热，该股便单日大涨12.77%。 11月30日，绿的谐波再次涨18.32%，报收310元，总市值突破568亿元。 把时间轴再往前推，宇树科技科创板IPO上会窗口开启时，绿的谐波作为其谐波减速器品类约70%份额的供应商，已经被资金提前定价过一轮。连续数轮的脉冲并非孤立的事件驱动，它们指向同一个产业节奏，人形机器人正从技术演示滑向订单交付验证，而减速器作为单机价值量最高的核心零部件之一，在整机放量之前就被市场前置定价了。 01 以旧养新 绿的谐波的创业故事，是一个代工厂厂长用十",
+     "source": "虎嗅",
+     "zh": "物理AI火热带飞500亿机器人配件龙头，两日大涨36%"
+    },
+    {
      "title": "Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
      "link": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/",
      "pubDate": "Mon, 30 Nov 2026 10:11:44 +0000",
@@ -1754,6 +1842,22 @@ window.INDUSTRY_DATA = {
      "zh": "2人确诊狂犬病死亡，幼犬不可轻视"
     },
     {
+     "title": "极氪第 100 万辆量产车下线，用时 5 年多",
+     "link": "https://www.ithome.com/1/034/639.htm",
+     "pubDate": "Mon, 30 Nov 2026 10:06:06 GMT",
+     "summary": "IT之家 11 月 30 日消息，极氪今日宣布，极氪第 100 万辆量产车正式下线。 IT之家注意到，2021 年 10 月， 极氪首辆量产车极氪 001 下线 ，并于同月开启交付， 距今已超 5 年 。 极氪汽车此前宣布，2026 年 10 月极氪品牌交付 32,483 辆，同比增长 51.6%；1-10 月共交付 320,887 辆，同比增长 94.4%。 延伸阅读 极氪（ZEEKR）成立于 2021 年 3 月，是吉利控股集团旗下的高端智能纯电品牌。其中“极”意为极致，代表对产品极致性能、用户极致体验的不妥协；“氪”是化学元素 Kr，为放电时发光的稀有气体，代表电驱智能时代的科技符号。 ",
+     "source": "IT之家",
+     "zh": "极氪第 100 万辆量产车下线，用时 5 年多"
+    },
+    {
+     "title": "2.1-Pro 接棒：华为云 openPangu-2.0-Flash / Pro 两款模型正式下线",
+     "link": "https://www.ithome.com/1/034/637.htm",
+     "pubDate": "Mon, 30 Nov 2026 10:02:40 GMT",
+     "summary": "IT之家 11 月 30 日消息，华为云 11 月 1 日发布公告，MaaS 模型即服务平台将于 2026 年 11 月 6 日 00:00（北京时间）停止销售 openPangu-2.0-Flash 和 openPangu-2.0-Pro 两款模型服务。根据规划， 这两款模型今日正式下线 。 IT之家注意到，开源盘古模型 openPangu-2.1-Pro 已正式上线。该模型围绕 Agent 开发、AI 编码和推理优化三大方向进行能力升级，在深度研究、鸿蒙系统操控、鸿蒙 App 开发、昇腾算子生成及推理链路优化等场景实现增强。 在 Agent 能力方面，openPangu-2.1-Pro 基",
+     "source": "IT之家",
+     "zh": "2.1-Pro 接棒：华为云 openPangu-2.0-Flash / Pro 两款模型正式下线"
+    },
+    {
      "title": "资本“猪圈消耗战”，肉已经比菜便宜了？",
      "link": "https://www.huxiu.com/article/4908943.html?f=rss",
      "pubDate": "Mon, 30 Nov 2026 18:00:00 +0800",
@@ -1762,68 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "资本“猪圈消耗战”，肉已经比菜便宜了？"
     },
     {
-     "title": "方法论没有死，价格死了",
-     "link": "https://www.huxiu.com/article/4909589.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 17:58:56 +0800",
-     "summary": "本文来自微信公众号： 爱中 谭 2026年1月，麦肯锡和AWS成立Amazon McKinsey Group，按结果收费，面向超过10亿美元的大型转型项目。很多人把这件事当成咨询业转向\"按结果收费\"的标志，但数据不支持这个判断。 计费平台Orb在2026年研究了80家AI智能体公司：95%采用混合计费，真正按结果计费的只有3.8%；TSIA的数据更低，按结果收费平均只占专业服务收入的3%，中位数是0%。也就是说，麦肯锡的AMG是头部实验，不是行业现实。真正发生的事，不是咨询业开始按结果收费，而是： AI先让咨询业按人头裁员，没让它按结果收费。 一、按小时收费，本来就是一个代理变量 要理解这件事",
-     "source": "虎嗅",
-     "zh": "方法论没有死，价格死了"
-    },
-    {
-     "title": "品胜官方旗舰店下架充电宝，此前主动召回近 1.2 万个相关产品",
-     "link": "https://www.ithome.com/1/034/636.htm",
-     "pubDate": "Mon, 30 Nov 2026 09:56:31 GMT",
-     "summary": "IT之家 11 月 30 日消息，11 月 27 日晚，深圳市市场监督管理局发布《广东品胜电子股份有限公司召回部分 PISEN 牌移动电源》，称广东品胜电子股份有限公司按照《消费品召回管理暂行规定》的要求，主动向深圳市市场监督管理局报告了召回计划。 目前，各大电商平台的品胜官方旗舰店， 全系列移动电源产品均已下架 ，“移动电源”细分品类已显示“没有找到商品”。天猫平台的品胜官方旗舰店客服回复称：“目前为了确保移动电源品类全线的品质提升， 产线在进行优化升级 ，所以暂时下架停售，后续会逐步恢复上架。” IT之家注意到，品胜本次召回了 2025 年 5 月 1 日至 2026 年 7 月 31 日",
+     "title": "Counterpoint：欧洲智能手机市场 2026Q3 两头承压，600~999 美元高端机型占据最大份额",
+     "link": "https://www.ithome.com/1/034/621.htm",
+     "pubDate": "Mon, 30 Nov 2026 09:48:49 GMT",
+     "summary": "IT之家 11 月 30 日消息，Counterpoint Research 今日报告称， 欧洲智能手机市场在 2026 年第 3 季度呈现“两头承压”的态势 ：入门（＜200 美元）、预算（200~399 美元）和超高端（＞1000 美元）出货同比衰退显著，其中预算机型出货量大减 41%。 与此同时，中端（400~599 美元）、高端（600~999 美元）则录得增长：中端产品出货量同比大增 40%、高端则因为高基数一跃成为唯一最大细分市场。 ▲ 图源：Counterpoint Research 机构分析认为，出现这一情况的原因包括原本定价较低的机型由于成本上升而涨价、部分消费者为降低支出从",
      "source": "IT之家",
-     "zh": "品胜官方旗舰店下架充电宝，此前主动召回近 1.2 万个相关产品"
-    },
-    {
-     "title": "AI 驯化人，是不是人驯化狗的下一集？",
-     "link": "https://www.huxiu.com/article/4908365.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 17:54:28 +0800",
-     "summary": "本文来自微信公众号： 果壳 ，作者：邓思渊，编辑：马文 写这篇文章的灵感来自于前段时间一条在外网火爆的推文： “另一个角度是，狗在两万年前就无意中发现了对它们来说相当于人工超级智能的东西。奇点对狗来说早已发生。它们生活在一个它们无法理解的世界中，被它们完全视为理所当然的奇迹奇观所包围，它们的每一个需求都由那些它们根本无法领会其思想的实体来照料。结果是，现在地球上有大约十亿只狗。其中大多数都相当快乐。几乎没有哪只狗需要工作。这对它们来说效果相当好。” 在如今这个LLM的时代，我想我不用再解释什么叫做“人工超级智能（ASI）”，什么叫做“奇点”——在我们周围都充塞着AI新闻的当下，我想读到这篇文章",
-     "source": "虎嗅",
-     "zh": "AI 驯化人，是不是人驯化狗的下一集？"
-    },
-    {
-     "title": "绿氢蓄势待发",
-     "link": "https://www.tmtpost.com/8222648.html",
-     "pubDate": "Mon, 30 Nov 2026 17:53:30 +0800",
-     "summary": "中石化乌兰察布项目总投资额，可能在400亿元以上。",
-     "source": "钛媒体",
-     "zh": "绿氢蓄势待发"
-    },
-    {
-     "title": "上汽集团“断舍离”：一个时代正在退场",
-     "link": "https://www.tmtpost.com/8222693.html",
-     "pubDate": "Mon, 30 Nov 2026 17:53:25 +0800",
-     "summary": "续约到2047年，与“合资时代”最体面的告别。",
-     "source": "钛媒体",
-     "zh": "上汽集团“断舍离”：一个时代正在退场"
-    },
-    {
-     "title": "胖东来门前，挤满00后的学徒们：有的赚了，有的亏惨",
-     "link": "https://www.tmtpost.com/8222778.html",
-     "pubDate": "Mon, 30 Nov 2026 17:53:19 +0800",
-     "summary": "它比去年又多赚了23亿。",
-     "source": "钛媒体",
-     "zh": "胖东来门前，挤满00后的学徒们：有的赚了，有的亏惨"
-    },
-    {
-     "title": "高通调研：超七成智能眼镜用户经常使用 AI，近六成关注隐私",
-     "link": "https://www.ithome.com/1/034/635.htm",
-     "pubDate": "Mon, 30 Nov 2026 09:52:53 GMT",
-     "summary": "IT之家 11 月 30 日消息，高通近日披露一项面向全球六大市场、1.2 万名可穿戴设备现有及潜在用户的调研结果。 IT之家注意到，调研数据显示，近 60% 的可穿戴设备用户每周使用 AI，超 70% 的智能眼镜用户表示日常经常使用 AI。调研还显示，消费者平均每天佩戴智能手表 9 小时。 此外， 近 60% 的消费者希望可穿戴设备数据保持私密 ， 或仅在获得授权后共享 。",
-     "source": "IT之家",
-     "zh": "高通调研：超七成智能眼镜用户经常使用 AI，近六成关注隐私"
-    },
-    {
-     "title": "“HUAWEI”回归！麦芒 50 新机海报曝光，搭载麒麟 8020 芯片 + HarmonyOS 系统",
-     "link": "https://www.ithome.com/1/034/633.htm",
-     "pubDate": "Mon, 30 Nov 2026 09:52:10 GMT",
-     "summary": "IT之家 11 月 30 日消息，博主 @搞机阿森 今日曝光了麦芒 50 的预热海报。根据规划，新机将在 12 月 3 日发布。博主透露， 该机实际是 华为畅享 100 Pro Max 电信定制版 ，可能会支持卫星通话。 预热海报显示， 麦芒 50 搭载了麒麟 8020 处理器，并运行 HarmonyOS 系统 （具体版本号未公布）。 值得一提的是，此次麦芒 50 的背板上，“HUAWEI”标正式回归。参考IT之家此前报道， 麦芒是中国电信于 2013 年联合华为、腾讯推出的“年轻手机”品牌 。麦芒 9 是之前最后一款拥有“HUAWEI”标识的麦芒手机，自 2021 年 7 月发布的麦芒 10",
-     "source": "IT之家",
-     "zh": "“HUAWEI”回归！麦芒 50 新机海报曝光，搭载麒麟 8020 芯片 + HarmonyOS 系统"
+     "zh": "Counterpoint：欧洲智能手机市场 2026Q3 两头承压，600~999 美元高端机型占据最大份额"
     },
     {
      "title": "A look at Amazon&apos;s decade-long push to develop and rent out its AI chips, as it prepares to sell them directly by 2027 in a business that could reach $100B (Matt Day/Bloomberg)",
@@ -1842,22 +1890,6 @@ window.INDUSTRY_DATA = {
      "zh": "The 31+ Very Best Amazon Cyber Monday Deals (2026): Up to 50% Off"
     },
     {
-     "title": "12 月 5 日起国内航线燃油附加费变更：800 公里以上涨 10 元，800 公里及以下不变",
-     "link": "https://www.ithome.com/1/034/600.htm",
-     "pubDate": "Mon, 30 Nov 2026 09:39:37 GMT",
-     "summary": "IT之家 11 月 30 日消息，据九元航空消息，根据“发改价格〔2009〕2879 号、〔2011〕2219 号、〔2015〕571 号”文件关于国内航线旅客运输燃油附加与航空煤油价格联动机制的有关规定，现调整国内航线燃油附加征收标准。 对于出票日期自 2026 年 12 月 5 日零时起的国内客票： 800 公里（含）以下航线，每位旅客燃油附加征收标准调整为 80 元，保持不变 800 公里以上航线，每位旅客燃油附加征收标准调整为 150 元，上涨 10 元 婴儿旅客免收燃油附加 儿童、按民航局规定享受成人公布普通票价 50% 优惠的革命伤残军人、因公致残的人民警察和残疾消防救援人员实行减",
-     "source": "IT之家",
-     "zh": "12 月 5 日起国内航线燃油附加费变更：800 公里以上涨 10 元，800 公里及以下不变"
-    },
-    {
-     "title": "消息称创意电子优先向数据中心芯片分配产能资源，特斯拉 AI5 前期供给受限",
-     "link": "https://www.ithome.com/1/034/599.htm",
-     "pubDate": "Mon, 30 Nov 2026 09:39:01 GMT",
-     "summary": "IT之家 11 月 30 日消息，台媒《工商时报》本月 27 日报道称，芯片设计服务企业创意电子 (GUC) 在台积电 (TSMC) 3nm 产能配额有限的情况下优先支持数据中心项目，导致 Tesla（特斯拉）的 AI5 前期供给受限 。 报道宣称台积电在 2027 年向创意电子分配的 3nm 晶圆数量大幅增长，但 仍无法满足创意电子全部客户的需求 。在此背景下，创意电子优先保障利润和战略意义更为重要的 Google（谷歌）Axion 2 / 3 处理器、Microsoft（微软）自研芯片。 与此同时，按特斯拉的计划，AI5 先期将供给 Optimus 机器人，电动汽车继续使用 AI4 或改款",
-     "source": "IT之家",
-     "zh": "消息称创意电子优先向数据中心芯片分配产能资源，特斯拉 AI5 前期供给受限"
-    },
-    {
      "title": "Best Dyson Vacuum Cyber Monday Deals (2026): Up to $400 Off",
      "link": "https://www.wired.com/story/best-cyber-monday-dyson-vacuum-deals-11-30-2026/",
      "pubDate": "Mon, 30 Nov 2026 09:38:12 +0000",
@@ -1874,22 +1906,6 @@ window.INDUSTRY_DATA = {
      "zh": "The AI data center boom in Abilene, Texas, has drawn thousands of construction workers while local homebuilders and contractors struggle to retain skilled labor (Jonathan Vanian/CNBC)"
     },
     {
-     "title": "139.9 元办公平替：雷柏 MT760 人体工学大手鼠标秒杀，支持 M + 跨屏传输",
-     "link": "https://www.ithome.com/1/034/592.htm",
-     "pubDate": "Mon, 30 Nov 2026 09:35:23 GMT",
-     "summary": "雷柏 MT760 鼠标于 2023 年 12 月上市，支持蓝牙、2.4G、有线三模连接，可配对 5 台设备，支持 M + 跨屏传输，首发价 199 元。 今日京东秒杀直降至 139.9 元，支持 1 年官方质保： 京东 雷柏 MT760 无线办公鼠标 大手版 秒杀 139.7 元 直达链接 本次还有“星闪版”可选，折后 275 元： 京东 雷柏 MT760NL 无线办公鼠标 支持星闪 国补后 275 元 直达链接 此款重量约 101 克，机身尺寸为 125*81*47mm， 适配大手手型 。 MT760 鼠标采用弓背型人体工学设计，贴合手型，便捷商务办公，合理分布按键以及滚轮。 鼠标侧边设有侧",
-     "source": "IT之家",
-     "zh": "139.9 元办公平替：雷柏 MT760 人体工学大手鼠标秒杀，支持 M + 跨屏传输"
-    },
-    {
-     "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-     "link": "https://news.ycombinator.com/item?id=50697631",
-     "pubDate": "Mon, 30 Nov 2026 09:28:41 +0000",
-     "summary": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Fed",
-     "source": "Hacker News",
-     "zh": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond"
-    },
-    {
      "title": "A profile of Neuralink, which raised a reported $1.3B and implanted ~30 people, with 40K pending applications, as it aims to develop general-purpose implants (Ashlee Vance/LIFE Magazine)",
      "link": "https://www.techmeme.com/261130/p5#a261130p5",
      "pubDate": "Mon, 30 Nov 2026 04:20:31 -0500",
@@ -1898,44 +1914,12 @@ window.INDUSTRY_DATA = {
      "zh": "A profile of Neuralink, which raised a reported $1.3B and implanted ~30 people, with 40K pending applications, as it aims to develop general-purpose implants (Ashlee Vance/LIFE Magazine)"
     },
     {
-     "title": "AI垃圾泛滥，谁在为廉价内容买单？",
-     "link": "https://www.tmtpost.com/8222418.html",
-     "pubDate": "Mon, 30 Nov 2026 17:17:37 +0800",
-     "summary": "AI降低内容生产成本，催生AI垃圾，成本向用户、平台、专业创作者转移。AI垃圾判定看内容是否兑现承诺而非来源。平台治理路径各异，核心是合理分配判断权；生产能力普及后，判断与追责成为新价值。",
-     "source": "钛媒体",
-     "zh": "AI垃圾泛滥，谁在为廉价内容买单？"
-    },
-    {
-     "title": "凯悦换帅：增速拖后腿的中国区，为何要交给地产老将？",
-     "link": "https://www.tmtpost.com/8222539.html",
-     "pubDate": "Mon, 30 Nov 2026 17:17:33 +0800",
-     "summary": "新帅需要解决很多老问题。",
-     "source": "钛媒体",
-     "zh": "凯悦换帅：增速拖后腿的中国区，为何要交给地产老将？"
-    },
-    {
-     "title": "马斯克，送出1200亿",
-     "link": "https://www.tmtpost.com/8222550.html",
-     "pubDate": "Mon, 30 Nov 2026 17:13:22 +0800",
-     "summary": "世界首富“撒钱”了。",
-     "source": "钛媒体",
-     "zh": "马斯克，送出1200亿"
-    },
-    {
      "title": "Best Cyber Monday Robot Vacuum Deals from Roborock (2026): Up to 60% Off",
      "link": "https://www.wired.com/story/cyber-monday-robot-vacuum-deals-11-30-2026/",
      "pubDate": "Mon, 30 Nov 2026 09:07:46 +0000",
      "summary": "A few of the best robot vacuums I’ve tested from the brand are at their lowest prices ever.",
      "source": "WIRED",
      "zh": "Best Cyber Monday Robot Vacuum Deals from Roborock (2026): Up to 60% Off"
-    },
-    {
-     "title": "AWS Launches Quick Docs, Sheets and Slides",
-     "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-     "pubDate": "Mon, 30 Nov 2026 09:02:38 +0000",
-     "summary": "Article URL: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work Comments URL: https://news.ycombinator.com/item?id=50697450 Points: 19 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "AWS Launches Quick Docs, Sheets and Slides"
     },
     {
      "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
@@ -1960,6 +1944,22 @@ window.INDUSTRY_DATA = {
      "summary": "微软宣布将弃用 Windows 系统中的 Telnet 客户端 telnet.exe。Telnet 是应用层协议，其开发始于 1969 年。传统 Telnet 会话所传输的数据并未加密，账号和密码等敏感数据容易会被窃听，因此很多服务器都会屏蔽 Telnet 服务。Telnet 已被 PowerShell 和 PuTTY 等工具所取代。微软 Windows 从 Vista 起不再默认安装 Telnet 客户端，而是作为一种可选组件提供给用户。微软未说明何时将 Telnet 客户端从 Windows 中彻底移除，它只是表示将在未来的 Windows 版本中移除 telnet.exe。",
      "source": "Solidot",
      "zh": "微软将弃用其 Telnet 应用"
+    },
+    {
+     "title": "Best Kindle and E-Reader Cyber Monday Deals (2026): Up to $180 Off",
+     "link": "https://www.wired.com/story/best-kindle-ereader-cyber-monday-deals-11-30-2026/",
+     "pubDate": "Mon, 30 Nov 2026 08:30:40 +0000",
+     "summary": "Whether you’re shopping for a new Kindle or looking to break free from Amazon’s ecosystem, Cyber Monday is your last chance to shop some of the best e-reader deals.",
+     "source": "WIRED",
+     "zh": "Best Kindle and E-Reader Cyber Monday Deals (2026): Up to $180 Off"
+    },
+    {
+     "title": "沙特买量CPI涨到4.2美元，阿语素材本地化还值得加预算吗？",
+     "link": "https://www.baijing.cn/question/639077",
+     "pubDate": "Mon, 30 Nov 2026 08:07:49 +0000",
+     "summary": "刚上线3个月的中度策略手游，团队8人，主投沙特和阿联酋，Meta加Google UAC月预算约6万美元。8月CPI还在2.8美元，这周沙特Google UAC直接冲到4.2美元，素材点击率没掉，但安装后3日留存只有19%。已经试过把国内素材直接机翻成阿语、找本地配音改口播、加沙特服饰元素，效果都不明显，卡在不知道是继续加本地化预算还是先压价。从投放成本看，阿语真人实拍素材的单条成本比机翻高5倍，这种投入在沙特市场能靠LTV回本吗？",
+     "source": "白鲸出海",
+     "zh": "沙特买量CPI涨到4.2美元，阿语素材本地化还值得加预算吗？"
     }
    ]
   },
@@ -1984,6 +1984,14 @@ window.INDUSTRY_DATA = {
      "summary": "The good news is that we see the Rockstar intro screen. The bad news is everything else.",
      "source": "Android Authority",
      "zh": "Someone tried running GTA 6 on Android, with unsurprising results"
+    },
+    {
+     "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
+     "link": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
+     "pubDate": "Mon, 30 Nov 2026 17:30:26 +0800",
+     "summary": "又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+     "source": "少数派",
+     "zh": "秋冬的甜与糯：南瓜和栗子的 13 道食谱"
     },
     {
      "title": "Motorola confirms 21 phones that support Qira with Android 17",
@@ -2200,14 +2208,6 @@ window.INDUSTRY_DATA = {
      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
      "source": "少数派",
      "zh": "ArcZip：更关心「下一步」的解压工具"
-    },
-    {
-     "title": "I love my Govee Permanent Outdoor Lights, and now they’re down to $125",
-     "link": "https://9to5google.com/2026/11/28/govee-permanent-outdoor-lights-black-friday-cyber-monday-2026-deal/",
-     "pubDate": "Sun, 29 Nov 2026 00:05:55 +0000",
-     "summary": "This Govee lights Black Friday deal is good all weekend, and it takes up to 37% off the Permanent Outdoor Lights I’ve been using for years. more…",
-     "source": "9to5Google",
-     "zh": "I love my Govee Permanent Outdoor Lights, and now they’re down to $125"
     }
    ]
   },
@@ -2217,6 +2217,62 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Sánchez defeat puts Spain on course for a rightward shift — and a reset with Trump",
+     "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+     "pubDate": "Mon, 30 Nov 2026 10:30:29 GMT",
+     "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+     "source": "CNBC",
+     "zh": "Sánchez defeat puts Spain on course for a rightward shift — and a reset with Trump"
+    },
+    {
+     "title": "International Frontier Resources Corporation GAAP EPS of C$0.02",
+     "link": "https://seekingalpha.com/news/4677214-international-frontier-resources-corporation-gaap-eps-of-c002?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 05:27:02 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "International Frontier Resources Corporation GAAP EPS of C$0.02"
+    },
+    {
+     "title": "Beacn Wizardry and Magic reports Q3 results",
+     "link": "https://seekingalpha.com/news/4677213-beacn-wizardry-and-magic-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 05:25:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Beacn Wizardry and Magic reports Q3 results"
+    },
+    {
+     "title": "The Fresh Factory reports Q3 results",
+     "link": "https://seekingalpha.com/news/4677212-the-fresh-factory-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 05:24:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "The Fresh Factory reports Q3 results"
+    },
+    {
+     "title": "Canada's budget deficit widens to C$5.14B in September, largest since March",
+     "link": "https://seekingalpha.com/news/4677199-canadas-budget-deficit-widens-to-c514b-in-september-largest-since-march?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 05:23:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Canada's budget deficit widens to C$5.14B in September, largest since March"
+    },
+    {
+     "title": "WestBond Enterprises reports Q2 results",
+     "link": "https://seekingalpha.com/news/4677211-westbond-enterprises-reports-q2-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 05:21:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "WestBond Enterprises reports Q2 results"
+    },
+    {
+     "title": "Mundoro Capital GAAP EPS of C$0.00",
+     "link": "https://seekingalpha.com/news/4677210-mundoro-capital-gaap-eps-of-c000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 05:18:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Mundoro Capital GAAP EPS of C$0.00"
+    },
     {
      "title": "My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?",
      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
@@ -2242,28 +2298,12 @@ window.INDUSTRY_DATA = {
      "zh": "瑞银看涨白银至65美元：一旦美联储暂停加息，买家将重新入场"
     },
     {
-     "title": "Amazon takes aim at Microsoft Office, Google Workspace with AWS Quick expansion",
-     "link": "https://seekingalpha.com/news/4677201-amazon-takes-aim-at-microsoft-office-google-workspace-with-aws-quick-expansion?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 05:06:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Amazon takes aim at Microsoft Office, Google Workspace with AWS Quick expansion"
-    },
-    {
      "title": "Miley Cyrus got married in Frank Sinatra’s former Palm Springs home, and it’s a vacation rental",
      "link": "https://www.marketwatch.com/story/miley-cyrus-got-married-in-frank-sinatras-former-palm-springs-home-and-its-a-vacation-rental-6874b413?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 10:02:00 GMT",
      "summary": "After a stunning wedding ceremony in Palm Springs, Calif., Miley Cyrus and Maxx Morando are part of the history of an iconic midcentury modern estate that formerly belonged to Frank Sinatra.",
      "source": "MarketWatch",
      "zh": "Miley Cyrus got married in Frank Sinatra’s former Palm Springs home, and it’s a vacation rental"
-    },
-    {
-     "title": "Biggest stock movers Monday: MCHP, NVS, and more",
-     "link": "https://seekingalpha.com/news/4677205-biggest-stock-movers-monday-tsla-nvs-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 05:01:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Biggest stock movers Monday: MCHP, NVS, and more"
     },
     {
      "title": "Steven Spielberg sells palatial L.A. ranch for $22.3 million—that’s $8 million below asking price",
@@ -2274,28 +2314,12 @@ window.INDUSTRY_DATA = {
      "zh": "Steven Spielberg sells palatial L.A. ranch for $22.3 million—that’s $8 million below asking price"
     },
     {
-     "title": "Pony.ai wins approval for Changsha robotaxi testing",
-     "link": "https://seekingalpha.com/news/4677200-ponyai-wins-approval-for-changsha-robotaxi-testing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 05:00:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Pony.ai wins approval for Changsha robotaxi testing"
-    },
-    {
      "title": "【调研快报】华测检测接待南方基金等117家机构调研",
      "link": "http://stock.eastmoney.com/news/11064,202611303942952251.html",
      "pubDate": "Mon, 30 Nov 2026 17:57:27 +0800",
      "summary": "华测检测 11月30日公告称， 10月23日 接待南方基金 等117家机构 调研。 接待人员包括副总裁、董事会秘书 姜华,证券事务代表 欧瑾,投关负责人 简金英。 公司就以下问题进行了回复： 1、能否介绍一下医药医学板块前三季度经营签单情况、四季度及明年的业绩展望,同时对比同行,板块核心差异化竞争力主要体现在哪些方面? 答:前三季度医药医学板块整体增长较快,签单态势向好。其中 CRO 业务、上海质量研究平台签单均实现大幅增长,客户审计明显增加,顺利导入多家国际客户; 医疗器械 板块签单增长... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 ",
      "source": "东方财富股票",
      "zh": "【调研快报】华测检测接待南方基金等117家机构调研"
-    },
-    {
-     "title": "Trump, Meloni hail Sánchez defeat as Spain&apos;s conservative party wins election",
-     "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-     "pubDate": "Mon, 30 Nov 2026 09:56:35 GMT",
-     "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
-     "source": "CNBC",
-     "zh": "Trump, Meloni hail Sánchez defeat as Spain&apos;s conservative party wins election"
     },
     {
      "title": "奈雪的茶回应网传创始人资不抵税：为不实信息",
@@ -2314,28 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "复星医药：控股子公司注射用雷替曲塞获药品注册批准"
     },
     {
-     "title": "阶跃官方认领匿名模型 HungerG 新一代旗舰模型Step 5即将发布",
-     "link": "http://www.eeo.com.cn/2026/1130/1108237.shtml",
-     "pubDate": "Mon, 30 Nov 2026 17:52:30 +0800",
-     "summary": "本报讯 （记者袁传玺）11月30日，上海阶跃星辰智能科技股份有限公司（以下简称“阶跃”）官方发布一则预热视频，配文“HungerG，step into the light.Step 5 is coming.”正式认领近期在海外开发者社区引发广泛关注的匿名模型HungerG。随后，阶跃董事长印奇也在社交平台发布该视频，进一步透露了模型相关信息：“HungerG，Hunger Games，灵感来自《饥饿游戏》。它是Step 5的早期测试版本，和Step 5 Preview使用相同架构，但更聪...",
-     "source": "经济观察网",
-     "zh": "阶跃官方认领匿名模型 HungerG 新一代旗舰模型Step 5即将发布"
-    },
-    {
      "title": "伊朗央行未来数日将投放数十万枚金币",
      "link": "http://finance.eastmoney.com/news/1351,202611303942951977.html",
      "pubDate": "Mon, 30 Nov 2026 17:52:28 +0800",
      "summary": "据伊朗塔斯尼姆通讯社报道，伊朗央行宣布，为满足民众在今年最后几个月的需求，未来数日内，伊朗将通过伊朗国民 银行 投放数十万枚金币。此次举措旨在满足民众在年底前几个月的金币需求。有关金币投放方式、具体时间安排及购买条件的更多信息，伊朗央行和伊朗国民 银行 将于随后公布。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
      "zh": "伊朗央行未来数日将投放数十万枚金币"
-    },
-    {
-     "title": "ICG Silver & Gold reports Q3 results",
-     "link": "https://seekingalpha.com/news/4677207-icg-silver-gold-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 04:51:55 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "ICG Silver & Gold reports Q3 results"
     },
     {
      "title": "伊朗坚决否认参与袭击科威特军事设施",
@@ -2362,22 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "11月30日涨停复盘：233只股涨停 全筑股份10天8板"
     },
     {
-     "title": "Allied Critical Metals Inc. GAAP EPS of -C$0.03",
-     "link": "https://seekingalpha.com/news/4677206-allied-critical-metals-inc-gaap-eps-of-c003?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 04:50:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Allied Critical Metals Inc. GAAP EPS of -C$0.03"
-    },
-    {
-     "title": "A股反弹 风向在变",
-     "link": "http://www.eeo.com.cn/2026/1130/1108234.shtml",
-     "pubDate": "Mon, 30 Nov 2026 17:48:09 +0800",
-     "summary": "而在此前的深度回调后，成长资产估值与机构仓位已发生调整，对政策信号更为敏感。市场已有调整的基础，利好消息出现时，价格的反应也更为剧烈。",
-     "source": "经济观察网",
-     "zh": "A股反弹 风向在变"
-    },
-    {
      "title": "茅台回应张雪求购：尽全力服务 政策以后续公告为准",
      "link": "http://finance.eastmoney.com/news/1345,202611303942943479.html",
      "pubDate": "Mon, 30 Nov 2026 17:45:35 +0800",
@@ -2386,28 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "茅台回应张雪求购：尽全力服务 政策以后续公告为准"
     },
     {
-     "title": "Asseco Poland S.A. reports results for the first nine months of 2026",
-     "link": "https://seekingalpha.com/news/4677203-asseco-poland-sa-reports-results-for-the-first-nine-months-of-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 04:42:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Asseco Poland S.A. reports results for the first nine months of 2026"
-    },
-    {
      "title": "不再“以亏损换叙事” 国产科技的定价锚变了",
      "link": "http://finance.eastmoney.com/news/1345,202611303942939518.html",
      "pubDate": "Mon, 30 Nov 2026 17:39:40 +0800",
      "summary": "受海外科技板块等因素影响，A股近期震荡调整。随着国常会等稳市组合拳密集出台，科技板块迎来强势反弹，接下来如何演绎也是市场关注的焦点。 尽管股价有波动，但回归到产业与公司基本面，国内科技产业链并未随之失速，反而显露出自身的韧性。多家券商在近期研报中指出，国产算力、 半导体 设备、 先进封装 等环节的定价依据，已从过去交易政策预期形成的“替代溢价”，逐步转向由订单增长、收入确认、利润修复和产能利用率提升共同支撑的“成长溢价”。 在业内看来，国内科技板块“独立叙事”更是增长逻辑的换锚，即从依赖全球分工的外生驱动，转向由国内需求牵引、技术自主迭代和资本持续投入支撑的内生增长。 海外资本开支回报再定价 ",
      "source": "东方财富资讯",
      "zh": "不再“以亏损换叙事” 国产科技的定价锚变了"
-    },
-    {
-     "title": "Anthropic首个澳洲数据中心遇阻：居民强烈反对，昆士兰州推迟审批",
-     "link": "http://www.eeo.com.cn/2026/1130/1108223.shtml",
-     "pubDate": "Mon, 30 Nov 2026 17:39:14 +0800",
-     "summary": "Anthropic 凤凰网科技讯 北京时间11月30日，据路透社报道，澳大利亚昆士兰州政府已推迟对一个拟建的大型数据中心项目的评估。该项目拟将Anthropic作为其主要租户，但遭到了当地居民的压倒性反对。 <...",
-     "source": "经济观察网",
-     "zh": "Anthropic首个澳洲数据中心遇阻：居民强烈反对，昆士兰州推迟审批"
     },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
@@ -2442,20 +2418,44 @@ window.INDUSTRY_DATA = {
      "zh": "iPhone Duo不再免费换新？苹果更改售后政策 优先维修而非更换"
     },
     {
-     "title": "红旗9系一年内全面新能源化 智能方面深化与华为乾崑合作",
-     "link": "http://www.eeo.com.cn/2026/1130/1108196.shtml",
-     "pubDate": "Mon, 30 Nov 2026 17:20:08 +0800",
-     "summary": "红旗与华为的合作不只在技术层面，还涉及车企与科技公司合作模式的探索，从传统供应商采购，走向联合定义、联合研发、联合验收。",
-     "source": "经济观察网",
-     "zh": "红旗9系一年内全面新能源化 智能方面深化与华为乾崑合作"
+     "title": "高利率之下，全球新云巨头谁更抗压？",
+     "link": "https://wallstreetcn.com/articles/3786976",
+     "pubDate": "Mon, 30 Nov 2026 17:17:39 +0800",
+     "summary": "利率上行正在重新给全球GPU算力服务商定价。谁对利率更敏感，主要取决于浮息债务规模、尚未覆盖的融资缺口和债务到期安排三件事。同样的AI订单，落到资产负债表结构不同的公司手里，抗压能力并不相同。 长江证券11月30日发布的《全球重点Neocloud比较研究》给出的判断是， 看好已有头部客户订单、交付计划清晰、剩余融资缺口较小的新云 。截至2026年11月1日，全球重点AI集群IT容量约15.08GW，年内新增约8.29GW，已超过2025年全年增量约74%，其中美国贡献约82.6%。 长江证券认为， IREN部分GPU项目资金覆盖较高，2027财年后续扩建仍计划落实约60亿美元；Oracle新增",
+     "source": "华尔街见闻",
+     "zh": "高利率之下，全球新云巨头谁更抗压？"
     },
     {
-     "title": "羽绒服企业的增长策略：越卖越贵，还是越做越轻？",
-     "link": "http://www.eeo.com.cn/2026/1130/1108194.shtml",
-     "pubDate": "Mon, 30 Nov 2026 17:18:24 +0800",
-     "summary": "当行业从普惠式增长转向结构性增长，本土品牌如何在需求分化、竞争加剧和渠道红利消退的情况下，基于自身的品牌基础与核心能力，选择适合自己的战略生态位，并构建与之相匹配的商业模式和组织体系？",
-     "source": "经济观察网",
-     "zh": "羽绒服企业的增长策略：越卖越贵，还是越做越轻？"
+     "title": "创业板午后大涨超4%，科创50涨逾5%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨近1%，AI硬件侧大涨",
+     "link": "https://wallstreetcn.com/articles/3786957",
+     "pubDate": "Mon, 30 Nov 2026 16:51:47 +0800",
+     "summary": "11月30日，A股全天震荡上涨，午后进一步扩大早盘涨势，三大股指持续拉升，创业板涨超4%，沪指涨超1%。半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股掀涨停潮，物理AI、人形机器人等亦爆发。银行、油气、贵金属等板块陷入调整。 华尔街见闻文章 写道，中韩半导体ETF华泰柏瑞连续两个交易日触及涨停，成为近期市场资金关注的焦点。11月30日，该ETF全天成交额达到433亿元，刷新自身成交额纪录，跨境半导体投资热度持续升温。此外，国内半导体设备ETF国泰涨10.10%，半导体ETF国联安涨10.05%，芯片ETF华夏涨10.05%，专精特新ETF富国涨10.04%，芯片ETF国泰",
+     "source": "华尔街见闻",
+     "zh": "创业板午后大涨超4%，科创50涨逾5%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨近1%，AI硬件侧大涨"
+    },
+    {
+     "title": "抄底良机已至？美银金融“极端压力”警报触发：历史16次有15次指向市场底部",
+     "link": "https://wallstreetcn.com/articles/3786975",
+     "pubDate": "Mon, 30 Nov 2026 16:36:12 +0800",
+     "summary": "市场恐慌信号再度亮起，但这一次，华尔街看到的或许不是风险，而是股市触底的机会。 美银全球股票衍生品研究团队在11月26日的报告中指出，全球金融压力指数（GFSI）的“关键压力信号”（CSS）于11月25日触发“风险偏好下降”状态。历史上， 2013年以来该信号16次触发中有15次出现在全球股市低点5%以内，美银认为，本轮调整很可能再次构成反向买入信号。 本轮信号由美股看跌成交量和股票偏斜（Skew）主导，41个子指标中仅有11个在10天内上升超过0.5个标准差，是近年来触发范围最窄的一次。与此同时，标普500自2025年4月以来首次出现10%回撤，上一次CSS触发也恰好出现在当轮市场低点附近。",
+     "source": "华尔街见闻",
+     "zh": "抄底良机已至？美银金融“极端压力”警报触发：历史16次有15次指向市场底部"
+    },
+    {
+     "title": "Spain’s far right wins chance to govern as Sánchez is defeated",
+     "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+     "pubDate": "Mon, 30 Nov 2026 08:09:11 GMT",
+     "summary": "Populist Vox and conservative People’s Party secure parliamentary majority in election that ends eight years of Socialist rule",
+     "source": "Financial Times",
+     "zh": "Spain’s far right wins chance to govern as Sánchez is defeated"
+    },
+    {
+     "title": "433亿元！中韩半导体ETF连续两日涨停、成交额创历史天量，中韩“稳市”信号共振",
+     "link": "https://wallstreetcn.com/articles/3786978",
+     "pubDate": "Mon, 30 Nov 2026 16:04:40 +0800",
+     "summary": "中韩半导体ETF华泰柏瑞连续两个交易日触及涨停，成为近期市场资金关注的焦点。 11月30日，该ETF全天成交额达到433亿元，刷新自身成交额纪录，跨境半导体投资热度持续升温。 数据显示，该ETF午后成交额就已突破346亿元，超过上周五创下的345.3亿元前期高点，全天成交额位居当日股票型ETF首位。其前三大重仓股分别为SK海力士、三星电子和寒武纪，覆盖韩国存储芯片与中国AI算力两条投资主线。 此外，国内半导体设备ETF国泰涨10.10%，半导体ETF国联安涨10.05%，芯片ETF华夏涨10.05%，专精特新ETF富国涨10.04%，芯片ETF国泰涨10.02%。 资金关注度升温之际，中韩两国",
+     "source": "华尔街见闻",
+     "zh": "433亿元！中韩半导体ETF连续两日涨停、成交额创历史天量，中韩“稳市”信号共振"
     }
    ]
   },
