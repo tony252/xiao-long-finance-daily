@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/1 07:34:49",
+ "generated_at": "2026/12/1 07:40:19",
  "recent_days": 7,
  "industries": [
   {
@@ -628,7 +628,7 @@
      "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
      "link": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
      "pubDate": "Wed, 25 Nov 2026 15:00:03 +0000",
-     "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado and a nighttime strike on a ",
+     "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nighttime strike on a m",
      "source": "IEEE Spectrum 机器人",
      "zh": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage"
     }
@@ -1753,12 +1753,44 @@
      "zh": "Allstate’s tech outage enters second week as some systems come back online"
     },
     {
+     "title": "英伟达留下的蛋糕，没那么好吃",
+     "link": "https://www.huxiu.com/article/4909685.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 07:27:17 +0800",
+     "summary": "出品 | 妙投APP 作者 | 张贝贝 编辑 | 丁萍 头图 | AI生图 英伟达在中国市场受到的限制越多，国产算力企业的机会就越大。 但这块蛋糕，并没有想象中那么好吃。 从先进芯片出口，到远程算力调用，美国商务部工业与安全局 （BIS） 11月中旬发布的新规，把限制从卖到哪，延伸到给谁用，中国先进算力的获取难度正在加大。 英伟达的最新表态进一步加剧了这种不确定性。在2027财年第三季度财报电话会上，公司管理层表示，第四财季业绩指引不再计入获许可 Hopper 数据中心产品的对华收入。 但有意思的是， 中国AI产业似乎没有以前那么慌了。 腾讯的Hy4 Flash模型已经能够在数量有限的国产芯片",
+     "source": "虎嗅",
+     "zh": "英伟达留下的蛋糕，没那么好吃"
+    },
+    {
      "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences (@anthropicai)",
      "link": "https://www.techmeme.com/261130/p49#a261130p49",
      "pubDate": "Mon, 30 Nov 2026 18:24:48 -0500",
      "summary": "@anthropicai : Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences &nbsp; &mdash;&nbsp; Today, we released a set of theoretical papers on lattice cryptography&mdash;a method of protecting dat",
      "source": "Techmeme",
      "zh": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences (@anthropicai)"
+    },
+    {
+     "title": "Anthropic 发布格密码理论论文，称尚未对现实安全系统构成威胁",
+     "link": "https://www.ithome.com/1/034/768.htm",
+     "pubDate": "Mon, 30 Nov 2026 23:23:33 GMT",
+     "summary": "IT之家 12 月 1 日消息，今天，Anthropic 宣布发布一组格密码理论论文。格密码依靠极高复杂度的数学难题实现数据加密，这类难题原本被认为就算是量子计算机也无法破解。Anthropic 称，本次发布是其持续评估模型、提升密码安全抗攻击能力研究的一部分。 Anthropic 称，这些结论不会对当下正在使用的安全系统造成现实影响。其中一篇论文的核心成果是一套算法：理论上，在量子计算机上求解两项后量子密码标准（ML-KEM、ML-DSA）背后的部分数学问题时，渐近速度优于以往已知方案。但该算法仅适用于尺寸极大的密钥，远大于现实场景里的密钥规格，密钥尺寸指加密、验签时使用的数据串长度。 对于",
+     "source": "IT之家",
+     "zh": "Anthropic 发布格密码理论论文，称尚未对现实安全系统构成威胁"
+    },
+    {
+     "title": "IT早报 1201：2026 中国企业 500 强榜单出炉；英伟达扩大出口管制合规计划；韩国“满分状元”作弊全过程曝光；曝苹果 iPhone Duo 折叠屏手机遭遇小幅减产...",
+     "link": "https://www.ithome.com/1/034/767.htm",
+     "pubDate": "Mon, 30 Nov 2026 23:22:05 GMT",
+     "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 1 日星期二，今天的重要科技资讯有： 1. 中国企联发布 2026 中国企业 500 强：国家电网蝉联榜首，京东为前十唯一民营企业 中国企业联合会、中国企业家协会 11 月 30 日发布“2026 中国企业 500 强”榜单。>> 查看详情 2. 英伟达宣布扩大国家安全及出口管制合规计划，新设首席合规官 英伟达 11 月 30 日发布公告，宣布扩大其国家安全和出口管制合规项目，以加强对其技术在全球范围内销售、部署和获取方式的监管。>> 查看详情 3. 韩国“满分状元”作弊全过程曝光：微型摄像头拍题、生成式 AI 解题，衣服上还有微型显示",
+     "source": "IT之家",
+     "zh": "IT早报 1201：2026 中国企业 500 强榜单出炉；英伟达扩大出口管制合规计划；韩国“满分状元”作弊全过程曝光；曝苹果 iPhone Duo 折叠屏手机遭遇小幅减产..."
+    },
+    {
+     "title": "三星 Galaxy S27/S27+ 手机配色抢先看：黑、蓝、粉、白 4 种",
+     "link": "https://www.ithome.com/1/034/766.htm",
+     "pubDate": "Mon, 30 Nov 2026 23:20:37 GMT",
+     "summary": "IT之家 12 月 1 日消息，科技媒体 sammyguru 昨日（11 月 30 日）发布博文，通过海关贸易记录， 发现三星 Galaxy S27 标准版和 Plus 版本将至少提供 4 种颜色，分别为黑色、蓝色、浅粉色和白色。 IT之家附上海关贸易记录如下，其中型号 SM-S952U 对应美版 Galaxy S27 标准版，而 Galaxy S27+ 预估采用相同的配色方案。 此次曝光的四种颜色较为经典，延续了三星 Galaxy S 系列一贯的配色风格，预计能够覆盖不同用户的审美偏好。不过，贸易记录没有涵盖三星通过官网独家发售的配色。 此外，此前传闻中的勃艮第红并未出现在本次曝光的名单中，",
+     "source": "IT之家",
+     "zh": "三星 Galaxy S27/S27+ 手机配色抢先看：黑、蓝、粉、白 4 种"
     },
     {
      "title": "【钛晨报】中国发布伦理指引规范智能机器人研发；中国对部分腿式机器人相关物项实施出口管制；大摩最新发声：新一轮上涨行情开启，应提高周期股以及高风险股票配置比例",
@@ -1812,41 +1844,25 @@
      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
      "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
      "pubDate": "Mon, 30 Nov 2026 23:00:42 +0000",
-     "summary": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinator.com/item?id=50707904 Points: 26 # Comments: 3",
+     "summary": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinator.com/item?id=50707904 Points: 57 # Comments: 12",
      "source": "Hacker News",
      "zh": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]"
-    },
-    {
-     "title": "Valve 宣布取消明年 2 月 Steam 新品节：上架新游戏激增导致审核积压",
-     "link": "https://www.ithome.com/1/034/762.htm",
-     "pubDate": "Mon, 30 Nov 2026 23:00:28 GMT",
-     "summary": "IT之家 12 月 1 日消息，Valve 宣布取消原定于 2027 年 2 月举办的下一届 Steam 新品节。由于近期 Steam 游戏上架数量大幅增长， 平台审核积压严重 ，传统审核流程已难以应对。 近几周，不少独立游戏开发者反映，Valve 原本承诺在 3 至 5 个工作日内完成 的常规审核，在当前的部分情况下 拖延至数周 ，因为平台仍在处理大量积压申请。 Valve 承认，新品节举办前后，审核压力还会进一步加大，因为大量游戏试玩版都赶着在活动开始前通过审核。首次在 Steam 发布游戏的开发者受到的影响尤其明显，平台入驻流程也比平时耗时更长。 Valve 表示，公司需要 投入更多时间",
-     "source": "IT之家",
-     "zh": "Valve 宣布取消明年 2 月 Steam 新品节：上架新游戏激增导致审核积压"
-    },
-    {
-     "title": "苹果 Apple 播客回忆上线：把一年的“耳朵时光”变成可分享卡片",
-     "link": "https://www.ithome.com/1/034/753.htm",
-     "pubDate": "Mon, 30 Nov 2026 22:57:59 GMT",
-     "summary": "IT之家 12 月 1 日消息，Apple 播客今日公布了 2026 年人气最高的播客，表彰在这一年中让听众着迷的节目及其创作者。 2026 年排行榜 针对全球不同市场推出本地化版本，聚焦引发各地听众共鸣的精彩播客。 Apple 播客还首次推出“播客回忆”功能，以全新方式供听众探索和共享自己的年度播客精彩时刻。 “从全新体验到探索节目的更多方式，Apple 播客走过了激动人心的一年。”Apple 播客、音乐、体育和 Beats 副总裁 Oliver Schusser 表示，“我们的年终排行榜表彰了俘获全球听众的节目及其创作者，‘播客回忆’则聚焦每一位听众自己的心爱佳作。两者共同代表了播客在这一",
-     "source": "IT之家",
-     "zh": "苹果 Apple 播客回忆上线：把一年的“耳朵时光”变成可分享卡片"
     },
     {
      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
      "link": "https://cirg.org/statements/1/?dedupe",
      "pubDate": "Mon, 30 Nov 2026 22:55:32 +0000",
-     "summary": "Article URL: https://cirg.org/statements/1/?dedupe Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 60 # Comments: 19",
+     "summary": "Article URL: https://cirg.org/statements/1/?dedupe Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 114 # Comments: 42",
      "source": "Hacker News",
      "zh": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)"
     },
     {
-     "title": "不止年度总结：苹果 Apple Music 推出“历年总览”，回看你的音乐人生",
-     "link": "https://www.ithome.com/1/034/751.htm",
-     "pubDate": "Mon, 30 Nov 2026 22:53:43 GMT",
-     "summary": "IT之家 11 月 30 日消息，Apple Music 今日发布「音乐回忆 2026」， 以全新设计回顾这一年的音乐体验，并推出新版历年总览界面，供符合条件的订阅用户重温初次聆听 Apple Music 直至今日的完整聆听历史。 Apple Music 还揭晓了各项 2026 年终排行榜，宣布 Ella Langley 的《Choosin’ Texas》为年度最热门歌曲。这首歌在 2026 年 Apple Music 全球每日百大热门歌曲排行榜冠军位置上停留了 50 多天，在今年的百大热门歌词排行榜上夺冠，并在百大热门歌曲：唱歌排行榜上获得季军。 Apple Music 音乐回忆 2026 ",
-     "source": "IT之家",
-     "zh": "不止年度总结：苹果 Apple Music 推出“历年总览”，回看你的音乐人生"
+     "title": "Opus 5.5 is the most condescending model",
+     "link": "https://micjm.com/blog/opus-5.5-most-condescending/",
+     "pubDate": "Mon, 30 Nov 2026 22:54:47 +0000",
+     "summary": "Article URL: https://micjm.com/blog/opus-5.5-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=50707829 Points: 10 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Opus 5.5 is the most condescending model"
     },
     {
      "title": "Nine European gadgets worth gifting this holiday season",
@@ -1884,7 +1900,7 @@
      "title": "ItaliaCiv",
      "link": "https://italiaciv.it/",
      "pubDate": "Mon, 30 Nov 2026 22:18:48 +0000",
-     "summary": "Article URL: https://italiaciv.it/ Comments URL: https://news.ycombinator.com/item?id=50707363 Points: 10 # Comments: 0",
+     "summary": "Article URL: https://italiaciv.it/ Comments URL: https://news.ycombinator.com/item?id=50707363 Points: 16 # Comments: 0",
      "source": "Hacker News",
      "zh": "ItaliaCiv"
     },
@@ -1940,7 +1956,7 @@
      "title": "Writing a paper is no longer a signal",
      "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
      "pubDate": "Mon, 30 Nov 2026 21:27:13 +0000",
-     "summary": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 99 # Comments: 96",
+     "summary": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 104 # Comments: 100",
      "source": "Hacker News",
      "zh": "Writing a paper is no longer a signal"
     },
@@ -1956,25 +1972,9 @@
      "title": "Usb2shell: Root on Linux from a USB Plug-In",
      "link": "https://usb2shell.com/",
      "pubDate": "Mon, 30 Nov 2026 21:26:04 +0000",
-     "summary": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 63 # Comments: 14",
+     "summary": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 68 # Comments: 17",
      "source": "Hacker News",
      "zh": "Usb2shell: Root on Linux from a USB Plug-In"
-    },
-    {
-     "title": "11 Best Standing Desks: Our Picks After Testing 25+ Models",
-     "link": "https://www.wired.com/gallery/best-standing-desks/",
-     "pubDate": "Mon, 30 Nov 2026 21:15:50 +0000",
-     "summary": "WIRED reviewers have been working at these standing desks for years to find the best options for your home office.",
-     "source": "WIRED",
-     "zh": "11 Best Standing Desks: Our Picks After Testing 25+ Models"
-    },
-    {
-     "title": "Source: Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber, a widely used NIST post-quantum encryption standard (The Guardian)",
-     "link": "https://www.techmeme.com/261130/p45#a261130p45",
-     "pubDate": "Mon, 30 Nov 2026 16:15:00 -0500",
-     "summary": "The Guardian : Source: Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber, a widely used NIST post-quantum encryption standard &nbsp; &mdash;&nbsp; AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat&nbsp; &mdash;&nbsp; Anthropic will ",
-     "source": "Techmeme",
-     "zh": "Source: Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber, a widely used NIST post-quantum encryption standard (The Guardian)"
     }
    ]
   },
@@ -1984,6 +1984,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion",
+     "link": "https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion/",
+     "pubDate": "Mon, 30 Nov 2026 23:33:41 +0000",
+     "summary": "Users in the US looking to expand their digital movie and TV show collections can now take advantage of this year’s holiday promotion in the Apple TV app, with a different deal every day for the next 18 days. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion"
+    },
     {
      "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving",
      "link": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
@@ -2087,14 +2095,6 @@
      "summary": "In addition to releasing the third developer betas across multiple OS 27.3 platforms, Apple is rolling out the third developer RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4. Here are the details. more…",
      "source": "9to5Mac",
      "zh": "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out"
-    },
-    {
-     "title": "Apple releases iOS 27.3 beta 3 for iPhone",
-     "link": "https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone/",
-     "pubDate": "Mon, 30 Nov 2026 21:33:48 +0000",
-     "summary": "Apple has released iOS 27.3 beta 3 for developers. The upcoming iPhone software update brings a redesigned Health app, expanded Siri AI capabilities, new features for iPhone Duo, and more. more…",
-     "source": "9to5Mac",
-     "zh": "Apple releases iOS 27.3 beta 3 for iPhone"
     },
     {
      "title": "Apple responds to UK's authorities over opening its NFC payments to other competitors",
@@ -2233,12 +2233,44 @@
    "total": 13,
    "items": [
     {
+     "title": "国际油价11月暴跌近21%",
+     "link": "http://finance.eastmoney.com/news/1356,202612013943407370.html",
+     "pubDate": "Tue, 01 Dec 2026 07:28:17 +0800",
+     "summary": "近期中东地区原油供应回升，国际能源署预计，最快本季度就可能出现供应过剩。 11月30日国际油价涨跌不一。截至当天收盘，纽约商品交易所明年1月交货的轻质原油 期货 价格收于每桶82.40美元，跌幅为0.82%；明年1月交货的伦敦布伦特原油 期货 价格收于每桶95.66美元，涨幅为0.23%。 回顾11月，纽约商品交易所轻质原油 期货 主力合约价格 累计下跌近21% ，创下2020年3月以来最大月度跌幅，布伦特原油期货价格也累计下跌超过18%。 11月30日，受美元走强及美联储加息预期升温等因素影响， 国际金价、银价下跌 。截至当天收盘，纽商所明年2月交割的 黄金 期货价格报每盎司3665.80美",
+     "source": "东方财富股票",
+     "zh": "国际油价11月暴跌近21%"
+    },
+    {
+     "title": "AWS推出Quick AI原生办公工具，新增文档、表格及演示文稿功能",
+     "link": "http://finance.eastmoney.com/news/1354,202612013943406953.html",
+     "pubDate": "Tue, 01 Dec 2026 07:26:17 +0800",
+     "summary": "当地时间11月30日， 亚马逊 云科技（AWS）宣布升级AI办公平台AWS Quick，推出AI原生文档、表格和演示文稿工具 Quick Docs、Quick Sheets及Quick Slides ，并新增行业专用AI资源目录、主动式助手和语音交互功能，进一步整合企业日常办公应用与 AI智能体 。 Quick Docs预计12月开放预览，Quick Sheets和Quick Slides计划于2027年1月开放预览。 此外，AWS与 惠普 合作，计划于2027年在部分 惠普 AI PC上推出Quick，通过 云端与本地混合AI处理任务 ，以提高运行效率、减少Token消耗并加强数据隐私保护。",
+     "source": "东方财富股票",
+     "zh": "AWS推出Quick AI原生办公工具，新增文档、表格及演示文稿功能"
+    },
+    {
+     "title": "人形机器人量产预期升温  A股产业链公司加速卡位",
+     "link": "http://stock.eastmoney.com/news/11134,202612013943330621.html",
+     "pubDate": "Tue, 01 Dec 2026 07:26:00 +0800",
+     "summary": "11月30日，A股人形 机器人 板块走出集中爆发行情。 恒而达 、 兆丰股份 、 拓斯达 、 三未信安 、 胜蓝股份 、 智明达 、 雷迪克 等均以20%幅度涨停， 埃夫特-U 、 绿的谐波 收盘涨幅超过18%， 浙江荣泰 、 模塑科技 走出6天3板， 光洋股份 6天4板。 消息面上， 特斯拉 CEO埃隆·马斯克近日密集释放Optimus人形 机器人 的量产与智能化进展，叠加三星、 优必选 等国内外厂商新品与落地节奏加快， 人形 机器人 产业化预期骤然升温 。 Optimus量产有望提速 美国东部时间12月3日下午， 特斯拉 2026年年度股东大会将在得克萨斯州奥斯汀得州超级工厂举行。市场密切",
+     "source": "东方财富股票",
+     "zh": "人形机器人量产预期升温  A股产业链公司加速卡位"
+    },
+    {
      "title": "刚刚，集体飙涨！外围突传利多！伊朗两地传出爆炸声！特朗普，最新表态！",
      "link": "http://finance.eastmoney.com/news/11215,202612013943406623.html",
      "pubDate": "Tue, 01 Dec 2026 07:25:33 +0800",
      "summary": "早上好，先来关注下国际市场。 11月30日晚，美股三大指数高开高走，截至收盘， 纳指涨1.45% ，11月累跌3.77%； 标普500指数涨0.65% ，11月累跌3.11%； 道指涨0.1% ，11月累跌1.83%。 费城 半导体 指数涨2.74% ，11月累跌11.7%。 个股方面， 英伟达 涨超1% ，11月累跌超25%， 创2022年4月以来最大单月跌幅 。 存储芯片 股大涨 ，但11月仍是以大跌为主。 西部数据 涨超10%，11月累跌12.15%； 希捷科技 涨超10%，11月累跌12.56%； 美光科技 涨超6%，11月累跌21.96%； SK海力士 涨超6%，11月累跌14.58",
      "source": "东方财富股票",
      "zh": "刚刚，集体飙涨！外围突传利多！伊朗两地传出爆炸声！特朗普，最新表态！"
+    },
+    {
+     "title": "美国国防部长赫格塞思谈土耳其：特朗普总统创造了一个独特的机会，让美土两国能够在多个层面深化合作",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943407170.html",
+     "pubDate": "Tue, 01 Dec 2026 07:25:08 +0800",
+     "summary": "美国国防部长赫格塞思谈土耳其：特朗普总统创造了一个独特的机会，让美土两国能够在多个层面深化合作。我们期待加强这一伙伴关系。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国国防部长赫格塞思谈土耳其：特朗普总统创造了一个独特的机会，让美土两国能够在多个层面深化合作"
     },
     {
      "title": "AI算力服务器走向“多元化” 华为昇腾算力链加速突围、补链",
@@ -2249,44 +2281,12 @@
      "zh": "AI算力服务器走向“多元化” 华为昇腾算力链加速突围、补链"
     },
     {
-     "title": "优化类“平准基金”功能  持续增强“国家队”稳市底气",
-     "link": "http://stock.eastmoney.com/news/11215,202612013943333076.html",
-     "pubDate": "Tue, 01 Dec 2026 07:23:00 +0800",
-     "summary": "市场稳定是深化资本市场改革的前提，也是改革的重要目标之一。 11月27日召开的国务院常务会议提出， 加力发挥“国家队”稳市作用 ，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。完善保险、企业年金、社保基金等中长期资金入市支持引导政策，不断壮大中长期投资力量。 在业内人士看来，国常会提出“‘国家队’稳市作用”“类‘平准基金’功能”等，表明相关稳市机制 从应急性举措转向常态化、制度化安排 ，并释放出存量与增量政策协同发力、稳市工具箱持续充实的积极信号，增强“国家队”稳市底气。 同时，配套引导社保、年金、保险等长线资金持续入市，增厚市场“压舱石”，有利于加快改善A股交易结构，拉长资",
-     "source": "东方财富股票",
-     "zh": "优化类“平准基金”功能  持续增强“国家队”稳市底气"
-    },
-    {
      "title": "ONE Gas guides FY 2027 earnings above consensus, lifts long-term EPS growth target",
      "link": "https://seekingalpha.com/news/4677577-one-gas-guides-fy-2027-earnings-above-consensus-lifts-long-term-eps-growth-target?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 30 Nov 2026 18:22:58 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "ONE Gas guides FY 2027 earnings above consensus, lifts long-term EPS growth target"
-    },
-    {
-     "title": "三星争取成为亚马逊、谷歌下一代服务器CPU第二供应商，目标2028年量产",
-     "link": "http://finance.eastmoney.com/news/1360,202612013943406077.html",
-     "pubDate": "Tue, 01 Dec 2026 07:22:17 +0800",
-     "summary": "12月1日消息，据报道，受 台积电 先进制程产能紧张影响，三星晶圆代工部门正争取成为 亚马逊 下一代Graviton 6和谷歌Axion 3服务器处理器的第二供应商，计划采用自有2纳米制程，最早于2028年承接量产订单。两款基于Arm架构的服务器CPU预计于2027年下半年推出，初期量产预计仍由 台积电 承担。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "三星争取成为亚马逊、谷歌下一代服务器CPU第二供应商，目标2028年量产"
-    },
-    {
-     "title": "特朗普总统仍致力于全面落实和平委员会制定的议程，包括解除哈马斯武装以及组建国际稳定部队",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943406514.html",
-     "pubDate": "Tue, 01 Dec 2026 07:21:36 +0800",
-     "summary": "据Axios：白宫高级官员表示，今天，加沙和平委员会执行委员会成员、美国特使史蒂夫·威特科夫、贾里德·库什纳和托尼·布莱尔，以及加沙高级代表尼古拉·姆拉德诺夫，向总统特朗普通报了加沙地带落实20点和平计划所取得的进展。特朗普总统仍致力于全面落实和平委员会制定的议程，其中包括解除哈马斯武装以及组建国际稳定部队，目标是让加沙成为一个安全、繁荣的地方。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "特朗普总统仍致力于全面落实和平委员会制定的议程，包括解除哈马斯武装以及组建国际稳定部队"
-    },
-    {
-     "title": "日本10月失业率将于十分钟后公布",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943406434.html",
-     "pubDate": "Tue, 01 Dec 2026 07:21:35 +0800",
-     "summary": "日本10月失业率将于十分钟后公布。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "日本10月失业率将于十分钟后公布"
     },
     {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月1日",
@@ -2401,6 +2401,22 @@
      "zh": "IMF估算人工智能循环融资规模已超1万亿美元，约三分之二由债务支撑"
     },
     {
+     "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 22:30:00 GMT",
+     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+     "source": "MarketWatch",
+     "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
+    },
+    {
+     "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+     "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 22:29:00 GMT",
+     "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+     "source": "MarketWatch",
+     "zh": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq."
+    },
+    {
      "title": "青岛啤酒拟用不超152亿元闲置资金理财及证券投资",
      "link": "http://stock.eastmoney.com/news/11219,202611303943225618.html",
      "pubDate": "Tue, 01 Dec 2026 06:28:33 +0800",
@@ -2433,6 +2449,14 @@
      "zh": "“AI股神”激进预言 马斯克回应：超级智能将超越人类 但投资时机至关重要"
     },
     {
+     "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+     "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 22:08:00 GMT",
+     "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+     "source": "MarketWatch",
+     "zh": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda"
+    },
+    {
      "title": "U.S. warns new Chinese rules pose &apos;heightened risks&apos; for businesses",
      "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
      "pubDate": "Mon, 30 Nov 2026 22:02:52 GMT",
@@ -2447,30 +2471,6 @@
      "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
      "source": "CNBC",
      "zh": "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties"
-    },
-    {
-     "title": "US tech stocks rise at end of bruising month",
-     "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-     "pubDate": "Mon, 30 Nov 2026 21:51:01 GMT",
-     "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
-     "source": "Financial Times",
-     "zh": "US tech stocks rise at end of bruising month"
-    },
-    {
-     "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-     "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-     "pubDate": "Mon, 30 Nov 2026 21:16:20 GMT",
-     "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
-     "source": "CNBC",
-     "zh": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs"
-    },
-    {
-     "title": "Netflix taps seasoned WBD execs for new film label",
-     "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-     "pubDate": "Mon, 30 Nov 2026 20:58:36 GMT",
-     "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
-     "source": "CNBC",
-     "zh": "Netflix taps seasoned WBD execs for new film label"
     }
    ]
   },
