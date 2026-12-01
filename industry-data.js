@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/1 20:11:21",
+ "generated_at": "2026/12/1 20:22:33",
  "recent_days": 7,
  "industries": [
   {
@@ -842,6 +842,30 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Tokyo utility partners to roll out film-type perovskite solar on roofs",
+     "link": "https://www.pv-magazine.com/2026/12/01/tokyo-utility-partners-to-roll-out-film-type-perovskite-solar-on-roofs/",
+     "pubDate": "Tue, 01 Dec 2026 12:15:00 +0000",
+     "summary": "A Japanese perovskite manufacturer and Tokyo's main power utility group have agreed to standardize installation and train contractors for film-type perovskite solar cells, aiming to cut deployment costs for municipal and corporate customers ahead of mass production starting in fiscal 2027. The post ",
+     "source": "pv magazine",
+     "zh": "Tokyo utility partners to roll out film-type perovskite solar on roofs"
+    },
+    {
+     "title": "India added 7.1GW/39GW solar cell and module nameplate in Q3 2026",
+     "link": "https://www.pv-tech.org/india-7-1gw-solar-cell-nameplate-capacity-q3-2026/",
+     "pubDate": "Tue, 01 Dec 2026 12:11:11 +0000",
+     "summary": "India’s solar cell annual nameplate capacity has increased by 7.1GW in the third quarter of 2026, according to research firm JMK Research.",
+     "source": "PV Tech",
+     "zh": "India added 7.1GW/39GW solar cell and module nameplate in Q3 2026"
+    },
+    {
+     "title": "South Africa sets new rules for rooftop solar registration",
+     "link": "https://www.pv-magazine.com/2026/12/01/south-africa-sets-new-rules-for-rooftop-solar-registration/",
+     "pubDate": "Tue, 01 Dec 2026 12:10:25 +0000",
+     "summary": "South Africa’s energy regulator now requires electricity distributors to maintain a register of all embedded generation facilities of 100 kW or less. The post South Africa sets new rules for rooftop solar registration appeared first on pv magazine Global .",
+     "source": "pv magazine",
+     "zh": "South Africa sets new rules for rooftop solar registration"
+    },
+    {
      "title": "The importance of solar module recycling; not shredding, offshoring or landfilling",
      "link": "https://www.pv-tech.org/importance-solar-module-recycling-not-shredding-offshoring-landfilling/",
      "pubDate": "Tue, 01 Dec 2026 11:53:30 +0000",
@@ -920,22 +944,6 @@ window.INDUSTRY_DATA = {
      "summary": "The EU Batteries Regulation gives battery energy storage owners and anyone acting for them the right to read state-of-health data.",
      "source": "Energy Storage News",
      "zh": "EU Batteries Regulation’s Article 14 turns BESS health data into a contracting issue"
-    },
-    {
-     "title": "Philippines looks to lower rooftop solar installations costs",
-     "link": "https://www.pv-magazine.com/2026/12/01/philippines-looks-to-lower-rooftop-solar-installations-costs/",
-     "pubDate": "Tue, 01 Dec 2026 09:10:21 +0000",
-     "summary": "The Philippine government is looking to reduce upfront costs and bureaucratic barriers for households installing rooftop solar, with state-owned institutions exploring new financing options. The post Philippines looks to lower rooftop solar installations costs appeared first on pv magazine Global .",
-     "source": "pv magazine",
-     "zh": "Philippines looks to lower rooftop solar installations costs"
-    },
-    {
-     "title": "Researchers propose module-integrated batteries to curb grid expansion",
-     "link": "https://www.pv-magazine.com/2026/12/01/researchers-propose-module-integrated-batteries-to-curb-grid-expansion/",
-     "pubDate": "Tue, 01 Dec 2026 08:45:00 +0000",
-     "summary": "Storage should grow with solar and sit wherever panels are installed, ideally inside the modules themselves, to stop grid reinforcement from becoming the main brake on PV expansion, say researchers at Forschungszentrum Jülich and Technical University of Berlin. The post Researchers propose module-in",
-     "source": "pv magazine",
-     "zh": "Researchers propose module-integrated batteries to curb grid expansion"
     },
     {
      "title": "Asia’s Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound",
@@ -1072,14 +1080,6 @@ window.INDUSTRY_DATA = {
      "summary": "The global solar PV market is entering “uncharted territory” and an “unprecedented slump” because of global market saturation and a huge downturn in Chinese PV deployments, according to Bloomberg New Energy Finance (BloombergNEF).",
      "source": "PV Tech",
      "zh": "BloombergNEF: Global solar market entered ‘unprecedented slump’ in 2026"
-    },
-    {
-     "title": "Dominion and NextEra make final pitch on merger to Virginia regulators",
-     "link": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885/",
-     "pubDate": "Mon, 30 Nov 2026 11:37:21 -0500",
-     "summary": "Dominion CEO Bob Blue said the companies have agreed to 50 out of 57 of the conditions proposed by SCC staff, but reject a majority-independent board. That &ldquo;overshoots the mark,&rdquo; he said.",
-     "source": "Utility Dive",
-     "zh": "Dominion and NextEra make final pitch on merger to Virginia regulators"
     }
    ]
   },
@@ -1738,10 +1738,42 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Valve cancels Steam Next Fest in February 2027 due to \"the recent substantial increase in games\"; the October 2026 event had 7,240 free demos, up 65% from June (Kyle Orland/Ars Technica)",
+     "link": "https://www.techmeme.com/261201/p18#a261201p18",
+     "pubDate": "Tue, 01 Dec 2026 07:15:03 -0500",
+     "summary": "Kyle Orland / Ars Technica : Valve cancels Steam Next Fest in February 2027 due to &ldquo;the recent substantial increase in games&rdquo;; the October 2026 event had 7,240 free demos, up 65% from June &nbsp; &mdash;&nbsp; In recent weeks, many indie developers have complained that Valve's routine St",
+     "source": "Techmeme",
+     "zh": "Valve cancels Steam Next Fest in February 2027 due to \"the recent substantial increase in games\"; the October 2026 event had 7,240 free demos, up 65% from June (Kyle Orland/Ars Technica)"
+    },
+    {
+     "title": "腾讯要让全员用混元",
+     "link": "https://www.huxiu.com/article/4910007.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 20:10:53 +0800",
+     "summary": "本文来自微信公众号： 科创板日报 ，作者：李佳怡 市场消息称，腾讯拟自12月1日起大面积推广混元HY4，非技术岗位外部大模型额度传压至总额度的10%，2027年起全体员工默认使用混元模型，调用外部模型须额外申请。 《科创板日报》记者已向腾讯方面寻求置评，截至发稿暂未获得回复。 值得关注的是，腾讯并非孤例。此前，阿里因安全风险提示要求员工禁用Anthropic全系产品并转向自研Qoder；字节则对L4级代码仓库和飞书文档实施外部AI访问限制，Seed部分场景除外。 从“放开用”到“内部优先”，大厂正在重新划定员工使用外部AI的边界。 ▌从“放开用”到“内部优先”，大厂内部AI策略风向已变 有市场",
+     "source": "虎嗅",
+     "zh": "腾讯要让全员用混元"
+    },
+    {
+     "title": "追觅回应“停摆”传闻：消息不实，停服 App 与公司无关",
+     "link": "https://www.ithome.com/1/035/307.htm",
+     "pubDate": "Tue, 01 Dec 2026 11:59:32 GMT",
+     "summary": "IT之家 12 月 1 日消息，今日，追觅科技相关负责人就“业务停摆两个月”的网络传闻向上海证券报回应称：消息不实，停服的“仅是一个小程序，和 MOVA 及追觅都没有关系”，公司主营业务及整体经营活动保持稳定。 引发关联猜测的是 MOVA 品牌旗下购物 App“逛 TA”的停服公告。IT之家此前报道，该应用于 11 月 30 日发布通知，因业务调整将于 12 月 30 日 10 时起停止运营。 公开资料显示，MOVA 品牌 2024 年由追觅内部孵化，2025 年 6 月拆分独立经营，运营主体为宇宙行者科技（苏州）有限公司，后者由追觅科技全资持有。但“逛 TA”App 的运营方为极净际远科技（",
+     "source": "IT之家",
+     "zh": "追觅回应“停摆”传闻：消息不实，停服 App 与公司无关"
+    },
+    {
+     "title": "英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线",
+     "link": "https://www.ithome.com/1/035/306.htm",
+     "pubDate": "Tue, 01 Dec 2026 11:50:28 GMT",
+     "summary": "IT之家 12 月 1 日消息，英伟达今日在华盛顿 GTC 大会上宣布扩展其开源模型阵容，Nemotron 4 系列的首款模型 Nemotron 4 Super 将于 2027 年初发布，后续还将推出 Ultra 和 Lightning 两种规格。 该模型在编程、数学和多语言基准测试中的 Token 吞吐量最高可提升至 5 倍，同时保持前沿级准确性，面向长时间运行的编程与企业知识工作智能体。 IT之家注：Token 吞吐量指模型单位时间内处理或生成的词元数量，直接影响推理效率与单 GPU 可服务的用户规模。 英伟达称，该模型面向长时间运行的企业级 AI Agent，在编程、数学和多语言基准测试",
+     "source": "IT之家",
+     "zh": "英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线"
+    },
+    {
      "title": "Baggins End",
      "link": "https://www.bagginsend.net/",
      "pubDate": "Tue, 01 Dec 2026 11:48:09 +0000",
-     "summary": "Article URL: https://www.bagginsend.net/ Comments URL: https://news.ycombinator.com/item?id=50713737 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://www.bagginsend.net/ Comments URL: https://news.ycombinator.com/item?id=50713737 Points: 4 # Comments: 1",
      "source": "Hacker News",
      "zh": "Baggins End"
     },
@@ -1821,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: A GUI for polishing the text your coding agent writes",
      "link": "https://draftmux.raine.dev/",
      "pubDate": "Tue, 01 Dec 2026 11:29:50 +0000",
-     "summary": "Article URL: https://draftmux.raine.dev/ Comments URL: https://news.ycombinator.com/item?id=50713581 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://draftmux.raine.dev/ Comments URL: https://news.ycombinator.com/item?id=50713581 Points: 12 # Comments: 3",
      "source": "Hacker News",
      "zh": "Show HN: A GUI for polishing the text your coding agent writes"
     },
@@ -1850,14 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "中国SAF逼出欧盟反倾销，“地沟油”为何被盯上"
     },
     {
-     "title": "动力电池开始清场：11家企业消失，二线阵营崛起",
-     "link": "https://www.huxiu.com/article/4909986.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 19:20:55 +0800",
-     "summary": "本文来自微信公众号： 环球零碳 ，编辑：小澜，作者：环球零碳研究中心 动力电池领域曾经风光的企业，突然消失了，总体格局还在调整，一线龙头并不是那么稳固，二线阵营正在崛起。 日前，中国汽车动力电池产业创新联盟发布数据显示，2026年1-10月，国内动力电池装车量675.6GWh，同比增长16.9%。其中三元电池累计装车量110.6GWh，占总装车量16.4%，；磷酸铁锂电池累计装车量563.5GWh，占总装车量83.4%。 总量虽然还在增长，三元和磷酸铁锂的“二八格局”仍然在强化，但企业端却发生了三个重要变化。 其一，“蛋糕”在变大，“吃蛋糕的人”在变少。 今年1-10月，41家动力电池企业实现",
-     "source": "虎嗅",
-     "zh": "动力电池开始清场：11家企业消失，二线阵营崛起"
-    },
-    {
      "title": "Samsung Heavy Industries is nearing completion on the basic design of a Texas-based floating data center with two 50MW units, targeting a US hyperscaler client (Hyunbin Kim/Bloomberg)",
      "link": "https://www.techmeme.com/261201/p16#a261201p16",
      "pubDate": "Tue, 01 Dec 2026 06:20:50 -0500",
@@ -1866,28 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "Samsung Heavy Industries is nearing completion on the basic design of a Texas-based floating data center with two 50MW units, targeting a US hyperscaler client (Hyunbin Kim/Bloomberg)"
     },
     {
-     "title": "比亚迪方程豹率先公布 11 月销量：共售 50,258 辆汽车，同比增长 34.4%",
-     "link": "https://www.ithome.com/1/035/297.htm",
-     "pubDate": "Tue, 01 Dec 2026 11:19:33 GMT",
-     "summary": "IT之家 12 月 1 日消息，比亚迪集团-方程豹事业部总经理熊甜波今日率先公开了方程豹品牌的销量： 方程豹汽车 11 月销售 50,258 辆，同比增长 34.4%、环比增长 14.6% 。 数据显示， 方程豹汽车累计销售 676,303 辆，品牌成交均价超 22 万元 。 据IT之家此前报道，11 月初， 比亚迪第 1900 万辆新能源汽车下线，该车是一辆方程豹钛 9 。今年 10 月，比亚迪官方宣布，旗下个性化品牌 —— 方程豹汽车 60 万台销量达成。",
-     "source": "IT之家",
-     "zh": "比亚迪方程豹率先公布 11 月销量：共售 50,258 辆汽车，同比增长 34.4%"
-    },
-    {
      "title": "一场国资体系内的资产迁徙：亏损的广百股份欲掏10.67亿元收控股股东资产 | 并购一线",
      "link": "https://www.tmtpost.com/8224491.html",
      "pubDate": "Tue, 01 Dec 2026 19:18:24 +0800",
      "summary": "广州国资文旅商贸板块梳理提速",
      "source": "钛媒体",
      "zh": "一场国资体系内的资产迁徙：亏损的广百股份欲掏10.67亿元收控股股东资产 | 并购一线"
-    },
-    {
-     "title": "梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才",
-     "link": "https://www.ithome.com/1/035/296.htm",
-     "pubDate": "Tue, 01 Dec 2026 11:18:07 GMT",
-     "summary": "IT之家 12 月 1 日消息，据投资界今日报道，有猎头人士透露 DeepSeek 团队正在招聘具身智能方向人才，岗位“除了模型，也有本体层面的”。 招聘消息在 11 月中旬流出，但 DeepSeek 官网投递通道暂未出现相关岗位，目前并未大范围推进。 IT之家注：具身智能指拥有物理实体、能与真实环境交互的智能系统，并不单指人形机器人。 一位尝试争取该岗位的应聘者表示，交流下来感觉对方想要做过大规模训练的人选。另有猎头人士称，当前具身方向招聘基本以实习、应届和校招背景较好的同学为主，不少具身方向在读博士或应届博士对此兴趣颇高。 在此之前，2026 年 5 月，梁文锋曾在一场投资者交流会中描述 ",
-     "source": "IT之家",
-     "zh": "梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才"
     },
     {
      "title": "Bengaluru-based Soket AI, which released Eka-1, a 26.3B-parameter open model optimized for 22 Indian languages, raised a $27M seed led by the Indian government (Jagmeet Singh/TechCrunch)",
@@ -1904,6 +1912,14 @@ window.INDUSTRY_DATA = {
      "summary": "Kif Leswing / CNBC : Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning &nbsp; &mdash;&nbsp; Nvidia on Tuesday announced new open-weight artificial intelligence models, including Nemotron 4, i",
      "source": "Techmeme",
      "zh": "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning (Kif Leswing/CNBC)"
+    },
+    {
+     "title": "Goals don't work. Rely on your values",
+     "link": "https://adam.ci/train/goals-do-not-work/",
+     "pubDate": "Tue, 01 Dec 2026 11:00:09 +0000",
+     "summary": "Article URL: https://adam.ci/train/goals-do-not-work/ Comments URL: https://news.ycombinator.com/item?id=50713342 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Goals don't work. Rely on your values"
     },
     {
      "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
@@ -1946,14 +1962,6 @@ window.INDUSTRY_DATA = {
      "zh": "Investigation: Nvidia favored business as usual over US rules to limit China; $800M+ of chips went to Megaspeed after Nvidia added it to a \"block list\" in 2025 (New York Times)"
     },
     {
-     "title": "Malaysia asks the US to list the companies importing Nvidia&apos;s AI chips, saying it lacks the basic information needed to enforce the US&apos; tighter restrictions (Kok Leong Chan/Bloomberg)",
-     "link": "https://www.techmeme.com/261201/p12#a261201p12",
-     "pubDate": "Tue, 01 Dec 2026 05:45:02 -0500",
-     "summary": "Kok Leong Chan / Bloomberg : Malaysia asks the US to list the companies importing Nvidia's AI chips, saying it lacks the basic information needed to enforce the US' tighter restrictions &nbsp; &mdash;&nbsp; Malaysia has asked the US to list the companies importing Nvidia Corp.'s AI chips, saying the",
-     "source": "Techmeme",
-     "zh": "Malaysia asks the US to list the companies importing Nvidia&apos;s AI chips, saying it lacks the basic information needed to enforce the US&apos; tighter restrictions (Kok Leong Chan/Bloomberg)"
-    },
-    {
      "title": "这座县级市工业产值两年只多二十五亿，增加值却涨了四个多点",
      "link": "https://www.tmtpost.com/8223971.html",
      "pubDate": "Tue, 01 Dec 2026 18:39:00 +0800",
@@ -1968,14 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "大语言模型走完百模大战用了一年多时间，具身智能的收敛只会更慢、更贵。",
      "source": "钛媒体",
      "zh": "蚂蚁灵波掉下来的85%"
-    },
-    {
-     "title": "中国药王的诞生，还差最后一步",
-     "link": "https://www.tmtpost.com/8223941.html",
-     "pubDate": "Tue, 01 Dec 2026 18:38:44 +0800",
-     "summary": "这一步，我们2027年上半年见分晓。",
-     "source": "钛媒体",
-     "zh": "中国药王的诞生，还差最后一步"
     }
    ]
   },
@@ -2234,52 +2234,76 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "iShares BB Rated Corporate Bond ETF declares monthly distribution of $0.2373",
-     "link": "https://seekingalpha.com/news/4677832-ishares-bb-rated-corporate-bond-etf-declares-monthly-distribution-of-02373?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 07:05:47 -0500",
+     "title": "Core Scientific names Brittany Miller as chief operating officer",
+     "link": "https://seekingalpha.com/news/4677839-core-scientific-names-brittany-miller-as-chief-operating-officer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 07:18:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares BB Rated Corporate Bond ETF declares monthly distribution of $0.2373"
+     "zh": "Core Scientific names Brittany Miller as chief operating officer"
     },
     {
-     "title": "iShares High Yield Muni Active ETF declares monthly distribution of $0.1962",
-     "link": "https://seekingalpha.com/news/4677830-ishares-high-yield-muni-active-etf-declares-monthly-distribution-of-01962?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 07:05:21 -0500",
+     "title": "Boundless Bio announces estimated dividend of $2.10 to 2.25 per share",
+     "link": "https://seekingalpha.com/news/4677837-boundless-bio-announces-estimated-dividend-of-210-to-225-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 07:18:03 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares High Yield Muni Active ETF declares monthly distribution of $0.1962"
+     "zh": "Boundless Bio announces estimated dividend of $2.10 to 2.25 per share"
     },
     {
-     "title": "iShares Intermediate Government/Credit Bond ETF declares monthly distribution of $0.3372",
-     "link": "https://seekingalpha.com/news/4677829-ishares-intermediate-governmentcredit-bond-etf-declares-monthly-distribution-of-03372?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 07:04:49 -0500",
+     "title": "Blackbaud to repurchase 8M shares from Clearlake at discount for ~$414M",
+     "link": "https://seekingalpha.com/news/4677835-blackbaud-to-repurchase-8m-shares-from-clearlake-at-discount-for-414m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 07:17:13 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares Intermediate Government/Credit Bond ETF declares monthly distribution of $0.3372"
+     "zh": "Blackbaud to repurchase 8M shares from Clearlake at discount for ~$414M"
     },
     {
-     "title": "iShares 25+ Year Treasury STRIPS Bond ETF declares monthly distribution of $0.1496",
-     "link": "https://seekingalpha.com/news/4677826-ishares-25-year-treasury-strips-bond-etf-declares-monthly-distribution-of-01496?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 07:04:11 -0500",
+     "title": "10 biggest materials stock losers in November 2026 amid market volatility",
+     "link": "https://seekingalpha.com/news/4677828-10-biggest-materials-stock-losers-in-november-2026-amid-market-volatility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 07:17:11 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares 25+ Year Treasury STRIPS Bond ETF declares monthly distribution of $0.1496"
+     "zh": "10 biggest materials stock losers in November 2026 amid market volatility"
     },
     {
-     "title": "iShares U.S. Treasury Bond ETF declares monthly distribution of $0.0765",
-     "link": "https://seekingalpha.com/news/4677825-ishares-us-treasury-bond-etf-declares-monthly-distribution-of-00765?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 07:03:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares U.S. Treasury Bond ETF declares monthly distribution of $0.0765"
+     "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 12:15:00 GMT",
+     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+     "source": "MarketWatch",
+     "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
     },
     {
-     "title": "iShares GNMA Bond ETF declares monthly distribution of $0.1642",
-     "link": "https://seekingalpha.com/news/4677824-ishares-gnma-bond-etf-declares-monthly-distribution-of-01642?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 07:03:00 -0500",
+     "title": "The S&P 500 has fallen in two Decembers in a row. A third would make history.",
+     "link": "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 12:15:00 GMT",
+     "summary": "On the heels of a rough November, investors might be hoping for a better month to round off the year.",
+     "source": "MarketWatch",
+     "zh": "The S&P 500 has fallen in two Decembers in a row. A third would make history."
+    },
+    {
+     "title": "Winnebago closes on its key deal for ARCO Holding",
+     "link": "https://seekingalpha.com/news/4677834-winnebago-closes-on-its-key-deal-for-arco-holding?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 07:14:46 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares GNMA Bond ETF declares monthly distribution of $0.1642"
+     "zh": "Winnebago closes on its key deal for ARCO Holding"
+    },
+    {
+     "title": "美股泡沫或藏在“盈利”里：分析师不断上修预期，市场却开始转向防御",
+     "link": "https://wallstreetcn.com/articles/3787091",
+     "pubDate": "Tue, 01 Dec 2026 20:14:31 +0800",
+     "summary": "华尔街期待已久的盈利放缓迟迟没有出现。全球主要股市的远期盈利预期仍在不断刷新历史高位，但市场情绪已悄然转变：投资者开始从周期股撤向防御股，为经济增长动能减弱提前布局。 分析师仍在上调盈利预期，投资者却开始质疑这轮增长能否持续。 法国兴业银行预计，标普500指数2027年和2028年每股盈利增速均为11%，显著低于市场一致预期的18%和17%，其中半导体行业的预测分歧尤为突出。 AI投资也可能从盈利增长的推动力转为新的成本压力。 高盛测算，超大规模云计算厂商的资本开支今年为标普500每股盈利增长贡献12个百分点，到2028年却可能转为5个百分点的拖累。随着GPU和数据中心投资逐步转化为折旧成本，",
+     "source": "华尔街见闻",
+     "zh": "美股泡沫或藏在“盈利”里：分析师不断上修预期，市场却开始转向防御"
+    },
+    {
+     "title": "Amazon proposes $13B convertible debt sale",
+     "link": "https://seekingalpha.com/news/4677827-amazon-proposes-13b-convertible-debt-sale?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 07:12:01 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Amazon proposes $13B convertible debt sale"
     },
     {
      "title": "S&P 500 bear market, AI defeats inflation? A fund manager&apos;s most &apos;outrageous&apos; 2027 predictions",
@@ -2330,20 +2354,20 @@ window.INDUSTRY_DATA = {
      "zh": "大手笔！南凌科技砸5个多亿买服务器，进军算力赛道！股价年内跌24%"
     },
     {
-     "title": "嘉和美康：因涉嫌信息披露违法违规，证监会决定对公司立案",
-     "link": "http://finance.eastmoney.com/news/11134,202612013944237495.html",
-     "pubDate": "Tue, 01 Dec 2026 19:48:07 +0800",
-     "summary": "嘉和美康 12月1日公告，公司收到中国证监会下发的立案告知书，因公司涉嫌信息披露违法违规，根据《中华人民共和国证券法》《中华人民共和国行政处罚法》等法律法规，中国证监会决定对公司立案。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "嘉和美康：因涉嫌信息披露违法违规，证监会决定对公司立案"
-    },
-    {
      "title": "福昕软件：控股股东提议回购2000万元-4000万元公司股份",
      "link": "http://finance.eastmoney.com/news/11134,202612013944237729.html",
      "pubDate": "Tue, 01 Dec 2026 19:48:05 +0800",
      "summary": "福昕软件 12月1日公告，公司控股股东、实际控制人、董事长兼总裁熊雨前提议公司以自有资金或自筹资金通过上海证券交易所交易系统以集中竞价交易方式回购公司已发行的部分人民币普通股（A股）股份，回购的股份将在未来适宜时机用于员工 股权激励 或员工持股计划。 回购资金总额 不低于2000万元（含），不超过4000万元（含） 。回购价格不超过董事会审议通过回购股份方案决议前30个交易日公司股票交易均价的150%，具体以董事会审议通过的回购股份方案为准。 （文章来源：界面新闻）",
      "source": "东方财富股票",
      "zh": "福昕软件：控股股东提议回购2000万元-4000万元公司股份"
+    },
+    {
+     "title": "国家能源局主要负责同志赴湖南调研能源新质生产力培育等工作",
+     "link": "http://finance.eastmoney.com/news/1348,202612013944234474.html",
+     "pubDate": "Tue, 01 Dec 2026 19:48:00 +0800",
+     "summary": "据国家能源局消息，11月30日至12月1日，国家能源局党组书记、局长王宏志带队赴湖南调研。王宏志一行与湖南省委省政府进行座谈交流，实地调研 中联重科 、国家超级计算长沙中心、电网防灾减灾全国重点实验室等单位，详细了解能源领域新质生产力培育、供电服务保障和防灾减灾等情况。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "国家能源局主要负责同志赴湖南调研能源新质生产力培育等工作"
     },
     {
      "title": "国泰海通：欧洲的定价锚从债务存量转向政治，法国成了风险核心",
@@ -2442,36 +2466,12 @@ window.INDUSTRY_DATA = {
      "zh": "“冲存款”被叫停！银行内部存款考核写进“罚单”"
     },
     {
-     "title": "汇丰中国调整内地网点：加码财富管理旗舰行，网点总数两年减少近三成",
-     "link": "https://wallstreetcn.com/articles/3787088",
-     "pubDate": "Tue, 01 Dec 2026 18:54:54 +0800",
-     "summary": "12月1日，汇丰中国宣布在上海开设第三家财富管理旗舰网点。 新设的上海黄浦支行位于新天地东台里，首次设立面向高净值客户的“卓越理财·尊尚”服务专区，配备一对一服务团队。 汇丰中国示，自2024年1月首家财富管理旗舰行在上海开业以来，这类网点已增至16家，覆盖内地11个城市。未来三年，旗舰网点总数有望翻倍。 旗舰行的扩张，一部分来自原有网点的升级。 2025年，汇丰中国在杭州、广州、深圳、大连、北京和南京完成六家旗舰型支行改造。在上海，首家升级的徐家汇中心支行调低了柜台等交易区域的面积占比，留出独立空间，供客户与家人、理财经理共同讨论资产配置。 据悉，汇丰中国财富管理旗舰网点平均面积约1800平",
-     "source": "华尔街见闻",
-     "zh": "汇丰中国调整内地网点：加码财富管理旗舰行，网点总数两年减少近三成"
-    },
-    {
      "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
      "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
      "pubDate": "Tue, 01 Dec 2026 10:50:00 GMT",
      "summary": "As the market rallies, the central bank is more likely to focus on the U.S. inflation problem",
      "source": "MarketWatch",
      "zh": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500."
-    },
-    {
-     "title": "美的集团领衔！券商12月金股出炉 这些股最受青睐",
-     "link": "http://finance.eastmoney.com/news/11137,202612013944195292.html",
-     "pubDate": "Tue, 01 Dec 2026 18:49:53 +0800",
-     "summary": "券商12月份的策略报告近日陆续披露，科技股被推荐的数量有所回升，行业配置整体趋于均衡。据不完全统计，目前已有 超170只标的 入围了当月的券商“金股”名单，获2家及以上券商推荐的金股共计25只。 推荐数量上， 美的集团 最受青睐，获5家券商推荐 ； 平高电气 、 药明康德 、 中航沈飞 、 贵州茅台 紧随其后，均获4家券商推荐。 赤峰黄金 、 科伦博泰生物 推荐数居前，均获3家券商推荐。行业分布上，上述个股分属 家用电器 、 电力 设备、 医药生物 、国防 军工 、 食品饮料 、 有色金属 等不同行业。 获2家券商推荐的标的共计18只，覆盖 通信 、 电子 、 农林牧渔 、 煤炭 、 计算机 ",
-     "source": "东方财富资讯",
-     "zh": "美的集团领衔！券商12月金股出炉 这些股最受青睐"
-    },
-    {
-     "title": "创业板做市开闸在即 谁能入场？如何改变当下投资生态？",
-     "link": "http://stock.eastmoney.com/news/11215,202612013944197874.html",
-     "pubDate": "Tue, 01 Dec 2026 18:46:00 +0800",
-     "summary": "继国常会提到要实施好存量政策，谋划出台增量政策后，深交所随之做出改革动作。11月22日，深交所发布创业板做市细则，意味着创业板做市商制度即将开启。创业板也成为A股继科创板、北交所之后，第三个引入股票做市商机制的板块。 制度开闸在即，市场最关心的问题随之而来：哪些券商有资格入场？做市业务究竟能带来多大增量？收入预期背后，又要哪些充足的准备？结合公开制度要求，以及财联社采访的情况来看，目前共有 20家券商具备创业板做市申请资格 。相较科创板、北交所，创业板成交更活跃、标的更密集，做市业务有望成为券商新的收入增长点，但重资本投入与刚性考核门槛同样不容小觑。 谁能入场？20家券商概率大 创业板做市细则",
-     "source": "东方财富资讯",
-     "zh": "创业板做市开闸在即 谁能入场？如何改变当下投资生态？"
     }
    ]
   },
