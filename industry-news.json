@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/2 19:16:53",
+ "generated_at": "2026/12/2 19:24:25",
  "recent_days": 7,
  "industries": [
   {
@@ -833,6 +833,14 @@
    "total": 9,
    "items": [
     {
+     "title": "MN8 expands US renewable and storage portfolio to 6.2GW with Greenbacker acquisition",
+     "link": "https://www.pv-tech.org/mn8-expands-us-renewable-and-storage-portfolio-to-6-2gw-with-greenbacker-acquisition/",
+     "pubDate": "Wed, 02 Dec 2026 11:17:31 +0000",
+     "summary": "MN8 Energy has completed its acquisition of independent power producer Greenbacker in a cash-and-equity deal worth up to US$375 million.",
+     "source": "PV Tech",
+     "zh": "MN8 expands US renewable and storage portfolio to 6.2GW with Greenbacker acquisition"
+    },
+    {
      "title": "OCI Holdings signs long-term polysilicon supply deal",
      "link": "https://www.pv-magazine.com/2026/12/02/oci-holdings-signs-long-term-polysilicon-supply-deal/",
      "pubDate": "Wed, 02 Dec 2026 11:08:11 +0000",
@@ -1036,7 +1044,7 @@
      "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
      "link": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
      "pubDate": "Tue, 01 Dec 2026 13:30:34 -0500",
-     "summary": "&nbsp;Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
+     "summary": "Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
      "source": "Utility Dive",
      "zh": "SEIA ups 5-year US energy storage forecast amid industry tailwinds"
     },
@@ -1049,12 +1057,12 @@
      "zh": "AI Is Upending Mathematics And Physics. What Could Possibly Go Wrong?"
     },
     {
-     "title": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos.",
+     "title": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos.",
      "link": "https://www.utilitydive.com/news/the-mid-atlantic-needs-energy-solutions-pjms-proposed-mega-queue-would-in/875835/",
      "pubDate": "Tue, 01 Dec 2026 13:00:00 -0500",
      "summary": "PJM&rsquo;s proposal will slow new generation deployment and customer interconnections across the region, writes&nbsp;John Miller, the director of transmission policy at the Corporate Energy Buyers Association.",
      "source": "Utility Dive",
-     "zh": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos."
+     "zh": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos."
     },
     {
      "title": "Duke Indiana requests $431M rate hike for coal plants, grid upgrades",
@@ -1063,14 +1071,6 @@
      "summary": "The utility has yet to sign a large load customer agreement, but its director of rate administration said rapid large load growth is &ldquo;expected&rdquo; to raise demand \"substantially.\"",
      "source": "Utility Dive",
      "zh": "Duke Indiana requests $431M rate hike for coal plants, grid upgrades"
-    },
-    {
-     "title": "Solar module price hikes expected through 2029 – Intertek CEA",
-     "link": "https://www.pv-tech.org/solar-module-price-hikes-expected-through-2029-intertek-cea/",
-     "pubDate": "Tue, 01 Dec 2026 14:47:32 +0000",
-     "summary": "Global solar module prices are expected to rise in the coming years, as a result of changes in Chinese manufacturing and policy shifts.",
-     "source": "PV Tech",
-     "zh": "Solar module price hikes expected through 2029 – Intertek CEA"
     }
    ]
   },
@@ -1080,6 +1080,14 @@
    "accent": "#ec4899",
    "total": 7,
    "items": [
+    {
+     "title": "Argenx reports Phase 3 empasiprubart data in multifocal motor neuropathy",
+     "link": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/",
+     "pubDate": "Wed, 02 Dec 2026 11:20:29 +0000",
+     "summary": "Vyvgart maker argenx could get its second drug approved after its therapy for a rare neurological condition succeeded in a Phase 3 trial. The drugmaker said in a press release Tuesday ...",
+     "source": "Endpoints News",
+     "zh": "Argenx reports Phase 3 empasiprubart data in multifocal motor neuropathy"
+    },
     {
      "title": "STAT+: How Shaq’s company piggybacked onto a $16 million Medicaid contract",
      "link": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/?utm_campaign=rss",
@@ -1231,14 +1239,6 @@
      "summary": "Yet another biotech is taking root with an experimental medicine from the R&D labs of China's burgeoning drug development industry. San Carlos, CA-based Bravera Bio is the latest to form, inking an up to $1.19 ...",
      "source": "Endpoints News",
      "zh": "Former BeOne exec builds new cancer biotech in up to $1.2B China deal"
-    },
-    {
-     "title": "Lilly's latest AI biotech deal; J&J's Icotyde performs well against Crohn's",
-     "link": "https://endpoints.news/lillys-latest-ai-biotech-deal-jjs-icotyde-performs-well-against-crohns/",
-     "pubDate": "Tue, 01 Dec 2026 15:35:45 +0000",
-     "summary": "Plus news about Vaxcyte. Eli Lilly partners with AI-focused biotech: Lilly has entered a “multi-target” discovery and development deal with Biolojic Design, an Israel-based biotech using AI to design multi-specific antibodies ...",
-     "source": "Endpoints News",
-     "zh": "Lilly's latest AI biotech deal; J&J's Icotyde performs well against Crohn's"
     },
     {
      "title": "New Technology Strategy Opens New Opportunities for MilliporeSigma",
@@ -1729,6 +1729,30 @@
    "total": 18,
    "items": [
     {
+     "title": "物企高管，全面地产化",
+     "link": "https://www.huxiu.com/article/4910348.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 19:20:56 +0800",
+     "summary": "本文来自微信公众号： 物业K线 ，作者：严明会 11月30日，河北廊坊，荣万家（02146.HK）召开临时股东大会，所有议案以100%赞成票通过。 吴秋云、刘红霞留任执行董事，隆小康以职工代表董事身份进入董事会，颜玉珍任非执行董事，金文辉、许少宏、唐义书出任独立非执行董事。 同时，第三届董事会迅速敲定高管名单：吴秋云任董事长，刘红霞任总经理，隆小康财务总监兼副总经理，张健、苏云红任副总经理，梁涵任董事会秘书。 对比新班子，除了非执行董事由张文革换为颜玉珍，其他大部分都是熟面孔。 非执行董事不参与日常经营，这个席位换人，执行层和独董基本原班，荣万家的董事会底色没变。 梳理荣万家的人事布局，从董事",
+     "source": "虎嗅",
+     "zh": "物企高管，全面地产化"
+    },
+    {
+     "title": "AI泛滥“逼停”Steam新品节？",
+     "link": "https://www.huxiu.com/article/4910347.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 19:16:41 +0800",
+     "summary": "本文来自微信公众号： 机核 ，作者：机核编辑部，编辑：柏亚舟 近日，Valve宣布取消原定于2027年2月举办的下一届Steam新品节。根据官方公告，原因主要还是近期Steam游戏上架数量大幅增长，平台审核积压严重，传统审核流程已难以应对。 不少独立游戏开发者也确实体会到，Valve原本承诺在3至5个工作日内完成的常规审核，在当前的部分情况下拖延至数周，因为“平台仍在处理大量积压申请”。 Valve承认，新品节举办前后，审核压力还会进一步加大，因为大量游戏试玩版都赶着在活动开始前通过审核。首次在Steam发布游戏的开发者受到的影响尤其明显，平台入驻流程也比平时耗时更长。 Valve表示，公司需",
+     "source": "虎嗅",
+     "zh": "AI泛滥“逼停”Steam新品节？"
+    },
+    {
+     "title": "未落实年龄验证且拒绝提供调查信息，英国四家网站被罚 87.5 万英镑",
+     "link": "https://www.ithome.com/1/035/935.htm",
+     "pubDate": "Wed, 02 Dec 2026 11:13:14 GMT",
+     "summary": "IT之家 12 月 2 日消息，当地时间 11 月 30 日，英国通信管理局（Ofcom）宣布对 Web Prime、Porntrex、ZD Media s.r.o 和 Cyberitic 四家成人网站运营商处以总计 87.5 万英镑 （IT之家注：现汇率约合 761 万元人民币） 的罚款，原因是他们未按照英国《网络安全法》（Online Safety Act）要求实施有效的年龄验证措施，部分企业还未按要求回应监管机构的信息调查请求。 英国《网络安全法》相关规定于 2025 年 7 月 25 日生效，要求提供色情内容的网站采取有效的年龄保障措施，确认用户年满 18 周岁，防止未成年人接触相关内",
+     "source": "IT之家",
+     "zh": "未落实年龄验证且拒绝提供调查信息，英国四家网站被罚 87.5 万英镑"
+    },
+    {
      "title": "普涨没了，未来餐饮还有5个机会",
      "link": "https://www.huxiu.com/article/4910342.html?f=rss",
      "pubDate": "Wed, 02 Dec 2026 19:11:20 +0800",
@@ -1825,36 +1849,12 @@
      "zh": "告别航空煤油、能量翻倍，金属粉末点燃涡喷发动机"
     },
     {
-     "title": "“镍矿大王”涉嫌洗钱、叛国？谁要在背后接盘",
-     "link": "https://www.huxiu.com/article/4910332.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 18:53:32 +0800",
-     "summary": "本文来自微信公众号： 环球零碳 ，编辑：小澜，作者：环球零碳研究中心 摘要： ”镍王”倒下后，手中超过7万公顷的庞大矿业资产将如何处置，是否会被没收并收归国有？ →这是《环球零碳》的第2226篇原创 一位掌握印尼三分之一镍矿贸易的“矿产大王”，被印尼政府列为涉嫌洗钱、叛国的犯罪嫌疑人，还可能面临国际通缉。 11月25日，印尼总检察署称，阿里夫·库尔尼亚万（Arif Kurniawan）在2013年至2025年间，镍矿开采中涉嫌腐败，在2021年至2026年期间，又涉嫌洗钱。目前已经查获了超300万美元（约合2500万人民币）和37.8公斤黄金。 检方指控，该公司原有采矿许可证已于2014年到期",
-     "source": "虎嗅",
-     "zh": "“镍矿大王”涉嫌洗钱、叛国？谁要在背后接盘"
-    },
-    {
-     "title": "滴滴国内多赚了，司机为什么还在喊难",
-     "link": "https://www.huxiu.com/article/4910331.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 18:53:18 +0800",
-     "summary": "本文来自微信公众号： 厚雪商业 ，作者：王欣 11月27日，滴滴发布2026年第三季度业绩。集团收入657.41亿元，同比增长12.2%，净亏损7.89亿元。上年同期，滴滴还盈利14.63亿元。 单看集团净利润，这份季报算不上好。拆开业务后，另一组数字浮了出来：中国出行收入568.50亿元，同比增长9.6%；经调整EBITA达到36.74亿元，同比增长23.2%。同期订单量增长6.8%，总交易额增长9.7%。 订单增速放缓，国内业务利润却增长得更快。与此同时，国际业务亏损扩大，司机端关于订单少、单价低、工时长的抱怨仍在持续。 01 国内业务更会赚钱了 滴滴财报中的「中国出行」，包括网约车、出租",
-     "source": "虎嗅",
-     "zh": "滴滴国内多赚了，司机为什么还在喊难"
-    },
-    {
      "title": "阳光电源估值逻辑再审视：储能溢价退潮，大象转身待新锚",
      "link": "https://www.tmtpost.com/8226316.html",
      "pubDate": "Wed, 02 Dec 2026 18:49:25 +0800",
      "summary": "市场不再按“储能高增长确定性”给溢价，而是按“海外政策风险＋储能竞争格局＋AIDC兑现节奏”重新定价。",
      "source": "钛媒体",
      "zh": "阳光电源估值逻辑再审视：储能溢价退潮，大象转身待新锚"
-    },
-    {
-     "title": "华为余承东在“鸿蒙生态集体大功连”表彰大会讲话公开：山花烂漫，万紫千红",
-     "link": "https://www.ithome.com/1/035/923.htm",
-     "pubDate": "Wed, 02 Dec 2026 10:46:50 GMT",
-     "summary": "IT之家 12 月 2 日消息，华为今日在东莞举办“鸿蒙生态集体大功连表彰大会”，表彰为鸿蒙发展作出贡献的 61987 名华为员工和 9356 名研发 OD 人员，并向长期支持鸿蒙生态建设的合作伙伴、开发者和用户致谢。 华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在大会发表了题为《山花烂漫，万紫千红》的讲话。IT之家附全文如下： 截止到 2026 年 12 月 2 日，鸿蒙生态物联网设备规模突破 14.8 亿， 搭载 HarmonyOS 5/6/7 的手机、平板和电脑设备数量突破 1.03 亿 ，可获取的应用和元服务超 46 万，注册开发者逾 1200 万。这是一个历史性的突",
-     "source": "IT之家",
-     "zh": "华为余承东在“鸿蒙生态集体大功连”表彰大会讲话公开：山花烂漫，万紫千红"
     },
     {
      "title": "The UK Supreme Court overturns a ruling requiring Apple to pay Texas-based Optis a $502M lump sum for a 4G patent license spanning 2013 to 2027 (Sam Tobin/Reuters)",
@@ -2225,28 +2225,124 @@
    "total": 13,
    "items": [
     {
-     "title": "Celsius Holdings increases share repurchase plan by $300M",
-     "link": "https://seekingalpha.com/news/4678546-celsius-holdings-increases-share-repurchase-plan-by-300m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 06:08:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Celsius Holdings increases share repurchase plan by $300M"
+     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+     "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+     "pubDate": "Wed, 02 Dec 2026 11:17:47 GMT",
+     "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
+     "source": "CNBC",
+     "zh": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders"
     },
     {
-     "title": "Donaldson beats top-line and bottom-line estimates; raises FY2027 outlook",
-     "link": "https://seekingalpha.com/news/4678547-donaldson-beats-top-line-and-bottom-line-estimates-raises-fy2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 06:07:31 -0500",
+     "title": "Cognizant buys Illumifin",
+     "link": "https://seekingalpha.com/news/4678551-cognizant-buys-illumifin?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 06:16:45 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Donaldson beats top-line and bottom-line estimates; raises FY2027 outlook"
+     "zh": "Cognizant buys Illumifin"
     },
     {
-     "title": "全国总工会成立平台劳动规则和算法协商专家委员会",
-     "link": "http://finance.eastmoney.com/news/1351,202612023945497579.html",
-     "pubDate": "Wed, 02 Dec 2026 19:07:09 +0800",
-     "summary": "为深化平台劳动规则和算法协商工作、建立健全平台劳动规则和算法协商专业支撑体系，提升算法协商科学化、专业化水平，全国总工会12月2日召开平台劳动规则和算法协商专家委员会（以下简称专家委员会）成立大会，聘任49人为专家委员会委员。 据介绍，专家委员会是全国总工会开展平台劳动规则和算法协商工作的专业智库和决策咨询机构，主要承担对涉及劳动者重要权益的平台算法开展研究、为工会开展协商提供专业支撑、为有关决策提供参考咨询、为出台相关法律法规提供专业支持等职责。专家委员会由主任委员、成员单位委员、专家委员、劳动者代表组成。其中专家委员由精通劳动法、劳动关系、平台算法、集体协商等领域的知名专家学者、律师、工会",
+     "title": "VinFast Auto GAAP EPS of -$0.46 in-line, revenue of $1.25B beats by $30M",
+     "link": "https://seekingalpha.com/news/4678554-vinfast-auto-gaap-eps-of-0_46-in-line-revenue-of-1_25b-beats-by-30m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 06:16:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "VinFast Auto GAAP EPS of -$0.46 in-line, revenue of $1.25B beats by $30M"
+    },
+    {
+     "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+     "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 11:15:00 GMT",
+     "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+     "source": "MarketWatch",
+     "zh": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?"
+    },
+    {
+     "title": "Playtika announces 15% workforce reduction",
+     "link": "https://seekingalpha.com/news/4678548-playtika-announces-15-workforce-reduction?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 06:14:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Playtika announces 15% workforce reduction"
+    },
+    {
+     "title": "分析师：黄仁勋出席国会听证会，或拖累美国股指表现",
+     "link": "http://stock.eastmoney.com/news/1611,202612023945505836.html",
+     "pubDate": "Wed, 02 Dec 2026 19:13:28 +0800",
+     "summary": "XTB研究总监凯瑟琳· 布鲁克 斯表示， 英伟达 首席执行官黄仁勋本周两次出席美国国会听证会，将给美国股市带来压力。 布鲁克 斯表示：“在本周的政治风险尘埃落定之前，我们看不到芯片股出现复苏。这可能在未来几天对美国股指构成压力。”这位研究总监称，听证会可能重新引发市场对美国芯片行业监管趋严的担忧，包括出口限制进一步收紧。盘前交易中， 英伟达 股价下跌2.5%， 纳斯达克 指数 期货 下跌0.8%。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "全国总工会成立平台劳动规则和算法协商专家委员会"
+     "zh": "分析师：黄仁勋出席国会听证会，或拖累美国股指表现"
+    },
+    {
+     "title": "BMO Financial Non-GAAP EPS of C$3.74, revenue of C$9.67B",
+     "link": "https://seekingalpha.com/news/4678552-bmo-financial-non-gaap-eps-of-c374-revenue-of-c967b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 06:12:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BMO Financial Non-GAAP EPS of C$3.74, revenue of C$9.67B"
+    },
+    {
+     "title": "Warren Buffett, America’s legendary investor, dies at 96",
+     "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+     "pubDate": "Wed, 02 Dec 2026 11:11:38 GMT",
+     "summary": "Death of ‘Oracle of Omaha’ marks end of an era for Berkshire Hathaway",
+     "source": "Financial Times",
+     "zh": "Warren Buffett, America’s legendary investor, dies at 96"
+    },
+    {
+     "title": "英国竞争和市场管理局（CMA）：已公布针对微软软件生态系统拟议决定的非保密版反馈意见",
+     "link": "http://stock.eastmoney.com/news/1611,202612023945503271.html",
+     "pubDate": "Wed, 02 Dec 2026 19:11:28 +0800",
+     "summary": "英国竞争和市场管理局（CMA）：已公布针对 微软 软件生态系统拟议决定的非保密版反馈意见，以及可能采取的干预措施的初步路线图。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "英国竞争和市场管理局（CMA）：已公布针对微软软件生态系统拟议决定的非保密版反馈意见"
+    },
+    {
+     "title": "BMO Financial declares CAD 1.77 dividend",
+     "link": "https://seekingalpha.com/news/4678550-bmo-financial-declares-cad-1_77-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 06:11:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BMO Financial declares CAD 1.77 dividend"
+    },
+    {
+     "title": "东阳光：控股股东提议公司6亿元—12亿元回购股份",
+     "link": "http://finance.eastmoney.com/news/11215,202612023945503118.html",
+     "pubDate": "Wed, 02 Dec 2026 19:11:00 +0800",
+     "summary": "东阳光 (600673)12月2日公告，控股股东深圳市 东阳光 实业发展有限公司提议公司6亿元—12亿元回购股份，用于注销并减少注册资本。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "东阳光：控股股东提议公司6亿元—12亿元回购股份"
+    },
+    {
+     "title": "Trump family’s crypto empire lost $650M in paper value in recent days",
+     "link": "https://seekingalpha.com/news/4678540-trump-familys-crypto-empire-lost-650m-in-paper-value-in-recent-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 06:10:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump family’s crypto empire lost $650M in paper value in recent days"
+    },
+    {
+     "title": "美银将Credo目标价从275美元大幅下调至140美元",
+     "link": "http://finance.eastmoney.com/news/11228,202612023945501788.html",
+     "pubDate": "Wed, 02 Dec 2026 19:10:25 +0800",
+     "summary": "美银将Credo目标价从275美元大幅下调至140美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美银将Credo目标价从275美元大幅下调至140美元"
+    },
+    {
+     "title": "AMD警告内存短缺或制约服务器业务增长",
+     "link": "http://finance.eastmoney.com/news/1416,202612023945501626.html",
+     "pubDate": "Wed, 02 Dec 2026 19:09:52 +0800",
+     "summary": "AMD首席技术官Mark Papermaster在瑞银全球科技与 人工智能 大会上表示，目前行业处于内存供应受限环境，部分内存供应商预计短缺可能持续至2030年。内存供应不足可能限制服务器市场增长。不过，AMD表示，公司2027年的业务增长预测已获得内存、基板及 先进封装 等供应保障。公司预计2027年服务器业务收入有望翻倍， 数据中心 AI GPU业务增速将更快。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "AMD警告内存短缺或制约服务器业务增长"
+    },
+    {
+     "title": "美银全球研究将迈威尔科技的目标价从225美元下调至180美元",
+     "link": "http://finance.eastmoney.com/news/11228,202612023945502043.html",
+     "pubDate": "Wed, 02 Dec 2026 19:09:50 +0800",
+     "summary": "美银全球研究将 迈威尔科技 的目标价从225美元下调至180美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美银全球研究将迈威尔科技的目标价从225美元下调至180美元"
     },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
@@ -2257,14 +2353,6 @@
      "zh": "2027见闻历，财经人的桌面必备“神历”"
     },
     {
-     "title": "ST沐邦：公司股票存在被实施退市风险警示的风险",
-     "link": "http://finance.eastmoney.com/news/11215,202612023945496425.html",
-     "pubDate": "Wed, 02 Dec 2026 19:05:22 +0800",
-     "summary": "ST沐邦 12月2日公告，公司股票于2026年11月30日、12月1日、12月2日，连续三个交易日收盘价格涨幅偏离值累计达到20%，属于股票交易异常波动。根据《上海证券交易所股票上市规则》相关规定，若法院裁定受理申请人对公司的重整申请，公司股票将被实施退市风险警示。截至2026年三季度末，公司归属于上市公司股东的净资产为-2.40亿元。若公司2026年年度报告经审计的期末净资产无法转正，公司股票将在2026年年度报告披露后被实施退市风险警示。最终财务数据以公司后续披露的经审计的2026年年度报告为准。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "ST沐邦：公司股票存在被实施退市风险警示的风险"
-    },
-    {
      "title": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
      "link": "https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories",
      "pubDate": "Wed, 02 Dec 2026 11:05:00 GMT",
@@ -2273,44 +2361,12 @@
      "zh": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027"
     },
     {
-     "title": "NIO forecasts Q4 deliveries of 101,000-104,000 as it targets 200 Sky stores by end of 2027",
-     "link": "https://seekingalpha.com/news/4678545-nio-forecasts-q4-deliveries-of-101000minus-104000-as-it-targets-200-sky-stores-by-end-of-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 06:04:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "NIO forecasts Q4 deliveries of 101,000-104,000 as it targets 200 Sky stores by end of 2027"
-    },
-    {
-     "title": "11月A股新开户201.28万户 同比下降15.48%",
-     "link": "http://finance.eastmoney.com/news/1345,202612023945496255.html",
-     "pubDate": "Wed, 02 Dec 2026 19:04:07 +0800",
-     "summary": "上交所数据显示，2026年11月A股新开户201.28万户，环比增长34.13%，同比2025年11月的238.14万户下降15.48%。2026年累计新开3063.94万户，同比增长23.35%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "11月A股新开户201.28万户 同比下降15.48%"
-    },
-    {
-     "title": "昆仑万维与保利文化将共建视听内容服务平台",
-     "link": "http://finance.eastmoney.com/news/11219,202612023945498863.html",
-     "pubDate": "Wed, 02 Dec 2026 19:02:49 +0800",
-     "summary": "北京商报讯（记者魏蔚鲁芹）12月2日， 昆仑万维 宣布， 昆仑万维 天工AI天工工作台与保利文化传播近日就全链路AI合作达成协议。双方将全面升级为长期生态合作伙伴，基于“国资文化场景枢纽+全模态AI技术底座”的联合，共同打造 人工智能 与数字视听产业融合发展的行业标杆。 近期，双方将聚焦大模型产品及服务与场景应用开展合作，共同推动 人工智能 应用解决方案的场景对接、项目落地与市场推广。未来，双方将持续深化 昆仑万维 旗下“SkyProduction”天工工作台与“无限视听”平台的生态互动，共建“视听内容服务平台”。 （文章来源：北京商报）",
-     "source": "东方财富股票",
-     "zh": "昆仑万维与保利文化将共建视听内容服务平台"
-    },
-    {
-     "title": "涉嫌短线交易！五洲特纸高管被证监会立案",
-     "link": "http://finance.eastmoney.com/news/11215,202612023945500122.html",
-     "pubDate": "Wed, 02 Dec 2026 19:02:42 +0800",
-     "summary": "12月2日， 五洲特纸 （605007.SH）发布公告，公司副总经理曹亮收到中国证监会《立案告知书》。因涉嫌短线交易，中国证监会决定对曹亮立案。 公告显示，本次立案对象为曹亮个人。 五洲特纸 方面表示，该事项和公司日常经营、业务开展无关，不会对上市公司及下属子公司生产经营造成影响。 同日， 五洲特纸 披露曹亮收到浙江证监局行政监管措施决定书。 经监管查明，曹亮属于五洲特纸实际控制人的一致行动人，其使用他人证券账户持有五洲特纸股票，却未及时向公司报备，造成上市公司未能准确、及时披露相关持股及变动情况。浙江证监局对其采取责令改正措施，并记入证券 期货 市场诚信档案。 （文章来源：中国经营报）",
-     "source": "东方财富股票",
-     "zh": "涉嫌短线交易！五洲特纸高管被证监会立案"
-    },
-    {
-     "title": "科锐国际曾诚：AI正从“技术变量”变为“组织底层变量”，2027年或成分水岭",
-     "link": "http://finance.eastmoney.com/news/11219,202612023945499146.html",
-     "pubDate": "Wed, 02 Dec 2026 19:02:39 +0800",
-     "summary": "中经记者吴静卢志坤北京报道 2026年是“十五五”开局之年， 人工智能 与实体经济的深度融合正在从政策文本走向企业的真实经营场景。 12月1日至2日，由《中国经营报》主办的2026中国企业竞争力年会以“稳驭大势质领潮头”为主题在北京举行，议题之一便是探讨 人工智能 如何从工具层面上升为重塑组织形态的战略层面。 北京科锐 国际人力资源股份有限公司轮值CEO曾诚在大会主题演讲中提出一个判断：AI不再仅仅是提升效率的“技术变量”，它正在成为决定组织运行方式的“底层变量”。而对大量企业而言， 2027年很可能是一道分水岭 。 “即便有技术，但如果组织内部的数据、工作流和任务不够顺畅，AI也很难真正发挥",
-     "source": "东方财富股票",
-     "zh": "科锐国际曾诚：AI正从“技术变量”变为“组织底层变量”，2027年或成分水岭"
+     "title": "Buffett proved you don’t need to be a genius to get rich",
+     "link": "https://www.ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1",
+     "pubDate": "Wed, 02 Dec 2026 11:02:43 GMT",
+     "summary": "While Silicon Valley promises trillion-dollar moonshots, the Berkshire Hathaway boss taught investors how to accumulate rather than speculate",
+     "source": "Financial Times",
+     "zh": "Buffett proved you don’t need to be a genius to get rich"
     },
     {
      "title": "不卷家务先开挖机，具身智能寻找更现实的生意",
@@ -2321,60 +2377,12 @@
      "zh": "不卷家务先开挖机，具身智能寻找更现实的生意"
     },
     {
-     "title": "MongoDB expects fiscal 2027 revenue of $3.055B-$3.06B while integrating Firebolt in early fiscal 2028",
-     "link": "https://seekingalpha.com/news/4678543-mongodb-expects-fiscal-2027-revenue-of-3_055b-3_06b-while-integrating-firebolt-in-early?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 05:54:55 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "MongoDB expects fiscal 2027 revenue of $3.055B-$3.06B while integrating Firebolt in early fiscal 2028"
-    },
-    {
      "title": "Meta 299美元“魅力”开卖：AI智能体硬件开始抢手机的活",
      "link": "https://wallstreetcn.com/articles/3787188",
      "pubDate": "Wed, 02 Dec 2026 18:53:18 +0800",
      "summary": "Meta正式推出名为Muse Charm（魅力）的AI硬件，试图将AI智能体从手机应用搬进专用设备。周二，这款售价299美元的产品通过Muse应用开售，美国用户已可下单，周四起进入线下门店，Meta称明年还可能在部分国家上市。 据彭博评测，Charm在为期一周的测试中，已经能够完成订餐、网购、预约理发、整理日历、查询航班和新闻比分等操作，还可以读取邮件、主动提醒重要事项并代发Instagram Story。 单项功能并不新鲜，但将这些能力集中到一台随身设备中，意味着AI硬件开始尝试接管智能手机的部分使用场景。 这场竞争也不只是硬件形态之争。苹果仍将iPhone视为AI时代的核心入口，同时探索智",
      "source": "华尔街见闻",
      "zh": "Meta 299美元“魅力”开卖：AI智能体硬件开始抢手机的活"
-    },
-    {
-     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-     "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-     "pubDate": "Wed, 02 Dec 2026 10:49:20 GMT",
-     "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
-     "source": "CNBC",
-     "zh": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders"
-    },
-    {
-     "title": "From Cherry Coke to $1T: the Oracle of Omaha's 96-year run",
-     "link": "https://seekingalpha.com/news/4678524-from-cherry-coke-to-1t-the-oracle-of-omahas-96-year-run?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 05:48:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "From Cherry Coke to $1T: the Oracle of Omaha's 96-year run"
-    },
-    {
-     "title": "近40亿股权作价入局！财通证券出手 参与省级AMC战略重组",
-     "link": "http://finance.eastmoney.com/news/1345,202612023945485350.html",
-     "pubDate": "Wed, 02 Dec 2026 18:48:48 +0800",
-     "summary": "财通证券 全资子公司财通创新，计划以约218万元现金及作价近40亿元的股权，参与浙江省级AMC的战略重组。 根据12月2日的公告， 财通证券 董事会同意财通创新参与浙江省浙商 资产管理 股份有限公司(简称“浙商资产”)战略重组。该事项尚需通过12月17日的股东会审核。 在本次交易中，财通创新拟以现金217.94万元，叠加其持有的全部浙商资产股权（作价39.78亿元），参与浙商资产战略重组。交易完成后，财通创新将持有浙商资产投资的注册资本39.8亿元，持股比例21.79%，并可委派一名董事。 据介绍，浙商资产是浙江首个省级地方AMC，在化解区域金融风险、服务地方经济方面具有特殊地位。为实现合规稳",
-     "source": "东方财富资讯",
-     "zh": "近40亿股权作价入局！财通证券出手 参与省级AMC战略重组"
-    },
-    {
-     "title": "Guggenheim Active Allocation Fund declares $0.1188 dividend",
-     "link": "https://seekingalpha.com/news/4678539-guggenheim-active-allocation-fund-declares-0_1188-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 05:48:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Guggenheim Active Allocation Fund declares $0.1188 dividend"
-    },
-    {
-     "title": "利好袭来！虚拟电厂市场化政策出台 这些个股或受益",
-     "link": "http://finance.eastmoney.com/news/1345,202612023945483028.html",
-     "pubDate": "Wed, 02 Dec 2026 18:46:04 +0800",
-     "summary": "12月2日，受益于 虚拟电厂 重磅文件发布， 虚拟电厂 概念股齐涨，平均涨幅达到2.07%， 东华软件 、 东方电子 涨停， 金现代 、 软通动力 、 能辉科技 等上涨超过6%。 东方电子 （ 000682 ）开盘后小幅上涨，收盘前一小时快速拉升至涨停，截至收盘仍有3.22万手买单封板。公司此前在投资者调研活动中表示，公司深度对接电网、园区、工商业用户等多方需求，积累更多不同应用场景案例提升公司 虚拟电厂 方案的竞争力，通过负荷聚合、智能调控、市场化交易等服务，实现多方价值共赢。 虚拟电厂市场化政策出台 日前，国家发展改革委办公厅、国家能源局 综合 司发布消息，为加快建设全国统一 电力 市场体",
-     "source": "东方财富资讯",
-     "zh": "利好袭来！虚拟电厂市场化政策出台 这些个股或受益"
     },
     {
      "title": "马斯克谈超级智能：数字智能终将远超人类，但人类仍是文明的“兜底”",
@@ -2409,30 +2417,6 @@
      "zh": "百亿私募们的11月：调研、操作、自购、发声"
     },
     {
-     "title": "富时中国A50指数调整 纳入多只银行股",
-     "link": "http://stock.eastmoney.com/news/11134,202612023945476027.html",
-     "pubDate": "Wed, 02 Dec 2026 18:32:43 +0800",
-     "summary": "12月2日， 富时罗素 公布富时中国指数系列季度审核结果，对富时中国50指数、富时中国A50指数、富时中国A150指数、富时中国A200指数及富时中国A400指数的成分股进行调整。此次调整将于12月18日收盘后正式生效。 其中，富时中国A50指数纳入、剔除各8只股票。具体来看， 纳入 江苏银行 、 宁波银行 、 中国广核 、 华能水电 、 牧原股份 、 平安银行 、 迈瑞医疗 、 万华化学 ； 剔除 兆易创新 、 澜起科技 、 生益科技 、 阳光电源 、 东山精密 、 天孚通信 、 胜宏科技 、 潍柴动力 。 与此同时， 中国核电 、 海天味业 、 海尔智家 、 伊利股份 、 国电南瑞 进入富",
-     "source": "东方财富资讯",
-     "zh": "富时中国A50指数调整 纳入多只银行股"
-    },
-    {
-     "title": "英伟达联合SpaceX布局太空算力！相关概念股梳理",
-     "link": "http://finance.eastmoney.com/news/11137,202612023945467183.html",
-     "pubDate": "Wed, 02 Dec 2026 18:20:37 +0800",
-     "summary": "太空 算力概念 12月2日表现强势 ，其中 通宇通讯 （3天2板）涨停； 乾照光电 、 浩瀚深度 涨超10%； 航天环宇 、 中科星图 、 天银机电 、 铖昌科技 等跟涨。 消息面上，12月1日， 英伟达 宣布推出专为太空环境打造的 Kyber Galaxy 人工智能 计算平台 ，并将与 SpaceX 合作，计划明年发射入轨。据介绍，Kyber Galaxy基于Vera Rubin NVL72架构，通过NVLink技术互联，组成统一的加速计算系统。 上周，美国联邦 通信 委员会（FCC）授权 SpaceX 部署最多100万个在轨计算模块，组成 Starmind天基 数据中心 。此前，马斯克在巴",
-     "source": "东方财富资讯",
-     "zh": "英伟达联合SpaceX布局太空算力！相关概念股梳理"
-    },
-    {
-     "title": "中低风险理财和债基也不“稳”了 产品精准分级呼声日盛",
-     "link": "http://finance.eastmoney.com/news/1345,202612023945466751.html",
-     "pubDate": "Wed, 02 Dec 2026 18:19:18 +0800",
-     "summary": "债市调整的冲击渐近尾声，但关于“低风险理财亏钱”的市场讨论热度仍在攀升。 财联社注意到，近期社交平台、投资论坛中，“R2理财为何蚀本”相关话题持续发酵，不少投资者持有的中低风险理财产品不仅亏光近半年利息，甚至出现本金浮亏，部分R1级低风险产品也未能幸免。一场由股债大波动叠加信用事件引发的净值波动，正在集中暴露资管产品风险评级与实际风险错配的行业痛点，投资者对产品精准分级的呼声日盛。 数据显示，截至2026年11月末，全市场理财产品存续规模达33.24万亿元。其中R1（低风险）产品存续5742只、合计规模7.94万亿元，R2（中低风险）产品存续43738只、合计规模23.64万亿元；两类产品合计",
-     "source": "东方财富资讯",
-     "zh": "中低风险理财和债基也不“稳”了 产品精准分级呼声日盛"
-    },
-    {
      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
      "pubDate": "Wed, 02 Dec 2026 10:15:00 GMT",
@@ -2463,6 +2447,22 @@
      "summary": "Luxury real estate broker Mauricio Umansky has a read on what makes a multimillion-dollar home irresistible.",
      "source": "MarketWatch",
      "zh": "What luxury real estate buyers want most, according to The Agency founder Mauricio Umansky"
+    },
+    {
+     "title": "The six deals that shaped Buffett’s career",
+     "link": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
+     "pubDate": "Wed, 02 Dec 2026 07:33:28 GMT",
+     "summary": "How the billionaire’s savvy dealmaking built Berkshire Hathaway into an empire",
+     "source": "Financial Times",
+     "zh": "The six deals that shaped Buffett’s career"
+    },
+    {
+     "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+     "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+     "pubDate": "Wed, 02 Dec 2026 06:43:32 GMT",
+     "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
+     "source": "CNBC",
+     "zh": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade"
     }
    ]
   },
