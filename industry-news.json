@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/3 21:49:41",
+ "generated_at": "2026/12/3 21:56:26",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
+     "link": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
+     "pubDate": "Thu, 03 Dec 2026 13:00:00 +0000",
+     "summary": "Your favorite coding agent can do so much more with these 10 tools.",
+     "source": "KDnuggets",
+     "zh": "10 AI DevTools You’ll Wish You Discovered Earlier"
+    },
     {
      "title": "钱比恨长久！阿尔特曼和马斯克握手言和，网友：一切为了算力？",
      "link": "https://zhidx.com/p/616896.html",
@@ -225,28 +233,20 @@
      "zh": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You"
     },
     {
+     "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
+     "link": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
+     "pubDate": "Wed, 02 Dec 2026 15:00:00 +0000",
+     "summary": "A practical, distribution-free way to make any model report its own uncertainty.",
+     "source": "KDnuggets",
+     "zh": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction"
+    },
+    {
      "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
      "link": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
      "pubDate": "Wed, 02 Dec 2026 14:24:20 +0000",
      "summary": "The cheapest AWS alternatives in December 2026 are DigitalOcean, Akamai Cloud, Vultr, Oracle Cloud and OVHcloud for servers. For storage, use Cloudflare R2 and Backblaze B2. For GPUs, use RunPod and Lambda. You can check Live GPU pricing: GPU Leaderboard · Chrome extension: GPU Leaderboard: Deploy I",
      "source": "MarkTechPost",
      "zh": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost"
-    },
-    {
-     "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-     "link": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
-     "pubDate": "Wed, 02 Dec 2026 13:42:13 +0000",
-     "summary": "Alibaba’s Qwen team has released Qwen-Audio-3.1-Live, a full-duplex speech model for live calls and task work. Qwen-Audio-3.1-Live is a hosted voice service that listens, speaks and hands work to a backend model at once. According to the launch post on X, it supports custom backend models and existi",
-     "source": "MarkTechPost",
-     "zh": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work"
-    },
-    {
-     "title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
-     "link": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/",
-     "pubDate": "Wed, 02 Dec 2026 13:17:04 +0000",
-     "summary": "IBM released Granite Docling V2, 2 Apache 2.0 vision-language models (2B and 500M) that convert page images into structured DocLang in one pass. The 2B scores 95.8 across 20,502 pages; the 500M runs 18.5 pages/s on 1 H100. The post Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models tha",
-     "source": "MarkTechPost",
-     "zh": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang"
     }
    ]
   },
@@ -256,6 +256,14 @@
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry",
+     "link": "https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
+     "pubDate": "Thu, 03 Dec 2026 13:51:37 +0000",
+     "summary": "Explore how Jingbei Tongyu’s distribution and manufacturing model tackles electronics supply risks with stock, sourcing, and custom connectors. The post Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry"
+    },
     {
      "title": "Polar Light launches first commercial micro-LED development kit",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
@@ -471,14 +479,6 @@
      "summary": "See how Flytronics blends local teams, authorized lines, and digital sourcing to help electronics makers ease shortages and cost pressure. The post How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers appeared first on EE Times .",
      "source": "EE Times",
      "zh": "How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers"
-    },
-    {
-     "title": "Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich",
-     "link": "https://www.eetimes.com/beyond-distribution-explore-smart-core-clouds-booth-highlights-at-electronica-2026-munich/",
-     "pubDate": "Wed, 02 Dec 2026 20:31:36 +0000",
-     "summary": "Explore Smart-core Cloud at electronica 2026: 300+ authorized brands, labs, global sourcing, vision PCBA, and low-light imaging. The post Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich"
     },
     {
      "title": "CTO Interview with Ilan Sever of Weebit Nano",
@@ -1729,12 +1729,12 @@
    "total": 18,
    "items": [
     {
-     "title": "国星宇航：联合中国电信完成首次智传网调用太空算力，将词元流上传至卫星",
-     "link": "https://www.ithome.com/1/036/617.htm",
-     "pubDate": "Thu, 03 Dec 2026 13:36:05 GMT",
-     "summary": "IT之家 12 月 3 日消息，12 月 3 日，国星宇航宣布，其联合中国电信人工智能研究院（TeleAI）在“星算”计划算力卫星上完成智传网（AI Flow）首次调用太空算力。 据官方公布信息，此次试验实现了太空算力对“词元流”的在轨解码重建，并通过卫星下行链路回传高清视频，是星地生成式智能传输的首次在轨验证。 据官方介绍，此前生成式解码主要在地面终端完成， 此次试验将解码能力延伸至在轨卫星 。地面发送端将词元流上传至卫星后，星上算力直接在轨完成解码，再依托下行链路回传还原后的高清视频，分发至更多不具备生成式解码能力的接收节点。 官方称，试验的任务安全审核、任务上注、星上推理和结果下传均在一",
-     "source": "IT之家",
-     "zh": "国星宇航：联合中国电信完成首次智传网调用太空算力，将词元流上传至卫星"
+     "title": "一些能长期提高生活质量的做法",
+     "link": "https://www.huxiu.com/article/4910741.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 21:39:29 +0800",
+     "summary": "本文来自微信公众号： L先生说 ，作者：李睿秋Lachel 今天的文章，我想跟你分享一些性价比很高的做法。 它们足够简单，不需要很大的力气就能做好；但同时又足够有用，能够长期提升你的生活质量，让你的生活更上一个台阶。 希望这篇文章，能够给你一点启发、思考和会心一笑。 1.记下自己什么时候最容易感到开心 不必巨细靡遗地写下来，只需要偶尔回顾一下，问一问自己：什么样的时刻，会让我感到特别开心、特别舒服、特别放松？ 这些瞬间和时刻可大可小。比如： 下午，从床上醒来，阳光照进房间里，四下寂静无声； 在一条陌生的街道闲逛，看着周围新鲜的房子和景象； 跟某位朋友聊天，聊到某个话题，交换了彼此的看法； 把某",
+     "source": "虎嗅",
+     "zh": "一些能长期提高生活质量的做法"
     },
     {
      "title": "不瞒你说，法国人也烦透了米其林",
@@ -1743,14 +1743,6 @@
      "summary": "本文来自微信公众号： 食味艺文志 ，作者：魏水华 米其林是什么？是餐饮消费市场的硬通货，是厨师拿融资的背书，是餐厅提高溢价的凭据，是食客朋友圈里的人设和秀场。 唯独不与好不好吃挂钩。 一个评比餐厅的奖项，发展到今天这个样子，属实是突破了全人类的想象。 其实，在100多年前米其林诞生地的法国，当地人对米其林的耐心，早就走到尽头了。 01. 法国人受不了米其林的公开爆发，是七年前的一桩乌龙。 2019年1月，法国阿尔卑斯山区的米其林三星餐厅La Maison des Bois被降到二星。 主厨马克·韦拉很意外，找来米其林评审员当面对质，对方给出的理由是：在餐厅的招牌舒芙蕾里吃出了英国切达奶酪的颜色",
      "source": "虎嗅",
      "zh": "不瞒你说，法国人也烦透了米其林"
-    },
-    {
-     "title": "欧盟拟出台新规整治调表二手车，车辆里程数据将实现全链条可查",
-     "link": "https://www.ithome.com/1/036/616.htm",
-     "pubDate": "Thu, 03 Dec 2026 13:31:35 GMT",
-     "summary": "IT之家 12 月 3 日消息，据德媒 Golem 今天报道，欧盟理事会与欧洲议会已就一项车辆适行性规定达成临时协议，旨在提高车辆安全性、加强排放检测，并加大汽车里程表造假的难度。 IT之家从原报道获悉，这项新规将修订欧盟有关定期车辆技术检验、商用车技术检查以及车辆登记文件的要求。未来这项规定将在欧盟理事会和欧洲议会分别批准后生效。 根据该规定，欧盟成员国未来必须允许其他成员国注册的乘用车、轻型商用车在本国境内接受检测。车辆注册国必须承认其他成员国签发的临时检测证明，有效期六个月。原则上，车辆检测证明将以电子形式签发，可通过欧洲数字身份钱包获取。 同时，该新规还将重点打击二手车市场的调表行为。",
-     "source": "IT之家",
-     "zh": "欧盟拟出台新规整治调表二手车，车辆里程数据将实现全链条可查"
     },
     {
      "title": "AI hardware startup Majestic Labs says it secured $600M+ in orders for its Prometheus AI servers, set to ship in H2 2027, as it seeks to challenge Nvidia (Dina Bass/Bloomberg)",
@@ -1817,6 +1809,14 @@
      "zh": "AI短剧收紧风暴：带出一场产业链的压力测试"
     },
     {
+     "title": "《影之刃零》《生化危机：安魂曲》等游戏获奖，2026 年 PlayStation 合作伙伴奖结果揭晓",
+     "link": "https://www.ithome.com/1/036/610.htm",
+     "pubDate": "Thu, 03 Dec 2026 13:11:31 GMT",
+     "summary": "IT之家 12 月 3 日消息，索尼互娱今天在 PS Blog 宣布，2026 年 PlayStation 合作伙伴奖（PlayStation Partner Awards 2026 Japan Asia）现已揭晓， 《生化危机：安魂曲》《红色沙漠》《明日方舟：终末地》《影之刃零》等热门作品获奖 。 IT之家了解到，PlayStation Partner Awards 2026 Japan Asia 由索尼互娱举办，主要面向日本及亚洲地区活跃的游戏厂商与开发者，表彰他们为 PlayStation 平台带来的各类热门作品。 IT之家附今年获奖作品如下： GRAND AWARD（大奖） 该奖项授予",
+     "source": "IT之家",
+     "zh": "《影之刃零》《生化危机：安魂曲》等游戏获奖，2026 年 PlayStation 合作伙伴奖结果揭晓"
+    },
+    {
      "title": "不要恨达里奥，那会影响你的判断力",
      "link": "https://www.huxiu.com/article/4910727.html?f=rss",
      "pubDate": "Thu, 03 Dec 2026 21:11:19 +0800",
@@ -1849,6 +1849,14 @@
      "zh": "Q&A with AWS CEO Matt Garman on AWS&apos;s custom silicon strategy, Trainium, acquiring DuckDB to optimize analytics for agentic workloads, AWS Greenlight, and more (Ben Thompson/Stratechery)"
     },
     {
+     "title": "我国科学家量化证实全球临床试验资源分布不均，成果登上《自然》",
+     "link": "https://www.ithome.com/1/036/609.htm",
+     "pubDate": "Thu, 03 Dec 2026 13:05:03 GMT",
+     "summary": "IT之家 12 月 3 日消息，据新华社今日报道，南开大学信息与传播学院教授楼雯联合国际学者通过大规模数据分析，量化证实全球临床试验资源分布不均的问题。 研究发现，全球临床试验资源长期高度集中于全球北方国家，即使部分疾病主要影响全球南方国家，相关临床试验的参与者仍有相当大比例来自北方国家，导致疾病负担较重地区的患者难以参与医学证据生产。相关成果于北京时间 12 月 3 日在线发表于《自然》。 研究团队分析了过去 25 年覆盖 180 个国家和地区的 78117 项随机对照试验，涉及 1.856 亿名参与者和 16 大类疾病，并结合全球疾病负担数据，系统分析全球医学证据分布不均的原因。 研究发现",
+     "source": "IT之家",
+     "zh": "我国科学家量化证实全球临床试验资源分布不均，成果登上《自然》"
+    },
+    {
      "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
      "link": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
      "pubDate": "Thu, 03 Dec 2026 13:00:00 +0000",
@@ -1879,14 +1887,6 @@
      "summary": "本文来自微信公众号： 界面新闻 ，作者：周芳颖 继奈瑞儿、思妍丽之后，连锁美容院美丽田园又将一家在上海经营超过20年的美容品牌收入麾下。 近日，美丽田园医疗健康宣布收购上海花齐美容有限公司及常州花齐美容管理有限公司旗下13家Spa Shining诗泥门店。根据美丽田园的说法，上述被收购门店中有12家位于上海，该品牌每年服务客流超过3.3万人次。此次收购的具体交易金额尚未公开披露。 界面时尚近日实地探访诗泥SPA位于上海金桥的门店发现，该门店仍在正常营业。门店工作人员证实了品牌被美丽田园收购的消息，并表示对于消费者此前充值的会员卡余额，需要根据原有充值情况进行具体调整。 美丽田园方面告诉界面时尚",
      "source": "虎嗅",
      "zh": "美丽田园继续并购小美容院"
-    },
-    {
-     "title": "两个“下一代计算平台”，一起变成了蹩脚产业故事",
-     "link": "https://www.huxiu.com/article/4910726.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 20:46:01 +0800",
-     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 2026年上半年，全球智能眼镜出货711.4万台，同比增长70.5%；VR/MR头显出货54.8万台，同比下滑23.3%。 一条冲顶，一条探底。看上去方向相反，但并排看就会发现——它们踩的是同一个坑。都被许诺为\"下一代计算平台\"，都按入口级估值收过资本的钱，现在都在被现实重新定价。VR是旧故事先塌了，AI眼镜是新故事还没长出来。 \"蹩脚\"已是共识。真正值得追问的是：为什么同时蹩脚？蹩脚之后又往哪儿去？ 四堵墙，同一组约束的两次显形 表象很多——退货率高、功能鸡肋、融资退潮。归纳到底，VR头显和AI眼镜撞的是同一组四堵墙，只是先后顺序不同。 ",
-     "source": "虎嗅",
-     "zh": "两个“下一代计算平台”，一起变成了蹩脚产业故事"
     },
     {
      "title": "The UK plans new laws banning public sector organizations and critical infrastructure providers from paying ransomware demands and to introduce reporting rules (Sergiu Gatlan/BleepingComputer)",
@@ -2225,12 +2225,108 @@
    "total": 13,
    "items": [
     {
+     "title": "Everli, Visa partner for shoppers' cards",
+     "link": "https://seekingalpha.com/news/4679134-everli-visa-partner-for-shoppers-cards?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 08:51:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Everli, Visa partner for shoppers' cards"
+    },
+    {
      "title": "Bitcoin plunges 13% as quantum security worries grow",
      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-     "pubDate": "Thu, 03 Dec 2026 13:45:23 GMT",
+     "pubDate": "Thu, 03 Dec 2026 13:49:43 GMT",
      "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
      "source": "CNBC",
      "zh": "Bitcoin plunges 13% as quantum security worries grow"
+    },
+    {
+     "title": "Tech firms and US warn of urgent encryption threat",
+     "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+     "pubDate": "Thu, 03 Dec 2026 13:46:26 GMT",
+     "summary": "National Security Agency says discoveries by AI companies show ‘significant’ risk to cryptographic systems",
+     "source": "Financial Times",
+     "zh": "Tech firms and US warn of urgent encryption threat"
+    },
+    {
+     "title": "AITX terminates equity purchase agreement with Trillium Partners",
+     "link": "https://seekingalpha.com/news/4679140-aitx-terminates-equity-purchase-agreement-with-trillium-partners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 08:46:08 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AITX terminates equity purchase agreement with Trillium Partners"
+    },
+    {
+     "title": "【调研快报】博盈特焊接待西部证券等2家机构调研",
+     "link": "http://stock.eastmoney.com/news/11064,202612033946829847.html",
+     "pubDate": "Thu, 03 Dec 2026 21:46:07 +0800",
+     "summary": "博盈特焊 12月3日公告称， 12月3日 接待 西部证券 等2家机构 调研。 接待人员包括董事会秘书、董事、副总经理 刘一宁,投资者关系专员 谭静怡。 公司就以下问题进行了回复： 一、董事会秘书刘一宁先生简单介绍公司情况 基于海外战略部署,公司越南生产基地的运营步入正轨,目前已有 8 条生产线投入生产,并已具备完整的 HRSG 产品交付经验,随着前期订单的陆续交付和新订单的落地,越南生产基地的业绩贡献将越来越大。明年上半年,随着越南生产基地新购买土地工厂的陆续建成投产,... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容",
+     "source": "东方财富股票",
+     "zh": "【调研快报】博盈特焊接待西部证券等2家机构调研"
+    },
+    {
+     "title": "Alpha Tau names new COO",
+     "link": "https://seekingalpha.com/news/4679139-alpha-tau-names-new-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 08:45:50 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Alpha Tau names new COO"
+    },
+    {
+     "title": "Lockheed unveils ground-launched JASSM missile, seeks European partners",
+     "link": "https://seekingalpha.com/news/4679136-lockheed-unveils-ground-launched-jassm-missile-seeks-european-partners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 08:45:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lockheed unveils ground-launched JASSM missile, seeks European partners"
+    },
+    {
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 13:45:00 GMT",
+     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+     "source": "MarketWatch",
+     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
+     "title": "美国参议员伊丽莎白·沃伦：黄仁勋声称自己不知情，并不能让他免于责任",
+     "link": "http://stock.eastmoney.com/news/1611,202612033946836115.html",
+     "pubDate": "Thu, 03 Dec 2026 21:44:13 +0800",
+     "summary": "美国参议员伊丽莎白·沃伦：黄仁勋声称自己不知情，并不能让他免于责任。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国参议员伊丽莎白·沃伦：黄仁勋声称自己不知情，并不能让他免于责任"
+    },
+    {
+     "title": "美国初请失业金人数降至1969年以来最低水平",
+     "link": "http://finance.eastmoney.com/news/1351,202612033946834816.html",
+     "pubDate": "Thu, 03 Dec 2026 21:44:12 +0800",
+     "summary": "美国劳工部周四公布的数据显示，截至11月28日当周，首次申请失业救济人数减少1万人，降至18.1万人，为1969年以来最低水平，凸显劳动力市场保持稳定。波动性较小的四周移动平均值降至19.4万人，同样创下数十年来最低水平。尽管今年招聘活动表现不均衡，但美国整体经济中的裁员规模有限，这使得失业率保持在低位。虽然近期陆续有企业宣布裁员计划，但整体劳动力市场仍表现出显著的稳定性。续请失业金人数在截至11月21日当周增加4.4万人，达到173万人。未经季节性因素调整的数据则显示，上周首次申领失业救济金的人数大幅减少了近3.2万人，其中加利福尼亚州和得克萨斯州降幅最大。与此同时，企业仍在以温和速度增加雇",
+     "source": "东方财富股票",
+     "zh": "美国初请失业金人数降至1969年以来最低水平"
+    },
+    {
+     "title": "美国参议员伊丽莎白·沃伦：黄仁勋在国会众议院听证会上试图上演“小鹿斑比式”的表演",
+     "link": "http://stock.eastmoney.com/news/1611,202612033946833082.html",
+     "pubDate": "Thu, 03 Dec 2026 21:44:12 +0800",
+     "summary": "美国参议员伊丽莎白·沃伦：黄仁勋在国会众议院听证会上试图上演“小鹿斑比式”的表演。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国参议员伊丽莎白·沃伦：黄仁勋在国会众议院听证会上试图上演“小鹿斑比式”的表演"
+    },
+    {
+     "title": "美国参议员伊丽莎白·沃伦：（关于黄仁勋听证会）聚焦国家安全与腐败问题",
+     "link": "http://finance.eastmoney.com/news/1351,202612033946832070.html",
+     "pubDate": "Thu, 03 Dec 2026 21:43:45 +0800",
+     "summary": "美国参议员伊丽莎白·沃伦：（关于黄仁勋听证会）聚焦国家安全与腐败问题。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国参议员伊丽莎白·沃伦：（关于黄仁勋听证会）聚焦国家安全与腐败问题"
+    },
+    {
+     "title": "喻东旭：新材料原创技术支撑产业出海",
+     "link": "http://finance.eastmoney.com/news/1355,202612033946829674.html",
+     "pubDate": "Thu, 03 Dec 2026 21:43:05 +0800",
+     "summary": "“材料是工业的基础，是百业之本。”深圳市华科创智技术股份有限公司董事长兼CEO喻东旭在12月3日举办的2026企业家博鳌论坛工业出海论坛上表示， 底层材料突破是产业升级与全球竞争的底座 ，创 新材料 技术是中国企业出海的核心竞争力。 深圳市华科创智技术股份有限公司董事长兼CEO喻东旭发表演讲 喻东旭围绕 新材料 技术布局、出海实践等方面，分享一线探索经验。他介绍，华科创智产业布局分 三条曲线 推进。1.0阶段面向光电显示领域，将 纳米银 线导电膜加工为触控 传感器 与模组，应用于65寸、75寸、86寸商显场景。2.0阶段拓展 新能源 汽车 智能座舱，重点布局卷帘星空顶与智能天幕，依托 纳米银 ",
+     "source": "东方财富股票",
+     "zh": "喻东旭：新材料原创技术支撑产业出海"
     },
     {
      "title": "Build-A-Bear slides to multi-year low amid 'difficult' consumer dynamics",
@@ -2257,100 +2353,12 @@
      "zh": "Apple was one of Warren Buffett&apos;s best investments. Here&apos;s what made it special"
     },
     {
-     "title": "Wearable Devices to transfer current operations into wholly-owned subsidiary",
-     "link": "https://seekingalpha.com/news/4679128-wearable-devices-to-transfer-current-operations-into-wholly-owned-subsidiary?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 08:39:21 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Wearable Devices to transfer current operations into wholly-owned subsidiary"
-    },
-    {
-     "title": "Salesforce selloff 'harsh' as analysts look past dour Q4 guidance to AI upside",
-     "link": "https://seekingalpha.com/news/4679108-salesforce-selloff-harsh-as-analysts-look-past-dour-q4-guidance-to-ai-upside?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 08:37:46 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Salesforce selloff 'harsh' as analysts look past dour Q4 guidance to AI upside"
-    },
-    {
-     "title": "DeepSeek发布AI系统性风险管理政策",
-     "link": "http://finance.eastmoney.com/news/1416,202612033946812651.html",
-     "pubDate": "Thu, 03 Dec 2026 21:37:08 +0800",
-     "summary": "12月3日，DeepSeek官网对外披露《DeepSeek AI系统性风险管理政策摘要》，发布日期为2026年12月。 DeepSeek表示，随着 人工智能 技术与创新的快速发展，模型能力大幅跃升。越来越多的研究表明，前沿通用 人工智能 模型可能已显现出引发系统性后果的风险潜力。此类风险通常被称为系统性风险、前沿风险（以下统称“系统性风险”）。本政策旨在建立一套系统化、可操作、可演进的风险评估与管理框架，用以识别、衡量和缓解本团队在模型全生命周期中可能面临的上述系统性风险。 DeepSeek介绍，本政策系公司用于评估和管理其模型系统性风险的内部框架。公司聚焦于四类系统性风险：网络攻击、化学与生",
-     "source": "东方财富股票",
-     "zh": "DeepSeek发布AI系统性风险管理政策"
-    },
-    {
-     "title": "Ardelyx to cut 20% of workforce in organizational reset",
-     "link": "https://seekingalpha.com/news/4679129-ardelyx-stock-gains-restructuring-plans?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 08:37:06 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ardelyx to cut 20% of workforce in organizational reset"
-    },
-    {
-     "title": "Nordson declares $0.94 dividend",
-     "link": "https://seekingalpha.com/news/4679132-nordson-declares-0_94-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 08:36:55 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nordson declares $0.94 dividend"
-    },
-    {
-     "title": "初请数据公布后，美股三大股指期货短线上涨",
-     "link": "http://finance.eastmoney.com/news/1351,202612033946813986.html",
-     "pubDate": "Thu, 03 Dec 2026 21:36:51 +0800",
-     "summary": "初请数据公布后，美股三大股指 期货 短线上涨，纳指 期货 跌幅收窄至0.78%，标普500指数 期货 跌幅收窄至0.9%。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "初请数据公布后，美股三大股指期货短线上涨"
-    },
-    {
-     "title": "美国国债收益率在数据公布后维持跌势",
-     "link": "http://finance.eastmoney.com/news/1351,202612033946813166.html",
-     "pubDate": "Thu, 03 Dec 2026 21:36:51 +0800",
-     "summary": "美国国债收益率在数据公布后维持跌势，10年期美债收益率最新下跌5.22个基点，报5.024%；2年期美债收益率最新下跌5.59个基点，报4.81%。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国国债收益率在数据公布后维持跌势"
-    },
-    {
-     "title": "净利接连承压、新公司跻身大供应商，安闻科技IPO迎考",
-     "link": "http://stock.eastmoney.com/news/11215,202612033946813720.html",
-     "pubDate": "Thu, 03 Dec 2026 21:36:20 +0800",
-     "summary": "作为国内 汽车 座椅舒适系统市场份额第一的公司，安闻科技集团股份有限公司（以下简称“安闻科技”）今年向A股发起冲击，如今排队近6个月，公司深市主板IPO将于12月7日迎来上会大考。届时，这家老牌 汽车零部件 生产企业能否获得上市委放行，答案也将揭晓。梳理招股书，安闻科技存在供应商成立不久便与公司开展合作的情况。另外，在IPO闯关关键期，安闻科技2025年以及2026年前三季度 净利均出现下滑 ，并且预计2026年全年净利下滑。 引人关注的两大供应商 根据安排，安闻科技主板IPO将于12月7日步入上市委会议的“考场”。 成立于1999年的安闻科技，主营业务为 汽车 座舱舒适及安全系统的研发、生产",
-     "source": "东方财富股票",
-     "zh": "净利接连承压、新公司跻身大供应商，安闻科技IPO迎考"
-    },
-    {
-     "title": "探路者拟回购3000万元至6000万元股份",
-     "link": "http://finance.eastmoney.com/news/11215,202612033946812538.html",
-     "pubDate": "Thu, 03 Dec 2026 21:36:13 +0800",
-     "summary": "北京商报讯（记者郭秀娟王悦彤）12月3日， 探路者 发布公告称，公司拟斥资3000万元至6000万元回购公司股份，回购股份价格不超过13.76元/股，本次回购股份的用途为用于维护公司价值及股东权益。 （文章来源：北京商报）",
-     "source": "东方财富股票",
-     "zh": "探路者拟回购3000万元至6000万元股份"
-    },
-    {
-     "title": "2026酒业年终策划丨高端化改打法，渠道倒转 啤酒在分化中换挡",
-     "link": "http://finance.eastmoney.com/news/11219,202612033946812288.html",
-     "pubDate": "Thu, 03 Dec 2026 21:36:11 +0800",
-     "summary": "中国啤酒行业近年来靠产品结构升级走出了一条利润上行的曲线，而2026年这条曲线走到了需要换挡的位置。12月3日，北京商报记者梳理发现，啤酒行业总量见顶已从趋势变成常态。在大盘难以扩容的底色上，产品结构升级与消费渠道重构，成为全年行业两条最清晰的主线。2026年啤酒高端化仍在推进，但打法变了，集体提吨价的红利见顶，吨价提升带来的毛利增量不再足以覆盖销量下滑， 高端化从“提价驱动”转向“产品驱动” ，真正跑出增量的是精准卡位主流价格带的大单品。与高端化逻辑同步松动的是渠道结构，夜场和餐饮等即饮场景承压， 非即饮与即时零售快速崛起 。站在2026年末看2027年，成本上行可能把行业推回提价窗口，但竞",
-     "source": "东方财富股票",
-     "zh": "2026酒业年终策划丨高端化改打法，渠道倒转 啤酒在分化中换挡"
-    },
-    {
      "title": "“加密安全”恐慌席卷市场，纳指期货下跌，量子计算盘前普涨，比特币跌超13%，黄金涨近3%",
      "link": "https://wallstreetcn.com/articles/3787263",
      "pubDate": "Thu, 03 Dec 2026 21:35:11 +0800",
      "summary": "一场围绕加密货币安全性的恐慌迅速演变为跨资产抛售，投资者撤出风险资产、涌入避险资产，比特币单日暴跌、带动全球股市承压。 周四，美股三大股指期货短线跳水，纳指期货跌约0.7%，标普500指数期货跌超0.7%。美股量子计算概念股盘前走高，IonQ涨超9%，D-Wave Quantum涨超7%，IBM涨近4%。网络安全板块同步走强，Cloudflare涨近10%，派拓网络涨超7%，CrowdStrike涨超6%。比特币12月3日一度跌破52，000美元，单日跌幅达13%，为近期最剧烈的一次下跌。黄金上涨近3%，美国国债与德国国债同步走强。 抛售的罕见之处在于其触发因素并非行业监管或交易所风险，而是对",
      "source": "华尔街见闻",
      "zh": "“加密安全”恐慌席卷市场，纳指期货下跌，量子计算盘前普涨，比特币跌超13%，黄金涨近3%"
-    },
-    {
-     "title": "美国上周首次申领失业救济人数为18.1万人 为1969年以来最低水平",
-     "link": "http://finance.eastmoney.com/news/1345,202612033946804171.html",
-     "pubDate": "Thu, 03 Dec 2026 21:30:30 +0800",
-     "summary": "美国上周首次申领失业救济人数为18.1万人，为1969年以来最低水平。预估为19.2万人，前值为18.9万人。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "美国上周首次申领失业救济人数为18.1万人 为1969年以来最低水平"
     },
     {
      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
@@ -2377,22 +2385,6 @@
      "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
     },
     {
-     "title": "量子密码火了！A股多家公司集体发声",
-     "link": "http://finance.eastmoney.com/news/1345,202612033946802386.html",
-     "pubDate": "Thu, 03 Dec 2026 21:27:12 +0800",
-     "summary": "多家量子技术概念上市公司，集体发声！ 近期，量子技术领域迎来重大消息。八大美国科技巨头联合呼吁加速迁移至NIST后量子密码标准， Anthropic 披露针对格密码的量子攻击算法研究。量子技术概念股受到资金热捧，相关概念股股价持续走高。 12月3日盘后， 山石网科 、 国盾量子 等上市公司纷纷发布异动公告，对公司涉及的量子信息相关业务进行说明。其中，多家公司表示抗量子密码相关业务尚未形成规模化收入，对公司营业收入及利润贡献有限。 来看详情—— 国盾量子 ：量子信息领域定位为“未来产业”产业化模式尚未成熟 国盾量子 股票交易连续3个交易日内（12月1日、12月2日、12月3日）收盘价格涨幅偏离值",
-     "source": "东方财富资讯",
-     "zh": "量子密码火了！A股多家公司集体发声"
-    },
-    {
-     "title": "国投电子：关于召开2026年第四次临时股东会的通知",
-     "link": "http://www.eeo.com.cn/2026/1203/1112327.shtml",
-     "pubDate": "Thu, 03 Dec 2026 21:23:47 +0800",
-     "summary": "证券日报网讯12月3日，国投电子发布公告称，公司将于2026年12月21日召开2026年第四次临时股东会。 （编辑 吴越）",
-     "source": "经济观察网",
-     "zh": "国投电子：关于召开2026年第四次临时股东会的通知"
-    },
-    {
      "title": "花旗展望2027年美股：标普500看至8300点，周期股将接棒、芯片股“最坏时刻已过”",
      "link": "https://wallstreetcn.com/articles/3787298",
      "pubDate": "Thu, 03 Dec 2026 21:20:26 +0800",
@@ -2409,28 +2401,12 @@
      "zh": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?"
     },
     {
-     "title": "现货黄金日内涨幅扩大至3%",
-     "link": "http://finance.eastmoney.com/news/1345,202612033946776817.html",
-     "pubDate": "Thu, 03 Dec 2026 21:11:59 +0800",
-     "summary": "现货 黄金 日内涨幅扩大至3%，报3770.42美元/盎司。",
-     "source": "东方财富资讯",
-     "zh": "现货黄金日内涨幅扩大至3%"
-    },
-    {
      "title": "Tech companies give markets a scare about encryption. What investors need to know",
      "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
      "pubDate": "Thu, 03 Dec 2026 13:08:37 GMT",
      "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
      "source": "CNBC",
      "zh": "Tech companies give markets a scare about encryption. What investors need to know"
-    },
-    {
-     "title": "上交所向剑桥科技下发问询函 涉15.2亿元收购永鼎股份所持苏州鼎芯20%股权事项",
-     "link": "http://finance.eastmoney.com/news/1345,202612033946769534.html",
-     "pubDate": "Thu, 03 Dec 2026 21:07:07 +0800",
-     "summary": "上交所向 剑桥科技 (603083.SH)下发关于购买股权资产事项的问询函。公司拟以15.2亿元受让 永鼎股份 所持苏州鼎芯20%股权，交易完成后持股20.5525%。上交所要求公司就交易必要性及资金安排、标的公司业务财务情况、估值合理性、业绩条件及其他交易安排等四方面事项进一步补充披露。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "上交所向剑桥科技下发问询函 涉15.2亿元收购永鼎股份所持苏州鼎芯20%股权事项"
     },
     {
      "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
@@ -2449,20 +2425,44 @@
      "zh": "Stocks try to shrug off November’s AI scare — but bonds are still stressed out"
     },
     {
-     "title": "Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook.",
-     "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 13:01:00 GMT",
-     "summary": "Most experts expect housing-market conditions to improve in 2027, but buyers and sellers will continue to face some familiar pressures.",
-     "source": "MarketWatch",
-     "zh": "Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook."
+     "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers",
+     "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+     "pubDate": "Thu, 03 Dec 2026 12:37:19 GMT",
+     "summary": "CEO faces questions over alleged affair with suspected Chinese spy in televised Senate testimony",
+     "source": "Financial Times",
+     "zh": "Nvidia’s Jensen Huang to be grilled by US lawmakers"
     },
     {
-     "title": "12月3日东方财富财经晚报（附新闻联播）",
-     "link": "http://finance.eastmoney.com/news/1353,202612033946731838.html",
-     "pubDate": "Thu, 03 Dec 2026 21:00:07 +0800",
-     "summary": "热点聚焦 后量子密码升级： 包括 亚马逊 、 微软 、 Anthropic 、OpenAI等八家云基础设施和 人工智能 （AI）领域的科技巨头罕见地发表了一份联合声明， 敦促全球各类机构“尽快”过渡到后量子密码学 。后量子密码学，就是指能够在现有 电子 计算机 上实现并抵抗未来量子 计算机 攻击的数学密码系统。联合建议还指出，虽然目前的公钥加密技术尚未被破解，但如果等到具备容错能力的量子 计算机 出现后再采取行动，将酿成灾难性的后果。 港交所发布交易时段延长讨论文件 ： 港交所发布交易时段延长讨论文件，提交意见的截止日期为2027年1月29日。文件讨论 在现行开市时间之前增设早间交易时段（上午",
-     "source": "东方财富资讯",
-     "zh": "12月3日东方财富财经晚报（附新闻联播）"
+     "title": "The AI dilemma: should I speed or should I slow?",
+     "link": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c?syn-25a6b1a6=1",
+     "pubDate": "Thu, 03 Dec 2026 12:10:27 GMT",
+     "summary": "Investors and tech companies themselves seem confused about the answer",
+     "source": "Financial Times",
+     "zh": "The AI dilemma: should I speed or should I slow?"
+    },
+    {
+     "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+     "link": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
+     "pubDate": "Thu, 03 Dec 2026 12:09:32 GMT",
+     "summary": "Norway has ousted the chair of the Nobel Peace Prize committee, Jørgen Watne Frydnes, in an unprecedented move.",
+     "source": "CNBC",
+     "zh": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government"
+    },
+    {
+     "title": "特斯拉估值高达195倍，SpaceX若合并会不会“买贵了”？",
+     "link": "https://wallstreetcn.com/articles/3787294",
+     "pubDate": "Thu, 03 Dec 2026 20:01:49 +0800",
+     "summary": "特斯拉与SpaceX的潜在合并，真正的难题并非业务能否协同，而是交易价格能否让双方股东接受。特斯拉接近195倍的远期市盈率，与持续下调的盈利预期形成反差，SpaceX若以高溢价收购，可能需要为其估值承担过高成本。 自Elon Musk于10月20日表示两家公司董事会正研究潜在合并以来，特斯拉股价已上涨14%，在“七巨头”中表现领先，并进入标普500指数同期表现前10%。 市场押注，SpaceX的航天、卫星和人工智能业务能够为特斯拉打开新的估值空间。 但股价反弹并未改变特斯拉今年的相对弱势。该股2026年以来仍下跌3%，同期标普500指数上涨8.1%。与此同时，市场持续下调对特斯拉2027年盈利",
+     "source": "华尔街见闻",
+     "zh": "特斯拉估值高达195倍，SpaceX若合并会不会“买贵了”？"
+    },
+    {
+     "title": "启源站上月销六万辆，长安新能源增长仍待多品牌接力",
+     "link": "https://wallstreetcn.com/articles/3787296",
+     "pubDate": "Thu, 03 Dec 2026 20:00:09 +0800",
+     "summary": "长安的新能源销量继续增长，旗下品牌的表现却拉开了距离。 12月2日，长安汽车披露11月产销快报，当月销售汽车24.23万辆，同比下降14.74%；其中，新能源汽车销售14.47万辆，同比增长14.69%，占总销量的比例接近六成。 新能源已经成为销量主体，但新增规模仍未抵消其他动力车型的收缩。 分品牌看，增长主要体现在启源。 11月，启源销量达到63,853辆，连续两个月超过6万辆；深蓝销售30,088辆，阿维塔交付7,137辆。对照各品牌去年同期公布的数据，启源增长约36%，深蓝和阿维塔则分别下降约9%和49%。 启源的增长与新品投放有关。 Q06在11月销售10,398辆，上市后连续两个月破",
+     "source": "华尔街见闻",
+     "zh": "启源站上月销六万辆，长安新能源增长仍待多品牌接力"
     }
    ]
   },
