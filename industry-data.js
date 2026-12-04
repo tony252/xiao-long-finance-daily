@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 01:23:23",
+ "generated_at": "2026/12/5 01:30:51",
  "recent_days": 7,
  "industries": [
   {
@@ -9,14 +9,6 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
-    {
-     "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-     "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
-     "pubDate": "Fri, 04 Dec 2026 16:37:31 +0000",
-     "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI Re",
-     "source": "MarkTechPost",
-     "zh": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model"
-    },
     {
      "title": "Commitment tuning: Training reasoning models without annotated rationales",
      "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
@@ -248,6 +240,14 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 江宇 编辑 | 李水青 智东西12月4日报道，刚刚， 阿里正式开源Qwen4-35B-A3B，这是Qwen4系列首款开源模型。 千问上一代中小尺寸模型Qwen3.8-27B一度被开发者称为：“同级别模型之王”。在Qwen4-Max发布之前，不少开发者便开始期待Qwen4-27B的到来。此次阿里率先开源的却是一款35B参数、仅激活3B参数的MoE模型。 ▲Qwen4-Max发布时的评论区 新模型采用Qwen4新一代架构， 具备原生多模态能力 ，支持百万Token上下文窗口， 部分能力可媲美千亿参数规模的Qwen3.8-Flash系列模型。 据公开的测评集结果，在12项评测中，Q",
      "source": "智东西",
      "zh": "35B！阿里Qwen4开源首发：1/6成本更强性能，比肩千亿旗舰，18GB内存能跑"
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+     "pubDate": "Fri, 04 Dec 2026 00:35:52 +0000",
+     "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+     "source": "TechCrunch AI",
+     "zh": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
     }
    ]
   },
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Artemis III Crew Inspects Orion",
+     "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+     "pubDate": "Fri, 04 Dec 2026 17:19:39 +0000",
+     "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the",
+     "source": "NASA",
+     "zh": "Artemis III Crew Inspects Orion"
+    },
+    {
      "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
      "link": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
      "pubDate": "Fri, 04 Dec 2026 15:23:43 +0000",
@@ -1416,14 +1424,6 @@ window.INDUSTRY_DATA = {
      "summary": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
      "source": "Space.com",
      "zh": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth"
-    },
-    {
-     "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-     "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-     "pubDate": "Thu, 03 Dec 2026 19:27:00 +0000",
-     "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-     "source": "NASA",
-     "zh": "Pixels & Parcels – Managing New Mexico’s Water with Landsat"
     },
     {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
@@ -2242,12 +2242,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "非农负增长未改下周加息预判、但华尔街下调明年押注！“新美联储通讯社”：就业令人困惑，通胀仍是焦点",
+     "link": "https://wallstreetcn.com/articles/3787400",
+     "pubDate": "Sat, 05 Dec 2026 01:24:56 +0800",
+     "summary": "美国11月新增非农就业人数意外转负，但华尔街普遍仍预计美联储下周加息25个基点。真正发生变化的是后续政策路径：交易者已削减对2027年继续加息的押注，认为就业降温可能限制美联储进一步紧缩的空间。 美国劳工统计局（BLS）于12月4日周五公布的报告显示，11月美国非农就业人数减少6000，今年内第三次出现月度非农就业负增长，远不及市场预期的增加约9万人；9月和10月就业增幅合计下修7.8万人。失业率却从10月的4.1%降至4.0%，创将近两年新低；平均时薪环比涨0.2%、同比涨3.0%，均较10月放缓；劳动力参与率略为降至61.8%。 有“新美联储通讯社”之称的记者Nick Timiraos将这",
+     "source": "华尔街见闻",
+     "zh": "非农负增长未改下周加息预判、但华尔街下调明年押注！“新美联储通讯社”：就业令人困惑，通胀仍是焦点"
+    },
+    {
+     "title": "Fortinet receives upgrade due to post-quantum cryptography development: Scotiabank",
+     "link": "https://seekingalpha.com/news/4679670-fortinet-receives-upgrade-due-to-post-quantum-cryptography-development-scotiabank?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 12:23:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Fortinet receives upgrade due to post-quantum cryptography development: Scotiabank"
+    },
+    {
+     "title": "Alimentation Couche-Tard in talks to acquire Cumberland Farms",
+     "link": "https://seekingalpha.com/news/4679673-alimentation-couche-tard-in-talks-to-acquire-cumberland-farms?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 12:23:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Alimentation Couche-Tard in talks to acquire Cumberland Farms"
+    },
+    {
+     "title": "Babcock & Wilcox Enterprises slips 7% extending losing streak",
+     "link": "https://seekingalpha.com/news/4679667-babcock-wilcox-enterprises-slips-7-extending-losing-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 12:22:52 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Babcock & Wilcox Enterprises slips 7% extending losing streak"
+    },
+    {
      "title": "&apos;Pretty foolish&apos;: Elon Musk&apos;s 2026 election donations topped $500 million, FEC filings reveal",
      "link": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
      "pubDate": "Fri, 04 Dec 2026 17:20:07 GMT",
      "summary": "Elon Musk donated roughly $515 million trying to keep Republicans in power in 2026. Now, even the billionaire is questioning whether it was worth it.",
      "source": "CNBC",
      "zh": "&apos;Pretty foolish&apos;: Elon Musk&apos;s 2026 election donations topped $500 million, FEC filings reveal"
+    },
+    {
+     "title": "国际原子能机构：受影响区域已立即隔离 “由此引发的火灾已被迅速控制和扑灭”",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948146788.html",
+     "pubDate": "Sat, 05 Dec 2026 01:20:05 +0800",
+     "summary": "国际原子能机构：受影响区域已立即隔离，“由此引发的火灾已被迅速控制和扑灭”。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "国际原子能机构：受影响区域已立即隔离 “由此引发的火灾已被迅速控制和扑灭”"
+    },
+    {
+     "title": "国际原子能机构：在联系俄罗斯对口机构后获得的信息显示 萨罗夫事件发生在“涉及非核爆炸物的实验工作”期间",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948146641.html",
+     "pubDate": "Sat, 05 Dec 2026 01:20:05 +0800",
+     "summary": "国际原子能机构：在联系俄罗斯对口机构后获得的信息显示，萨罗夫事件发生在“涉及非核爆炸物的实验工作”期间。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "国际原子能机构：在联系俄罗斯对口机构后获得的信息显示 萨罗夫事件发生在“涉及非核爆炸物的实验工作”期间"
     },
     {
      "title": "Alvotech extends rally as FDA approves biosimilar to J&J’s Simponi",
@@ -2258,12 +2306,36 @@ window.INDUSTRY_DATA = {
      "zh": "Alvotech extends rally as FDA approves biosimilar to J&J’s Simponi"
     },
     {
+     "title": "报道：欧盟议员提出重组区域股票清算机制方案",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948145891.html",
+     "pubDate": "Sat, 05 Dec 2026 01:15:59 +0800",
+     "summary": "欧洲议会提议对清算所（Clearinghouse）的“互操作性（Interoperability）”提出要求，以在欧盟更广泛的市场改革中解决清算所竞争问题。 该提案要求，在存在多家清算所的市场中，各清算所必须相互建立并维持互操作性安排，但此规定不适用于衍生品交易。 该措施是一项妥协草案的一部分，草案还提议将所有清算所和中央证券存管机构（CSD）置于欧洲证券和市场管理局（ESMA）的统一监管之下。 （文章来源：华尔街见闻）",
+     "source": "东方财富股票",
+     "zh": "报道：欧盟议员提出重组区域股票清算机制方案"
+    },
+    {
      "title": "印尼塞梅鲁火山喷发 火山灰柱高约1300米",
      "link": "https://finance.eastmoney.com/news/1351,202612053948145522.html",
      "pubDate": "Sat, 05 Dec 2026 01:13:03 +0800",
      "summary": "据印尼火山地质减灾中心消息，当地时间12月4日23时06分，位于印尼东爪哇省的塞梅鲁火山发生喷发，火山灰柱高约1300米，喷发目前仍在持续。 印尼火山地质减灾中心提醒民众不要进入火山口周边5公里半径范围，以及东南方向沿河13公里范围内的危险区域，并警惕火山碎屑流、熔岩崩塌和火山泥石流等风险。 （文章来源：央视新闻）",
      "source": "东方财富股票",
      "zh": "印尼塞梅鲁火山喷发 火山灰柱高约1300米"
+    },
+    {
+     "title": "Gemini：我们确信椭圆曲线密码体系并未被攻破",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948145995.html",
+     "pubDate": "Sat, 05 Dec 2026 01:11:35 +0800",
+     "summary": "Gemini：我们确信椭圆曲线密码体系并未被攻破。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "Gemini：我们确信椭圆曲线密码体系并未被攻破"
+    },
+    {
+     "title": "欧盟委员会执行副主席里贝拉：将于周一就并购公告举行新闻发布会",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948146187.html",
+     "pubDate": "Sat, 05 Dec 2026 01:10:49 +0800",
+     "summary": "欧盟委员会执行副主席里贝拉：将于周一就并购公告举行新闻发布会，重点可能聚焦更新后的并购指引。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "欧盟委员会执行副主席里贝拉：将于周一就并购公告举行新闻发布会"
     },
     {
      "title": "Standard Chartered halves long-term Bitcoin forecasts",
@@ -2298,76 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "CFTC approves prediction market rule on event contracts seen as contrary to public interest"
     },
     {
-     "title": "IREN receives Buy rating as its $4B ARR target remains within reach: Citi",
-     "link": "https://seekingalpha.com/news/4679664-iren-receives-buy-rating-as-its-4b-arr-target-remains-within-reach-citi?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 12:07:55 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "IREN receives Buy rating as its $4B ARR target remains within reach: Citi"
-    },
-    {
-     "title": "【调研快报】华润微接待天风证券等47家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612053948142463.html",
-     "pubDate": "Sat, 05 Dec 2026 01:06:10 +0800",
-     "summary": "华润微 12月1日公告称， 11月25日 接待 天风证券 等47家机构 调研。 接待人员包括 华润微 电子 董事、财务总监、董秘 吴国屹, 华润微 电子 董事会办公室主任 沈筛英。 公司就以下问题进行了回复： 问题一:请问四季度以来各终端景气度变化情况?如何展望明年的可持续性? 答:四季度以来,光伏储能、 汽车 电子 、工业控制、AI 数据中心 等领域需求持续放量,相关订单保持饱满,部分产品需求已超过公司现有产能; 消费电子 终端则需求平缓。考虑到 半导体 行业的长期增长逻辑、本轮 AI 驱动的需求结构,以及公司在... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资",
-     "source": "东方财富股票",
-     "zh": "【调研快报】华润微接待天风证券等47家机构调研"
-    },
-    {
-     "title": "We’re in a ‘mind the gap’ moment in AI spending and revenue amid OpenAI concerns – strategist",
-     "link": "https://seekingalpha.com/news/4679666-we-re-in-a-mind-the-gap-moment-in-ai-spending-and-revenue-amid-openai-concerns-strategist?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 12:06:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "We’re in a ‘mind the gap’ moment in AI spending and revenue amid OpenAI concerns – strategist"
-    },
-    {
-     "title": "【调研快报】华测检测接待兴证全球基金等117家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612053948142289.html",
-     "pubDate": "Sat, 05 Dec 2026 01:05:58 +0800",
-     "summary": "华测检测 11月30日公告称， 11月27日 接待兴证全球基金 等117家机构 调研。 接待人员包括副总裁、董事会秘书 姜华,证券事务代表 欧瑾,投关负责人 简金英。 公司就以下问题进行了回复： 1、能否介绍一下医药医学板块前三季度经营签单情况、四季度及明年的业绩展望,同时对比同行,板块核心差异化竞争力主要体现在哪些方面? 答:前三季度医药医学板块整体增长较快,签单态势向好。其中 CRO 业务、上海质量研究平台签单均实现大幅增长,客户审计明显增加,顺利导入多家国际客户; 医疗器械 板块签单增长... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担",
-     "source": "东方财富股票",
-     "zh": "【调研快报】华测检测接待兴证全球基金等117家机构调研"
-    },
-    {
-     "title": "【调研快报】汇川技术接待前海人寿等322家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612053948142156.html",
-     "pubDate": "Sat, 05 Dec 2026 01:05:04 +0800",
-     "summary": "汇川技术 11月30日公告称， 11月26日 接待前海人寿 等322家机构 调研。 接待人员包括董事、副总裁、董事会秘书 宋君恩,投资者关系总监 王兴苒,投资者关系经理 张键明。 公司就以下问题进行了回复： 1、通用自动化业务的增长是否具备可持续性? 回复:今年以来,公司通用自动化订单同比实现较好增长,拉动需求的驱动因素主要为:一是AI产业链、人形 机器人 、储能等新兴产业带来新增量;二是 锂 电、机床、3C、 工程机械 电动化等行业多点回暖;三是国内设备出口竞争力提升叠加高端领域国产替代持续推进。本轮订单增... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，",
-     "source": "东方财富股票",
-     "zh": "【调研快报】汇川技术接待前海人寿等322家机构调研"
-    },
-    {
-     "title": "古巴国家主席谴责飞机公然侵犯古巴领空",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948142057.html",
-     "pubDate": "Sat, 05 Dec 2026 01:03:35 +0800",
-     "summary": "古巴国家主席迪亚斯-卡内尔4日在社交媒体发文，谴责有飞机公然侵犯古巴领空，并飞过人口密集的城市区域。 迪亚斯-卡内尔表示，这一行为发生在针对古巴的敌对行动不断升级的背景下，是明显的“挑衅”，危及古巴安全和领土完整。 综合 当地社交媒体信息及目击者的说法，当天早些时候，一架小型飞机低空高速掠过古巴首都哈瓦那，并散发反古传单。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "古巴国家主席谴责飞机公然侵犯古巴领空"
-    },
-    {
-     "title": "Midday Need to Know: Jobs edge lower, Nvidia delays 10-Q and more",
-     "link": "https://seekingalpha.com/news/4679657-midday-need-to-know-jobs-edge-lower-nvidia-delays-10-q-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 12:02:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Midday Need to Know: Jobs edge lower, Nvidia delays 10-Q and more"
-    },
-    {
      "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
      "link": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
      "pubDate": "Fri, 04 Dec 2026 17:01:00 GMT",
      "summary": "Cheniere Energy, Astera Labs and Atlassian are among the large eligible contenders.",
      "source": "MarketWatch",
      "zh": "S&P 500 changes are coming. These companies are top picks to join the index."
-    },
-    {
-     "title": "英国10年期国债收益率在非农日跌约8个基点",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948142372.html",
-     "pubDate": "Sat, 05 Dec 2026 01:00:42 +0800",
-     "summary": "周五（12月4日）欧市尾盘，英国10年期国债收益率跌7.8个基点，报5.181%，本周累计下跌0.7个基点。 两年期英债收益率跌5.3个基点，报4.907%，美国非农就业报告发布时显著扩大跌幅、刷新日低至4.898%，本周累计上涨2.7个基点。 30年期英债收益率累跌3个基点，报5.622%；50年期英债收益率累跌1.5个基点，报5.032%。 2/10年期英债收益率利差累跌3.526个基点，报+27.086个基点。 （文章来源：华尔街见闻）",
-     "source": "东方财富股票",
-     "zh": "英国10年期国债收益率在非农日跌约8个基点"
     },
     {
      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
@@ -2472,14 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "OpenAI收入增长不及内部目标的消息，再度引发市场对人工智能交易可持续性的担忧，全球股市、贵金属和加密货币普遍承压。 周五，美国11月非农就业数据公布后，美债收益率进一步走低，10年期美债收益率日内一度下行逾6个基点，美元指数短线跳水，跌破105，日内跌幅约0.04%。 美股盘初，标普500指数跌0.73%，道琼斯工业平均指数跌0.03%，纳斯达克综合指数跌1.59%，纳斯达克100指数跌1.7%。 个股方面，英伟达跌7.8%，报道称该公司推迟递交10-Q报告。CoreWeave、Cerebras系统、Nebius集团、希捷科技、西部数据、SK海力士ADR、甲骨文、台积电等至多跌10%。量子",
      "source": "华尔街见闻",
      "zh": "非农远逊预期，美债收益率下行，美股科技大跌，英伟达重挫8%，量子计算回撤"
-    },
-    {
-     "title": "Thunes to buy Januar for cross-border stablecoin and fiat interoperability",
-     "link": "https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 04 Dec 2026 14:45:00 GMT",
-     "summary": "Cross-border money movement company Thunes has agreed to buy European digital asset and payment infrastructure provider Januar. Financial terms were not disclosed.",
-     "source": "Finextra",
-     "zh": "Thunes to buy Januar for cross-border stablecoin and fiat interoperability"
     }
    ]
   },
