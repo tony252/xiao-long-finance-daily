@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 07:21:33",
+ "generated_at": "2026/12/6 07:54:42",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,62 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "特斯拉美国调价：Model Y L 贵了 2000 美元，Cybertruck 订购定金涨至四倍",
+     "link": "https://www.ithome.com/1/037/574.htm",
+     "pubDate": "Sat, 05 Dec 2026 23:35:36 GMT",
+     "summary": "IT之家 12 月 6 日消息，特斯拉在美国上调了两款热门车型的售价。Model Y L 首发版价格上涨 2,000 美元 （现汇率约合 13,361 元人民币） ，Cybertruck 的不可退还下单费则涨至原来的四倍。 这款首发版 Model Y L 如今售价 63,990 美元 （现汇率约合 42.7 万元人民币） ，此前为 61,990 美元 （现汇率约合 41.4 万元人民币） 。新订单预估交付时间为 2027 年 2 月至 4 月。 特斯拉于今年七月在美国推出了六座版 Model Y L，比普通 Model Y 长约 7 英寸 （IT之家注：约 17.8 厘米） ，采用三排座椅、2",
+     "source": "IT之家",
+     "zh": "特斯拉美国调价：Model Y L 贵了 2000 美元，Cybertruck 订购定金涨至四倍"
+    },
+    {
+     "title": "池州把长江用成了一条传送带：只往外送石头，不往里带订单",
+     "link": "https://www.huxiu.com/article/4911239.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 07:33:19 +0800",
+     "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明「城市产业资本观察」每期看一座城市：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。 池州港的石灰石装船是封闭作业，矿石从矿山那头一路走皮带廊道，直接落到船仓口，卸下去的时候带起一层白灰，风一吹能飘到半条街外。装完一船，船顺着水往下游开，去芜湖、去南京、去上海的工地，回来的时候多半是空的。 2025年，池州港吞进吐出16073万吨货，比上年多了7.5%；同一年，这个港的集装箱吞吐量是18537标箱，摊到每天，不到五十一个。 一头是按亿吨算的散货，一头是按万箱算的箱子。这两个数放在一起，能看出这座城把长",
+     "source": "虎嗅",
+     "zh": "池州把长江用成了一条传送带：只往外送石头，不往里带订单"
+    },
+    {
+     "title": "网友称自己华硕游戏本送修百思买后 4TB SSD 被调包为 1TB，已向警方报案维权",
+     "link": "https://www.ithome.com/1/037/573.htm",
+     "pubDate": "Sat, 05 Dec 2026 23:32:51 GMT",
+     "summary": "IT之家 12 月 6 日消息，据外媒 Tom’s Hardware 报道，一名 Reddit 用户 Zeddexs 近日发帖称，他于 11 月 11 日将自己的 2025 款华硕 ROG Zephyrus G16 游戏本送往百思买（Best Buy）进行保修维修后，机身内一块 4TB 三星 M.2 SSD 不翼而飞。 ▲ 图源 Reddit 该用户表示，自己在维修完成取回笔记本时，现场技术人员告知他“设备已经恢复正常”。由于维修过程中系统被重置，他需要连接 Wi-Fi 才能完成 Windows 初始设置， 因此其决定回家再 完成系统配置，并没有妥当检查笔记本内部硬件 。 回家后，u/Zedd",
+     "source": "IT之家",
+     "zh": "网友称自己华硕游戏本送修百思买后 4TB SSD 被调包为 1TB，已向警方报案维权"
+    },
+    {
+     "title": "巴菲特：半生鳄鱼，半生管家",
+     "link": "https://www.huxiu.com/article/4911238.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 07:29:30 +0800",
+     "summary": "本文来自微信公众号： 穷奇商业 ，作者：穷奇 2026年11月16日，沃伦·巴菲特把6,150股伯克希尔·哈撒韦A类股转换为9,225,000股B类股，捐给四家与家人有关的基金会。 按11月13日收盘价估算，这批股票约合55亿美元。SEC文件显示，捐赠完成后，他仍持有182,140股A类股和1,162股B类股。 他在公告中表示，剩余股份最终也会在2034年12月31日前捐给这四家基金会。他希望每年的拨款越来越多，但能否做到，要看股市情况。 十五天后，2026年12月1日，巴菲特去世，享年96岁。 从1956年亲友交到他手上的10.5万美元，到晚年那笔千亿美元级的股票，他用七十年聚起一笔财富，又",
+     "source": "虎嗅",
+     "zh": "巴菲特：半生鳄鱼，半生管家"
+    },
+    {
+     "title": "这座城把铜炼到世界第一，加工费归零，上半年固投也降了三成",
+     "link": "https://www.huxiu.com/article/4911237.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 07:29:15 +0800",
+     "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明「城市产业资本观察」每期看一座城市：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。 长江南岸的铜陵港，抓斗是闭合式的，一斗下去抓起来的是湿漉漉的铜精矿，从秘鲁、智利、印尼的船上卸下来，落进料仓。这些矿石含铜两成到三成，颜色发暗，看着像湿沙。它们进闪速炉，出阳极铜，再进电解槽，出阴极铜，一船矿变成一垛铜，前后十来天。 2025年，本地那家铜企炼出195.48万吨阴极铜，产能突破220万吨，登顶世界第一；全国铜产业营收的10.8%，落在这三千平方公里的地方。 另一头是另一个数：2026年上半年，铜陵固定",
+     "source": "虎嗅",
+     "zh": "这座城把铜炼到世界第一，加工费归零，上半年固投也降了三成"
+    },
+    {
+     "title": "IT早报 1206：英伟达 CEO 黄仁勋将再赴国会作证；CR450 动车组完成设计定型；比特币创 3 年来最低价格；英特尔确认多代 CPU 存在超线程硬件缺陷...",
+     "link": "https://www.ithome.com/1/037/572.htm",
+     "pubDate": "Sat, 05 Dec 2026 23:21:26 GMT",
+     "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 6 日星期日，今天的重要科技资讯有： 1. 路透社：英伟达 CEO 黄仁勋 12 月 10 日将再赴国会作证 路透社 12 月 5 日发布博文，报道称英伟达首席执行官黄仁勋将于 12 月 10 日出席美国众议院情报委员会举行的闭门听证会。>> 查看详情 2. 国际领先！全球最快的中国高铁列车 CR450 完成设计定型 专家表示，CR450 动车组攻克了全要素轻量化、整车综合减阻、减振降噪等 10 项关键技术，推动整车层面系统集成创新，实现技术、装备、标准、产业的全链条创新，运营速度、运行能耗、车内噪声、制动距离等主要指标国际领先。>> ",
+     "source": "IT之家",
+     "zh": "IT早报 1206：英伟达 CEO 黄仁勋将再赴国会作证；CR450 动车组完成设计定型；比特币创 3 年来最低价格；英特尔确认多代 CPU 存在超线程硬件缺陷..."
+    },
+    {
+     "title": "特斯拉 Robovan 造型移动餐车将入驻部分超级充电站，充电时可吃千兆汉堡",
+     "link": "https://www.ithome.com/1/037/571.htm",
+     "pubDate": "Sat, 05 Dec 2026 23:20:18 GMT",
+     "summary": "IT之家 12 月 6 日消息，本周特斯拉 2026 年股东大会上，一个颇为特别的展品是一台外观模仿 Robovan 的特斯拉移动餐厅。它不会只在活动现场亮相，特斯拉充电业务主管马克斯 · 德泽赫（Max de Zegher）表示，公司计划把它布置到超级充电站。 IT之家注意到，马克斯 · 德泽赫当地时间 12 月 4 日在 X 平台回复用户 @BLKMDL3 发布的现场视频时写道：“我们打算在部分超级充电站投放它，让大家充电的时候能吃上美味食物。” 这个厨房被安置在一台 Robovan 造型的拖车上，由 Cybertruck 牵引，车身外侧带有特斯拉餐厅标识。拖车一侧的大板向上翻开，里面是全",
+     "source": "IT之家",
+     "zh": "特斯拉 Robovan 造型移动餐车将入驻部分超级充电站，充电时可吃千兆汉堡"
+    },
+    {
      "title": "中国首个，哈尔滨工程大学深海机器人研究院成立",
      "link": "https://www.ithome.com/1/037/570.htm",
      "pubDate": "Sat, 05 Dec 2026 23:13:15 GMT",
@@ -1762,44 +1818,12 @@ window.INDUSTRY_DATA = {
      "zh": "美国监管机构驳回召回 220 万辆特斯拉请愿：无证据显示车辆存在非预期加速问题，事故多为驾驶员操作失误"
     },
     {
-     "title": "育碧确认《雷曼：起源》增强版不单独发售，玩家若想游玩则必须购买《雷曼：传奇再叙》游戏",
-     "link": "https://www.ithome.com/1/037/568.htm",
-     "pubDate": "Sat, 05 Dec 2026 23:05:41 GMT",
-     "summary": "IT之家 12 月 6 日消息，育碧近日推出《雷曼：传奇再叙（Rayman Legends Retold）》游戏，本作还附带 《雷曼：起源》增强版 ，这是对 2011 年原作的重制版本，支持 4K 60 FPS 运行，同时提供新的收集品、奖励内容，并改善手柄触觉反馈支持。 目前，育碧品牌制作人 Loïc Gounon 在接受采访时确认， 《雷曼：起源》增强版 目前不会单独发售。他表示， 育碧现阶段希望该版本仅作为《雷曼：传奇再叙》的附带内容推出，如果玩家只想体验其中附带的《雷曼：起源增强版》，就只能通过购买《雷曼：传奇再叙》获得 。 Gounon 进一步解释称，《雷曼：起源》增强版的诞生，主要",
-     "source": "IT之家",
-     "zh": "育碧确认《雷曼：起源》增强版不单独发售，玩家若想游玩则必须购买《雷曼：传奇再叙》游戏"
-    },
-    {
      "title": "具身公司的桌子要被掀翻了",
      "link": "https://www.huxiu.com/article/4910294.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 07:02:12 +0800",
      "summary": "出品｜虎嗅科技组 作者｜易玉琴 编辑｜苗正卿 头图｜视觉中国 &ldquo;凛冬将至。&rdquo; 11月9日，在美国机器人学习大会（CoRL）上，英伟达机器人研究负责人Jim Fan调侃道。 他借用心理学中的&ldquo;悲伤五阶段&rdquo;，形容机器人研究者面对GPT-6 Astra时的心态变化：从否认、愤怒，到讨价还价、沮丧，最后接受现实。 玩笑背后，是具身智能行业真实的焦虑。今年9月，Astra展现出直接操控机器人的能力，打乱了具身智能行业原有的技术节奏。 而就在Jim Fan发表演讲的同一天，Anthropic又给行业带来了一点震撼。 其最新发布的Claude Fable 5.",
      "source": "虎嗅",
      "zh": "具身公司的桌子要被掀翻了"
-    },
-    {
-     "title": "马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用",
-     "link": "https://www.ithome.com/1/037/567.htm",
-     "pubDate": "Sat, 05 Dec 2026 23:00:52 GMT",
-     "summary": "IT之家 12 月 6 日消息，在特斯拉 2026 年年度股东大会上，埃隆 · 马斯克（Elon Musk）表示，目前在 AI4 上运行的 FSD 软件，效率相比去年年初提升了约十倍，而且特斯拉尚未摸到这块芯片的性能上限。 马斯克说：“很多时候我都觉得，AI4 的潜力已经被榨干，再也挖不出更多性能了。”但他补充道，每一次，工程团队都能找到办法把性能再翻一倍。 马斯克表示，性能提升来自模型训练。特斯拉投入的训练算力越多，车载模型运行效率就越高。他称，特斯拉拥有的人工智能训练算力，比其余所有汽车厂商加起来还要多，大概是行业总和的十倍，这也是特斯拉最大的支出项目之一。 IT之家注意到，FSD v15",
-     "source": "IT之家",
-     "zh": "马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用"
-    },
-    {
-     "title": "国产 9000 公斤级涡扇发动机首次亮相中国航展，具备完全自主知识产权",
-     "link": "https://www.ithome.com/1/037/566.htm",
-     "pubDate": "Sat, 05 Dec 2026 22:58:38 GMT",
-     "summary": "IT之家 12 月 6 日消息，据央视新闻今日报道，第十六届中国航展即将开幕，一款 9000 公斤级中等推力涡扇发动机首次在中国航展亮相。 这是中国航空发动机集团此次展出的又一强劲“中国心”。 它由我国自主研制，具备完全自主知识产权 ，是我国航空发动机自主创新和系列化发展的最新成果之一。 报道称，这款发动机动力强劲，性能出众，既能够适应不同地域和复杂环境，还可以根据不同任务进行系列化、谱系化改进改型， 推力覆盖 8000 至 10000 公斤力 。 中国航发集团展台现场讲解孙京臣：这款发动机， 天上、海上等复杂环境都能够从容应对 ，是一个标准的“多边形”战士。它的成功研制，也标志着我国中等推力",
-     "source": "IT之家",
-     "zh": "国产 9000 公斤级涡扇发动机首次亮相中国航展，具备完全自主知识产权"
-    },
-    {
-     "title": "安伯尼克展示品牌旗下首款竖屏骁龙掌机 RG 47G1，搭载骁龙 G1 Gen 2 芯片",
-     "link": "https://www.ithome.com/1/037/565.htm",
-     "pubDate": "Sat, 05 Dec 2026 22:55:55 GMT",
-     "summary": "IT之家 12 月 6 日消息，安伯尼克（Anbernic）现已发布视频，展示了旗下即将推出的 RG 47G1 掌机。这款竖屏 Android 掌机搭载高通骁龙处理器，支持模拟运行 PS2、任天堂 GameCube、Wii U、Wii 等多个平台的游戏。 RG 47G1 并非安伯尼克推出的首款竖屏掌机，不过它是该品牌首款搭载高通骁龙处理器的竖屏掌机。其采用对称式摇杆设计，搭载骁龙 G1 Gen 2 芯片，与安伯尼克 RG 55G1 以及 Retroid Pocket Classic 使用相同处理器。 参考介绍视频，该机可流畅运行《茶杯头》的 PC 版本、《神之手》《最终幻想 X》和《战神 2》",
-     "source": "IT之家",
-     "zh": "安伯尼克展示品牌旗下首款竖屏骁龙掌机 RG 47G1，搭载骁龙 G1 Gen 2 芯片"
     },
     {
      "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
@@ -1826,10 +1850,34 @@ window.INDUSTRY_DATA = {
      "zh": "乐清 1940 亿元的家底，六成以上的增长来自同一个行业"
     },
     {
+     "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+     "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+     "pubDate": "Sat, 05 Dec 2026 22:28:18 +0000",
+     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 6 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models"
+    },
+    {
+     "title": "Literature and History: Assyriology, Religious Studies, and Classics",
+     "link": "https://literatureandhistory.com/previous-seasons/",
+     "pubDate": "Sat, 05 Dec 2026 22:25:50 +0000",
+     "summary": "Article URL: https://literatureandhistory.com/previous-seasons/ Comments URL: https://news.ycombinator.com/item?id=50778558 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Literature and History: Assyriology, Religious Studies, and Classics"
+    },
+    {
+     "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+     "link": "https://d20bench.com",
+     "pubDate": "Sat, 05 Dec 2026 21:38:56 +0000",
+     "summary": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 8 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
+    },
+    {
      "title": "RSS Still Works",
      "link": "https://toolbox.rss.here.now/",
      "pubDate": "Sat, 05 Dec 2026 21:37:19 +0000",
-     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 146 # Comments: 54",
+     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 180 # Comments: 74",
      "source": "Hacker News",
      "zh": "RSS Still Works"
     },
@@ -1837,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Royal Society Publishing Photography Competition Finalists 2026",
      "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
      "pubDate": "Sat, 05 Dec 2026 21:37:08 +0000",
-     "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 24 # Comments: 1",
+     "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 29 # Comments: 3",
      "source": "Hacker News",
      "zh": "Royal Society Publishing Photography Competition Finalists 2026"
     },
@@ -1845,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenBridge, a modern standard for industrial UIs",
      "link": "https://www.openbridge.no",
      "pubDate": "Sat, 05 Dec 2026 21:31:51 +0000",
-     "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 70 # Comments: 8",
+     "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 110 # Comments: 14",
      "source": "Hacker News",
      "zh": "OpenBridge, a modern standard for industrial UIs"
     },
@@ -1856,30 +1904,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Information : Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew &nbsp; &mdash;&nbsp; Earlier this year, SoftBank Group acquired the U.S. corporate entity of SkyVault AI, a young data center company l",
      "source": "Techmeme",
      "zh": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)"
-    },
-    {
-     "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-     "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-     "pubDate": "Sat, 05 Dec 2026 21:20:56 +0000",
-     "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 90 # Comments: 25",
-     "source": "Hacker News",
-     "zh": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors"
-    },
-    {
-     "title": "I'm Archiving the GTK Bindings",
-     "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
-     "pubDate": "Sat, 05 Dec 2026 21:14:57 +0000",
-     "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601 Comments URL: https://news.ycombinator.com/item?id=50777899 Points: 36 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "I'm Archiving the GTK Bindings"
-    },
-    {
-     "title": "Science Fiction for People Who Hate Science Fiction",
-     "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-     "pubDate": "Sat, 05 Dec 2026 21:10:19 +0000",
-     "summary": "Article URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/ Comments URL: https://news.ycombinator.com/item?id=50777858 Points: 35 # Comments: 36",
-     "source": "Hacker News",
-     "zh": "Science Fiction for People Who Hate Science Fiction"
     },
     {
      "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -1914,14 +1938,6 @@ window.INDUSTRY_DATA = {
      "zh": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package"
     },
     {
-     "title": "汽车出口专列破万，铁路运车的生意变天了",
-     "link": "https://www.huxiu.com/article/4911233.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 00:57:37 +0800",
-     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 11月19日，一列装载203辆国产新能源汽车的专列从郑州国际陆港驶出。这批车将在上海港换装滚装船，预计14天后抵达澳大利亚。 这是中国铁路开行的第1万列商品汽车出口专列。第一个5000列走了约四年，第二个5000列用了不到两年。 中国汽车工业协会数据显示，2026年前10个月，中国汽车出口927.1万辆，同比增长65.1%，连续5个月单月突破100万辆。同一时期，国内汽车销量同比下降22.9%。 内需放缓叠加外需扩张，大量整车涌向沿海港口与边境口岸。交通运输部11月24日披露，今年以来铁路承运出口商品汽车已超过203.5万辆，同比增长79",
-     "source": "虎嗅",
-     "zh": "汽车出口专列破万，铁路运车的生意变天了"
-    },
-    {
      "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
      "link": "https://www.techmeme.com/261205/p11#a261205p11",
      "pubDate": "Sat, 05 Dec 2026 11:45:01 -0500",
@@ -1936,14 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
      "source": "TechCrunch",
      "zh": "Pebble’s $75 ring puts AI agents at your fingertips"
-    },
-    {
-     "title": "缝隙与中心：从《两京十五日》的骂声，到于谦的那行字",
-     "link": "https://www.huxiu.com/article/4911230.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 00:14:01 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：知止斋主 这几天《两京十五日》开播，舆论场里吵成一片。有朋友问我怎么看，我点开看了几集，没能看下去。 镜头里，大明皇太孙穿着剪裁合体的衣裳，在运河船头飞身搏杀，一边躲避神出鬼没的刺客，一边对着市井小民流露悲天悯人的少年热忱。那种说不出的别扭感，让人很难在屏幕前坐住。 网上的争吵大抵分作两派：骂的人嫌它糟蹋历史，护的人觉得看剧图个消遣，拿《明史》当尺子量未免太学究气。 其实，较真与宽容都没踩到痛处。真正悬在半空的问题是：一部通俗作品向历史借火的时候，究竟能借走多少传奇，又必须替古人留下多少分寸？ 谈历史改编，总得先分清“与史不合”和“与理不合”。 与史不",
-     "source": "虎嗅",
-     "zh": "缝隙与中心：从《两京十五日》的骂声，到于谦的那行字"
     },
     {
      "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。天问二号探测器于 2025 年 5 月 29 日发射，2026 年 7 月 1 日与小行星交会。在 2027 年 4 月启程返回地球前，天问二号将继续实施采样和科学探测。",
      "source": "Solidot",
      "zh": "天问二号完成首次小行星采样"
-    },
-    {
-     "title": "加州居民有权要求与大公司的真人客服对话",
-     "link": "https://www.solidot.org/story?sid=86086",
-     "pubDate": "Sat, 05 Dec 2026 21:13:29 +0800",
-     "summary": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI 生成的。法律规定对首次违规行为最高可处以 5000 美元罚款，此后每次违规最高可处以 1 万美元罚款。该法案由众议员 R",
-     "source": "Solidot",
-     "zh": "加州居民有权要求与大公司的真人客服对话"
     }
    ]
   },
@@ -1993,6 +1993,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How to resize and annotate an image on Mac Preview",
+     "link": "https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview/",
+     "pubDate": "Sat, 05 Dec 2026 23:45:00 +0000",
+     "summary": "If you're using a Mac and need to do some basic image editing, it's likely that you can accomplish it right in the Preview app.",
+     "source": "Engadget",
+     "zh": "How to resize and annotate an image on Mac Preview"
+    },
+    {
+     "title": "Clear cache vs. clear storage on Android: What's the difference?",
+     "link": "https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/",
+     "pubDate": "Sat, 05 Dec 2026 23:30:00 +0000",
+     "summary": "You can clear data for Android apps in two different ways, but be sure you understand what you're erasing before you do.",
+     "source": "Engadget",
+     "zh": "Clear cache vs. clear storage on Android: What's the difference?"
+    },
     {
      "title": "The pros and cons of overclocking your PC's GPU",
      "link": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
@@ -2024,22 +2040,6 @@ window.INDUSTRY_DATA = {
      "summary": "External antennas aren't always the better choice.",
      "source": "Engadget",
      "zh": "External vs. internal antenna: Does it really matter which your router uses?"
-    },
-    {
-     "title": "Android 17 lets you customize your phone's lock screen to your heart's desire – here's how",
-     "link": "https://www.engadget.com/2332186/android-17-phone-lock-screen-customization-guide/",
-     "pubDate": "Sat, 05 Dec 2026 21:45:00 +0000",
-     "summary": "Every Android phone is a little different, but they all offer extensive customization options.",
-     "source": "Engadget",
-     "zh": "Android 17 lets you customize your phone's lock screen to your heart's desire – here's how"
-    },
-    {
-     "title": "Why you probably shouldn't put your laptop in airplane seat pockets",
-     "link": "https://www.engadget.com/2332330/why-not-put-laptop-in-airplane-seat-pocket/",
-     "pubDate": "Sat, 05 Dec 2026 21:30:00 +0000",
-     "summary": "There are better places to store your laptop on a plane than the seatback pocket. A bit more effort will keep it clean and safe.",
-     "source": "Engadget",
-     "zh": "Why you probably shouldn't put your laptop in airplane seat pockets"
     },
     {
      "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
@@ -2242,52 +2242,76 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "【早报】字节Seed：国产卡未来会为大规模训练提供关键支撑；台积电：公司已没有额外晶圆产能可供分配",
-     "link": "https://finance.eastmoney.com/news/1354,202612063948478663.html",
-     "pubDate": "Sun, 06 Dec 2026 07:00:00 +0800",
-     "summary": "宏观新闻 1、中法高级别经济财金对话中方牵头人、国务院副总理何立峰5日应约同对话法方牵头人、法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话，就近期中法经济财金合作和双方共同关心的问题深入交换意见。何立峰表示，中方愿与法方加强经济财金领域交流合作，为中法中欧经贸关系发展注入稳定性。 2、中国人民 银行 副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议并发表主旨演讲。他表示，今年以来中国经济展现强劲韧性和活力，内需结构持续改善，外需走势保持稳健；“十五五”期间中方将进一步扩大有效内需，大力提振消费。中国人民 银行 将持续推进货币政策框架转型，完善利率体系，丰富货币政策工具",
+     "title": "【大宗周刊】供应链服务的下一站：从规模竞逐走向价值重排，从通道套利走向产业深耕",
+     "link": "https://finance.eastmoney.com/news/1352,202612063948480585.html",
+     "pubDate": "Sun, 06 Dec 2026 07:43:52 +0800",
+     "summary": "近日，商务部等8部门联合印发《服务贸易发展“十五五”规划》（简称《规划》）。7个方面25项重点任务、5个专栏10项专项行动，这份《规划》被视为服务贸易领域的具体“施工图”。《规划》没有设定量化规模指标，而是把政策重心投向结构优化、竞争力提升、制度环境完善。 把行业现实写进政策 2026年大宗商品市场最突出的特征，是“供强需弱”。不少大宗商品企业营收规模可观，利润率却十分微薄。靠流通、贸易赚差价的模式，在当前宏观经济形势与微观经营形势下已全面失效。面对企业的现实压力，《规划》没有设定规模指标，转而以优化结构、提升竞争力、完善制度环境三组定性目标为政策重心。中国 物流 学会副会长、中国人民大学商学",
      "source": "东方财富股票",
-     "zh": "【早报】字节Seed：国产卡未来会为大规模训练提供关键支撑；台积电：公司已没有额外晶圆产能可供分配"
+     "zh": "【大宗周刊】供应链服务的下一站：从规模竞逐走向价值重排，从通道套利走向产业深耕"
     },
     {
-     "title": "国产储能产品走俏海外 订单按小时调度发货",
-     "link": "https://finance.eastmoney.com/news/11219,202612063948478214.html",
-     "pubDate": "Sun, 06 Dec 2026 06:57:57 +0800",
-     "summary": "临近年底，广东深圳储能企业迎来集中出货高峰，便携储能、家庭储能产品在欧洲、北美等市场持续热销，部分品类出现脱销。火热行情快速传导至生产端，企业满负荷运转、两班倒赶交付，部分企业 订单已排至明年一季度 。 按小时调度发货 国产储能产品海外市场多点开花 在深圳一家储能企业的 物流 区，一批便携储能产品正集中装车，赶最近的船期发往海外。这是客户在原订单交付后追加的补货单，这样的加急发货近期已成常态。 华宝新能 产品中心高级总监谢红伟介绍，今年是公司历史上销售最好的年份，核心市场欧洲已处于脱销状态， 物流 发运节奏从原来的按天排班，收紧到 按小时调度 ，这批货物将直达 盐田港 ，发往德国。 线下 港口",
+     "title": "秘密运油，昨晚5艘油轮爆炸！胡塞武装呼吁所有投资者和资本持有人离开沙特！油价多空拉锯",
+     "link": "https://finance.eastmoney.com/news/11233,202612063948480654.html",
+     "pubDate": "Sun, 06 Dec 2026 07:42:00 +0800",
+     "summary": "早上好，一起来看新鲜资讯。 伊朗：5艘油轮在霍尔木兹海峡以东海域发生爆炸 据央视报道，当地时间12月5日晚，伊朗伊斯兰革命卫队海军表示，当晚在霍尔木兹海峡以东海域， 5艘油轮发生爆炸并起火 。 △伊朗伊斯兰革命卫队发布的相关画面 伊朗伊斯兰革命卫队海军称，这些油轮此前存在多项违规行为，包括非法运输原油、使用未经授权的航线，以及将货物转运至大型船舶。这些油轮通过关闭定位系统并借助夜色掩护，试图经由未经授权的南部航线秘密运输原油。在霍尔木兹海峡东部海域进行“船对船”转运作业时，发生了爆炸并起火。 伊朗外长说伊美之间的局势仍然危险 据新华社报道，伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊",
      "source": "东方财富股票",
-     "zh": "国产储能产品走俏海外 订单按小时调度发货"
+     "zh": "秘密运油，昨晚5艘油轮爆炸！胡塞武装呼吁所有投资者和资本持有人离开沙特！油价多空拉锯"
     },
     {
-     "title": "新疆阿克苏地区库车市发生3.1级地震，震源深度21千米",
-     "link": "https://finance.eastmoney.com/news/11790,202612063948478533.html",
-     "pubDate": "Sun, 06 Dec 2026 06:57:20 +0800",
-     "summary": "中国地震台网正式测定：12月06日01时25分在新疆阿克苏地区库车市（北纬41.10度，东经83.44度）发生3.1级地震，震源深度21千米。 （文章来源：界面新闻）",
+     "title": "中央气象台12月6日6时继续发布大雾黄色预警",
+     "link": "https://finance.eastmoney.com/news/11790,202612063948480374.html",
+     "pubDate": "Sun, 06 Dec 2026 07:41:43 +0800",
+     "summary": "中央气象台12月6日6时继续发布大雾黄色预警：预计12月6日早晨至上午，四川盆地、陕西关中、山西南部、湖北北部等地有大雾，其中，四川盆地中南部、陕西关中等地的部分地区有浓雾或强浓雾。此外，6日早晨至7日早晨，黄海南部和东海西北部的部分海域、长江口、杭州湾、福建和广东东部沿海有能见度不足1公里的大雾。 （文章来源：每日经济新闻）",
      "source": "东方财富股票",
-     "zh": "新疆阿克苏地区库车市发生3.1级地震，震源深度21千米"
+     "zh": "中央气象台12月6日6时继续发布大雾黄色预警"
     },
     {
-     "title": "伊朗外长：伊美之间局势仍然危险，如何推进下一步谈判，取决于美方；制裁给伊朗造成损失，为维护主权和独立，伊朗将继续承受这一代价",
-     "link": "https://finance.eastmoney.com/news/1959,202612063948477921.html",
-     "pubDate": "Sun, 06 Dec 2026 06:52:59 +0800",
-     "summary": "伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊朗和美国建立起一定程度的信任之前，伊美之间的局势仍然危险。如何推进下一步谈判，取决于美方。 阿拉格齐说，伊方仍坚持此前提出的结束战争方案。该方案以伊美双方今年6月签署的谅解备忘录为基础。 阿拉格齐强调，伊朗有权自卫。他重申，伊方打击的目标是美国在该地区的军事基地，而非伊朗邻国。他同时表示，有时火箭弹也可能失控。 阿拉格齐说，美国制裁给伊朗造成了损失。为维护国家主权和独立，伊朗将继续承受这一代价。 多哈论坛一般每年举办一届，主要聚焦地区和国际形势、全球挑战等议题。本届多哈论坛于5日开幕，主题是“重塑全球信任”。 来源：新华社 （文章来源：东西",
+     "title": "5艘油轮爆炸！霍尔木兹海峡，再传大消息",
+     "link": "https://finance.eastmoney.com/news/1959,202612063948480470.html",
+     "pubDate": "Sun, 06 Dec 2026 07:39:31 +0800",
+     "summary": "伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火 伊朗伊斯兰革命卫队海军5日发表声明说， 5艘“违规”油轮 当天傍晚在 霍尔木兹海峡东部海域 发生爆炸并起火。 声明说，这些油轮关闭定位系统，试图夜间经霍尔木兹海峡南部未经授权的航线秘密运出原油，在该海峡东部海域以船对船方式向超级油轮转运原油时发生爆炸并起火。 声明警告说，关闭定位系统、选择未经授权的航线以及秘密转运货物等行为无法保证船只安全通行。无视航行警告和安全规定可能使船东资产、石油货物及船员生命面临严重风险。 伊朗外长说伊美之间的局势仍然危险 伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊朗和美国建立起一定程度的信任之前， 伊美之间的",
      "source": "东方财富股票",
-     "zh": "伊朗外长：伊美之间局势仍然危险，如何推进下一步谈判，取决于美方；制裁给伊朗造成损失，为维护主权和独立，伊朗将继续承受这一代价"
+     "zh": "5艘油轮爆炸！霍尔木兹海峡，再传大消息"
     },
     {
-     "title": "大雾、暴雪、寒潮、强对流 中央气象台四预警齐发",
-     "link": "https://finance.eastmoney.com/news/1355,202612063948478431.html",
-     "pubDate": "Sun, 06 Dec 2026 06:50:09 +0800",
-     "summary": "12月6日06时，中央气象台发布多项气象预警。 大雾黄色预警 预计，12月6日早晨至上午，四川盆地、陕西关中、山西南部、湖北北部等地有大雾，其中，四川盆地中南部、陕西关中等地的部分地区有浓雾或强浓雾。此外，6日早晨至7日早晨，黄海南部和东海西北部的部分海域、长江口、杭州湾、福建和广东东部沿海有能见度不足1公里的大雾。 暴雪蓝色预警 预计，12月6日08时至7日08时，内蒙古中部、陕西北部、山西中北部、河北西部和北部、北京西北部、吉林东南部、辽宁中东部、西藏东部等地部分地区有大到暴雪，其中，内蒙古中部、山西北部等地局地有大暴雪（20～21毫米）。上述部分地区新增积雪深度5～8厘米，局地可达13厘",
+     "title": "百家机构调研 老百姓两次分红+一次回购！8只高股息股被盯上",
+     "link": "https://stock.eastmoney.com/news/11134,202612063948479332.html",
+     "pubDate": "Sun, 06 Dec 2026 07:30:00 +0800",
+     "summary": "8只股息率超过5%的个股 近期获得机构调研。 老百姓 （603883）有 145家机构调研 ，包括30家证券公司、49家基金、13家保险机构等。 公司在调研中透露，依据《未来三年（2024—2026年）股东回报规划》，在符合现金分红条件且保证公司正常经营和发展的资金需求的情况下，确保 每年现金分红不低于当年归母净利润的50% 。2026年公司已派发中期现金分红2.28亿元，并披露三季度分红预案、共计分红2.07亿元；以上累计现金分红金额占2026年前三季度归母净利润的70.33%，符合回报规划安排。 此外，公司于2026年8月审议通过回购方案，回购资金总额区间4000万元—8000万元，回购价",
      "source": "东方财富股票",
-     "zh": "大雾、暴雪、寒潮、强对流 中央气象台四预警齐发"
+     "zh": "百家机构调研 老百姓两次分红+一次回购！8只高股息股被盯上"
     },
     {
-     "title": "国产9000公斤级涡扇发动机亮相中国航展",
-     "link": "https://finance.eastmoney.com/news/1355,202612063948478334.html",
-     "pubDate": "Sun, 06 Dec 2026 06:50:03 +0800",
-     "summary": "第十六届中国航展即将开幕，在现场，记者发现了一款首次亮相的航空发动机，它有哪些新本领？跟随记者一起先睹为快。 总台央视记者金晓曦：这款发动机就是首次在中国航展亮相的9000公斤级中等推力涡扇发动机，也是中国航空发动机集团此次展出的又一强劲“中国心”。它由我国自主研制，具备完全自主 知识产权 ，是我国航空发动机自主创新和系列化发展的最新成果之一。 这款发动机动力强劲，性能出众，既能够适应不同地域和复杂环境，还可以根据不同任务进行系列化、谱系化改进改型，推力覆盖8000至10000公斤力。 中国航发集团展台现场讲解孙京臣：这款发动机，天上、海上等复杂环境都能够从容应对，是一个标准的“多边形”战士。",
+     "title": "施小琳听取院士专家企业家对四川人工智能发展意见建议：汇聚更多智慧力量、联动促进创新发展，加快培育新质生产力、打造智能经济新形态",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948479481.html",
+     "pubDate": "Sun, 06 Dec 2026 07:29:37 +0800",
+     "summary": "人民财讯12月6日电，据川观新闻，12月5日，2026中国 人工智能 大会在成都开幕。会前，省政府召开 人工智能 战略咨询专家会议。四川省委副书记、省长施小琳听取参加本届中国 人工智能 大会的院士、专家、企业家意见建议，表示要落实党中央、国务院部署和省委要求，以“人工智能+”一号创新工程为牵引，汇聚更多智慧力量，联动推动四川人工智能产业夯基成势，建设人工智能创新策源地、产业发展高地和应用先导区，加快培育新质生产力、打造智能经济新形态。 （文章来源：证券时报网）",
      "source": "东方财富股票",
-     "zh": "国产9000公斤级涡扇发动机亮相中国航展"
+     "zh": "施小琳听取院士专家企业家对四川人工智能发展意见建议：汇聚更多智慧力量、联动促进创新发展，加快培育新质生产力、打造智能经济新形态"
+    },
+    {
+     "title": "稳市升级！“国家队”进场为何受到市场追随？蕴含三重收益",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948479830.html",
+     "pubDate": "Sun, 06 Dec 2026 07:23:42 +0800",
+     "summary": "近期召开的国常会首提“国家队”，提出加力发挥 “国家队”稳市作用 ，进一步优化中央汇金公司的类“平准基金”功能。 尽管获取投资收益并非“国家队”的初衷， 稳定市场才是首要目标 。其入市多在市场恐慌阶段、持仓以大盘蓝筹为主、资金久期很长，长期来看，“国家队”的投资业绩几乎没有机构可以超越。 亚马逊 创始人贝佐斯曾说过，雇佣兵总是想把东西卖掉，传道士是为了道义而行动，但悖论是传道士往往赚钱更多。“国家队”能够托住市场的底，不是因为体量的博弈，而是因为站在低估值、优质资产、长期持有等有利的一面。 事实上，“国家队”入市并不是为了赚钱，利润是稳定市场的额外产物。1998年 亚洲金融 危机期间，香港特区",
+     "source": "东方财富资讯",
+     "zh": "稳市升级！“国家队”进场为何受到市场追随？蕴含三重收益"
+    },
+    {
+     "title": "英国军情六处警告：AI越强大就越危险 大规模网络攻击威胁正在逼近",
+     "link": "https://finance.eastmoney.com/news/1360,202612063948477880.html",
+     "pubDate": "Sun, 06 Dec 2026 06:46:36 +0800",
+     "summary": "随着AI模型能力快速跃升，网络攻击、关键基础设施瘫痪乃至化学和生物武器扩散等风险，正成为各国情报机构关注的新威胁。 当地时间周六(12月5日)，英国秘密情报局(MI6，军情六处)局长布莱斯·梅特雷韦利在卡塔尔多哈论坛发表讲话时警告， AI带来的危险已经真实存在 ，全球应为一轮广泛而复杂的 网络安全 扰动做好准备。她强调，没有任何一个国家能够独自确保AI安全，呼吁主要国家加强沟通与合作，避免技术发展超出人类控制范围。 这番表态凸显了AI产业高速扩张背后的另一面：技术商业化正在加速，但与之配套的安全防护、监管机制和国际协调仍显不足。 梅特雷韦利指出，MI6及其合作伙伴正在追踪一系列可能造成灾难性后",
+     "source": "东方财富资讯",
+     "zh": "英国军情六处警告：AI越强大就越危险 大规模网络攻击威胁正在逼近"
+    },
+    {
+     "title": "“算力金属”爆发！磷化铟需求旺盛 价格大涨350%",
+     "link": "https://finance.eastmoney.com/news/1348,202612063948474813.html",
+     "pubDate": "Sun, 06 Dec 2026 06:10:00 +0800",
+     "summary": "AI算力产业链，带动“算力金属”需求。 金属铟价格从2020年不到每吨100万元涨到目前 450万元左右 。有头部公司拿下一笔预计不低于 6.01亿美元 的磷化铟衬底海外订单，部分产品排产已排到未来数年。与此同时，用于给 印刷 电路板（ PCB ）钻孔的微型钻针企业，月产能从7000万支升至接近1.1亿支。 磷化铟需求旺盛 铟价6年涨3.5倍 随着AI算力产业链加速发展，“算力金属”的概念随之而生。“算力金属”特指支撑AI服务器、高速光模块等算力硬件的核心上游原材料，涵盖 铜 、 铝 、锡、铟等多种 有色金属 品种。 作为稀有算力金属的典型代表之一——金属铟，是 半导体 、显示、光伏领域关键材",
+     "source": "东方财富资讯",
+     "zh": "“算力金属”爆发！磷化铟需求旺盛 价格大涨350%"
     },
     {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
@@ -2296,6 +2320,22 @@ window.INDUSTRY_DATA = {
      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
      "source": "MarketWatch",
      "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
+    },
+    {
+     "title": "珠海航展开幕在即 多家A股公司参展",
+     "link": "https://stock.eastmoney.com/news/11134,202612053948458734.html",
+     "pubDate": "Sun, 06 Dec 2026 05:52:00 +0800",
+     "summary": "12月7日至13日，第十六届珠海航展将在广东珠海举办。今年恰逢珠海航展创办30周年，参展规模再创新高，已有来自近50个国家和地区的 超1100家企业确定参展 ，参展装备超过3000件，“首展”“首秀”展品占比约10%。 随着航展开幕临近，多家A股上市公司通过投资者互动平台、业绩说明会等渠道，披露参展计划及展品信息。 记者梳理发现，集群无人系统、智能光电装备、特种 通信 、低空防御等是上市公司参展的重点。随着装备无人化、智能化程度不断提高，算力、 通信 、智能感知等配套产品也受到企业重视。 无人装备带动产业升级 无人装备是本届珠海航展的一大亮点。莲洲无人装备展示区将开展 无人机 与反 无人机 体",
+     "source": "东方财富资讯",
+     "zh": "珠海航展开幕在即 多家A股公司参展"
+    },
+    {
+     "title": "经济日报：把准微短剧的流量方向盘",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948472070.html",
+     "pubDate": "Sun, 06 Dec 2026 05:44:30 +0800",
+     "summary": "刷剧领现金的诱惑、惊悚猎奇的标题、划来划去高度雷同的内容……这是很多用户刷微短剧时遭遇的套路。针对这些突出短板，国家广播电视总局近日召开微短剧专项治理推进会，部署八项重点治理举措，直击流量至上、过度娱乐化、格调不高等顽疾，尤其把榜单、推荐流、算法分发纳入严管，释放出一个清晰信号：治理微短剧， 不能只盯剧本，更要管住传播这根指挥棒 。 今年以来，广电总局治理微短剧力度空前：全网下线有害低俗微短剧19.5万部次，清理同质化作品28万部次，清理有害低俗引流素材95.9万余条、不良弹幕评论4400余万条，清理“盗脸”“偷声”类内容4.2万部次。重拳之下，大批违规内容被清退，可不少用户依然感慨，套路换个",
+     "source": "东方财富资讯",
+     "zh": "经济日报：把准微短剧的流量方向盘"
     },
     {
      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
@@ -2378,14 +2418,6 @@ window.INDUSTRY_DATA = {
      "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
     },
     {
-     "title": "Anthropic、OpenAI：一些加密技术存在弱点 将把后量子密码技术迁移提前至2027年上半年",
-     "link": "https://stock.eastmoney.com/news/1416,202612063948470396.html",
-     "pubDate": "Sun, 06 Dec 2026 02:52:36 +0800",
-     "summary": "Anthropic 和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。 Anthropic 和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。 相关报道 AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 随着AI模型在数学推理和代码分析领域的能力",
-     "source": "东方财富资讯",
-     "zh": "Anthropic、OpenAI：一些加密技术存在弱点 将把后量子密码技术迁移提前至2027年上半年"
-    },
-    {
      "title": "Top energy decliners in November as lower oil prices weigh",
      "link": "https://seekingalpha.com/news/4678788-top-energy-decliners-in-november-as-lower-oil-prices-weigh?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 13:05:37 -0500",
@@ -2448,38 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "这周末的广州，一半人在周杰伦演唱会，一半人在孙燕姿演唱会！有人说这是“报复性看演出”。我更愿意说，这背后是广州的一种城市能力。 《2025广东省演出市场发展报告》显示：2025年广东省大型营业性演出票房38.53亿元，场次和票房双双位列全国第一。今年更热。仅天河一地，截至10月初已落地大型演出49场，观演人数192万人，门票收入超15亿元，带动关联消费超105亿元。 据测算，演出对关联消费的带动系数已达1:6.85...",
      "source": "经济观察网",
      "zh": "孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量"
-    },
-    {
-     "title": "比特币暴跌20%击穿4.2万美元，年内累计跌超52%",
-     "link": "http://www.eeo.com.cn/2026/1205/1114824.shtml",
-     "pubDate": "Sat, 05 Dec 2026 22:26:11 +0800",
-     "summary": "12月5日，据21财经雷达，比特币日内持续暴跌，晚间突然短线跳水，击穿4.2万美元关口，截至北京时间20:55，跌幅扩大至20.22%，日内跌超1万美元，最新报4.14万美元/枚，近90天累计跌近50%，年内累计跌超52%。比特币价格曾在2025年10月创下12.6万美元的历史高点。 加密货币其他主要币种集体大跌，ETH、SOL、ZEC等跌超18%。最近24小时，加密货币市场超56万人爆仓，爆仓金额高达41.74亿美元。",
-     "source": "经济观察网",
-     "zh": "比特币暴跌20%击穿4.2万美元，年内累计跌超52%"
-    },
-    {
-     "title": "暴跌20%！比特币跌破4.2万美元 加密货币市场超59万人爆仓",
-     "link": "https://stock.eastmoney.com/news/1439,202612053948457837.html",
-     "pubDate": "Sat, 05 Dec 2026 22:06:58 +0800",
-     "summary": "12月5日，比特币日内持续暴跌，晚间突然短线跳水，击穿4.2万美元关口，截至发稿， 跌幅扩大至20.53% ，最新报41245.6美元/枚，年内累计跌超52%。比特币价格曾在2025年10月创下12.6万美元的历史高点。 加密货币其他主要币种集体大跌，ETH、SOL、ZEC等跌超18%。最近24小时，加密货币市场 超59万人爆仓 ，爆仓金额高达 43.46亿美元 。 消息面上，据财联社，Whale Alert监测，北京时间12月5日0时至18:17，共有71个沉寂约16至17年的地址被激活，每个地址内含50枚BTC，合计3550枚BTC，按目前比特币44896.8美元计算，合计约1.59亿美元",
-     "source": "东方财富资讯",
-     "zh": "暴跌20%！比特币跌破4.2万美元 加密货币市场超59万人爆仓"
-    },
-    {
-     "title": "车企“抢跑”L3",
-     "link": "http://www.eeo.com.cn/2026/1205/1114816.shtml",
-     "pubDate": "Sat, 05 Dec 2026 21:49:11 +0800",
-     "summary": "对于消费者而言，现在买一台具备L3架构的新车，等于买的是一张尚未定价的“L3期权”，其功能解锁时间、解锁范围，以及连带的保险理赔、事故权责等问题，也还没有定论。",
-     "source": "经济观察网",
-     "zh": "车企“抢跑”L3"
-    },
-    {
-     "title": "专访汇川吉少俊：大吨位工程机械电动化，不能只靠换大电池",
-     "link": "http://www.eeo.com.cn/2026/1205/1114815.shtml",
-     "pubDate": "Sat, 05 Dec 2026 21:48:55 +0800",
-     "summary": "随着AI技术向工业领域渗透，“无人驾驶”成为工程机械智能化的热议方向。但在吉少俊看来，无人驾驶只是AI应用的分支之一，对于强生产属性的工程机械而言，AI的核心价值首先要回归作业效率与运营安全的本质。",
-     "source": "经济观察网",
-     "zh": "专访汇川吉少俊：大吨位工程机械电动化，不能只靠换大电池"
     }
    ]
   },
