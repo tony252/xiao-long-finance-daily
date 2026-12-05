@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/5 08:09:47",
+ "generated_at": "2026/12/5 08:17:16",
  "recent_days": 7,
  "industries": [
   {
@@ -841,6 +841,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries",
+     "link": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/",
+     "pubDate": "Sat, 05 Dec 2026 00:02:00 +0000",
+     "summary": "Miniaturised EPR-on-a-Chip (EPRoC) sensors can detect substances with accuracies down to the nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and impairs their perfor",
+     "source": "CleanTechnica",
+     "zh": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries"
+    },
+    {
      "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
      "link": "https://oilprice.com/Metals/Commodities/MIT-Lithium-Method-Tops-95-Extraction-Across-17-Rock-Types.html",
      "pubDate": "Fri, 04 Dec 2026 17:00:00 -0600",
@@ -1071,14 +1079,6 @@
      "summary": "Superhot geothermal resources are in the sights of the startup TerraWave, which is developing a laser-based drilling system to pare costs down to the bone. The post Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode appeared first on CleanTechnica .",
      "source": "CleanTechnica",
      "zh": "Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode"
-    },
-    {
-     "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears",
-     "link": "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/",
-     "pubDate": "Fri, 04 Dec 2026 01:34:19 +0000",
-     "summary": "An industry panel at an event in Shanghai this week agreed solid-state transformer (SST) technology is already moving from the technical validation stage to early adoption in data centre power systems.",
-     "source": "Energy Storage News",
-     "zh": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears"
     }
    ]
   },
@@ -1745,6 +1745,38 @@
    "total": 18,
    "items": [
     {
+     "title": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药",
+     "link": "https://www.huxiu.com/article/4911096.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 08:10:21 +0800",
+     "summary": "本文来自微信公众号： 动脉网 ，作者：陈鹏 12月3日，OpenAI被曝出11月年化收入约500亿美元，与两个月前几乎持平，比第四季度内部预期低了近20%，仍未扭转公司巨亏。在此之前，据《华尔街日报》查阅的内部投资人文件，OpenAI第三季度经调整营业亏损达109亿美元。 无独有偶。OpenAI最大的竞争对手Anthropic的境遇也没好到哪里去。11月19日，Anthropic登陆纳斯达克，IPO募资约810亿美元、发行估值约1.5万亿美元，上市第四个交易日盘中即跌破83美元的发行价。虽然已有反弹，但距离上市前的预期仍有较大差距。 然而，同期AI制药赛道则是另一番景象。11月中，Isomor",
+     "source": "虎嗅",
+     "zh": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药"
+    },
+    {
+     "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险",
+     "link": "https://www.ithome.com/1/037/338.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:00:51 GMT",
+     "summary": "IT之家 12 月 5 日消息，当地时间 4 日，Anthropic 联合创始人兼首席科学官贾里德 · 卡普兰公开了 Claude 历代预训练损失曲线，回应 OpenAI 首席科学家雅库布 · 帕乔茨基近期提出的倡议。 帕乔茨基此前呼吁将预训练损失作为行业 共同遵守的速度上限 ，以防范不受监控的递归式自我改进。 卡普兰肯定了 OpenAI 分享罕见内部训练数据的做法，但认为预训练损失本身 不足以成为遏制前沿 AI 风险的有效手段 。原因在于，大规模强化学习（RL）能够在不改变预训练损失的情况下，显著提升模型能力。 卡普兰还披露了一项值得注意的算力数据：Anthropic 在 2026 年发布的",
+     "source": "IT之家",
+     "zh": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险"
+    },
+    {
+     "title": "告别 Pixel 独占：谷歌向小米 18 Pro 系列等开放“轻触分享”，手机碰一碰就传文件",
+     "link": "https://www.ithome.com/1/037/337.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:00:29 GMT",
+     "summary": "IT之家 12 月 5 日消息，科技媒体 Android Central 昨日（12 月 4 日）发布博文，报道称在 12 月推送的 Android Drop 功能更新中，谷歌进一步推广“轻触分享”（Tap to Share）功能，告别 Pixel 手机独占，扩展到小米 17、小米 18 Pro 系列， OPPO Find X10 系列以及摩托罗拉 Signature 27 手机。 该媒体称这让安卓阵营离苹果隔空投送（AirDrop）式的跨品牌互传体验更近了一步 。 IT之家查询公开资料，轻触分享此前为 Pixel 系列手机独占功能，用户先在分享菜单中选择内容，再让两台兼容手机相互轻触，就能完",
+     "source": "IT之家",
+     "zh": "告别 Pixel 独占：谷歌向小米 18 Pro 系列等开放“轻触分享”，手机碰一碰就传文件"
+    },
+    {
+     "title": "GameStop 与 eBay 矛盾再度升级：1 亿美元 Game Informer Vault 游戏藏品拍卖活动遭后者下架",
+     "link": "https://www.ithome.com/1/037/336.htm",
+     "pubDate": "Fri, 04 Dec 2026 23:59:05 GMT",
+     "summary": "IT之家 12 月 5 日消息，据外媒 kotaku 报道，GameStop 与 eBay 之间的网络纠纷再度升级。此前，GameStop 曾要求 eBay 取消其为价值连城的 Game Informer Vault 游戏及纪念品收藏设定的“1 亿美元 （IT之家注：现汇率约合 6.67 亿元人民币） ”竞拍上限，但 eBay 并未照做，而是宣布以违反平台政策为由，直接下架整个拍卖页面。 据报道，eBay 先前曾主动联系 GameStop，希望将这批收藏品转入专门针对高价值拍卖的流程，但 GameStop 拒绝了这一提议。 此次 Game Informer Vault 拍卖此前已经创下 eBa",
+     "source": "IT之家",
+     "zh": "GameStop 与 eBay 矛盾再度升级：1 亿美元 Game Informer Vault 游戏藏品拍卖活动遭后者下架"
+    },
+    {
      "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
      "link": "https://www.techmeme.com/261204/p41#a261204p41",
      "pubDate": "Fri, 04 Dec 2026 18:55:00 -0500",
@@ -1785,36 +1817,12 @@
      "zh": "Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)"
     },
     {
-     "title": "IT早报 1205：个人折价出售闲置物品无需缴纳个税；特斯拉 FSD 入华在即；黄仁勋首次承认与英伟达高管有婚外情；一汽大众宝来被曝停产停售...",
+     "title": "IT早报 1205：税务部门称个人折价出售闲置物品无需缴纳个税；特斯拉 TAD 辅助驾驶入华；黄仁勋首次承认与英伟达高管有婚外情；曝一汽大众宝来停产停售...",
      "link": "https://www.ithome.com/1/037/333.htm",
      "pubDate": "Fri, 04 Dec 2026 23:24:53 GMT",
      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 5 日星期六，今天的重要科技资讯有： 1. 税务部门明确：个人折价出售闲置物品无需缴纳个税 12 月 4 日，税务部门发布 12366 热点问答，对通过“闲鱼”“转转”等二手物品销售平台交易的涉税问题作出解答，厘清个人闲置物品转让与经营性销售的纳税口径。>> 查看详情 2. “特斯拉辅助驾驶”中国道路实测视频上线官网：首页第一屏展示，FSD 入华在即 打开特斯拉中国官网首页，第一屏直接展示了“特斯拉辅助驾驶”的中国道路演示视频，甚至还有“预约试驾”按钮，不过点击之后是车辆的预约试驾页面。>> 查看详情 3. 黄仁勋首次承认与英伟达高管有",
      "source": "IT之家",
-     "zh": "IT早报 1205：个人折价出售闲置物品无需缴纳个税；特斯拉 FSD 入华在即；黄仁勋首次承认与英伟达高管有婚外情；一汽大众宝来被曝停产停售..."
-    },
-    {
-     "title": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感",
-     "link": "https://www.ithome.com/1/037/332.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:24:39 GMT",
-     "summary": "IT之家 12 月 5 日消息，科技媒体 smartprix 昨日（12 月 4 日）发布博文， 报道称 iQOO 16s 手机将引入名为“Vector”（矢量）的全新设计语言，关键词是精准、细节与独特性。 根据曝光的渲染图，iQOO 16s 手机采用浅银色机身，背部布满几何图案，摄像头模组位于左上角。 工艺方面，iQOO 16s 手机为了提升耐用性， 背板采用一整块冷雕玻璃，历经 33 道精密切割和抛光工序，形成无缝 3D 玻璃结构。 玻璃下方的被动式流光层通过丝网印刷露出蓝色 PET 薄膜，视角变化时光效随之流转。三角形马赛克图案由光刻技术制成，包含数千个微米级三维三角形结构，呈现钛金属质",
-     "source": "IT之家",
-     "zh": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感"
-    },
-    {
-     "title": "欧盟反垄断负责人力挺数字税：对科技巨头而言只是小钱，却能帮我们发展技术",
-     "link": "https://www.ithome.com/1/037/331.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:21:15 GMT",
-     "summary": "IT之家 12 月 5 日消息，据路透社 4 日报道，欧盟反垄断事务负责人特雷莎 · 里韦拉力挺针对大型科技公司的数字税提案。她认为，这笔税款对科技巨头而言微不足道，却有望为欧洲技术投资提供助力。 欧洲理事会主席安东尼奥 · 科斯塔上个月重提欧盟委员会 2018 年提出的数字税方案。目前，欧盟各国政府正考虑将其作为一项新的收入来源，为欧盟政策提供资金。 欧盟各国对数字税意见不一。法国是最积极的支持者之一，苹果、谷歌、Meta 和微软均将欧洲总部设在爱尔兰，而爱尔兰反对征收数字税。 过去两年，里韦拉因谷歌、苹果和 Meta 违反欧盟竞争规则，对三家公司开出了 总额达数十亿欧元的罚款 。她认为，受",
-     "source": "IT之家",
-     "zh": "欧盟反垄断负责人力挺数字税：对科技巨头而言只是小钱，却能帮我们发展技术"
-    },
-    {
-     "title": "宝马拟推出手动挡 M2 CS Handschalter 汽车：2028 年 8 月投产、为现款 G87 系列车型收官",
-     "link": "https://www.ithome.com/1/037/330.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:18:17 GMT",
-     "summary": "IT之家 12 月 5 日消息，近年来手动变速箱逐渐从普通家用车的常见配置，转变为高性能车型和小众驾驶爱好者的选择。如今，消费者仍可以在宝马 M3、保时捷 911 等车型上选择手动挡，但往往需要为此支付更高价格。 据 BMW BLOG 报道，宝马计划继续生产现款 M2（G87）至 2029 年 7 月，该公司同时计划推出一款搭载手动变速箱的 M2 CS Handschalter 车型，以此为现款 M2 车系画上句号。 这款车型预计将于 2028 年 8 月开始生产，定位类似于此前推出的 M3 CS Handschalter 。 目前，宝马已经为普通版 M2 提供 6 速手动变速箱，但性能更强、",
-     "source": "IT之家",
-     "zh": "宝马拟推出手动挡 M2 CS Handschalter 汽车：2028 年 8 月投产、为现款 G87 系列车型收官"
+     "zh": "IT早报 1205：税务部门称个人折价出售闲置物品无需缴纳个税；特斯拉 TAD 辅助驾驶入华；黄仁勋首次承认与英伟达高管有婚外情；曝一汽大众宝来停产停售..."
     },
     {
      "title": "谷歌开始夺回主导权",
@@ -1836,7 +1844,7 @@
      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
      "pubDate": "Fri, 04 Dec 2026 22:28:51 +0000",
-     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 38 # Comments: 19",
+     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 45 # Comments: 27",
      "source": "Hacker News",
      "zh": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519"
     },
@@ -1884,7 +1892,7 @@
      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
      "pubDate": "Fri, 04 Dec 2026 22:12:40 +0000",
-     "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 42 # Comments: 11",
+     "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 52 # Comments: 13",
      "source": "Hacker News",
      "zh": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
     },
@@ -1900,7 +1908,7 @@
      "title": "Post-Quantum GitHub SSH",
      "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
      "pubDate": "Fri, 04 Dec 2026 21:29:43 +0000",
-     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 18 # Comments: 9",
+     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 23 # Comments: 9",
      "source": "Hacker News",
      "zh": "Post-Quantum GitHub SSH"
     },
@@ -1908,7 +1916,7 @@
      "title": "I just heard from a reliable source that ECC P-256 was broken",
      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
      "pubDate": "Fri, 04 Dec 2026 21:25:29 +0000",
-     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 195 # Comments: 72",
+     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 209 # Comments: 83",
      "source": "Hacker News",
      "zh": "I just heard from a reliable source that ECC P-256 was broken"
     },
@@ -1948,7 +1956,7 @@
      "title": "Minimax M4 Benchmarks on Artificial Analysis",
      "link": "https://artificialanalysis.ai/models/minimax-m4",
      "pubDate": "Fri, 04 Dec 2026 20:35:27 +0000",
-     "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 27 # Comments: 9",
+     "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 30 # Comments: 9",
      "source": "Hacker News",
      "zh": "Minimax M4 Benchmarks on Artificial Analysis"
     },
@@ -1975,14 +1983,6 @@
      "summary": "本文来自微信公众号： 爱中 谭 ，作者：爱中谭，原文标题：《美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里》 12月3日，Cloudflare首席执行官马修·普林斯在X上说，别忽视这件事，也别低估它。同一天，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文八家联署，呼吁尽快迁到后量子密码标准。此前一天，美国国家安全局的公告已经发出，要求国家安全系统的运营方立即加速。 威胁叙事已经很多。过去一周，中文平台上的报道多在讲同一件事：AI让破译密码的时间表提前了，换锁不能再等。这些稿子讲的是谁在推动迁移，没有讲成本记在谁的账上。 还有一本账没人算：换",
      "source": "虎嗅",
      "zh": "美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里"
-    },
-    {
-     "title": "2026.49: Agent Questions",
-     "link": "https://stratechery.com/2026/agent-questions/",
-     "pubDate": "Fri, 04 Dec 2026 18:00:00 +0000",
-     "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
-     "source": "Stratechery",
-     "zh": "2026.49: Agent Questions"
     }
    ]
   },
