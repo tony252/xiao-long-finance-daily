@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 00:34:54",
+ "generated_at": "2026/12/6 01:19:27",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,22 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Jensen Huang does not recall",
+     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "pubDate": "Sat, 05 Dec 2026 16:45:11 +0000",
+     "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+     "source": "TechCrunch AI",
+     "zh": "Jensen Huang does not recall"
+    },
+    {
+     "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+     "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+     "pubDate": "Sat, 05 Dec 2026 15:18:20 +0000",
+     "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Unified Geometric Deep ",
+     "source": "MarkTechPost",
+     "zh": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework"
+    },
     {
      "title": "12 Python Libraries You Need to Try by Year End",
      "link": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
@@ -186,14 +202,6 @@ window.INDUSTRY_DATA = {
      "zh": "Forget LLMs: Next-Concept Modeling Could Change AI Forever"
     },
     {
-     "title": "The biggest obstacle to runaway AI is paying for compute",
-     "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-     "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
-     "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-     "source": "TechCrunch AI",
-     "zh": "The biggest obstacle to runaway AI is paying for compute"
-    },
-    {
      "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
      "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
      "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "现代密码体系的安全性正面临重新评估。",
      "source": "机器之心",
      "zh": "尚未公开的密码学突破，让美国国家安全局紧急拉闸"
-    },
-    {
-     "title": "实测：观宇芯算最新开源仿真平台AsterMind（星鉴），如何解决太空算力规模化难题",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078299&idx=1&sn=7b87b0e078538f991ea708fae12207f3",
-     "pubDate": "Fri, 04 Dec 2026 17:14:00 +0800",
-     "summary": "在大规模建设太空算力前，如何评估不同方案的实际表现，以提升真正的服务效率。",
-     "source": "机器之心",
-     "zh": "实测：观宇芯算最新开源仿真平台AsterMind（星鉴），如何解决太空算力规模化难题"
     }
    ]
   },
@@ -258,6 +258,46 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years",
+     "link": "https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html",
+     "pubDate": "Sat, 5 Dec 2026 16:46:00 GMT",
+     "summary": "The notebook industry may need five years to recover from the impact of soaring memory prices, according to DIGITIMES analyst Henry Chang. Notebook shipments are expected to fall more than 15% year-over-year in the second half of 2026, with full-year shipments estimated at 170 million units, down 7.",
+     "source": "DIGITIMES",
+     "zh": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years"
+    },
+    {
+     "title": "Tech Forum 2027: Laser shortages for AI optics could last until 2029",
+     "link": "https://www.digitimes.com/news/a20261202VL235/laser-optics-cpo-production-shipments-2027.html",
+     "pubDate": "Sat, 5 Dec 2026 16:45:00 GMT",
+     "summary": "Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027, with supply unlikely to ease significantly before 2029 as chipmakers step up efforts to secure key components for AI data centers.",
+     "source": "DIGITIMES",
+     "zh": "Tech Forum 2027: Laser shortages for AI optics could last until 2029"
+    },
+    {
+     "title": "Tech Forum 2027: AI server CPU volumes set to double",
+     "link": "https://www.digitimes.com/news/a20261202VL237/2027-cpu-high-end-digitimes-forecast.html",
+     "pubDate": "Sat, 5 Dec 2026 16:44:00 GMT",
+     "summary": "The number of CPUs built into high-end AI servers is expected to more than double in 2027, outpacing growth in GPUs and custom AI accelerators as server shipments surge and system designs change.",
+     "source": "DIGITIMES",
+     "zh": "Tech Forum 2027: AI server CPU volumes set to double"
+    },
+    {
+     "title": "Nvidia's H200 China bids named two 'fake' OEMs",
+     "link": "https://www.digitimes.com/news/a20261206VL200/nvidia-chips-quanta-oem-alibaba.html",
+     "pubDate": "Sat, 5 Dec 2026 16:20:51 GMT",
+     "summary": "Nvidia's applications to sell H200 chips to Alibaba, Tencent, Baidu and BYD listed two little-known Chinese firms as the server makers that would handle the chips, firms a senior US lawmaker described as \"effectively fake companies.\"",
+     "source": "DIGITIMES",
+     "zh": "Nvidia's H200 China bids named two 'fake' OEMs"
+    },
+    {
+     "title": "Nvidia tracks GPUs only at Southeast Asia's small clouds, not US giants, Huang says",
+     "link": "https://www.digitimes.com/news/a20261205VL205/nvidia-asia-software-chips-data.html",
+     "pubDate": "Sat, 5 Dec 2026 16:05:00 GMT",
+     "summary": "Nvidia requires its GPU-tracking software only at small regional cloud operators in Southeast Asia, CEO Jensen Huang told US lawmakers, saying the large American cloud providers that run most of the region's data centers would not accept it.",
+     "source": "DIGITIMES",
+     "zh": "Nvidia tracks GPUs only at Southeast Asia's small clouds, not US giants, Huang says"
+    },
+    {
      "title": "Nvidia's China sales undercut push for ASML, TSMC to match US controls, lawmaker says",
      "link": "https://www.digitimes.com/news/a20261205VL204/nvidia-tsmc-asml-ceo-sales.html",
      "pubDate": "Sat, 5 Dec 2026 15:27:33 GMT",
@@ -266,44 +306,12 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia's China sales undercut push for ASML, TSMC to match US controls, lawmaker says"
     },
     {
-     "title": "Sanan Optoelectronics faces power reshuffle as equipment sale rumors spread",
-     "link": "https://www.digitimes.com/news/a20261204PD209/equipment-sanan-optoelectronics-subsidies-government-production.html",
-     "pubDate": "Sat, 5 Dec 2026 08:37:00 GMT",
-     "summary": "China's LED leader Sanan Optoelectronics has faced a series of investigations this year and is now undergoing a painful power reshuffle. Industry sources recently said idle equipment believed to belong to Sanan, including upstream metal organic chemical vapor deposition (MOCVD) systems and various p",
-     "source": "DIGITIMES",
-     "zh": "Sanan Optoelectronics faces power reshuffle as equipment sale rumors spread"
-    },
-    {
-     "title": "Advanced crystal materials become strategic assets as Taiwan academia targets TRL 4-7",
-     "link": "https://www.digitimes.com/news/a20261204PD203/crystal-growth-materials-academia-nstc-taiwan.html",
-     "pubDate": "Sat, 5 Dec 2026 04:36:50 GMT",
-     "summary": "Advanced crystal materials, including quantum materials, single-crystal synthesis, epitaxial growth and advanced device fabrication, are among Taiwan's basic science fields that have received relatively limited government funding but delivered substantial benefits in publications, talent development",
-     "source": "DIGITIMES",
-     "zh": "Advanced crystal materials become strategic assets as Taiwan academia targets TRL 4-7"
-    },
-    {
-     "title": "TSMC's Arizona release keeps Jensen Huang close, even as he stays away",
-     "link": "https://www.digitimes.com/news/a20261205VL203/tsmc-arizona-jensen-huang-nvidia-taiwan.html",
-     "pubDate": "Sat, 5 Dec 2026 04:33:24 GMT",
-     "summary": "TSMC's press release for its fifth Arizona fab groundbreaking named a who's who of the chip supply chain, and it made room for Nvidia's Jensen Huang. He was quoted alongside TSMC's other major customers, though he did not attend the December 4 ceremony in Phoenix.",
-     "source": "DIGITIMES",
-     "zh": "TSMC's Arizona release keeps Jensen Huang close, even as he stays away"
-    },
-    {
-     "title": "Nvidia says past control assessments can't be relied on, reviews 'controlled products in Taiwan'",
-     "link": "https://www.digitimes.com/news/a20261205VL202/nvidia-taiwan-investigation-2026-shipments.html",
-     "pubDate": "Sat, 5 Dec 2026 03:46:37 GMT",
-     "summary": "Nvidia has delayed its quarterly report after identifying material weaknesses in its internal controls linked to an ongoing board investigation of CEO Jensen Huang. The company also said it is re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules.",
-     "source": "DIGITIMES",
-     "zh": "Nvidia says past control assessments can't be relied on, reviews 'controlled products in Taiwan'"
-    },
-    {
-     "title": "Trump praises TSMC's C.C. Wei at Arizona groundbreaking, blames past US leaders, not Taiwan, for chip decline",
-     "link": "https://www.digitimes.com/news/a20261205VL201.html",
-     "pubDate": "Sat, 5 Dec 2026 03:04:07 GMT",
-     "summary": "US President Donald Trump used TSMC's Arizona groundbreaking on December 4 to praise chairman C.C. Wei and call the project the largest industrial investment in US history. Notably, he did not repeat his past accusation that Taiwan stole the US chip industry.",
-     "source": "DIGITIMES",
-     "zh": "Trump praises TSMC's C.C. Wei at Arizona groundbreaking, blames past US leaders, not Taiwan, for chip decline"
+     "title": "Can you wash electronics?",
+     "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
+     "pubDate": "Sat, 05 Dec 2026 12:00:19 +0000",
+     "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Can you wash electronics?"
     },
     {
      "title": "Teaching Robots to Read the Room",
@@ -330,6 +338,14 @@ window.INDUSTRY_DATA = {
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
     },
     {
+     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
+     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
+     "source": "Electronics Weekly",
+     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
+    },
+    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -344,6 +360,14 @@ window.INDUSTRY_DATA = {
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
+    },
+    {
+     "title": "DRAM Doldrums",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
+     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -362,12 +386,36 @@ window.INDUSTRY_DATA = {
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
+     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
+     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
+     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
+     "source": "Electronics Weekly",
+     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
+    },
+    {
+     "title": "OKW customises its Art-Case plastic enclosures",
+     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
+     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
+     "source": "Electronics Weekly",
+     "zh": "OKW customises its Art-Case plastic enclosures"
+    },
+    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
+    },
+    {
+     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
+     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
-    },
-    {
-     "title": "Polar Light launches first commercial micro-LED development kit",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
-     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
-     "source": "Semiconductor Today",
-     "zh": "Polar Light launches first commercial micro-LED development kit"
-    },
-    {
-     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
-     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
-     "source": "Semiconductor Today",
-     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
-    },
-    {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
-    },
-    {
-     "title": "Securing Ethernet All The Way To The Automotive Edge",
-     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
-     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Securing Ethernet All The Way To The Automotive Edge"
-    },
-    {
-     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
-     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
-    },
-    {
-     "title": "The Peripheral Challenge Of Physical AI",
-     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
-     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -505,6 +505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "How to choose the right perception for mobile robots",
+     "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+     "pubDate": "Sat, 05 Dec 2026 16:01:05 +0000",
+     "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "How to choose the right perception for mobile robots"
+    },
     {
      "title": "Put the right intelligence in the right place",
      "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
@@ -608,14 +616,6 @@ window.INDUSTRY_DATA = {
      "summary": "With its safety testing workflow and benchmarks, SafeWorld hopes to create better safety policies for the new wave of agentic robots. The post SafeWorld collaborates with NVIDIA to further safety testing for robotics appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "SafeWorld collaborates with NVIDIA to further safety testing for robotics"
-    },
-    {
-     "title": "Enchanted Tools enters liquidation, seeks buyer",
-     "link": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
-     "pubDate": "Wed, 02 Dec 2026 17:34:07 +0000",
-     "summary": "Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11. The post Enchanted Tools enters liquidation, seeks buyer appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "Enchanted Tools enters liquidation, seeks buyer"
     },
     {
      "title": "Don’t fear, the machine ethicists are here: Formal Ethical Agents and Robots tutorial",
@@ -1746,6 +1746,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+     "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+     "pubDate": "Sat, 05 Dec 2026 17:00:00 +0000",
+     "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+     "source": "TechCrunch",
+     "zh": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package"
+    },
+    {
+     "title": "汽车出口专列破万，铁路运车的生意变天了",
+     "link": "https://www.huxiu.com/article/4911233.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 00:57:37 +0800",
+     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 11月19日，一列装载203辆国产新能源汽车的专列从郑州国际陆港驶出。这批车将在上海港换装滚装船，预计14天后抵达澳大利亚。 这是中国铁路开行的第1万列商品汽车出口专列。第一个5000列走了约四年，第二个5000列用了不到两年。 中国汽车工业协会数据显示，2026年前10个月，中国汽车出口927.1万辆，同比增长65.1%，连续5个月单月突破100万辆。同一时期，国内汽车销量同比下降22.9%。 内需放缓叠加外需扩张，大量整车涌向沿海港口与边境口岸。交通运输部11月24日披露，今年以来铁路承运出口商品汽车已超过203.5万辆，同比增长79",
+     "source": "虎嗅",
+     "zh": "汽车出口专列破万，铁路运车的生意变天了"
+    },
+    {
+     "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
+     "link": "https://www.techmeme.com/261205/p11#a261205p11",
+     "pubDate": "Sat, 05 Dec 2026 11:45:01 -0500",
+     "summary": "Julie Bort / TechCrunch : OpenAI CFO says its ad business &ldquo;annualized a $3B run rate&rdquo; off Cyber Monday, &ldquo;less than a month&rdquo; after hitting $2B, but &ldquo;it will take a bit&rdquo; to become steady &nbsp; &mdash;&nbsp; OpenAI had reached about $50 billion in annualized revenue",
+     "source": "Techmeme",
+     "zh": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)"
+    },
+    {
      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
      "pubDate": "Sat, 05 Dec 2026 16:15:00 +0000",
@@ -1770,14 +1794,6 @@ window.INDUSTRY_DATA = {
      "zh": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)"
     },
     {
-     "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
-     "link": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
-     "pubDate": "Sat, 05 Dec 2026 15:44:25 +0000",
-     "summary": "Article URL: https://www.undeadly.org/cgi?action=article;sid=20261205121940 Comments URL: https://news.ycombinator.com/item?id=50774635 Points: 10 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "Cryptography changes in OpenSSH (in OpenBSD -current)"
-    },
-    {
      "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
      "link": "https://www.ithome.com/1/037/558.htm",
      "pubDate": "Sat, 05 Dec 2026 15:38:49 GMT",
@@ -1786,10 +1802,18 @@ window.INDUSTRY_DATA = {
      "zh": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展"
     },
     {
+     "title": "Mistral Vibe: The coding agent for chonky codebases",
+     "link": "https://mistral.ai/products/vibe/",
+     "pubDate": "Sat, 05 Dec 2026 15:38:36 +0000",
+     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 25 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Mistral Vibe: The coding agent for chonky codebases"
+    },
+    {
      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
      "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
      "pubDate": "Sat, 05 Dec 2026 15:34:07 +0000",
-     "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 15 # Comments: 3",
+     "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 32 # Comments: 6",
      "source": "Hacker News",
      "zh": "AI Cyberattack on the Government of Canada has left defence vulnerable"
     },
@@ -1837,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Pond – A Linux Operating System",
      "link": "https://www.butterfly.so/pond",
      "pubDate": "Sat, 05 Dec 2026 15:08:20 +0000",
-     "summary": "Article URL: https://www.butterfly.so/pond Comments URL: https://news.ycombinator.com/item?id=50774280 Points: 17 # Comments: 6",
+     "summary": "Article URL: https://www.butterfly.so/pond Comments URL: https://news.ycombinator.com/item?id=50774280 Points: 35 # Comments: 18",
      "source": "Hacker News",
      "zh": "Pond – A Linux Operating System"
     },
@@ -1861,25 +1885,25 @@ window.INDUSTRY_DATA = {
      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
      "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
      "pubDate": "Sat, 05 Dec 2026 14:34:08 +0000",
-     "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 34 # Comments: 0",
+     "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 69 # Comments: 11",
      "source": "Hacker News",
      "zh": "Exercise may increase muscle size primarily by reducing protein breakdown"
+    },
+    {
+     "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+     "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+     "pubDate": "Sat, 05 Dec 2026 14:23:49 +0000",
+     "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 13 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment"
     },
     {
      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
      "link": "https://rlvrbook.com/",
      "pubDate": "Sat, 05 Dec 2026 14:18:04 +0000",
-     "summary": "Article URL: https://rlvrbook.com/ Comments URL: https://news.ycombinator.com/item?id=50773827 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://rlvrbook.com/ Comments URL: https://news.ycombinator.com/item?id=50773827 Points: 17 # Comments: 1",
      "source": "Hacker News",
      "zh": "Reinforcement Learning from Verifiable Rewards (eBook)"
-    },
-    {
-     "title": "Claude refuses to share information on Dario Amodei's wife",
-     "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-     "pubDate": "Sat, 05 Dec 2026 14:04:26 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 89 # Comments: 44",
-     "source": "Hacker News",
-     "zh": "Claude refuses to share information on Dario Amodei's wife"
     },
     {
      "title": "比特币币值跌至 4.1 万美元左右",
@@ -1960,30 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏览算法推荐的 for you 信息流。Meta 也在 Facebook 上为美国青少年用户推出了类似的调整。Meta 还同意对青少年用户实施多项其它调整，包括设置夜间停用时段以及更严格的屏幕使用时间限制。和解协议还包含一项不同寻常的条款：如",
      "source": "Solidot",
      "zh": "Meta 允许美国青少年退出 Instagram 算法推荐信息流"
-    },
-    {
-     "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-     "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-     "pubDate": "Sat, 05 Dec 2026 11:00:00 +0000",
-     "summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
-     "source": "WIRED",
-     "zh": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades"
-    },
-    {
-     "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
-     "link": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
-     "pubDate": "Sat, 05 Dec 2026 10:30:00 +0000",
-     "summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
-     "source": "WIRED",
-     "zh": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack"
-    },
-    {
-     "title": "Somebody Made a Better Desktop App for Spotify",
-     "link": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
-     "pubDate": "Sat, 05 Dec 2026 10:00:00 +0000",
-     "summary": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
-     "source": "WIRED",
-     "zh": "Somebody Made a Better Desktop App for Spotify"
     }
    ]
   },
@@ -1993,6 +1993,46 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How long and how far can the DJI Mini 4K drone fly?",
+     "link": "https://www.engadget.com/2331669/dji-mini-4k-drone-how-long-far-can-fly/",
+     "pubDate": "Sat, 05 Dec 2026 17:15:00 +0000",
+     "summary": "For $299 it can do a lot more than you'd expect.",
+     "source": "Engadget",
+     "zh": "How long and how far can the DJI Mini 4K drone fly?"
+    },
+    {
+     "title": "10 of the coolest Chinese gadgets you won't find in the US",
+     "link": "https://www.engadget.com/2330822/coolest-chinese-gadgets-wont-find-in-us/",
+     "pubDate": "Sat, 05 Dec 2026 17:15:00 +0000",
+     "summary": "China is producing a lot more tech than cheap toys on Amazon, including these wild innovations that haven't hit the States yet.",
+     "source": "Engadget",
+     "zh": "10 of the coolest Chinese gadgets you won't find in the US"
+    },
+    {
+     "title": "If Chrome's built-in password manager is no longer right for you, use these instead",
+     "link": "https://www.engadget.com/2331667/google-chrome-password-manager-not-right-use-these-instead-alternatives/",
+     "pubDate": "Sat, 05 Dec 2026 17:00:00 +0000",
+     "summary": "With multiple weak points and issues with overall security, Chrome's password manager doesn't measure up to other, more secure third-party options.",
+     "source": "Engadget",
+     "zh": "If Chrome's built-in password manager is no longer right for you, use these instead"
+    },
+    {
+     "title": "Data brokers are selling your family’s details to scammers. Here’s how to stop it",
+     "link": "https://9to5mac.com/2026/12/05/data-brokers-selling-family-details-scammers-incogni/",
+     "pubDate": "Sat, 05 Dec 2026 17:00:00 +0000",
+     "summary": "more…",
+     "source": "9to5Mac",
+     "zh": "Data brokers are selling your family’s details to scammers. Here’s how to stop it"
+    },
+    {
+     "title": "The charging mistakes that could ruin your laptop's battery life",
+     "link": "https://www.engadget.com/2326929/charging-mistakes-could-ruin-laptop-battery-life/",
+     "pubDate": "Sat, 05 Dec 2026 16:45:00 +0000",
+     "summary": "Your laptop's battery could be wearing out faster than it should. Find out which charging habits to drop before it starts losing hours of use.",
+     "source": "Engadget",
+     "zh": "The charging mistakes that could ruin your laptop's battery life"
+    },
     {
      "title": "5 factors to consider before buying a used or refurbished Xbox Series X",
      "link": "https://www.engadget.com/2331659/used-refurbished-xbox-series-x-buying-factors/",
@@ -2008,38 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Thinking about a case for your MacBook? Cases can help with some risks but not others, and they come with a few catches. See if one makes sense for you.",
      "source": "Engadget",
      "zh": "The pros and cons of putting a case on your MacBook"
-    },
-    {
-     "title": "Why it's important to regularly clean your PC",
-     "link": "https://www.engadget.com/2331655/why-important-regularly-clean-pc/",
-     "pubDate": "Sat, 05 Dec 2026 16:00:00 +0000",
-     "summary": "Ignoring dust and grime can cause your PC to overheat, drop frames and die prematurely. Find out why regular hardware and software cleaning is essential.",
-     "source": "Engadget",
-     "zh": "Why it's important to regularly clean your PC"
-    },
-    {
-     "title": "Is it safe to use glass cleaner on solar panels?",
-     "link": "https://www.engadget.com/2331648/glass-cleaner-on-solar-panels/",
-     "pubDate": "Sat, 05 Dec 2026 15:45:00 +0000",
-     "summary": "Think twice before breaking out the glass cleaner on your home's solar panels.",
-     "source": "Engadget",
-     "zh": "Is it safe to use glass cleaner on solar panels?"
-    },
-    {
-     "title": "How to get better answers from Perplexity",
-     "link": "https://www.engadget.com/2331643/how-get-better-answers-perplexity/",
-     "pubDate": "Sat, 05 Dec 2026 15:30:00 +0000",
-     "summary": "Perplexity sources every claim, but that doesn't make it right. Here's how to prompt it better and why you should still check the links yourself.",
-     "source": "Engadget",
-     "zh": "How to get better answers from Perplexity"
-    },
-    {
-     "title": "The unexpected use for Siri's on-screen awareness tool you should know about",
-     "link": "https://www.engadget.com/2331640/siri-on-screen-awareness-tool-unexpected-use/",
-     "pubDate": "Sat, 05 Dec 2026 15:15:00 +0000",
-     "summary": "Forgot how to use an appliance or lost the manual? Your iPhone's Siri and Camera app may have a faster fix than digging through that kitchen drawer.",
-     "source": "Engadget",
-     "zh": "The unexpected use for Siri's on-screen awareness tool you should know about"
     },
     {
      "title": "WhatsApp third-party group chats announced in Europe by Meta",
@@ -2224,14 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : Backup you can rely on. Save 20% with co",
      "source": "9to5Mac",
      "zh": "9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more"
-    },
-    {
-     "title": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]",
-     "link": "https://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/",
-     "pubDate": "Fri, 04 Dec 2026 22:55:00 +0000",
-     "summary": "Google’s first Android 18 Beta is here for Pixel phones and, while there’s very little new by default, there are some features in the pipeline. more…",
-     "source": "9to5Google",
-     "zh": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]"
     }
    ]
   },
@@ -2241,6 +2241,30 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Real estate stocks gain in November despite sharp selloff in broader markets",
+     "link": "https://seekingalpha.com/news/4679700-real-estate-stocks-gain-in-november-despite-sharp-selloff-in-broader-markets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 12:00:08 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Real estate stocks gain in November despite sharp selloff in broader markets"
+    },
+    {
+     "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+     "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+     "pubDate": "Sat, 05 Dec 2026 16:58:33 GMT",
+     "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+     "source": "CNBC",
+     "zh": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses"
+    },
+    {
+     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 16:30:00 GMT",
+     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+     "source": "MarketWatch",
+     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
+    },
     {
      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
@@ -2314,14 +2338,6 @@ window.INDUSTRY_DATA = {
      "zh": "Trump names Michael Waltz as White House press secretary"
     },
     {
-     "title": "BofA, Coinbase in losers; Goldman Sachs, Hut 8 among gainers: week's financials wrap",
-     "link": "https://seekingalpha.com/news/4679676-bofa-coinbase-in-losers-goldman-sachs-hut-8-among-gainers-weeks-financials-wrap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 10:00:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "BofA, Coinbase in losers; Goldman Sachs, Hut 8 among gainers: week's financials wrap"
-    },
-    {
      "title": "孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量",
      "link": "http://www.eeo.com.cn/2026/1205/1114836.shtml",
      "pubDate": "Sat, 05 Dec 2026 22:52:14 +0800",
@@ -2336,14 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月5日，据21财经雷达，比特币日内持续暴跌，晚间突然短线跳水，击穿4.2万美元关口，截至北京时间20:55，跌幅扩大至20.22%，日内跌超1万美元，最新报4.14万美元/枚，近90天累计跌近50%，年内累计跌超52%。比特币价格曾在2025年10月创下12.6万美元的历史高点。 加密货币其他主要币种集体大跌，ETH、SOL、ZEC等跌超18%。最近24小时，加密货币市场超56万人爆仓，爆仓金额高达41.74亿美元。",
      "source": "经济观察网",
      "zh": "比特币暴跌20%击穿4.2万美元，年内累计跌超52%"
-    },
-    {
-     "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
-     "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-     "pubDate": "Sat, 05 Dec 2026 13:54:33 GMT",
-     "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-     "source": "CNBC",
-     "zh": "Trump just signed a law to speed up energy projects. What it means for customers and businesses"
     },
     {
      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
@@ -2400,14 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
      "source": "MarketWatch",
      "zh": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan"
-    },
-    {
-     "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
-     "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 13:16:00 GMT",
-     "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
-     "source": "MarketWatch",
-     "zh": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again"
     },
     {
      "title": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查",
