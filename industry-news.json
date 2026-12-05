@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 06:49:42",
+ "generated_at": "2026/12/6 07:21:33",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,30 @@
    "total": 9,
    "items": [
     {
+     "title": "South Korea's record chip exports mask growing risks in China",
+     "link": "https://www.digitimes.com/news/a20261204VL238/exports-shipments-nand-chipmakers-market.html",
+     "pubDate": "Sat, 5 Dec 2026 22:53:12 GMT",
+     "summary": "South Korea's semiconductor exports and shipments to China both hit record highs in November, but growing competition from Chinese memory chipmakers and signs of weakening commodity memory prices could slow growth at Samsung Electronics and SK Hynix in 2027.",
+     "source": "DIGITIMES",
+     "zh": "South Korea's record chip exports mask growing risks in China"
+    },
+    {
+     "title": "DeepSeek, MiniMax prove Huawei's Ascend works; China now has to build enough of them",
+     "link": "https://www.digitimes.com/news/a20261204VL212/huawei-ascend-chips-deepseek-revenue.html",
+     "pubDate": "Sat, 5 Dec 2026 22:53:00 GMT",
+     "summary": "China's AI labs have shown that Huawei's Ascend chips can run frontier models in production. What they have not settled is whether the domestic supply chain can build enough of them and make money doing it.",
+     "source": "DIGITIMES",
+     "zh": "DeepSeek, MiniMax prove Huawei's Ascend works; China now has to build enough of them"
+    },
+    {
+     "title": "Quantum computers could break RSA by 2035; the bigger threat is a \"trust apocalypse\"",
+     "link": "https://www.digitimes.com/news/a20261204PD218/quantum-data-manufacturing-materials-finance.html",
+     "pubDate": "Sat, 5 Dec 2026 22:52:42 GMT",
+     "summary": "Quantum computing will drive constructive innovation in four areas: manufacturing, materials, quantum finance, and big data. It will also bring disruptive innovation, and the hardest hit will be digital financial encryption, according to Ching-ray Chang, director of the Quantum Information Center, C",
+     "source": "DIGITIMES",
+     "zh": "Quantum computers could break RSA by 2035; the bigger threat is a \"trust apocalypse\""
+    },
+    {
      "title": "DIGITIMES Insight: OCP's new AI data center spec opens an 800VDC and liquid-cooling window for Taiwan",
      "link": "https://www.digitimes.com/news/a20261203PD228/data-center-taiwan-digitimes-data-2027.html",
      "pubDate": "Sat, 5 Dec 2026 17:47:00 GMT",
@@ -279,30 +303,6 @@
      "summary": "TiMotion Technology has opened a new production base in Ho Chi Minh City, Vietnam, and plans to begin Phase 1 mass production in the second quarter of 2027. The expansion is expected to increase the group's total capacity by more than 20% while strengthening supply chain resilience and regional prod",
      "source": "DIGITIMES",
      "zh": "TiMotion opens Vietnam plant, targets 2Q27 mass production"
-    },
-    {
-     "title": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years",
-     "link": "https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html",
-     "pubDate": "Sat, 5 Dec 2026 16:46:00 GMT",
-     "summary": "The notebook industry may need five years to recover from the impact of soaring memory prices, according to DIGITIMES analyst Henry Chang. Notebook shipments are expected to fall more than 15% year-over-year in the second half of 2026, with full-year shipments estimated at 170 million units, down 7.",
-     "source": "DIGITIMES",
-     "zh": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years"
-    },
-    {
-     "title": "Tech Forum 2027: Laser shortages for AI optics could last until 2029",
-     "link": "https://www.digitimes.com/news/a20261202VL235/laser-optics-cpo-production-shipments-2027.html",
-     "pubDate": "Sat, 5 Dec 2026 16:45:00 GMT",
-     "summary": "Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027, with supply unlikely to ease significantly before 2029 as chipmakers step up efforts to secure key components for AI data centers.",
-     "source": "DIGITIMES",
-     "zh": "Tech Forum 2027: Laser shortages for AI optics could last until 2029"
-    },
-    {
-     "title": "Tech Forum 2027: AI server CPU volumes set to double",
-     "link": "https://www.digitimes.com/news/a20261202VL237/2027-cpu-high-end-digitimes-forecast.html",
-     "pubDate": "Sat, 5 Dec 2026 16:44:00 GMT",
-     "summary": "The number of CPUs built into high-end AI servers is expected to more than double in 2027, outpacing growth in GPUs and custom AI accelerators as server shipments surge and system designs change.",
-     "source": "DIGITIMES",
-     "zh": "Tech Forum 2027: AI server CPU volumes set to double"
     },
     {
      "title": "Can you wash electronics?",
@@ -1745,6 +1745,70 @@
    "total": 18,
    "items": [
     {
+     "title": "中国首个，哈尔滨工程大学深海机器人研究院成立",
+     "link": "https://www.ithome.com/1/037/570.htm",
+     "pubDate": "Sat, 05 Dec 2026 23:13:15 GMT",
+     "summary": "IT之家 12 月 6 日消息，哈尔滨工程大学深海机器人研究院于 11 月底在黑龙江哈尔滨举行成立大会。 这是由国家队成立的中国首个深海机器人研究院 ，世航智能创始人、哈尔滨工程大学特聘教授、海洋强国青年科学家陈晓博担任首任院长。 黑龙江省政府副秘书长赵荣国表示，哈尔滨工程大学深海机器人研究院的设立，既是学校主动对接国家战略，优化资源布局的重大举措，更为全省前沿科技创新，产学研深度融合搭建了一个崭新的平台。希望研究院锚定国家重大需求，坚持目标导向和问题导向， 聚力攻克深海机器人前沿的科学难题 ，打通从基础研究样机研制到产业落地的创新链条。 哈尔滨工程大学党委副书记、校长殷敬伟表示，哈尔滨工程大",
+     "source": "IT之家",
+     "zh": "中国首个，哈尔滨工程大学深海机器人研究院成立"
+    },
+    {
+     "title": "美国监管机构驳回召回 220 万辆特斯拉请愿：无证据显示车辆存在非预期加速问题，事故多为驾驶员操作失误",
+     "link": "https://www.ithome.com/1/037/569.htm",
+     "pubDate": "Sat, 05 Dec 2026 23:08:54 GMT",
+     "summary": "IT之家 12 月 6 日消息，据路透社当地时间 12 月 5 日报道，美国汽车安全监管机构已经驳回一份请愿书，这份请愿书要求召回约 220 万辆特斯拉汽车，理由是这些车辆可能出现非预期加速问题。监管机构表示， 相关事故大概率是驾驶员操作失误导致 。 IT之家注意到，这份请愿书于 2023 年 6 月提交，要求召回 2013 年至 2023 年间生产的特斯拉 Model S、Model 3、Model X 以及 Model Y 车型。请愿方声称，车辆存在电子系统缺陷，会引发突然的非预期加速。 美国国家公路交通安全管理局（NHTSA）表示，没有证据可以佐证请愿方的说法，判定涉事事故很可能由驾驶员",
+     "source": "IT之家",
+     "zh": "美国监管机构驳回召回 220 万辆特斯拉请愿：无证据显示车辆存在非预期加速问题，事故多为驾驶员操作失误"
+    },
+    {
+     "title": "育碧确认《雷曼：起源》增强版不单独发售，玩家若想游玩则必须购买《雷曼：传奇再叙》游戏",
+     "link": "https://www.ithome.com/1/037/568.htm",
+     "pubDate": "Sat, 05 Dec 2026 23:05:41 GMT",
+     "summary": "IT之家 12 月 6 日消息，育碧近日推出《雷曼：传奇再叙（Rayman Legends Retold）》游戏，本作还附带 《雷曼：起源》增强版 ，这是对 2011 年原作的重制版本，支持 4K 60 FPS 运行，同时提供新的收集品、奖励内容，并改善手柄触觉反馈支持。 目前，育碧品牌制作人 Loïc Gounon 在接受采访时确认， 《雷曼：起源》增强版 目前不会单独发售。他表示， 育碧现阶段希望该版本仅作为《雷曼：传奇再叙》的附带内容推出，如果玩家只想体验其中附带的《雷曼：起源增强版》，就只能通过购买《雷曼：传奇再叙》获得 。 Gounon 进一步解释称，《雷曼：起源》增强版的诞生，主要",
+     "source": "IT之家",
+     "zh": "育碧确认《雷曼：起源》增强版不单独发售，玩家若想游玩则必须购买《雷曼：传奇再叙》游戏"
+    },
+    {
+     "title": "具身公司的桌子要被掀翻了",
+     "link": "https://www.huxiu.com/article/4910294.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 07:02:12 +0800",
+     "summary": "出品｜虎嗅科技组 作者｜易玉琴 编辑｜苗正卿 头图｜视觉中国 &ldquo;凛冬将至。&rdquo; 11月9日，在美国机器人学习大会（CoRL）上，英伟达机器人研究负责人Jim Fan调侃道。 他借用心理学中的&ldquo;悲伤五阶段&rdquo;，形容机器人研究者面对GPT-6 Astra时的心态变化：从否认、愤怒，到讨价还价、沮丧，最后接受现实。 玩笑背后，是具身智能行业真实的焦虑。今年9月，Astra展现出直接操控机器人的能力，打乱了具身智能行业原有的技术节奏。 而就在Jim Fan发表演讲的同一天，Anthropic又给行业带来了一点震撼。 其最新发布的Claude Fable 5.",
+     "source": "虎嗅",
+     "zh": "具身公司的桌子要被掀翻了"
+    },
+    {
+     "title": "马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用",
+     "link": "https://www.ithome.com/1/037/567.htm",
+     "pubDate": "Sat, 05 Dec 2026 23:00:52 GMT",
+     "summary": "IT之家 12 月 6 日消息，在特斯拉 2026 年年度股东大会上，埃隆 · 马斯克（Elon Musk）表示，目前在 AI4 上运行的 FSD 软件，效率相比去年年初提升了约十倍，而且特斯拉尚未摸到这块芯片的性能上限。 马斯克说：“很多时候我都觉得，AI4 的潜力已经被榨干，再也挖不出更多性能了。”但他补充道，每一次，工程团队都能找到办法把性能再翻一倍。 马斯克表示，性能提升来自模型训练。特斯拉投入的训练算力越多，车载模型运行效率就越高。他称，特斯拉拥有的人工智能训练算力，比其余所有汽车厂商加起来还要多，大概是行业总和的十倍，这也是特斯拉最大的支出项目之一。 IT之家注意到，FSD v15",
+     "source": "IT之家",
+     "zh": "马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用"
+    },
+    {
+     "title": "国产 9000 公斤级涡扇发动机首次亮相中国航展，具备完全自主知识产权",
+     "link": "https://www.ithome.com/1/037/566.htm",
+     "pubDate": "Sat, 05 Dec 2026 22:58:38 GMT",
+     "summary": "IT之家 12 月 6 日消息，据央视新闻今日报道，第十六届中国航展即将开幕，一款 9000 公斤级中等推力涡扇发动机首次在中国航展亮相。 这是中国航空发动机集团此次展出的又一强劲“中国心”。 它由我国自主研制，具备完全自主知识产权 ，是我国航空发动机自主创新和系列化发展的最新成果之一。 报道称，这款发动机动力强劲，性能出众，既能够适应不同地域和复杂环境，还可以根据不同任务进行系列化、谱系化改进改型， 推力覆盖 8000 至 10000 公斤力 。 中国航发集团展台现场讲解孙京臣：这款发动机， 天上、海上等复杂环境都能够从容应对 ，是一个标准的“多边形”战士。它的成功研制，也标志着我国中等推力",
+     "source": "IT之家",
+     "zh": "国产 9000 公斤级涡扇发动机首次亮相中国航展，具备完全自主知识产权"
+    },
+    {
+     "title": "安伯尼克展示品牌旗下首款竖屏骁龙掌机 RG 47G1，搭载骁龙 G1 Gen 2 芯片",
+     "link": "https://www.ithome.com/1/037/565.htm",
+     "pubDate": "Sat, 05 Dec 2026 22:55:55 GMT",
+     "summary": "IT之家 12 月 6 日消息，安伯尼克（Anbernic）现已发布视频，展示了旗下即将推出的 RG 47G1 掌机。这款竖屏 Android 掌机搭载高通骁龙处理器，支持模拟运行 PS2、任天堂 GameCube、Wii U、Wii 等多个平台的游戏。 RG 47G1 并非安伯尼克推出的首款竖屏掌机，不过它是该品牌首款搭载高通骁龙处理器的竖屏掌机。其采用对称式摇杆设计，搭载骁龙 G1 Gen 2 芯片，与安伯尼克 RG 55G1 以及 Retroid Pocket Classic 使用相同处理器。 参考介绍视频，该机可流畅运行《茶杯头》的 PC 版本、《神之手》《最终幻想 X》和《战神 2》",
+     "source": "IT之家",
+     "zh": "安伯尼克展示品牌旗下首款竖屏骁龙掌机 RG 47G1，搭载骁龙 G1 Gen 2 芯片"
+    },
+    {
+     "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
+     "link": "https://www.techmeme.com/261205/p15#a261205p15",
+     "pubDate": "Sat, 05 Dec 2026 17:55:00 -0500",
+     "summary": "Bloomberg : Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &nbsp; &mdash;&nbsp; After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest ",
+     "source": "Techmeme",
+     "zh": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)"
+    },
+    {
      "title": "合肥都市圈 1.75 万亿，合肥一个市就占了 1.42 万亿",
      "link": "https://www.huxiu.com/article/4911236.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 06:41:22 +0800",
@@ -1761,26 +1825,10 @@
      "zh": "乐清 1940 亿元的家底，六成以上的增长来自同一个行业"
     },
     {
-     "title": "Valve 旗下《求生之路 2》游戏源代码泄露，包含最早期 Terror Strike 原型项目文件",
-     "link": "https://www.ithome.com/1/037/560.htm",
-     "pubDate": "Sat, 05 Dec 2026 22:38:34 GMT",
-     "summary": "IT之家 12 月 6 日消息，距离《传送门 2》（Portal 2）源代码泄露事件还不到一周，Valve 旗下另一款游戏《求生之路 2》（Left 4 Dead 2）也遭遇类似情况。据 Valve 数据挖掘者 Gabe Follower 透露，《求生之路 2》的源代码目前已现身地下论坛，其中还包含最早期的 Terror Strike 原型项目文件。 与此前《传送门 2》的源代码泄露事件类似，此次《求生之路 2》的泄露文件中也出现了其他 Valve 游戏项目的相关目录，包括《反恐精英（Counter-Strike）》、《军团要塞 2（Team Fortress 2）》以及被砍的《半条命 2：第",
-     "source": "IT之家",
-     "zh": "Valve 旗下《求生之路 2》游戏源代码泄露，包含最早期 Terror Strike 原型项目文件"
-    },
-    {
-     "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-     "link": "https://d20bench.com",
-     "pubDate": "Sat, 05 Dec 2026 21:38:56 +0000",
-     "summary": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 4 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
-    },
-    {
      "title": "RSS Still Works",
      "link": "https://toolbox.rss.here.now/",
      "pubDate": "Sat, 05 Dec 2026 21:37:19 +0000",
-     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 95 # Comments: 32",
+     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 146 # Comments: 54",
      "source": "Hacker News",
      "zh": "RSS Still Works"
     },
@@ -1788,7 +1836,7 @@
      "title": "Royal Society Publishing Photography Competition Finalists 2026",
      "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
      "pubDate": "Sat, 05 Dec 2026 21:37:08 +0000",
-     "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 24 # Comments: 1",
      "source": "Hacker News",
      "zh": "Royal Society Publishing Photography Competition Finalists 2026"
     },
@@ -1796,7 +1844,7 @@
      "title": "OpenBridge, a modern standard for industrial UIs",
      "link": "https://www.openbridge.no",
      "pubDate": "Sat, 05 Dec 2026 21:31:51 +0000",
-     "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 47 # Comments: 4",
+     "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 70 # Comments: 8",
      "source": "Hacker News",
      "zh": "OpenBridge, a modern standard for industrial UIs"
     },
@@ -1812,7 +1860,7 @@
      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
      "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
      "pubDate": "Sat, 05 Dec 2026 21:20:56 +0000",
-     "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 63 # Comments: 14",
+     "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 90 # Comments: 25",
      "source": "Hacker News",
      "zh": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors"
     },
@@ -1820,9 +1868,17 @@
      "title": "I'm Archiving the GTK Bindings",
      "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
      "pubDate": "Sat, 05 Dec 2026 21:14:57 +0000",
-     "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601 Comments URL: https://news.ycombinator.com/item?id=50777899 Points: 26 # Comments: 10",
+     "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601 Comments URL: https://news.ycombinator.com/item?id=50777899 Points: 36 # Comments: 15",
      "source": "Hacker News",
      "zh": "I'm Archiving the GTK Bindings"
+    },
+    {
+     "title": "Science Fiction for People Who Hate Science Fiction",
+     "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+     "pubDate": "Sat, 05 Dec 2026 21:10:19 +0000",
+     "summary": "Article URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/ Comments URL: https://news.ycombinator.com/item?id=50777858 Points: 35 # Comments: 36",
+     "source": "Hacker News",
+     "zh": "Science Fiction for People Who Hate Science Fiction"
     },
     {
      "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -1897,60 +1953,12 @@
      "zh": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)"
     },
     {
-     "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
-     "link": "https://www.ithome.com/1/037/558.htm",
-     "pubDate": "Sat, 05 Dec 2026 15:38:49 GMT",
-     "summary": "IT之家 12 月 5 日消息，中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等科学家，联合清华大学陈建鑫课题组等，首次在超导体系上成套演示了表面码逻辑运算。 这一成果标志着超导量子纠错从“受保护的逻辑存储”迈向“主动的容错逻辑运算”，为通用容错量子计算奠定了关键技术基础。相关成果于 12 月 4 日发表于《科学》（Science）。 ▲ 基于“Patch”的表面码逻辑操作架构：数据 Patch 存储逻辑比特，辅助 Patch 承担路由与联合测量，魔术态工厂提供非 Clifford 资源；绿色实线框为本工作演示的容错原语层与克利福德门集 据中国科学技术大学介绍，容错通用量子计算机需要先通过量子",
-     "source": "IT之家",
-     "zh": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展"
-    },
-    {
-     "title": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps (Jeanna Smialek/New York Times)",
-     "link": "https://www.techmeme.com/261205/p9#a261205p9",
-     "pubDate": "Sat, 05 Dec 2026 10:30:00 -0500",
-     "summary": "Jeanna Smialek / New York Times : As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps &nbsp; &mdash;&nbsp; Much of the world has been left on the outside as two superpowers remake the economic o",
-     "source": "Techmeme",
-     "zh": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps (Jeanna Smialek/New York Times)"
-    },
-    {
-     "title": "华为何刚：鸿蒙终端设备数突破一亿是全新起点，将持续加码鸿蒙投入",
-     "link": "https://www.ithome.com/1/037/557.htm",
-     "pubDate": "Sat, 05 Dec 2026 15:29:57 GMT",
-     "summary": "IT之家 12 月 5 日消息，华为董事、终端 BG CEO 何刚今日发文称，鸿蒙终端设备数突破一亿是全新起点， 华为将持续加码鸿蒙投入 。 IT之家注意到，今年 11 月 24 日，华为鸿蒙 HarmonyOS 终端设备数官宣破亿。针对“鸿蒙终端设备数量突破 1 亿台，对鸿蒙生态发展意味着什么？这个里程碑为何有意义？”这一问题，华为官方在官网中也给出了解答： 这标志着鸿蒙生态跨越规模临界点，已融入日常生活，深入千行百业，进入发展新阶段。这是由众多合作伙伴、开发者协同攻坚和集体冲锋的结果，他们将中国互联网的应用创新、用户服务和商业实践带入了鸿蒙，奠定了生态可持续发展的基础。 ▲ IT之家开箱：",
-     "source": "IT之家",
-     "zh": "华为何刚：鸿蒙终端设备数突破一亿是全新起点，将持续加码鸿蒙投入"
-    },
-    {
      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
      "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
      "pubDate": "Sat, 05 Dec 2026 15:18:36 +0000",
      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
      "source": "TechCrunch",
      "zh": "8 more iPhone Duo apps that put its foldable screen to good use"
-    },
-    {
-     "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
-     "link": "https://www.ithome.com/1/037/556.htm",
-     "pubDate": "Sat, 05 Dec 2026 15:15:29 GMT",
-     "summary": "IT之家 12 月 5 日消息，据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。 根据起诉书，居民们表示， 60 多台燃气发电机发出持续的轰鸣声，堪比“喷气发动机” ，在夜间尤为明显。 提起诉讼的三名房主之一杰森 · 埃尔南德斯（Jason Hernandez）住在距离该设施约 1.2 公里的地方。起诉书称，尽管他已尽力对房间进行隔音处理，他和五岁的女儿仍难以入睡。 这项于周三提起的联邦集体诉讼指控微软、DataOne 和 Nebius 未能控制位于瓦恩兰（Vineland）的这座 3",
-     "source": "IT之家",
-     "zh": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民"
-    },
-    {
-     "title": "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年",
-     "link": "https://www.ithome.com/1/037/555.htm",
-     "pubDate": "Sat, 05 Dec 2026 15:11:48 GMT",
-     "summary": "IT之家 12 月 5 日消息，Windows XP 经典壁纸的拍摄者查尔斯 · 奥里尔（Charles O'Rear）于 11 月 17 日在北卡罗来纳州亨德森维尔（Hendersonville）因癌症病逝，享年 84 岁。 据《圣海伦娜星报》（St. Helena Star）当地时间 12 月 3 日报道，奥里尔曾是圣海伦娜居民，以拍摄 Windows XP 默认壁纸《Bliss》（原名《Bucolic Green Hills》）而闻名。 这张照片拍摄于 1996 年 1 月。奥里尔当时驱车前往加州马林县看望妻子拉金，途中在索诺玛县被一片连绵的翠绿山丘吸引，用玛米亚（Mamiya）RZ67",
-     "source": "IT之家",
-     "zh": "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年"
-    },
-    {
-     "title": "2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰",
-     "link": "https://www.ithome.com/1/037/554.htm",
-     "pubDate": "Sat, 05 Dec 2026 14:59:24 GMT",
-     "summary": "IT之家 12 月 5 日消息，据央视新闻报道，12 月 3 日至 4 日，2026 国际能源发展论坛在北京举行。论坛上发布的《世界与中国能源展望报告（2026 版）》显示，依托国内产能稳步抬升、能源自给水平持续提高，我国一次能源需求将在 2035 年达到 52 亿吨标油的峰值， 2060 年能源自给率提升至 95% 。 IT之家从报道获悉，今年前三季度，我国能源安全保障能力持续增强，煤炭、原油、天然气产供储体系更加健全，能源进口多元可控。原煤产量 34.5 亿吨，原油产量 1.65 亿吨，天然气产量 1967 亿立方米，与全球近 50 个国家开展油气贸易合作。 国家能源局国际合作司司长魏晓威",
-     "source": "IT之家",
-     "zh": "2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰"
     },
     {
      "title": "比特币币值跌至 4.1 万美元左右",
@@ -1975,14 +1983,6 @@
      "summary": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI 生成的。法律规定对首次违规行为最高可处以 5000 美元罚款，此后每次违规最高可处以 1 万美元罚款。该法案由众议员 R",
      "source": "Solidot",
      "zh": "加州居民有权要求与大公司的真人客服对话"
-    },
-    {
-     "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-     "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-     "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000",
-     "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-     "source": "WIRED",
-     "zh": "Vagueposting Is Fueling AI-Related Encryption Panic"
     }
    ]
   },
@@ -1992,6 +1992,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The pros and cons of overclocking your PC's GPU",
+     "link": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
+     "pubDate": "Sat, 05 Dec 2026 23:00:00 +0000",
+     "summary": "One-click tools make GPU overclocking easy, letting more users enjoy the benefits of overclocking. But they haven't eliminated all of the downsides.",
+     "source": "Engadget",
+     "zh": "The pros and cons of overclocking your PC's GPU"
+    },
     {
      "title": "Here's where Samsung's One UI still has room to improve",
      "link": "https://www.engadget.com/2332452/samsung-one-ui-still-room-to-improve/",
@@ -2031,14 +2039,6 @@
      "summary": "There are better places to store your laptop on a plane than the seatback pocket. A bit more effort will keep it clean and safe.",
      "source": "Engadget",
      "zh": "Why you probably shouldn't put your laptop in airplane seat pockets"
-    },
-    {
-     "title": "Why iPhones hold their value better than most Android phones",
-     "link": "https://www.engadget.com/2332119/iphones-hold-value-better-than-most-android-phones-why/",
-     "pubDate": "Sat, 05 Dec 2026 21:15:00 +0000",
-     "summary": "Thanks to a combination of tech and branding, iPhones usually beat Android phones when it comes to resale value. And it's not particularly close.",
-     "source": "Engadget",
-     "zh": "Why iPhones hold their value better than most Android phones"
     },
     {
      "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
@@ -2241,52 +2241,52 @@
    "total": 13,
    "items": [
     {
-     "title": "国产储能产品走俏海外 订单紧俏到按小时发货",
-     "link": "https://finance.eastmoney.com/news/1355,202612063948474084.html",
-     "pubDate": "Sun, 06 Dec 2026 06:32:24 +0800",
+     "title": "【早报】字节Seed：国产卡未来会为大规模训练提供关键支撑；台积电：公司已没有额外晶圆产能可供分配",
+     "link": "https://finance.eastmoney.com/news/1354,202612063948478663.html",
+     "pubDate": "Sun, 06 Dec 2026 07:00:00 +0800",
+     "summary": "宏观新闻 1、中法高级别经济财金对话中方牵头人、国务院副总理何立峰5日应约同对话法方牵头人、法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话，就近期中法经济财金合作和双方共同关心的问题深入交换意见。何立峰表示，中方愿与法方加强经济财金领域交流合作，为中法中欧经贸关系发展注入稳定性。 2、中国人民 银行 副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议并发表主旨演讲。他表示，今年以来中国经济展现强劲韧性和活力，内需结构持续改善，外需走势保持稳健；“十五五”期间中方将进一步扩大有效内需，大力提振消费。中国人民 银行 将持续推进货币政策框架转型，完善利率体系，丰富货币政策工具",
+     "source": "东方财富股票",
+     "zh": "【早报】字节Seed：国产卡未来会为大规模训练提供关键支撑；台积电：公司已没有额外晶圆产能可供分配"
+    },
+    {
+     "title": "国产储能产品走俏海外 订单按小时调度发货",
+     "link": "https://finance.eastmoney.com/news/11219,202612063948478214.html",
+     "pubDate": "Sun, 06 Dec 2026 06:57:57 +0800",
      "summary": "临近年底，广东深圳储能企业迎来集中出货高峰，便携储能、家庭储能产品在欧洲、北美等市场持续热销，部分品类出现脱销。火热行情快速传导至生产端，企业满负荷运转、两班倒赶交付，部分企业 订单已排至明年一季度 。 按小时调度发货 国产储能产品海外市场多点开花 在深圳一家储能企业的 物流 区，一批便携储能产品正集中装车，赶最近的船期发往海外。这是客户在原订单交付后追加的补货单，这样的加急发货近期已成常态。 华宝新能 产品中心高级总监谢红伟介绍，今年是公司历史上销售最好的年份，核心市场欧洲已处于脱销状态， 物流 发运节奏从原来的按天排班，收紧到 按小时调度 ，这批货物将直达 盐田港 ，发往德国。 线下 港口",
      "source": "东方财富股票",
-     "zh": "国产储能产品走俏海外 订单紧俏到按小时发货"
+     "zh": "国产储能产品走俏海外 订单按小时调度发货"
     },
     {
-     "title": "印尼卡兰格唐火山喷发 火山灰柱高约800米",
-     "link": "https://finance.eastmoney.com/news/11790,202612063948474944.html",
-     "pubDate": "Sun, 06 Dec 2026 06:14:40 +0800",
-     "summary": "据印尼火山地质减灾中心消息，当地时间12月5日22时16分，位于印尼北苏拉威西省的卡兰格唐火山发生喷发，火山灰柱高约800米。 印尼火山地质减灾中心建议当地居民及游客不要进入火山口周边1.5公里范围，以及附近危险区域，并警惕熔岩崩塌、火山碎屑流以及降雨可能引发的火山泥石流等风险。（央视新闻） （文章来源：每日经济新闻）",
+     "title": "新疆阿克苏地区库车市发生3.1级地震，震源深度21千米",
+     "link": "https://finance.eastmoney.com/news/11790,202612063948478533.html",
+     "pubDate": "Sun, 06 Dec 2026 06:57:20 +0800",
+     "summary": "中国地震台网正式测定：12月06日01时25分在新疆阿克苏地区库车市（北纬41.10度，东经83.44度）发生3.1级地震，震源深度21千米。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "印尼卡兰格唐火山喷发 火山灰柱高约800米"
+     "zh": "新疆阿克苏地区库车市发生3.1级地震，震源深度21千米"
     },
     {
-     "title": "英欧破镜重圆难",
-     "link": "https://finance.eastmoney.com/news/1352,202612063948472915.html",
-     "pubDate": "Sun, 06 Dec 2026 06:12:27 +0800",
-     "summary": "英国是否要重回欧盟，成为当前全球关注的热点话题之一。 在近日举行的第二次英欧峰会上，英国与欧盟宣布在贸易、碳排放、安全防务、青年交流等领域达成 72项共识 。欧盟委员会主席冯德莱恩称，这标志着英欧关系的“转折点”。英国首相伯纳姆更借此契机，呼吁英国社会就英欧长期关系方向展开辩论，重返欧盟正是可供探讨的方向之一。此举也让“脱欧、悔脱欧、再入欧”的政治链条第一次有了现实轮廓。 2026年正值英国“脱欧”公投10周年。英国2016年6月举行公投决定“脱欧”，与欧盟经过漫长谈判后于2020年1月正式退出欧盟。双方在这一过程中争吵不断，积怨颇深。10年后的今天，英国内部关于是否重回欧盟的讨论却越来越热烈",
+     "title": "伊朗外长：伊美之间局势仍然危险，如何推进下一步谈判，取决于美方；制裁给伊朗造成损失，为维护主权和独立，伊朗将继续承受这一代价",
+     "link": "https://finance.eastmoney.com/news/1959,202612063948477921.html",
+     "pubDate": "Sun, 06 Dec 2026 06:52:59 +0800",
+     "summary": "伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊朗和美国建立起一定程度的信任之前，伊美之间的局势仍然危险。如何推进下一步谈判，取决于美方。 阿拉格齐说，伊方仍坚持此前提出的结束战争方案。该方案以伊美双方今年6月签署的谅解备忘录为基础。 阿拉格齐强调，伊朗有权自卫。他重申，伊方打击的目标是美国在该地区的军事基地，而非伊朗邻国。他同时表示，有时火箭弹也可能失控。 阿拉格齐说，美国制裁给伊朗造成了损失。为维护国家主权和独立，伊朗将继续承受这一代价。 多哈论坛一般每年举办一届，主要聚焦地区和国际形势、全球挑战等议题。本届多哈论坛于5日开幕，主题是“重塑全球信任”。 来源：新华社 （文章来源：东西",
      "source": "东方财富股票",
-     "zh": "英欧破镜重圆难"
+     "zh": "伊朗外长：伊美之间局势仍然危险，如何推进下一步谈判，取决于美方；制裁给伊朗造成损失，为维护主权和独立，伊朗将继续承受这一代价"
     },
     {
-     "title": "“算力金属”爆发，价格大涨350%！",
-     "link": "https://finance.eastmoney.com/news/1348,202612063948474813.html",
-     "pubDate": "Sun, 06 Dec 2026 06:10:00 +0800",
-     "summary": "AI算力产业链，带动“算力金属”需求。 金属铟价格从2020年不到每吨100万元涨到目前 450万元左右 。有头部公司拿下一笔预计不低于 6.01亿美元 的磷化铟衬底海外订单，部分产品排产已排到未来数年。与此同时，用于给 印刷 电路板（ PCB ）钻孔的微型钻针企业，月产能从7000万支升至接近1.1亿支。 磷化铟需求旺盛 铟价6年涨3.5倍 随着AI算力产业链加速发展，“算力金属”的概念随之而生。“算力金属”特指支撑AI服务器、高速光模块等算力硬件的核心上游原材料，涵盖 铜 、 铝 、锡、铟等多种 有色金属 品种。 作为稀有算力金属的典型代表之一——金属铟，是 半导体 、显示、光伏领域关键材",
+     "title": "大雾、暴雪、寒潮、强对流 中央气象台四预警齐发",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948478431.html",
+     "pubDate": "Sun, 06 Dec 2026 06:50:09 +0800",
+     "summary": "12月6日06时，中央气象台发布多项气象预警。 大雾黄色预警 预计，12月6日早晨至上午，四川盆地、陕西关中、山西南部、湖北北部等地有大雾，其中，四川盆地中南部、陕西关中等地的部分地区有浓雾或强浓雾。此外，6日早晨至7日早晨，黄海南部和东海西北部的部分海域、长江口、杭州湾、福建和广东东部沿海有能见度不足1公里的大雾。 暴雪蓝色预警 预计，12月6日08时至7日08时，内蒙古中部、陕西北部、山西中北部、河北西部和北部、北京西北部、吉林东南部、辽宁中东部、西藏东部等地部分地区有大到暴雪，其中，内蒙古中部、山西北部等地局地有大暴雪（20～21毫米）。上述部分地区新增积雪深度5～8厘米，局地可达13厘",
      "source": "东方财富股票",
-     "zh": "“算力金属”爆发，价格大涨350%！"
+     "zh": "大雾、暴雪、寒潮、强对流 中央气象台四预警齐发"
     },
     {
-     "title": "科技早新闻丨我国首个“零功率”上网项目投产；美国两家AI公司面临欧盟调查",
-     "link": "https://stock.eastmoney.com/news/1406,202612063948475189.html",
-     "pubDate": "Sun, 06 Dec 2026 06:04:42 +0800",
-     "summary": "早新闻来了 5日，天问二号探测器对小行星2016HO3实施首次采样，成功获取小行星样品。后续，天问二号任务将在2027年4月启程返回地球前，在确保探测器安全前提下，继续实施采样和科学探测。 >>更多详情 （来源：科技日报） 据国铁集团5日消息，全球运营时速最快 高铁 ——CR450动车组圆满完成设计定型，这标志着“CR450科技创新工程”取得决定性进展，我国在世界上率先构建起时速400公里高速列车技术体系。 >>更多详情 （来源：科技日报） 5日，我国首个“零功率”上网项目在唐山大唐王滩发电公司正式投产。“零功率”上网是指火电机组发电先不送上电网，转换成热暂时储存起来，为风电光伏等 新能源 腾",
+     "title": "国产9000公斤级涡扇发动机亮相中国航展",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948478334.html",
+     "pubDate": "Sun, 06 Dec 2026 06:50:03 +0800",
+     "summary": "第十六届中国航展即将开幕，在现场，记者发现了一款首次亮相的航空发动机，它有哪些新本领？跟随记者一起先睹为快。 总台央视记者金晓曦：这款发动机就是首次在中国航展亮相的9000公斤级中等推力涡扇发动机，也是中国航空发动机集团此次展出的又一强劲“中国心”。它由我国自主研制，具备完全自主 知识产权 ，是我国航空发动机自主创新和系列化发展的最新成果之一。 这款发动机动力强劲，性能出众，既能够适应不同地域和复杂环境，还可以根据不同任务进行系列化、谱系化改进改型，推力覆盖8000至10000公斤力。 中国航发集团展台现场讲解孙京臣：这款发动机，天上、海上等复杂环境都能够从容应对，是一个标准的“多边形”战士。",
      "source": "东方财富股票",
-     "zh": "科技早新闻丨我国首个“零功率”上网项目投产；美国两家AI公司面临欧盟调查"
-    },
-    {
-     "title": "我国专精特新“小巨人”企业超1.9万家 科技和创新型中小企业超60万家",
-     "link": "https://finance.eastmoney.com/news/1355,202612063948473553.html",
-     "pubDate": "Sun, 06 Dec 2026 06:03:52 +0800",
-     "summary": "本报北京12月5日电 （记者刘温馨、李蕊） 记者从工业和信息化部获悉：截至目前，在各项政策支持下，我国已累计培育 专精特新 “小巨人”企业超1.9万家、 专精特新 中小企业超15万家、科技和创新型中小企业超60万家，优质中小企业梯度培育工作稳步推进。 前三季度，规模以上工业“小巨人”企业增加值同比增长11.2%，比全部规模以上工业企业高5.9个百分点，展现强劲发展活力。2025年，“小巨人”企业平均研发强度达6.9%，拥有发明专利55万项，占全国企业发明专利总数的14%。 2026 专精特新 中小企业发展大会日前在山东济南举办。开幕式上，工业和信息化部等7部门联合印发的《推动大中小企业协同融通",
-     "source": "东方财富股票",
-     "zh": "我国专精特新“小巨人”企业超1.9万家 科技和创新型中小企业超60万家"
+     "zh": "国产9000公斤级涡扇发动机亮相中国航展"
     },
     {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
@@ -2380,7 +2380,7 @@
      "title": "Anthropic、OpenAI：一些加密技术存在弱点 将把后量子密码技术迁移提前至2027年上半年",
      "link": "https://stock.eastmoney.com/news/1416,202612063948470396.html",
      "pubDate": "Sun, 06 Dec 2026 02:52:36 +0800",
-     "summary": "Anthropic 和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。 Anthropic 和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。 （文章来源：财联社）",
+     "summary": "Anthropic 和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。 Anthropic 和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。 相关报道 AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 随着AI模型在数学推理和代码分析领域的能力",
      "source": "东方财富资讯",
      "zh": "Anthropic、OpenAI：一些加密技术存在弱点 将把后量子密码技术迁移提前至2027年上半年"
     },
