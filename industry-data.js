@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 05:58:04",
+ "generated_at": "2026/12/7 06:41:19",
  "recent_days": 7,
  "industries": [
   {
@@ -330,14 +330,6 @@ window.INDUSTRY_DATA = {
      "zh": "TiMotion opens Vietnam plant, targets 2Q27 mass production"
     },
     {
-     "title": "Can you wash electronics?",
-     "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
-     "pubDate": "Sat, 05 Dec 2026 12:00:19 +0000",
-     "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Can you wash electronics?"
-    },
-    {
      "title": "Teaching Robots to Read the Room",
      "link": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
      "pubDate": "Fri, 04 Dec 2026 23:00:00 +0000",
@@ -362,14 +354,6 @@ window.INDUSTRY_DATA = {
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
     },
     {
-     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
-     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
-     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
-     "source": "Electronics Weekly",
-     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
-    },
-    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -384,14 +368,6 @@ window.INDUSTRY_DATA = {
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
-    },
-    {
-     "title": "DRAM Doldrums",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
-     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -410,36 +386,12 @@ window.INDUSTRY_DATA = {
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
-     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
-     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
-     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
-     "source": "Electronics Weekly",
-     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
-    },
-    {
-     "title": "OKW customises its Art-Case plastic enclosures",
-     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
-     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "OKW customises its Art-Case plastic enclosures"
-    },
-    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
-    },
-    {
-     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
-     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
+    },
+    {
+     "title": "Polar Light launches first commercial micro-LED development kit",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
+     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
+     "source": "Semiconductor Today",
+     "zh": "Polar Light launches first commercial micro-LED development kit"
+    },
+    {
+     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
+     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
+     "source": "Semiconductor Today",
+     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
+    },
+    {
+     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
+     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
+    },
+    {
+     "title": "Securing Ethernet All The Way To The Automotive Edge",
+     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
+     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Securing Ethernet All The Way To The Automotive Edge"
+    },
+    {
+     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
+     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
+    },
+    {
+     "title": "The Peripheral Challenge Of Physical AI",
+     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
+     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+     "link": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
+     "pubDate": "Sun, 06 Dec 2026 16:00:00 -0600",
+     "summary": "Imports of liquefied natural gas this year are set to decline in the two biggest importing regions as prices have often become prohibitive as a result of the war in the Middle East. The bad news for Europe: it will have to keep buying LNG, even at higher prices, because unlike Asia, it cannot switch",
+     "source": "OilPrice",
+     "zh": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG"
+    },
+    {
      "title": "Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi Growth.",
      "link": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/",
      "pubDate": "Sun, 06 Dec 2026 21:29:19 +0000",
@@ -936,14 +944,6 @@ window.INDUSTRY_DATA = {
      "summary": "The recently announced deal in which a U.S.-led consortium proposes to buy the international assets of Russia’s sanctioned oil giant Lukoil could yield over $3.5 billion for the United States if it goes through, The Associated Press reported this week, citing two senior government officials. The str",
      "source": "OilPrice",
      "zh": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal"
-    },
-    {
-     "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-     "link": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-     "pubDate": "Sat, 05 Dec 2026 14:00:00 -0600",
-     "summary": "Iran is facing an energy crisis in the lead-up to the winter months following over half a year of United States naval blockade at Iranian ports and strict sanctions on Iranian energy. The U.S. moves have hit Iran’s economy hard and left the country facing severe energy shortages. Before the U.S.-Isr",
-     "source": "OilPrice",
-     "zh": "Iran Braces for a Winter of Blackouts and Gas Shortages"
     },
     {
      "title": "‘Standalone PV is pretty much dead in Germany’",
@@ -1746,12 +1746,36 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
+     "link": "https://www.techmeme.com/261206/p13#a261206p13",
+     "pubDate": "Sun, 06 Dec 2026 17:10:01 -0500",
+     "summary": "Satya Nadella / sn scratchpad : AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence &nbsp; &mdash;&nbsp; There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of b",
+     "source": "Techmeme",
+     "zh": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)"
+    },
+    {
      "title": "Show HN: German Enigma Machine Walkthrough",
      "link": "https://raemond.com/enigma/",
      "pubDate": "Sun, 06 Dec 2026 21:36:50 +0000",
-     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 20 # Comments: 0",
      "source": "Hacker News",
      "zh": "Show HN: German Enigma Machine Walkthrough"
+    },
+    {
+     "title": "Bay Area man who took Bliss, one of most-viewed photos on Earth, dies",
+     "link": "https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php",
+     "pubDate": "Sun, 06 Dec 2026 21:01:17 +0000",
+     "summary": "Article URL: https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php Comments URL: https://news.ycombinator.com/item?id=50787711 Points: 13 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Bay Area man who took Bliss, one of most-viewed photos on Earth, dies"
+    },
+    {
+     "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+     "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+     "pubDate": "Sun, 06 Dec 2026 20:48:15 +0000",
+     "summary": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 79 # Comments: 17",
+     "source": "Hacker News",
+     "zh": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens"
     },
     {
      "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
@@ -1762,18 +1786,10 @@ window.INDUSTRY_DATA = {
      "zh": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)"
     },
     {
-     "title": "NSA weighing restrictions on AI-powered cryptography work",
-     "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-     "pubDate": "Sun, 06 Dec 2026 20:29:13 +0000",
-     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 30 # Comments: 24",
-     "source": "Hacker News",
-     "zh": "NSA weighing restrictions on AI-powered cryptography work"
-    },
-    {
      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
      "pubDate": "Sun, 06 Dec 2026 20:21:36 +0000",
-     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 143 # Comments: 66",
+     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 218 # Comments: 111",
      "source": "Hacker News",
      "zh": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
     },
@@ -1781,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Learnings from running an LLM honeypot network",
      "link": "https://vectoral.com/blog/llm-honeypot-network",
      "pubDate": "Sun, 06 Dec 2026 20:02:17 +0000",
-     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 25 # Comments: 4",
+     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 34 # Comments: 8",
      "source": "Hacker News",
      "zh": "Learnings from running an LLM honeypot network"
     },
@@ -1792,14 +1808,6 @@ window.INDUSTRY_DATA = {
      "summary": "Emily Shugerman / The San Francisco Standard : A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech &nbsp; &mdash;&nbsp; When Jensen Huang was reinstated as CEO of Nvidia after a brief yet event",
      "source": "Techmeme",
      "zh": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco ...)"
-    },
-    {
-     "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
-     "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-     "pubDate": "Sun, 06 Dec 2026 18:38:33 +0000",
-     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 24 # Comments: 35",
-     "source": "Hacker News",
-     "zh": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan"
     },
     {
      "title": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)",
@@ -1821,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "How fast can you break an elliptic curve?",
      "link": "https://ecdlp.live/",
      "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
-     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 163 # Comments: 48",
+     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 181 # Comments: 52",
      "source": "Hacker News",
      "zh": "How fast can you break an elliptic curve?"
     },
@@ -1848,14 +1856,6 @@ window.INDUSTRY_DATA = {
      "summary": "ESA 将于 12 月 15 日在罗马召集 23 个成员国的政府部长，寻求批准启动欧洲自主载人航天计划的早期工作。ESA 将寻求授权将现有预算中的 1 亿欧元资金重新分配用于未来欧洲载人航天器的研究及早期技术开发。ESA 还将申请向一个公私合作项目投资 1 亿欧元，用于研发无人月球着陆器；拨款 6000 万欧元用于建造额外的服务舱以支持 NASA Orion 载人航天器的月球任务。欧洲载人航天计划预计未来 10 年耗资 100 亿美元。ESA 的目标是到 2036 年具备从欧洲本土发射欧洲宇航员的能力。ESA 过去一直依赖国际合作伙伴——主要是 NASA——将欧洲宇航员送入太空。随着国际空间站",
      "source": "Solidot",
      "zh": "ESA 寻求启动自己的载人航天计划"
-    },
-    {
-     "title": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI&apos;s device is built around Dots (Mark Gurman/Bloomberg)",
-     "link": "https://www.techmeme.com/261206/p7#a261206p7",
-     "pubDate": "Sun, 06 Dec 2026 11:20:16 -0500",
-     "summary": "Mark Gurman / Bloomberg : Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots &nbsp; &mdash;&nbsp; The company discusses building an App Store for AI agents. &hellip; Apple needs to rethink the",
-     "source": "Techmeme",
-     "zh": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI&apos;s device is built around Dots (Mark Gurman/Bloomberg)"
     },
     {
      "title": "曼联降级？王朝衰败的三重内伤",
@@ -1994,6 +1994,30 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "5 cool apps you should try out on your iPhone Duo",
+     "link": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/",
+     "pubDate": "Sun, 06 Dec 2026 22:15:00 +0000",
+     "summary": "Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.",
+     "source": "Engadget",
+     "zh": "5 cool apps you should try out on your iPhone Duo"
+    },
+    {
+     "title": "This Pixel Camera feature will make sure you look your best in every photo",
+     "link": "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
+     "pubDate": "Sun, 06 Dec 2026 22:00:00 +0000",
+     "summary": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.",
+     "source": "Engadget",
+     "zh": "This Pixel Camera feature will make sure you look your best in every photo"
+    },
+    {
+     "title": "4 ways to test your PC's power supply and find out if it's failing",
+     "link": "https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/",
+     "pubDate": "Sun, 06 Dec 2026 21:45:00 +0000",
+     "summary": "You can't always rely on symptoms to figure out whether you have a faulty PSU or some other component has failed, so these PSU tests can be very useful.",
+     "source": "Engadget",
+     "zh": "4 ways to test your PC's power supply and find out if it's failing"
+    },
+    {
      "title": "Deals: Galaxy Z Fold8 on sale and iPad mini (2026), Moto and Google foldables discounted",
      "link": "https://www.gsmarena.com/deals_galaxy_z_fold8_on_sale_and_ipad_mini_2026_moto_and_google_foldables_discounted-news-75778.php",
      "pubDate": "Sun, 06 Dec 2026 22:39:02 +0100",
@@ -2024,30 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.",
      "source": "Engadget",
      "zh": "The downsides of switching from Fitbit to Apple Watch"
-    },
-    {
-     "title": "Broadband speeds in 2001 vs 2026: How much faster are they 25 years later?",
-     "link": "https://www.engadget.com/2331672/broadband-speeds-how-much-faster-2021-vs-2026/",
-     "pubDate": "Sun, 06 Dec 2026 20:45:00 +0000",
-     "summary": "We're used to getting hundreds of megabits per second from our broadband internet now, but what were things like at the turn of the millennium?",
-     "source": "Engadget",
-     "zh": "Broadband speeds in 2001 vs 2026: How much faster are they 25 years later?"
-    },
-    {
-     "title": "How to clear the cache on Instagram",
-     "link": "https://www.engadget.com/2334032/how-to-clear-cache-instagram/",
-     "pubDate": "Sun, 06 Dec 2026 20:30:00 +0000",
-     "summary": "If unchecked long enough, Instagram can eat up many gigabytes of storage. Here's how to clear IG's cache and that of its built-in web browser.",
-     "source": "Engadget",
-     "zh": "How to clear the cache on Instagram"
-    },
-    {
-     "title": "Why you should never dock your Nintendo Switch 2 without a screen protector",
-     "link": "https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/",
-     "pubDate": "Sun, 06 Dec 2026 20:15:00 +0000",
-     "summary": "The Switch 2 is a big upgrade over the original model, but can still fall victim to scratches in a similar way.",
-     "source": "Engadget",
-     "zh": "Why you should never dock your Nintendo Switch 2 without a screen protector"
     },
     {
      "title": "Vote on your favorite phone of 2026: final round",
@@ -2242,6 +2242,110 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "伊朗革命卫队海军：在霍尔木兹海峡通过电子战手段俘获第10架美军无人机",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948640857.html",
+     "pubDate": "Mon, 07 Dec 2026 06:22:04 +0800",
+     "summary": "伊朗革命卫队海军：在霍尔木兹海峡通过 电子 战手段俘获第10架美军 无人机 。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "伊朗革命卫队海军：在霍尔木兹海峡通过电子战手段俘获第10架美军无人机"
+    },
+    {
+     "title": "Dr. Reddy’s wins FDA approval for two denosumab biosimilars",
+     "link": "https://seekingalpha.com/news/4679807-dr-reddy-s-wins-fda-approval-for-two-denosumab-biosimilars?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 17:20:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Dr. Reddy’s wins FDA approval for two denosumab biosimilars"
+    },
+    {
+     "title": "光模块封测设备龙头猎奇智能12月8日在创业板上市 中际旭创贡献过半收入",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948592613.html",
+     "pubDate": "Mon, 07 Dec 2026 06:19:34 +0800",
+     "summary": "12月6日， 猎奇智能 （SZ301661）披露《首次公开发行股票并在创业板上市之上市公告书提示性公告》，公司股票将于 12月8日在深圳证券交易所创业板挂牌交易 ，发行价为97.53元/股。 97.53元定价发行，募资净额12.18亿元 公告显示， 猎奇智能 本次公开发行股票1375.00万股，占发行后总股本的25.00%，发行后总股本为5500.00万股。本次发行全部为新股，无老股转让。 发行价格97.53元/股，对应2025年扣除非经常性损益前后孰低的归母净利润， 摊薄后市盈率为31.30倍 。本次发行市净率2.56倍，发行后每股净资产38.10元/股，发行后每股收益3.32元/股。 按此",
+     "source": "东方财富股票",
+     "zh": "光模块封测设备龙头猎奇智能12月8日在创业板上市 中际旭创贡献过半收入"
+    },
+    {
+     "title": "新能源汽车占全部展车数量六成以上 从广州车展看中国汽车产业新趋势（经济聚焦）",
+     "link": "https://finance.eastmoney.com/news/11219,202612073948639142.html",
+     "pubDate": "Mon, 07 Dec 2026 06:18:34 +0800",
+     "summary": "12月6日，2026广州国际 汽车 展览会落下帷幕。本届广州车展展览面积达22万平方米，共有1106辆展车亮相，其中首发新车115辆。各大 汽车 品牌的展台人气颇旺。今年广州车展有哪些新亮点新变化？本报记者走进展会现场，探寻中国 汽车 产业发展的新趋势。 新能源 展车数量超700辆 2026广州车展上， 新能源 展车数量达 707辆 ，占全部展车数量的 六成以上 。 新能源 汽车已经成为本届广州车展的主力。 在展馆内，不少品牌展台将 新能源车 型放在重要位置，纯电、插混、增程等不同技术路线的车型集中亮相。同时，不少车企将续航、补能、智能座舱和辅助驾驶等功能配置放在了更加醒目的展示区域。比如， ",
+     "source": "东方财富股票",
+     "zh": "新能源汽车占全部展车数量六成以上 从广州车展看中国汽车产业新趋势（经济聚焦）"
+    },
+    {
+     "title": "中法市长圆桌会议二〇二六在辽宁大连、北京举行—— 友城牵线 产业搭桥 民心相通",
+     "link": "https://finance.eastmoney.com/news/1354,202612073948639264.html",
+     "pubDate": "Mon, 07 Dec 2026 06:18:32 +0800",
+     "summary": "碧海蓝天，宾朋相聚。近日，中法市长圆桌会议2026在辽宁大连和北京举行。本届会议由中国人民外交学会和法国法中发展交流委员会共同主办。会议期间，来自中国9个城市的市（区）相关领导与由法国城市协会主席、沙托鲁市市长吉尔·阿维鲁率领的多位法国市长及国民议会议员，共同深挖合作契合点，推动双方在经贸、人文等领域深化合作。 增进地方了解，让经贸合作走得更稳 开放合作，贵在相知。“作为市长，我们要为企业的相遇和发展创造有利的条件。”法国吉恩市市长、卢瓦尔省议会副主席弗朗西斯·卡马尔举了个例子：一家法国中小企业想找中国合作伙伴，可能缺少了解当地市场的渠道，也不熟悉行政手续和商业规则，“地方政府可以帮助企业找到",
+     "source": "东方财富股票",
+     "zh": "中法市长圆桌会议二〇二六在辽宁大连、北京举行—— 友城牵线 产业搭桥 民心相通"
+    },
+    {
+     "title": "人工智能列入全球主要央行观察清单 支持人工智能企业发展需构建多层次全周期融资体系",
+     "link": "https://finance.eastmoney.com/news/1352,202612073948623426.html",
+     "pubDate": "Mon, 07 Dec 2026 06:16:03 +0800",
+     "summary": "◎记者常佩琦张琼斯 当前， 人工智能 已成为全球主要央行重点研究的议题 。中国人民 银行 行长潘功胜日前在中国人民 银行 -国际货币基金组织关于“ 人工智能 、货币政策和金融稳定”高级别会议上表示，将继续加强研究，分析评估 人工智能 对经济增长、货币政策和金融稳定的影响，并进一步完善人工智能企业融资支持体系。 在受访专家看来：人工智能已从技术变量演变为经济变量，成为影响各国央行分析决策的重要变量；而在融资端，支持人工智能企业还需构建 多层次、全周期的融资体系 ，以适配其轻资产、长周期、高投入等特点。 人工智能成全球央行关注重点 当前，全球范围内人工智能的快速发展，已成为全球主要中央 银行 关注",
+     "source": "东方财富股票",
+     "zh": "人工智能列入全球主要央行观察清单 支持人工智能企业发展需构建多层次全周期融资体系"
+    },
+    {
+     "title": "Infleqtion wins $18M U.K. contract to develop quantum compute",
+     "link": "https://seekingalpha.com/news/4679806-infleqtion-wins-18m-u-k-contract-to-develop-quantum-compute?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 17:13:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Infleqtion wins $18M U.K. contract to develop quantum compute"
+    },
+    {
+     "title": "周一（12月7日）重点关注财经事件和经济数据",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948632987.html",
+     "pubDate": "Mon, 07 Dec 2026 06:09:40 +0800",
+     "summary": "①待定 中国11月外汇储备； ②15:00 英国11月Halifax季调后房价指数月率； ③16:00 瑞士11月季调后失业率； ④17:15 英国央行行长贝利发表讲话； ⑤17:30 欧元区12月Sentix投资者信心指数； ⑥18:00 欧元区第三季度GDP年率修正值、第三季度季调后就业人数季率初值； ⑦21:30 埃尔南德斯德科斯出席欧洲央行行长候选人听证会； ⑧次日00:00 美国11月纽约联储1年通胀预期。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "周一（12月7日）重点关注财经事件和经济数据"
+    },
+    {
+     "title": "美媒：特朗普政府曾要求AI实验室暂停部分加密研究",
+     "link": "https://stock.eastmoney.com/news/1416,202612073948633021.html",
+     "pubDate": "Mon, 07 Dec 2026 06:09:04 +0800",
+     "summary": "据美国媒体Axios12月6日披露，特朗普政府曾要求AI实验室暂停部分加密相关研究，但各家是否全部照办尚不清楚。国家安全局还会深入审查尚未发布的模型，有时放慢其推进速度；政府也曾否决或撤回一些模型，具体型号及过程未披露。 报道称， Anthropic 、OpenAI及谷歌曾向美国国家安全局等机构报告，相关数学研究进展快于预期，引起安全部门警觉。 这些私下接触从今年夏天便已展开。 英国《金融时报》12月3日援引了解相关请求的人士披露，国家安全局要求OpenAI和 Anthropic 暂停密码学研究，并要求后续工作限制在与该局密切合作的小型专门团队内。 政府还参与协调披露内容与时间。 Anthro",
+     "source": "东方财富资讯",
+     "zh": "美媒：特朗普政府曾要求AI实验室暂停部分加密研究"
+    },
+    {
+     "title": "限售股解禁前夕 摩尔线程2万卡训练大单落地",
+     "link": "https://stock.eastmoney.com/news/11134,202612063948575043.html",
+     "pubDate": "Mon, 07 Dec 2026 06:08:05 +0800",
+     "summary": "限售股解禁前夕，国产GPU厂商摩尔线程迎来规模化交付新进展。 摩尔线程12月6日晚公告称，公司全功能GPU产品MTT S5000首次在单体智算集群层面实现 2万卡交付 ，相关集群已全部成功上架、点亮，后续将主要用于大模型训练，并可支持模型推理等任务。 12月7日，摩尔线程将迎来上市满一周年后的限售股解禁，涉及47名股东，合计约1.86亿股，占公司总股本的39.55%。按照12月4日收盘价计算，本次解禁市值约为 506.72亿元 。记者今日从摩尔线程获悉，解禁前夕，多家国资机构股东明确表示看好公司长期发展，并将继续持有公司股份。 首次实现单体智算集群2万卡交付 根据公告，本次交付产品应用于终端客",
+     "source": "东方财富资讯",
+     "zh": "限售股解禁前夕 摩尔线程2万卡训练大单落地"
+    },
+    {
+     "title": "12月7日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "https://finance.eastmoney.com/news/1621,202612063948606248.html",
+     "pubDate": "Mon, 07 Dec 2026 06:03:26 +0800",
+     "summary": "12月7日(星期一)，今日报刊头条主要内容精华如下： 上海证券报 证监会通报上市公司治理专项行动阶段性进展 近日，中国证监会有关部门负责人就新一轮上市公司治理专项行动进展情况答记者问时表示，截至目前，违规占用资金已较峰值减少98%。下一步，证监会将保持整治违规占用担保高压态势，坚决遏制增量、化解存量、分类处置、从严追责，并积极配合有关部门推动背信损害上市公司利益罪相关司法解释出台。 稳市政策效果持续显现 多路资金加力入市 上市公司回购增持力度明显加大，下调融资保证金比例加速释放增量资金，“国家队”入市护盘信号清晰……围绕稳市场稳预期，系列政策接续落地见效，资金端的变化正在向预期端传导。上海证券",
+     "source": "东方财富资讯",
+     "zh": "12月7日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
+    },
+    {
+     "title": "东方财富财经早餐 12月7日周一",
+     "link": "https://finance.eastmoney.com/news/1344,202612063948600016.html",
+     "pubDate": "Mon, 07 Dec 2026 06:00:43 +0800",
+     "summary": "每日精选 内幕交易行政处罚实施规则 ： 据证监会消息，证监会在系统总结近年来监管工作实践经验、调研听取多方意见建议的基础上，起草了《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》，现向社会公开征求意见。内幕交易的罚款首次有了清晰的阶梯表， 倍数罚从1-2倍到5-10倍、定额罚从50万到500万逐级抬升 ；具有特殊身份的，提升一个裁量阶次；采取特殊手段或有再犯情节的，可在档内从重，情节重大还可升档。 证监会首次系统立规“老鼠仓” ： 12月4日，证监会最新起草了《利用未公开信息交易案件行政处罚实施规则》，并启动公开征求意见工作。利用未公开信息交易，俗称“老鼠仓”，是资本市场上最隐蔽，也最伤",
+     "source": "东方财富资讯",
+     "zh": "东方财富财经早餐 12月7日周一"
+    },
+    {
+     "title": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948630667.html",
+     "pubDate": "Mon, 07 Dec 2026 05:51:56 +0800",
+     "summary": "当地时间6日晚，伊朗外长阿拉格齐表示，对伊朗而言，已经提出了一项完全合理的方案，目前正在等待美国的回应。该方案涵盖了伊朗和美国的诉求， 如果美国满足了伊朗的要求，霍尔木兹海峡将立即开放，旨在达成最终协议的谈判也将随之启动 。 他说，伊朗提出的诉求正是美国此前曾接受过的，并非新的要求。因此，如果美国真心致力于外交途径并寻求通过谈判解决问题，那么大门是敞开的，伊朗的方案已经摆在桌面上，美国完全可以据此采取行动。 阿拉格齐表示，伊朗已为两种可能做好了准备：如果美国选择发动一场新的战争，那么伊朗所做的准备将更为充分；如果他们选择外交接触与对话的道路，伊朗愿意本着诚意参与其中，前提是对方也能展现出同样的",
+     "source": "东方财富资讯",
+     "zh": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放"
+    },
+    {
      "title": "SA Asks: Is Salesforce a buy, sell or hold right now?",
      "link": "https://seekingalpha.com/news/4679803-sa-asks-is-salesforce-a-buy-sell-or-hold-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 16:49:28 -0500",
@@ -2258,60 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "Agenus reports early trial results for cancer drug combination"
     },
     {
-     "title": "市场资讯：尼康新款芯片制造设备将搭载美国企业的图形生成技术",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948629438.html",
-     "pubDate": "Mon, 07 Dec 2026 05:36:50 +0800",
-     "summary": "市场资讯：尼康新款芯片制造设备将搭载美国企业的图形生成技术。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "市场资讯：尼康新款芯片制造设备将搭载美国企业的图形生成技术"
-    },
-    {
-     "title": "剑指亚洲市场！美股即将开启23小时交易时代 流动性风险待解",
-     "link": "https://stock.eastmoney.com/news/11215,202612063948574575.html",
-     "pubDate": "Mon, 07 Dec 2026 05:36:40 +0800",
-     "summary": "纳斯达克 即将开启23小时交易时代。 美东时间12月6日21时（北京时间12月7日上午10点）起， 纳斯达克 将正式实施 “23/5”交易制度 ，即每周5个交易日、每天连续交易23小时。 纳斯达克 方面表示，这是该交易所自1971年成立以来在交易制度层面的一次重大调整。不少观点认为，此次改革实质是对订单的争夺，争夺的焦点是亚洲市场的需求。 不仅是纳斯达克，全球各大交易所纷纷进行改革，延长交易时间，以进一步吸引全球资金。 纳斯达克 宣布“加时” 据纳斯达克官网公布的安排，纳斯达克将把每个交易日分为 “日间时段” 和 “隔夜时段”，每周5天、每天连续交易23小时。 改革前，纳斯达克的交易日由盘前（",
-     "source": "东方财富股票",
-     "zh": "剑指亚洲市场！美股即将开启23小时交易时代 流动性风险待解"
-    },
-    {
-     "title": "也门胡塞武装称袭击沙特利雅得地标性建筑",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948629297.html",
-     "pubDate": "Mon, 07 Dec 2026 05:35:58 +0800",
-     "summary": "萨那消息：也门胡塞武装6日宣布，该组织对沙特阿拉伯首都利雅得的费萨利亚塔发动了袭击，直接命中这一地标性建筑并造成严重损坏。 胡塞武装军事发言人叶海亚·萨雷亚当天在社交媒体发表声明说，此次袭击是对沙特5日空袭也门首都萨那的报复。他称，袭击“直接命中目标”，但未透露行动所使用的武器。 沙特阿拉伯民防总局6日晚发表声明说，利雅得一座办公楼遭也门胡塞武装 无人机 袭击。声明所附图片显示，遭袭建筑为位于利雅得市中心的费萨利亚塔。费萨利亚塔是利雅得地标性摩天大楼，高约267米，于2000年建成。 胡塞武装5日曾表示，如果沙特主导的多国联军对萨那发动空袭，该组织将袭击利雅得的费萨利亚塔和沙特阿美石油公司办公",
-     "source": "东方财富股票",
-     "zh": "也门胡塞武装称袭击沙特利雅得地标性建筑"
-    },
-    {
-     "title": "沃尔茨驳斥特朗普对俄软弱说法，称特朗普意在结束冲突",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948629312.html",
-     "pubDate": "Mon, 07 Dec 2026 05:35:02 +0800",
-     "summary": "即将上任的白宫新闻秘书沃尔茨驳斥了有关特朗普对俄罗斯总统普京态度软弱的说法：“所谓特朗普对俄罗斯不够强硬、同时又试图结束这场战争的说法，实在有些荒谬。”“他带领美国退出了涉及中程弹道导弹的《中导条约》。当俄罗斯在叙利亚针对我们时，他对瓦格纳雇佣兵采取了果断行动。他对俄罗斯石油公司实施了制裁，对卢克石油公司也实施了制裁。现在欧洲人从我们这里购买，而不是我们大把撒钱往外送。特朗普决心结束这场冲突。” （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "沃尔茨驳斥特朗普对俄软弱说法，称特朗普意在结束冲突"
-    },
-    {
-     "title": "十大券商策略：重磅会议将至！市场有望迎核心催化 把握二次回踩布局窗口",
-     "link": "https://stock.eastmoney.com/news/11791,202612063948622070.html",
-     "pubDate": "Mon, 07 Dec 2026 05:34:31 +0800",
-     "summary": "中信证券 ：主动降波，聚焦质量底仓 传统低波产品破净趋势还在持续，投资者正主动降波并转向现金、跨境理财与稳健型股票。短期权益市场增量主要来自存量融资盘回补，脉冲量级难及2015Q4，持续性有限。海外方面，加密货币巨震正放大边际流动性担忧，并压制全球风偏；本月美日央行可能接力加息，经由日元与日债挤压高杠杆出资方现金流，对AI融资链条产生间接影响并扰动远期算力采购预期，这一风险尚未充分定价。 未来一段时间建议继续组合降波，聚焦低波动的杠铃中段质量型组合作为打底配置。建议延续“行业分散、聚焦龙头”的配置思路：底仓配置以非AI、非金融的杠铃中段稳健回报龙头股组合为主；A股部分 白酒 龙头、乳制品以及恒",
-     "source": "东方财富股票",
-     "zh": "十大券商策略：重磅会议将至！市场有望迎核心催化 把握二次回踩布局窗口"
-    },
-    {
      "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
      "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
      "pubDate": "Sun, 06 Dec 2026 21:30:14 GMT",
      "summary": "Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader",
      "source": "Financial Times",
      "zh": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu"
-    },
-    {
-     "title": "沙特领导的联军称 胡塞武装袭击了法拉桑岛上的一座发电厂 事件未造成人员伤亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948629035.html",
-     "pubDate": "Mon, 07 Dec 2026 05:25:47 +0800",
-     "summary": "沙特领导的联军称，胡塞武装袭击了法拉桑岛上的一座发电厂，事件未造成人员伤亡。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "沙特领导的联军称 胡塞武装袭击了法拉桑岛上的一座发电厂 事件未造成人员伤亡"
     },
     {
      "title": "‘Hunger Games’ tops box office again as domestic weekend slumps to $74M",
@@ -2328,22 +2384,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Standard Chartered restores mobile banking after precautionary shutdown"
-    },
-    {
-     "title": "NSA weighs curbs on AI encryption research, Reuters reports",
-     "link": "https://seekingalpha.com/news/4679800-nsa-weighs-curbs-on-ai-encryption-research-reuters-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 15:53:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "NSA weighs curbs on AI encryption research, Reuters reports"
-    },
-    {
-     "title": "SA Asks: What are the best REITs for riding out the tech sell-off?",
-     "link": "https://seekingalpha.com/news/4679798-sa-asks-what-are-the-best-reits-for-riding-out-the-tech-sell-off?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 15:31:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SA Asks: What are the best REITs for riding out the tech sell-off?"
     },
     {
      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
@@ -2394,14 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
     },
     {
-     "title": "稳市政策效果持续显现 多路资金加力入市",
-     "link": "https://stock.eastmoney.com/news/11215,202612073948623325.html",
-     "pubDate": "Mon, 07 Dec 2026 01:53:04 +0800",
-     "summary": "上市公司回购增持力度明显加大，下调融资保证金比例加速释放增量资金，“国家队”入市护盘信号清晰……围绕稳市场稳预期，系列政策接续落地见效，资金端的变化正在向预期端传导。 记者获悉：10月初以来，A股上市公司 回购增持实施金额超过600亿元 ， 股票型ETF净申购近8000亿元 ；11月30日以来，新增融资买入额1900亿元左右。在业内人士看来，从产业资本真金 白银 投入，到杠杆资金理性回流，再到“国家队”持续加码，多路资金以更大力度入市，政策工具箱的充实与稳市机制的常态化，有望筑牢A股市场稳定运行的基础，并进一步增强市场信心。 回购增持力度明显加大 10月初以来，A股上市公司回购增持实施金额超过",
-     "source": "东方财富资讯",
-     "zh": "稳市政策效果持续显现 多路资金加力入市"
-    },
-    {
      "title": "房地产市场持续修复 二手房成交放量",
      "link": "http://www.eeo.com.cn/2026/1207/1115921.shtml",
      "pubDate": "Mon, 07 Dec 2026 01:52:27 +0800",
@@ -2448,38 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
      "source": "CNBC",
      "zh": "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms"
-    },
-    {
-     "title": "Senate Democratic leader Schumer to step down in 2028",
-     "link": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 17:10:06 GMT",
-     "summary": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
-     "source": "Financial Times",
-     "zh": "Senate Democratic leader Schumer to step down in 2028"
-    },
-    {
-     "title": "特朗普敦促美联储大幅降息",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948601713.html",
-     "pubDate": "Mon, 07 Dec 2026 00:00:16 +0800",
-     "summary": "美国总统特朗普当地时间12月6日在社交媒体发文，批评美国利率过高，将责任归咎于美联储，并敦促美联储迅速大幅降息。特朗普称，美国利率“过高”，美国目前不存在真正的通胀，甚至出现了通货紧缩。他还表示，美国目前支付的利率高于一些依赖美国贸易支持、否则可能破产的国家。 特朗普称，美联储的利率政策导致美国住房市场陷入“停滞”，其他行业也可能受到影响。他强调，美国需要的不是小幅降息，而是大幅降息，以便将资金用于偿还债务，而不是继续支付不断累积的利息。特朗普敦促美联储尽快采取行动，并称“时间至关重要”。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "特朗普敦促美联储大幅降息"
-    },
-    {
-     "title": "StanChart suffers digital outage while upgrading security systems",
-     "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 15:39:40 GMT",
-     "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa",
-     "source": "Financial Times",
-     "zh": "StanChart suffers digital outage while upgrading security systems"
-    },
-    {
-     "title": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
-     "link": "https://stock.eastmoney.com/news/11228,202612063948590259.html",
-     "pubDate": "Sun, 06 Dec 2026 22:22:52 +0800",
-     "summary": "美国司法部长托德·布兰奇当地时间12月6日在接受采访时表示，美国司法部目前没有证据表明 英伟达 或其首席执行官黄仁勋涉嫌犯罪。布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但 英伟达 一直在配合相关调查。针对特朗普此前表示司法部已对黄仁勋进行调查、并认为其本人已被证明清白的说法，布兰奇表示，他认同特朗普的判断。他指出，问题在于司法部是否掌握黄仁勋或 英伟达 犯罪的证据，对此答案是“绝对没有”。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪"
     }
    ]
   },
