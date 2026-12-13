@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/13 16:01:51",
+ "generated_at": "2026/12/13 16:29:27",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Is the US Running Out of People to Build Datacenters?",
+     "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+     "pubDate": "Sat, 12 Dec 2026 08:22:29 GMT",
+     "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
+     "source": "SemiAnalysis",
+     "zh": "Is the US Running Out of People to Build Datacenters?"
+    },
+    {
      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
      "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
      "pubDate": "Sat, 12 Dec 2026 06:20:59 GMT",
@@ -487,14 +495,6 @@
      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "The Future Of Memory: Where HBM Goes Next"
-    },
-    {
-     "title": "Closing The Silicon Photonics Verification Gap",
-     "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
-     "pubDate": "Thu, 10 Dec 2026 08:06:36 +0000",
-     "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Closing The Silicon Photonics Verification Gap"
     }
    ]
   },
@@ -1393,14 +1393,6 @@
      "zh": "Free Fall without Air Resistance"
     },
     {
-     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
-     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
-    },
-    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1431,14 +1423,6 @@
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
-    },
-    {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1513,20 +1497,28 @@
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
-     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
-     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
+     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
+     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
+     "source": "SpaceNews",
+     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     },
     {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
-     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
+     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
+     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
+     "source": "Spaceflight Now",
+     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
+    },
+    {
+     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
+     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
     }
    ]
   },
@@ -1753,6 +1745,78 @@
    "total": 18,
    "items": [
     {
+     "title": "孟加拉COD退货率接近三成，备货和物流覆盖该怎么重新算账？",
+     "link": "https://www.baijing.cn/question/639403",
+     "pubDate": "Sun, 13 Dec 2026 08:16:45 +0000",
+     "summary": "我们在达卡做快消小家电，主推风扇和电热水壶这类客单800-1500塔卡的产品，团队6个人，起量三个月，日均单量从40单爬到180单。物流用的是本地两家COD派送商，吉大港和锡尔赫特这些外地分区覆盖率还行，但达卡以外区县签收周期普遍拉到5-7天，退货率从18%涨到29%，退回来的货还有一半包装破损没法二次上架。现在备货是按国内工厂MOQ一次性压了三个月的量，结果退货把现金流卡住了。已经试过缩SKU、把偏远分区改成预付，单量又掉了一截。想请教的是：在南亚这种COD主导、退货又高的市场，备货节奏和物流覆盖范围到底怎么定取舍标准？",
+     "source": "白鲸出海",
+     "zh": "孟加拉COD退货率接近三成，备货和物流覆盖该怎么重新算账？"
+    },
+    {
+     "title": "中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%",
+     "link": "https://www.ithome.com/1/041/187.htm",
+     "pubDate": "Sun, 13 Dec 2026 08:16:12 GMT",
+     "summary": "IT之家 12 月 13 日消息，中国信通院今日公布数据，2026 年 11 月，国内市场手机出货量 2090.3 万部， 同比下降 30.7% ，其中，5G 手机 1927.0 万部，同比下降 30.2%，占同期手机出货量的 92.2%。 IT之家获悉，2026 年 1-11 月，国内市场手机出货量 2.39 亿部， 同比下降 15.2% ，其中，5G 手机 2.17 亿部，同比下降 11.0%，占同期手机出货量的 90.9%。 ▲ 国内手机市场出货量及 5G 手机占比 2026 年 11 月，国内手机上市新机型 13 款，同比下降 58.1%，其中 5G 手机 6 款，同比下降 75.0%",
+     "source": "IT之家",
+     "zh": "中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%"
+    },
+    {
+     "title": "倍思飓风 8 号 200W 桌面充电站开售：自带 4 根伸缩线共 5C+1A、风冷散热，699 元",
+     "link": "https://www.ithome.com/1/041/185.htm",
+     "pubDate": "Sun, 13 Dec 2026 08:10:57 GMT",
+     "summary": "IT之家 12 月 13 日消息，倍思飓风 8 号 200W 桌面充电站现已开售， 售价 699 元 。 倍思飓风 8 号总功率最高 200W，单口最高 140W 输出，支持 90W 小米澎湃有线秒充；搭载直流离心高速涡扇，实现 140W 满载输出 72 小时不降速，风扇开启 10 分钟可让温度直降 12℃。 倍思飓风 8 号自带 4 根 USB-C 伸缩线，采用 3 根 80cm 短线 + 1 根 120cm 长线的组合设计，另有 1C+1A 双接口，总共支持 6 口同时满载充电。 这款产品搭载 BaseusView 2.0 TFT 智能体感交互屏，可实时显示各口输出功率、分流状态与充电温度",
+     "source": "IT之家",
+     "zh": "倍思飓风 8 号 200W 桌面充电站开售：自带 4 根伸缩线共 5C+1A、风冷散热，699 元"
+    },
+    {
+     "title": "加密货币硬钱包厂商 Ledger 警告部分比特币用户：资产可能面临被盗风险",
+     "link": "https://www.ithome.com/1/041/184.htm",
+     "pubDate": "Sun, 13 Dec 2026 08:09:25 GMT",
+     "summary": "IT之家 12 月 13 日消息，加密货币硬件钱包厂商 Ledger 近期发出警告，称使用 Ledger 硬钱包，通过低于 2.6.0 版本的 Bitcoin 应用，从 Taproot 账户转出比特币的用户，资产可能面临被盗风险。 Ledger 表示， 相关用户的整个账户都可能处于风险之中 。具体受影响的硬钱包有 Ledger Nano S Plus、Ledger Nano X、Ledger Nano Gen5、Ledger Flex 或 Ledger Stax。 IT之家注意到，这些用户应当尽快在 Ledger Wallet 中更新 Ledger Bitcoin 应用，确保其版本达到 2.6",
+     "source": "IT之家",
+     "zh": "加密货币硬钱包厂商 Ledger 警告部分比特币用户：资产可能面临被盗风险"
+    },
+    {
+     "title": "中东阿语短剧上线两个月，沙特用户付费率不到1%，是内容本地化不够还是选品方向错了？",
+     "link": "https://www.baijing.cn/question/639402",
+     "pubDate": "Sun, 13 Dec 2026 08:07:32 +0000",
+     "summary": "我们团队8个人，做中东阿语短剧，主攻沙特和阿联酋，现在处于起量阶段。内容是自己拍的现代都市情感题材，配阿语字幕和配音，投放主要走TikTok和Snapchat。上线两个月，沙特这边DAU大概三千多，但付费率不到1%，ARPPU也低，阿联酋稍好一点。已经试过换封面、调前3秒钩子、把免费集数从5集压到3集，付费墙前移后转化没明显变化，反而次日留存掉了几个点。现在卡在判断到底是剧本题材不对沙特用户口味，还是配音和字幕的本地化质量拖了后腿。想直接问：这种付费率水平，应该先砍掉重做内容选品，还是先加大本地化配音投入？判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "中东阿语短剧上线两个月，沙特用户付费率不到1%，是内容本地化不够还是选品方向错了？"
+    },
+    {
+     "title": "长城魏牌 V8X/V9X 纯电版提前至下周上市：考虑用户用车时间和补贴申领等情况",
+     "link": "https://www.ithome.com/1/041/183.htm",
+     "pubDate": "Sun, 13 Dec 2026 08:05:35 GMT",
+     "summary": "IT之家 12 月 13 日消息，今日，长城魏牌执行副总经理谭健对外发文透露，魏牌 V8X EV、V9X EV 上市节奏将提前，新车确定于下周正式上市，具体上市日期等待官方团队后续预告。 谭健表示，此前在“全球首款混合固液电池”主题直播里，在未和团队充分沟通的前提下，初步计划将魏牌双 V 系列纯电版本安排在冬至上市。经过内部研讨后，团队综合用户 用车时间、购车补贴申领 等现实因素，建议加快上市节奏。综合多方考量，他最终决定听从团队意见，把上市时间提前至下周。 IT之家注意到，在 11 月 27 日举行的 2026 广州车展上，长城魏牌 V9X &amp; V8X EV 正式开启预订， 搭载全球",
+     "source": "IT之家",
+     "zh": "长城魏牌 V8X/V9X 纯电版提前至下周上市：考虑用户用车时间和补贴申领等情况"
+    },
+    {
+     "title": "Lazada 泰国跨境店履约时效压到几天，小团队排期怎么排得过来？",
+     "link": "https://www.baijing.cn/question/639401",
+     "pubDate": "Sun, 13 Dec 2026 07:59:32 +0000",
+     "summary": "我们做泰国跨境店，主卖手机配件，团队只有 4 个人：1 个运营、1 个客服兼审单、2 个负责打包对接货代。上个月 Lazada 泰国站后台提示履约时效考核收紧，我们店铺平均发货时长从 2.1 天掉到 3.4 天，超时订单占比升到 8% 左右，店铺流量也跟着下滑。已经试过把打包环节外包给曼谷海外仓，但对接和库存同步又占掉运营一半时间，客服白天还要处理泰语咨询根本排不开。现在纠结的是：是先补一个人专门盯履约，还是把海外仓全托管、自己只留运营和客服？想听听同样小团队做泰国跨境的，人手和排期上怎么取舍。",
+     "source": "白鲸出海",
+     "zh": "Lazada 泰国跨境店履约时效压到几天，小团队排期怎么排得过来？"
+    },
+    {
+     "title": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
+     "link": "https://www.ithome.com/1/041/182.htm",
+     "pubDate": "Sun, 13 Dec 2026 07:56:52 GMT",
+     "summary": "IT之家 12 月 13 日消息，据 Businesskorea 报道，12 月 11 日，SK 集团会长崔泰源在首尔出席韩国银行与大韩商工会议所联合研讨会并与韩国央行行长申铉松对话，期间驳斥了 AI 泡沫担忧，预测 AI 与存储半导体需求均将保持强劲。 崔泰源认为，AI 智能体和人形机器人的兴起正从根本上使 IT 需求与人口数量脱钩，预示着存储需求爆发式增长时代的到来。 他同时承认，如何从巨额 AI 基础设施投资中 实现盈利仍是单独挑战 ，具体情况因行业和时机而异；但他强调，存储需求将保持强劲。崔泰源指出，过去 AI 需求由超大规模云服务商和消费者推动，而如今物理 AI、AI 智能体和人形机",
+     "source": "IT之家",
+     "zh": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲"
+    },
+    {
+     "title": "国产自研大型水陆两栖飞机：AG600“鲲龙”开展 -30℃ 发动机结冰试验",
+     "link": "https://www.ithome.com/1/041/181.htm",
+     "pubDate": "Sun, 13 Dec 2026 07:53:08 GMT",
+     "summary": "IT之家 12 月 13 日消息，据新华社报道，大型水陆两栖飞机 AG600“鲲龙”日前开展 -30℃ 飞机发动机结冰极限工况拉力性能试验 。 12 月 9 日夜间至 10 日凌晨，黑龙江省五大连池德都机场室外温度已达 -35℃。移动式结冰风洞的桨叶高速运转，产生的气流通过整流与收缩加速形成稳定流场，为本次试验模拟高空结冰环境下的云雾参数和气象条件。 IT之家注：AG600 是大型灭火、水上救援水陆两栖飞机，也是目前全球起飞重量最大的民用水陆两栖飞机，主责森林灭火与水上救援两大使命： 火场可在 20 秒内汲水 12 吨，单次投水覆盖约 4000 平方米； 海上救援时可化身“移动救援站”，一次最",
+     "source": "IT之家",
+     "zh": "国产自研大型水陆两栖飞机：AG600“鲲龙”开展 -30℃ 发动机结冰试验"
+    },
+    {
      "title": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode",
      "link": "https://www.tmtpost.com/8238444.html",
      "pubDate": "Sun, 13 Dec 2026 15:47:23 +0800",
@@ -1785,36 +1849,12 @@
      "zh": "抵制还是拥抱？当AI成为一种技术信仰"
     },
     {
-     "title": "神牛发布 3 款钥匙扣迷你相机：重约 19g，139 元起",
-     "link": "https://www.ithome.com/1/041/177.htm",
-     "pubDate": "Sun, 13 Dec 2026 07:42:28 GMT",
-     "summary": "IT之家 12 月 13 日消息，神牛发布 3 款钥匙扣迷你相机， 售价 139 元起 ： C210 猫咪款：149 元 C220 胶卷款：139 元 C230 收音机款：139 元 三款钥匙扣迷你相机采用超轻量设计，机身净重约 19g 至 21g，可搭配附赠的金属钥匙扣挂在钥匙、背包、裤袋上；具备拍照、录像（拍摄参数未公布）、录音三合一能力，同时内置独立录音功能；内置多风格滤镜，拍照、录像时均可调用，涵盖复古、高饱和、黑白等多种风格。 此外，C220 胶卷款还专属搭载 胶片色彩预览 功能，将镜头对准彩色负片时，可直接在机身屏幕上预览反转后的真实色彩效果。 存储与传输方面，三款相机支持最高 1",
-     "source": "IT之家",
-     "zh": "神牛发布 3 款钥匙扣迷你相机：重约 19g，139 元起"
-    },
-    {
-     "title": "《飞屋环游记》照进现实：美国南加州一房屋借 609 个氦气球腾空而起，成功飞行约 8 小时",
-     "link": "https://www.ithome.com/1/041/176.htm",
-     "pubDate": "Sun, 13 Dec 2026 07:42:14 GMT",
-     "summary": "IT之家 12 月 13 日消息，皮克斯经典作《飞屋环游记》上映于 2009 年，全片时长 96 分钟。影片讲述了老人卡尔 · 弗雷德里克森将数千个氦气球绑在自己的房子上，驾驶房屋飞往南美洲，以实现对妻子的承诺的故事。 如今，《飞屋环游记》成功照进现实。当地时间 12 月 11 日，美国南加州一栋房屋借助 609 个氦气球腾空而起，在加利福尼亚州上空翱翔。 在空中飞行约 8 小时 （航程约 132 公里，最高飞行高度达到 3726 米），并于当天晚些时候降落在沙漠地区。 IT之家查询获悉，这项名为“The Challenge Cluster”的项目由乔纳森 · 特拉普牵头。他是持有美国联邦航空",
-     "source": "IT之家",
-     "zh": "《飞屋环游记》照进现实：美国南加州一房屋借 609 个氦气球腾空而起，成功飞行约 8 小时"
-    },
-    {
      "title": "越南版号还没下来，本地化素材先按泰印风格做会不会白烧预算？",
      "link": "https://www.baijing.cn/question/639400",
      "pubDate": "Sun, 13 Dec 2026 07:35:15 +0000",
      "summary": "我们是一支12人的小发行团队，主推一款SLG手游，目前处在越南上线前的准备阶段，版号材料已经递交、还在等审批。为了不空等，我们先用Facebook和TikTok在越南跑了一轮素材测试，月预算大概8000美元，结果发现同一个买量素材，泰国和印尼跑出来的CTR能到1.8%左右，越南只有0.9%，完播率也低一截。我们试过把泰语配音直接换成越南语、把寺庙和泼水节元素搬过来，数据没起来；又试了纯玩法展示的素材，越南反而比剧情向好一点。现在卡在不确定越南玩家到底吃哪一类本地化内容，是继续按东南亚通用素材改，还是等版号下来再重做一套越南专属素材。想问问有越南发行经验的同行，判断素材本地化到什么程度才算够的标",
      "source": "白鲸出海",
      "zh": "越南版号还没下来，本地化素材先按泰印风格做会不会白烧预算？"
-    },
-    {
-     "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
-     "link": "https://www.ithome.com/1/041/175.htm",
-     "pubDate": "Sun, 13 Dec 2026 07:31:42 GMT",
-     "summary": "IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3,000 亿韩元 （IT之家注：现汇率约合 15.08 亿元人民币） ，以获取该公司的股权。 据业内人士透露，三星电子近期正通过其美国法人，与 Rebellions 商讨投资事宜，目前市场讨论的投资金额约为 3,000 亿韩元 （现汇率约合 15.08 亿元人民币） 。据悉，此次投资可能将 Rebellions 的估值推到 5 万亿韩元 （现汇率约合 251.3 亿元人民币） ，但具体投资方式、金额等交易条件尚未最终确定。 Rebellions 成立",
-     "source": "IT之家",
-     "zh": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面"
     },
     {
      "title": "70万家中餐馆，为什么没有一个世界级品牌？",
@@ -1825,36 +1865,12 @@
      "zh": "70万家中餐馆，为什么没有一个世界级品牌？"
     },
     {
-     "title": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机，自动驾驶电动汽车将承担约 100% 行驶里程",
-     "link": "https://www.ithome.com/1/041/173.htm",
-     "pubDate": "Sun, 13 Dec 2026 07:29:42 GMT",
-     "summary": "IT之家 12 月 13 日消息，特斯拉 CEO 埃隆・马斯克今日在 X 平台回应一位博主关于 Cybercab 的帖子时表示，手动驾驶燃油车就像骑马时用翻盖手机，完全自动驾驶的电动汽车将承担 约 100% 的行驶里程 。 该博主在 X 发帖称，Cybercab 将让拥有私家车这件事显得很不划算， 无需车贷、保险、加油、找车位与维保 ，每天花在开车上的一小时将变成自由时间，安全性约为人类驾驶员的十倍。 马斯克回应称：“正如我多年前所说，手动驾驶燃油车就像骑马时用翻盖手机。完全自动驾驶的电动汽车将承担约 100% 的行驶里程。显然如此。” IT之家注意到，马斯克在特斯拉 2019 年度股东大会上",
-     "source": "IT之家",
-     "zh": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机，自动驾驶电动汽车将承担约 100% 行驶里程"
-    },
-    {
      "title": "红杉中国，投了山姆平替",
      "link": "https://www.huxiu.com/article/4913130.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 15:29:18 +0800",
      "summary": "本文来自微信公众号： 投资界 ，作者：周佳丽 新晋排队王。 报道/投资界PEdaily 从一起工商变更说起。 近日，湖南探索者品牌管理有限公司发生工商变更，新增股东红杉中国。前者正是今年爆红的新鲜零食品牌金粒门。 始于湖南长沙，金粒门背后是两位年纪相仿的创始人——刘畅、陶峰。2015年，他们在长沙街头开了一家叫“金栗门”的现炒板栗店，直到2021年品牌更名为“金粒门”，主打新鲜零食，被称作“山姆平替”。今年5月，金粒门走出湖南，半年内一路开到南京、无锡、杭州、上海、深圳等地，已坐拥超50家门店。 此时此刻，硬科技板块正经历波动，算得清现金流的消费投资似乎又回来了。 山姆平替火爆 红杉投了金粒门",
      "source": "虎嗅",
      "zh": "红杉中国，投了山姆平替"
-    },
-    {
-     "title": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机",
-     "link": "https://www.ithome.com/1/041/172.htm",
-     "pubDate": "Sun, 13 Dec 2026 07:25:42 GMT",
-     "summary": "IT之家 12 月 13 日消息，2026 昇腾开源软件大会昨日（12 日）召开。软通动力联合华为发布 首个基于 MindAgent 的智能体一体机 —— 软通动力智能体一体机。 ▲ 华为边缘计算和一体机开发部长张俊怡（右）、软通动力副总裁于涛（左） IT之家注：MindAgent 是 华为推出的企业级 Agent 使能套件 ，基于 JiuwenAgentOS 构建 。 华为称 MindAgent 把通用能力提前做好，企业和伙伴无需耗费大量时间精力投入重复建设， 只需围绕真实业务流程做定制、对接和验证，就能快速赋能业务，实现 AI 提效落地 。 软通动力宣称，该一体机并非仅仅是一台“装了大模型",
-     "source": "IT之家",
-     "zh": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机"
-    },
-    {
-     "title": "消息称小米 5C 充电桩已开启站点实装，现场照曝光",
-     "link": "https://www.ithome.com/1/041/171.htm",
-     "pubDate": "Sun, 13 Dec 2026 07:24:39 GMT",
-     "summary": "IT之家 12 月 13 日消息，今年 11 月底， 博主 @神店通缉令 发文透露，小米要自己建 5C 充电桩 。博主还曝光了小米 5C 充电桩的工厂实物图。从图片来看，小米 5C 充电桩采用白色机身 + 柱体设计，正面印有小米的品牌标识，同时标注了“5C”和“800A”字样。 据网友“皮皮虾谈恋爱”分享， 小米 5C 充电桩已开启站点实装 。该网友还透露了实物情况： 看了一下就是把以前这个位置两个特来电的桩换了一下而已， 铭牌也还是特来电 。 据IT之家此前报道，早在 2024 年 3 月的小米汽车上市发布会上，小米创办人、董事长兼 CEO 雷军就表示 要建设小米超级充电站，采用 600kW",
-     "source": "IT之家",
-     "zh": "消息称小米 5C 充电桩已开启站点实装，现场照曝光"
     },
     {
      "title": "印度电商外资限制下，合规排期怎么排才不拖垮小团队？",
@@ -1908,7 +1924,7 @@
      "title": "Oxford Handbooks – OUP",
      "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
      "pubDate": "Sun, 13 Dec 2026 06:54:47 +0000",
-     "summary": "Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk Comments URL: https://news.ycombinator.com/item?id=50873458 Points: 8 # Comments: 1",
+     "summary": "Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk Comments URL: https://news.ycombinator.com/item?id=50873458 Points: 10 # Comments: 3",
      "source": "Hacker News",
      "zh": "Oxford Handbooks – OUP"
     },
@@ -1919,14 +1935,6 @@
      "summary": "Dan Willis / FinTech Global : Setpoint, whose AI-powered tools help lenders and borrowers navigate asset-backed financing transactions, raised ~$330M from Hg to drive its European expansion &nbsp; &mdash;&nbsp; Setpoint, an AI platform setting the operating standard for asset-backed finance (ABF), h",
      "source": "Techmeme",
      "zh": "Setpoint, whose AI-powered tools help lenders and borrowers navigate asset-backed financing transactions, raised ~$330M from Hg to drive its European expansion (Dan Willis/FinTech Global)"
-    },
-    {
-     "title": "沙特阿语短剧投放 CPA 涨到 4.2 美元，是本地化不够还是素材疲劳？",
-     "link": "https://www.baijing.cn/question/639397",
-     "pubDate": "Sun, 13 Dec 2026 06:43:39 +0000",
-     "summary": "我们做阿语短剧出海，沙特和阿联酋两个市场，团队 8 人，刚起量阶段，月投放预算 6 万美元左右，主要跑 TikTok 和 Meta。上个月起沙特 CPA 从 2.8 美元涨到 4.2 美元，首集完播率从 41% 掉到 29%，阿联酋稍好但也涨了 30%。已经试过换三批素材、把阿语字幕从 MSA 改成沙特方言、请本地配音演员重录前 30 秒，CPA 只回落到 3.9 美元就卡住了。现在纠结的是：预算该继续砸在沙特等本地化内容起量，还是先收缩到阿联酋保 ROI？判断本地化投入值不值得加码，你们看的是完播率还是付费转化率？",
-     "source": "白鲸出海",
-     "zh": "沙特阿语短剧投放 CPA 涨到 4.2 美元，是本地化不够还是素材疲劳？"
     },
     {
      "title": "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A (Abhinaya Prabhu/Tech Funding News)",
@@ -1969,26 +1977,10 @@
      "zh": "Big funds like BlackRock and Fidelity joining efforts to shore up Bitcoin&apos;s security amid AI encryption fears risk a clash with ideological Bitcoin hardliners (Wall Street Journal)"
     },
     {
-     "title": "德国独立站红人营销 CPA 涨到 38 欧，是红人报价问题还是选品问题？",
-     "link": "https://www.baijing.cn/question/639396",
-     "pubDate": "Sun, 13 Dec 2026 06:21:39 +0000",
-     "summary": "我们做德国独立站的户外储能配件，团队 6 人，月营销预算 1.2 万欧左右，起量阶段。上个月通过 Instagram 和 YouTube 找了 9 个德语区中小红人做测评加折扣码，单个红人报价 300-800 欧，结果折扣码带来的 CPA 算下来 38 欧，比 Meta 广告还贵，红人视频平均播放 2.1 万但转化只有 0.6%。已经试过换更垂类的户外博主、加发专属落地页、把佣金从 8% 提到 12%，卡在没法判断是红人粉丝画像不匹配，还是德国用户对折扣码这种形式本身不买账。想直接问：在德国站投红人，CPA 到多少就该停掉这条线？",
-     "source": "白鲸出海",
-     "zh": "德国独立站红人营销 CPA 涨到 38 欧，是红人报价问题还是选品问题？"
-    },
-    {
-     "title": "M-Pesa 收款通道突然要求补充合规材料，肯尼亚这波规则变化怎么应对？",
-     "link": "https://www.baijing.cn/question/639395",
-     "pubDate": "Sun, 13 Dec 2026 05:50:11 +0000",
-     "summary": "我们做肯尼亚市场的 B2C 电商，团队 12 人，月交易额大概 8 万美元，主用 M-Pesa 收款，接的是 Daraja API。上周开始，部分订单在 STK Push 回调后进入待结算状态，比例从平时的 2% 涨到 11%，客服那边也收到用户反馈说付款后没到账。我们查了后台，怀疑跟最近 M-Pesa 对商户账户实名信息和业务用途的补充核验有关，但官方文档写得很笼统。已经试过重新提交 KYC 资料、换了短码测试，还是卡在结算审核这一步。想问问有在肯尼亚落地的同行，你们是怎么判断这次规则变化具体卡在哪一环的？",
-     "source": "白鲸出海",
-     "zh": "M-Pesa 收款通道突然要求补充合规材料，肯尼亚这波规则变化怎么应对？"
-    },
-    {
      "title": "Memory safe C and C++, checked at compile time",
      "link": "https://safe-c-project.github.io/",
      "pubDate": "Sun, 13 Dec 2026 05:21:47 +0000",
-     "summary": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 68 # Comments: 19",
+     "summary": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 88 # Comments: 26",
      "source": "Hacker News",
      "zh": "Memory safe C and C++, checked at compile time"
     }
@@ -2000,6 +1992,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Deals: Pixel 11 phones pair discounts with a free watch or buds, Poco X8 Pro and Pro Max also on sale",
+     "link": "https://www.gsmarena.com/deals_pixel_11_phones_pair_discounts_with_a_free_watch_or_buds_poco_x8_pro_and_pro_max_also_on_sale-news-75879.php",
+     "pubDate": "Sun, 13 Dec 2026 09:02:02 +0100",
+     "summary": "This week, we look at more than just discounts – several of the offers include freebies like TWS buds or even a smartwatch. The Google Pixel 11 Pro XL starts at £1,050 for the base 12/256GB model. Note that this year only 512GB models and above have 16GB of RAM. Here’s how the Pixel 11 Pro XL compar",
+     "source": "GSMArena",
+     "zh": "Deals: Pixel 11 phones pair discounts with a free watch or buds, Poco X8 Pro and Pro Max also on sale"
+    },
     {
      "title": "Phones of the year poll results: here are your favorite flagship, foldable and compact phones of 2026",
      "link": "https://www.gsmarena.com/readers_choice_results_here_are_your_favorite_flagship_foldable_and_compact_phones_of_2026-news-75853.php",
@@ -2145,14 +2145,6 @@
      "zh": "Apple Pay gets another way to buy now and pay later"
     },
     {
-     "title": "Motorola's next earbuds have built-in cameras, here's what they look like",
-     "link": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php",
-     "pubDate": "Sat, 12 Dec 2026 18:02:02 +0100",
-     "summary": "Motorola introduced the Moto Buds Loop, its first open-ear earbuds, back in April 2025. Now, an image of what looks like their successor has surfaced, and this pair reportedly comes with a camera built into each earbud. Motorola hasn't named the new earbuds yet, but they could end up being called th",
-     "source": "GSMArena",
-     "zh": "Motorola's next earbuds have built-in cameras, here's what they look like"
-    },
-    {
      "title": "Matic made the iPhone of robot vacuums, and now it’s giving us a look at what’s next",
      "link": "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027/",
      "pubDate": "Sat, 12 Dec 2026 16:33:49 +0000",
@@ -2249,52 +2241,60 @@
    "total": 13,
    "items": [
     {
-     "title": "羲禾科技：将举行科创板IPO网上路演",
-     "link": "https://finance.eastmoney.com/news/11134,202612133954314076.html",
-     "pubDate": "Sun, 13 Dec 2026 15:47:21 +0800",
-     "summary": "每经AI快讯，12月13日， 羲禾科技 公告称，公司首次公开发行A股并在科创板上市的申请已获上交所上市委审议通过及证监会同意注册，本次公开发行新股3254.7420万股，占发行后总股本的25.00%，不设老股转让，采用战略配售、网下发行与网上发行相结合的方式。公司及主承销商 国泰海通 证券将于2026年12月15日14:00-17:00在上证路演中心、中国证券网举行网上路演，发行人管理层主要成员及主承销商相关人员将参会。 （文章来源：每日经济新闻）",
+     "title": "锐科激光：筹划向特定对象发行股票",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954315215.html",
+     "pubDate": "Sun, 13 Dec 2026 15:55:00 +0800",
+     "summary": "锐科激光 (300747)12月13日公告，公司正在筹划向特定对象发行A股股票事项，公司拟向不超过35名特定投资者发行股票，募集资金拟用于公司项目建设和日常经营，本次向特定对象拟发行的股票数量不超过发行前公司股本总数的30%。目前向特定对象发行股票方案正在筹划阶段，尚需经公司董事会、股东会审议及国家相关监管部门批准，能否取得上述批准及最终取得时间存在不确定性。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "羲禾科技：将举行科创板IPO网上路演"
+     "zh": "锐科激光：筹划向特定对象发行股票"
     },
     {
-     "title": "厦门空港：翔安机场已具备投用条件 计划于2027年1月21日零时起投入运营",
-     "link": "https://finance.eastmoney.com/news/11215,202612133954314240.html",
-     "pubDate": "Sun, 13 Dec 2026 15:47:04 +0800",
-     "summary": "厦门空港 (600897.SH)公告称，公司控股股东厦门翔业集团发布公告，厦门翔安国际 机场 （简称“翔安 机场 ”）已具备投用条件，目前正有序推进转场工作，计划于2027年1月21日零时起投入运营。届时公司运营的厦门高崎国际 机场 将同步关闭。公司拟通过“专业化经营+资产购买+资产 租赁 ”组合模式参与翔安机场经营。 （文章来源：财联社）",
+     "title": "封关近一年，境外旅客热“游”海南这片海",
+     "link": "https://finance.eastmoney.com/news/1355,202612133954315080.html",
+     "pubDate": "Sun, 13 Dec 2026 15:53:19 +0800",
+     "summary": "中新社海口12月13日电 题：封关近一年，境外旅客热“游”海南这片海 中新社记者黄欣欣 在海南海口经营帆船帆板运动俱乐部十余年的戴军，今年多了一项新技能——熟练使用 人工智能 软件“豆包”翻译外语。 近日，记者在海口西秀海滩见到他时，他正和新加坡游客线上沟通，“这位家长想带孩子来体验帆船，等风小一些我通知他们过来”。 戴军介绍，类似的游客今年明显多了起来。“以前少见的外国散客今年几乎每个月都有，来自俄罗斯、新加坡、法国、瑞士等地。”他说，甚至有外籍旅客在海口转机，特意留出几小时空档来海边体验帆板。 语言不通曾是挡在戴军和团队教练面前的一道坎。尤其是面对今年激增的俄罗斯游客，他们摸索出一套方法，",
      "source": "东方财富股票",
-     "zh": "厦门空港：翔安机场已具备投用条件 计划于2027年1月21日零时起投入运营"
+     "zh": "封关近一年，境外旅客热“游”海南这片海"
     },
     {
-     "title": "钶锐锶：拟使用不超5.5亿元闲置募集资金进行现金管理",
-     "link": "https://finance.eastmoney.com/news/11134,202612133954313618.html",
-     "pubDate": "Sun, 13 Dec 2026 15:43:48 +0800",
-     "summary": "钶锐锶 (688827.SH)公告称，公司董事会审议通过议案，拟使用总额度不超过5.5亿元的暂时闲置募集资金进行现金管理，投资品种为安全性高、流动性好、期限不超过12个月的保本型产品，自董事会审议通过之日起12个月内有效，资金可循环滚动使用。该事项无需提交股东会审议。 （文章来源：财联社）",
+     "title": "*ST动力首次公告“面值退”风险",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954314917.html",
+     "pubDate": "Sun, 13 Dec 2026 15:52:49 +0800",
+     "summary": "*ST动力 公告，2026年12月11日，公司股票收盘价为0.99元/股，公司股票收盘价首次低于1元。 根据《深圳证券交易所创业板股票上市规则(2026年修订)》第10.2.3条的规定，上市公司首次出现股票收盘价低于1元情形的，应当在次一交易日披露公司股票可能被终止上市的 风险提示 公告。根据第10.2.1条的规定，若公司出现连续二十个交易日的股票收盘价均低于1元，公司股票将被终止上市。 本次公告为公司股票存在可能因股价低于面值被终止上市的第一次 风险提示 公告。 （文章来源：财闻）",
      "source": "东方财富股票",
-     "zh": "钶锐锶：拟使用不超5.5亿元闲置募集资金进行现金管理"
+     "zh": "*ST动力首次公告“面值退”风险"
     },
     {
-     "title": "博迈科：全资子公司签订22亿元-28亿元海上浮式生产储卸油船上部模块建造合同",
-     "link": "https://finance.eastmoney.com/news/11219,202612133954313967.html",
-     "pubDate": "Sun, 13 Dec 2026 15:42:54 +0800",
-     "summary": "博迈科 12月13日公告，公司全资子公司天津 博迈科 海洋工程有限公司与Single Buoy MooringsInc.（以下简称“SBM”）及SBM集团关联公司签署了海上浮式生产储卸油船（FPSO）上部模块的建造合同。主要工作范围涵盖FPSO上部模块的设计、材料采购、建造等工作，合同金额约为22-28亿元人民币，由固定价格部分和基于当前预估工作量计算的可变价格部分组成。最终的合同金额将根据合同履行完毕时双方确认的实际完成工作量核算确定。 （文章来源：界面新闻）",
+     "title": "*ST启环：股价连续10个交易日低于1元 存终止上市风险",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954314866.html",
+     "pubDate": "Sun, 13 Dec 2026 15:49:18 +0800",
+     "summary": "每经AI快讯，12月13日，*ST启环公告称，截至2026年12月11日，公司股票收盘价已连续十个交易日低于1元，若连续20个交易日收盘价低于1元，公司股票将被深交所终止上市交易，且不进入退市整理期。截至2026年9月30日，公司归属于母公司净资产为-32.51亿元，2026年度经审计归母净资产仍为负值、财务报告被出具非标准审计意见的可能性较高，年报披露后终止上市可能性较高。目前公司处于预重整阶段，法院暂未受理重整申请，能否进入重整程序存在重大不确定性。 （文章来源：每日经济新闻）",
      "source": "东方财富股票",
-     "zh": "博迈科：全资子公司签订22亿元-28亿元海上浮式生产储卸油船上部模块建造合同"
+     "zh": "*ST启环：股价连续10个交易日低于1元 存终止上市风险"
     },
     {
-     "title": "三星电子会长李在镕长女入职谷歌 担任数据科学家",
-     "link": "https://finance.eastmoney.com/news/1360,202612133954312949.html",
-     "pubDate": "Sun, 13 Dec 2026 15:42:54 +0800",
-     "summary": "12月13日消息，据报道，三星 电子 会长李在镕的长女李元珠（Lee Won-ju，英文名 Madison Lee）已入职谷歌，担任数据科学家。该职位主要负责分析 海量数据 ，从中提取可用于商业决策或产品开发的洞察与信息。 业内人士透露，李元珠本周早些时候已在谷歌位于美国硅谷的总部开始工作。 报道称，李元珠今年从美国芝加哥大学毕业，主修数据科学。在芝加哥大学就读期间，她曾在 半导体 公司 高通 等企业实习，并参与过多个数据科学项目。 （文章来源：界面新闻）",
+     "title": "皓宸医疗再陷“零对价”合同无效纠纷，原告主张损害其债权，德伦医疗51%股权遭冻结",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954314569.html",
+     "pubDate": "Sun, 13 Dec 2026 15:49:05 +0800",
+     "summary": "12月11日晚间， 皓宸医疗 (002622)发布公告称，公司收到全资子公司植钰医疗转发的广州市越秀区人民法院《传票》《民事裁定书》等文书。 本案为确认合同无效纠纷，尚未开庭审理，所涉2022年无偿转让合同金额为0元。 具体来看，原告浙江浙捌仙女湖企业管理合伙企业（有限合伙）向法院申请保全，法院裁定 冻结植钰医疗持有的德伦医疗51%股权 ；紫金财产保险股份有限公司深圳分公司为保全提供信用担保。 据起诉状，德伦医疗51%股权系 皓宸医疗 核心优质资产。公告显示，其2025年度营业收入6.38亿元， 占公司2025年度经审计营业收入的90.74% ；被冻结股权对应注册资本2652万元。 本案被告为",
      "source": "东方财富股票",
-     "zh": "三星电子会长李在镕长女入职谷歌 担任数据科学家"
+     "zh": "皓宸医疗再陷“零对价”合同无效纠纷，原告主张损害其债权，德伦医疗51%股权遭冻结"
     },
     {
-     "title": "冰山冷热：公司2026年截至目前冰雪场馆业务尚未确认收入",
-     "link": "https://finance.eastmoney.com/news/11215,202612133954313789.html",
-     "pubDate": "Sun, 13 Dec 2026 15:42:52 +0800",
-     "summary": "冰山冷热 12月13日公告，公司股票连续两个交易日内（2026年12月10日、12月11日）日收盘价格涨幅偏离值累计超过20％，根据深圳证券交易所的有关规定，属于股票交易异常波动的情形公司关注到近期市场对“ 冰雪经济 ”、“ 数据中心 液冷”相关热点概念关注度较高。 经核查，公司2026年截至目前冰雪场馆业务尚未确认收入，对公司2026年度营业收入、利润影响较小；公司产品不涉及造雪机。 同时，公司液冷相关业务主要处于研发试制、初步推广阶段，相关产品2026年收入低于100万元，营收占比极低，部分产品可投入商用时间尚不确定，不会对公司经营业绩产生重大影响。请投资者理性投资，注意投资风险。 （文章",
+     "title": "金丹科技：拟逾20亿元投资建设年产25万吨高纯L-乳酸项目",
+     "link": "https://finance.eastmoney.com/news/11219,202612133954314452.html",
+     "pubDate": "Sun, 13 Dec 2026 15:49:00 +0800",
+     "summary": "金丹科技 (300829)12月13日公告，公司董事会会议审议通过了《关于投资建设年产25万吨高纯L-乳酸项目的议案》，同意公司以自筹资金及 银行 贷款投资建设“年产25万吨高纯L-乳酸项目”，项目总投资预计约为20.41亿元。项目分两期建设，每期投资建设年产12.5万吨高纯L-乳酸项目装置。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "冰山冷热：公司2026年截至目前冰雪场馆业务尚未确认收入"
+     "zh": "金丹科技：拟逾20亿元投资建设年产25万吨高纯L-乳酸项目"
+    },
+    {
+     "title": "房企发债融资迎新规！专家解读来了",
+     "link": "https://stock.eastmoney.com/news/11219,202612133954312536.html",
+     "pubDate": "Sun, 13 Dec 2026 15:36:39 +0800",
+     "summary": "房企发债融资的 “紧箍咒”松动了 ！过去几年，房企发债大多只能“借新还旧”来救急，但现在不仅能还旧债，还能拿钱去盖新楼、收购项目。 12月11日，沪深北交易所同步出炉一份重磅文件，正式打开了房企新增融资的大门。这意味着，只要项目好、家底厚，房企就能融到“活钱”去搞建设。这不仅是近十年来最全面的一次专项松绑，更标志着房企融资逻辑发生了重要变化—— 从主要看主体信用，转向更重视项目质量 。 政策力度大 沪深北交易所12月11日发布《关于 房地产 企业发行公司债券有关事项的通知》（简称《通知》），自发布之日起施行。《通知》明确，住宅 房地产开发 企业可以发行公司债券募集资金用于偿还存量债券。 今年8",
+     "source": "东方财富资讯",
+     "zh": "房企发债融资迎新规！专家解读来了"
     },
     {
      "title": "美联储大消息！欧洲央行、日本央行、英国央行将发布！",
@@ -2457,14 +2457,6 @@
      "zh": "Anthropic遭早期投资者指责：将利润置于安全之上，呼吁暂停训练新模型"
     },
     {
-     "title": "冯骥谈GPT-6.3“惨绝人寰” 但他劝你别焦虑 靠AI获得竞争力基本是幻觉",
-     "link": "https://finance.eastmoney.com/news/1360,202612133954290696.html",
-     "pubDate": "Sun, 13 Dec 2026 11:32:03 +0800",
-     "summary": "12月12日下午，游戏科学创始人、《黑神话：悟空》制作人冯骥（ 微博 ID：Yocar-冯骥）发文，谈及自己观看“GPT-6.3 Astra”许愿实测后的感受，引发关注。截至目前，该 微博 的 视频观看量已超56万 。 冯骥坦言，即便自认对AI的情绪“已相当稳定”，看到这一波实测仍“很难完全平静”。他表示，仅看AI自己干活时的过程输出，“也是一种降维打击”，并用“ 惨绝人寰 ”四个字概括这种感受——取四个字拆开后的字面意思。 他判断，AI的覆盖率目前仍受先进制程产能瓶颈、组织惯性与“原子世界摩擦力”的限制，在各行各业渗透率还非常低，“ 真正的大冲击还远远没有开始，真正的大风暴还根本没有到岸 。",
-     "source": "东方财富资讯",
-     "zh": "冯骥谈GPT-6.3“惨绝人寰” 但他劝你别焦虑 靠AI获得竞争力基本是幻觉"
-    },
-    {
      "title": "AI退潮后资金挤爆“Cloud 9”！美银Hartnett：美国若“硬着陆”，这是最佳美股做空对象",
      "link": "https://wallstreetcn.com/articles/3787973",
      "pubDate": "Sun, 13 Dec 2026 11:22:05 +0800",
@@ -2497,6 +2489,38 @@
    "total": 8,
    "items": [
     {
+     "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+     "pubDate": "Sun, 13 Dec 2026 03:11:11 EST",
+     "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
+     "source": "ScienceDaily",
+     "zh": "Fossilized vomit reveals the secret lives of Jurassic sea monsters"
+    },
+    {
+     "title": "Creatine may help build muscle and strength even without exercise",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+     "pubDate": "Sun, 13 Dec 2026 00:47:39 EST",
+     "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could hel",
+     "source": "ScienceDaily",
+     "zh": "Creatine may help build muscle and strength even without exercise"
+    },
+    {
+     "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+     "pubDate": "Sat, 12 Dec 2026 21:00:44 EST",
+     "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
+     "source": "ScienceDaily",
+     "zh": "Scientists crack nature’s secret recipe for a lifesaving cancer drug"
+    },
+    {
+     "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+     "pubDate": "Sat, 12 Dec 2026 19:55:40 EST",
+     "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer res",
+     "source": "ScienceDaily",
+     "zh": "A forgotten part of the female body may hold clues to infertility and cancer"
+    },
+    {
      "title": "Physicists just sent a message through a brick wall using only gravity and a 1950s elevator",
      "link": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator",
      "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
@@ -2511,30 +2535,6 @@
      "summary": "The robotic peepers inspired by carp eyes boast a 160-degree field of view and can \"see\" some wavelengths of UV and infrared light.",
      "source": "Live Science",
      "zh": "Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro"
-    },
-    {
-     "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-     "pubDate": "Sat, 12 Dec 2026 08:52:12 EST",
-     "summary": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking the medication had a 36% lower risk of infection-related hospitalization and a 60",
-     "source": "ScienceDaily",
-     "zh": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections"
-    },
-    {
-     "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
-     "pubDate": "Sat, 12 Dec 2026 08:45:03 EST",
-     "summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought predictio",
-     "source": "ScienceDaily",
-     "zh": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature"
-    },
-    {
-     "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
-     "pubDate": "Sat, 12 Dec 2026 08:36:16 EST",
-     "summary": "Shark-mounted cameras have revealed that whale sharks are surprisingly versatile feeders, casually snacking at depths previously overlooked by researchers. Their diverse feeding strategies may explain how the world's largest fish thrives in oceans where food is often scarce.",
-     "source": "ScienceDaily",
-     "zh": "Shark-mounted cameras reveal the secret lives of the world’s largest fish"
     },
     {
      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
@@ -2631,14 +2631,6 @@
      "summary": "When asked for the smell of a participant's beach honeymoon or sister's hug, an AI model crafted custom scents that wafted out of a companion device.",
      "source": "Science News",
      "zh": "An AI ‘smellorator’ serves up made-to-order scents"
-    },
-    {
-     "title": "Earth may owe its existence to giant magnetic storms on dying stars",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-     "pubDate": "Fri, 11 Dec 2026 06:19:31 EST",
-     "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of",
-     "source": "ScienceDaily",
-     "zh": "Earth may owe its existence to giant magnetic storms on dying stars"
     },
     {
      "title": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards",
