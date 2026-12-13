@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/14 07:44:32",
+ "generated_at": "2026/12/14 07:54:48",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
+     "link": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/",
+     "pubDate": "Sun, 13 Dec 2026 23:45:18 +0000",
+     "summary": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) mod",
+     "source": "Semiconductor Engineering",
+     "zh": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)"
+    },
+    {
      "title": "AI accelerators, server CPUs drive ABF substrate shortage beyond 2029",
      "link": "https://www.digitimes.com/news/a20261211PD235/demand-abf-substrate-infrastructure-capacity-supply-chain.html",
      "pubDate": "Sun, 13 Dec 2026 23:35:14 GMT",
@@ -362,12 +370,28 @@ window.INDUSTRY_DATA = {
      "zh": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip"
     },
     {
+     "title": "ecsn predicts growth for early 2027 but slow in second half",
+     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/ecsn-predicts-growth-for-early-2027-but-slow-in-second-half-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 17:01:10 +0000",
+     "summary": "The latest forecast released today by ecsn’s leadership group is for continued and quick growth for the UK and Ireland in the first half of 2027 but this will slow […] The post ecsn predicts growth for early 2027 but slow in second half appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "ecsn predicts growth for early 2027 but slow in second half"
+    },
+    {
      "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/",
      "pubDate": "Fri, 11 Dec 2026 16:00:55 +0000",
      "summary": "An AI accelerator can perform enormous numbers of calculations, but it can only work as fast as its memory supplies the data. Making the transistors smaller can improve the compute engine. Moving memory closer and giving it a wider connection can improve how much of that engine gets used. That secon",
      "source": "SemiWiki",
      "zh": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race"
+    },
+    {
+     "title": "Antaris space AI company raises $3m investment for expansion",
+     "link": "https://www.electronicsweekly.com/news/business/finance/antaris-space-ai-company-raises-3m-investment-for-expansion-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 15:35:45 +0000",
+     "summary": "Antaris, a space AI company, has raised $3 million in funding from Japanese investors including the Mirai Creation Fund IV managed by SPARX Asset Management. The Los Altos, California-based company […] The post Antaris space AI company raises $3m investment for expansion appeared first on Electronic",
+     "source": "Electronics Weekly",
+     "zh": "Antaris space AI company raises $3m investment for expansion"
     },
     {
      "title": "Sabi and AMD Control AI with Your Thoughts",
@@ -378,12 +402,44 @@ window.INDUSTRY_DATA = {
      "zh": "Sabi and AMD Control AI with Your Thoughts"
     },
     {
+     "title": "Dissension In Comms",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dissension-in-comms-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 14:20:12 +0000",
+     "summary": "There was dissension in the ranks over the forthcoming mobile variant of the WiMAX 802.16e wireless access standard at the 1996 3GSM World Congress. “The mass market is for ‘e’ […] The post Dissension In Comms appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Dissension In Comms"
+    },
+    {
      "title": "Panther Lake: Intel’s First Chip on 18A",
      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377310-panther-lake-intels-first-chip-on-18a/",
      "pubDate": "Fri, 11 Dec 2026 14:00:26 +0000",
      "summary": "A processor launch makes years of engineering look like a single event. Intel Technology’s Talking Tech documentary The Making of Panther Lake stretches that moment back out, following the chip that became Intel Core Ultra Series 3 from product planning to its first customer shipment. Interviews rec",
      "source": "SemiWiki",
      "zh": "Panther Lake: Intel’s First Chip on 18A"
+    },
+    {
+     "title": "Raytheon completes radar manufacturing facility expansion for LTAMDS",
+     "link": "https://www.electronicsweekly.com/news/business/raytheon-completes-radar-manufacturing-facility-expansion-for-ltamds-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 11:20:12 +0000",
+     "summary": "Raytheon has completed a 23,000 square-foot expansion of its radar manufacturing facility in Andover, Massachusetts. Supported by a $53 million capital investment, it will speed production of its Lower Tier […] The post Raytheon completes radar manufacturing facility expansion for LTAMDS appeared fi",
+     "source": "Electronics Weekly",
+     "zh": "Raytheon completes radar manufacturing facility expansion for LTAMDS"
+    },
+    {
+     "title": "UK Space Agency calls for proposals to update hydrographic PNT capability",
+     "link": "https://www.electronicsweekly.com/news/business/uk-space-agency-calls-for-proposals-to-update-hydrographic-pnt-capability-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 10:06:52 +0000",
+     "summary": "The UK Space Agency (UKSA) is making a call for proposals to deliver what it describes as a critical PNT (Position, Navigation and Timing) capability for hydrographic studies. For example, […] The post UK Space Agency calls for proposals to update hydrographic PNT capability appeared first on Electr",
+     "source": "Electronics Weekly",
+     "zh": "UK Space Agency calls for proposals to update hydrographic PNT capability"
+    },
+    {
+     "title": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-elektra-winners-tsmc-fab-airbus-and-toshiba-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 10:06:37 +0000",
+     "summary": "The most popular articles on the site cover electric propulsion for hydrogen-powered aircraft, UK semiconductor funding increasing sixfold, and Nscale postponing its IPO to Q1 2027. The post Most Read – Elektra winners, TSMC fab, Airbus and Toshiba appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba"
     },
     {
      "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
@@ -440,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "The Future Of Memory: Where HBM Goes Next"
-    },
-    {
-     "title": "Closing The Silicon Photonics Verification Gap",
-     "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
-     "pubDate": "Thu, 10 Dec 2026 08:06:36 +0000",
-     "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Closing The Silicon Photonics Verification Gap"
-    },
-    {
-     "title": "A Little AI Goes A Long Way",
-     "link": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
-     "pubDate": "Thu, 10 Dec 2026 08:04:39 +0000",
-     "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "A Little AI Goes A Long Way"
-    },
-    {
-     "title": "Scaling Data Centers Exposes An Interconnect Gap",
-     "link": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
-     "pubDate": "Thu, 10 Dec 2026 08:02:49 +0000",
-     "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Scaling Data Centers Exposes An Interconnect Gap"
-    },
-    {
-     "title": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/modulight-091226.shtml",
-     "pubDate": "Wed, 9 Dec 2026 12:52:05 GMT",
-     "summary": "Modulight Corp of Tampere, Finland (an ISO-certified designer and manufacturer of biomedical lasers and systems for genetics, oncology and ophthalmology, as well as flow cytometry, microscopy, semiconductor, quantum, and defense applications) has received production supplier status for its first pro",
-     "source": "Semiconductor Today",
-     "zh": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers"
-    },
-    {
-     "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
-     "pubDate": "Wed, 9 Dec 2026 11:11:27 GMT",
-     "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power electronic devices (Science and Technology of Advanced Materia",
-     "source": "Semiconductor Today",
-     "zh": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide"
-    },
-    {
-     "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/scintil-seminex-081226.shtml",
-     "pubDate": "Tue, 8 Dec 2026 22:16:28 GMT",
-     "summary": "Scintil Photonics of Grenoble, France (a fabless firm developing and commercializing silicon photonic integrated circuits with integrated lasers for AI data centers) and SemiNex Corp of Danvers, MA, USA – which designs and makes indium phosphide (InP) semiconductor optical amplifiers (SOAs), DFB las",
-     "source": "Semiconductor Today",
-     "zh": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects"
     }
    ]
   },
@@ -1746,12 +1754,68 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "大模型，更残酷的一仗来了",
+     "title": "消息称 Sweet Baby“多元化文化咨询”DEI 顾问公司转向游戏开发",
+     "link": "https://www.ithome.com/1/041/283.htm",
+     "pubDate": "Sun, 13 Dec 2026 23:45:22 GMT",
+     "summary": "IT之家 12 月 14 日消息，知名游戏 DEI（多元化、公平与包容）顾问公司 Sweet Baby Inc 今年 10 月被外界发现官网内容已全部清空 ，一度传出公司可能濒临倒闭。 ▲ 新版官网 不过，近日有消息显示该公司获得了加拿大媒体基金会（CMF）约 13.35 万加元 （IT之家注：现汇率约合 62.2 万元人民币） 的项目资助，用于开发一款名为《PROJECT ROADSIDE》的游戏。 综合 4Gamers 报道，在加拿大媒体基金会官方公布的资助项目数据库及 2026 年春季原型开发计划名单中，Sweet Baby Inc 赫然出现在 22 家获资助对象之列，获得 13.35 ",
+     "source": "IT之家",
+     "zh": "消息称 Sweet Baby“多元化文化咨询”DEI 顾问公司转向游戏开发"
+    },
+    {
+     "title": "Oculus 联合创始人帕尔默出售“Oculus 庄园”，曾为员工办公居所",
+     "link": "https://www.ithome.com/1/041/282.htm",
+     "pubDate": "Sun, 13 Dec 2026 23:43:38 GMT",
+     "summary": "IT之家 12 月 14 日消息，想在硅谷找个住处？不妨看看帕尔默 · 拉奇（Palmer Luckey）的房产。 拉奇在 X（原推特）上发帖表示，他正在出售一处被称为“Oculus 庄园（Oculus Manor）”的“建于 1930 年代的造纸大亨巨型庄园”。2014 年，Facebook（现 Meta）以 20 亿美元 （IT之家注：现汇率约合 133.91 亿元人民币） 收购了这家 VR 初创公司后，他和几名 Oculus 员工便“接管”了这处位于圣马特奥县（San Mateo County）的庄园。 “许多公共区域，比如餐厅，都被改造成了办公区和机器车间，但这些都可以恢复原状。”拉奇",
+     "source": "IT之家",
+     "zh": "Oculus 联合创始人帕尔默出售“Oculus 庄园”，曾为员工办公居所"
+    },
+    {
+     "title": "为什么有人愿意做日结工？",
+     "link": "https://www.huxiu.com/article/4913187.html?f=rss",
+     "pubDate": "Mon, 14 Dec 2026 07:39:52 +0800",
+     "summary": "本文来自微信公众号： 格非智询 ，作者：格非研究院，题图来自：视觉中国 在工厂学做衣服的时候，工厂老板娘告诉我，有天她因为太忙了，没有来得及结算工资，有个日结工催促她，说家里等着这几百元用。在给这个工人发了工资之后，老板娘多问了一句，真的有这么急吗？ 那个工人告诉她，他几乎没有积蓄。以前的钱赚了都用来养孩子，现在孩子刚刚毕业，工资不高但是支出不低，生活费都需要他支持。而且现在老人年纪大了，也需要赡养，因此基本上到手的钱马上就要转给家里人，整个家庭才能够正常运转。 老板娘遇到这样的人不少，她认为这样的人以后会越来越多，越来越多的人需要日结工这种工作方式，因为每天都可以拿到现钱，以维持家庭的基本运",
+     "source": "虎嗅",
+     "zh": "为什么有人愿意做日结工？"
+    },
+    {
+     "title": "显卡疯涨，榨干最后一批电竞酒店",
+     "link": "https://www.huxiu.com/article/4913190.html?f=rss",
+     "pubDate": "Mon, 14 Dec 2026 07:39:37 +0800",
+     "summary": "本文来自微信公众号： 旅界 ，作者：theodore熙少 半年回本的生意，不好干了。 01 上周末，河北固安一家电竞酒店的业主老陈连声叹气，和我说自己每天都是在替房东打工。 2023年秋天，电竞酒店风头正劲时，他拿出200多万元盘下商业街三层铺面，改出26间电竞房，开业头年每逢周末几乎满房。 步入今年下半年，隔壁新开的高配店把价格压得很低，老陈自家的标间挂牌价也跌到了每晚168元。 雪上加霜的是，上月底，多名住客投诉游戏卡顿，老陈纳闷，拆开一间客房机箱才看到，竟然不知何时少了两根高频内存条。 想着客房设备本身有些老旧，老陈去电脑城询价升级配置，全场换新主机还得再掏出几十万元。 收着百来元房费却",
+     "source": "虎嗅",
+     "zh": "显卡疯涨，榨干最后一批电竞酒店"
+    },
+    {
+     "title": "数据主权：AI 制药产业链话语权的核心变量",
+     "link": "https://www.huxiu.com/article/4913189.html?f=rss",
+     "pubDate": "Mon, 14 Dec 2026 07:39:18 +0800",
+     "summary": "本文来自微信公众号： 医曜 ，作者：李景易 12月2日，The Information的一篇报道，把一条此前散落在交易里的线索收拢到了一起：Anthropic、OpenAI、DeepMind正在四处接触生物科技公司，想买它们多年积累的药物研发数据。 结果出奇一致：不卖。 拒绝的不止一家。去年刚和诺华签下最高17亿美元合作的Relation Therapeutics，CEO David Roblin的原话是“100%拒绝”。今年1月刚和葛兰素史克签下5000万美元协议的Noetik，创始人Ron Alfa把这件事提升到了公司存亡的高度：“如果我们把数据授权给Anthropic，那我们这家公司存在",
+     "source": "虎嗅",
+     "zh": "数据主权：AI 制药产业链话语权的核心变量"
+    },
+    {
+     "title": "古尔曼：苹果 HomeView 27.3 系统新增的“第三方 AI 应用”并非直接原生运行于本地，实为通过手机 CarPlay 模式运行",
+     "link": "https://www.ithome.com/1/041/281.htm",
+     "pubDate": "Sun, 13 Dec 2026 23:35:38 GMT",
+     "summary": "IT之家 12 月 14 日消息，古尔曼在最新一期彭博社“Power On”通讯中表示，苹果已在 当地时间 12 月 10 日发布的 HomeView 27.3 系统版本 中加入第三方 AI 应用支持，不过此次更新的实现方式有些特殊。 虽然苹果已宣布为 HomeView 带来第三方 AI 应用支持， 但这些应用并不会直接在 HomeView 上原生运行，而是通过网络以 CarPlay 界面形式提供服务 。 古尔曼还透露，苹果未来计划允许用户更换 HomeView 默认使用的核心 AI 模型，不过目前尚未公布具体推出时间。尽管 HomeView 27.3 版本已经发布， 用户仍需等待 iPhon",
+     "source": "IT之家",
+     "zh": "古尔曼：苹果 HomeView 27.3 系统新增的“第三方 AI 应用”并非直接原生运行于本地，实为通过手机 CarPlay 模式运行"
+    },
+    {
+     "title": "AI 筛查发现 500 篇论文涉嫌使用随机数冒充实验数据，含诺奖得主相关研究",
+     "link": "https://www.ithome.com/1/041/280.htm",
+     "pubDate": "Sun, 13 Dec 2026 23:33:20 GMT",
+     "summary": "IT之家 12 月 14 日消息，人工智能（AI）或许正让伪造科学数据变得前所未有地容易，但它同样也可能成为学术界打击科研不端行为的最有力武器。 IT之家注意到，科研诚信初创公司 Blacklight 当地时间 12 月 10 日公布了一项大规模调查的结果，该调查发现有 500 篇科学论文的实验数据看似真实，实际上可以通过计算机生成的随机数复刻。其中部分论文还发表在了包括《自然》（Nature）在内的全球顶级科学期刊上。 Blacklight 旨在揭露已发表科学研究中传统同行评审可能遗漏的错误与不一致之处，从而有望帮助学术界恢复对学术文献的信心。 这项调查对超过一百万篇科学论文的数据进行了筛查",
+     "source": "IT之家",
+     "zh": "AI 筛查发现 500 篇论文涉嫌使用随机数冒充实验数据，含诺奖得主相关研究"
+    },
+    {
+     "title": "大模型，更残酷的一仗要来了",
      "link": "https://www.huxiu.com/article/4913148.html?f=rss",
-     "pubDate": "Mon, 14 Dec 2026 07:33:10 +0800",
+     "pubDate": "Mon, 14 Dec 2026 07:33:11 +0800",
      "summary": "出品 | 妙投APP 作者 | 张贝贝 编辑 | 丁萍 头图 | 视觉中国 MiniMax这场翻身仗，打得确实漂亮。 今年3月高点以来，MiniMax经历了一轮相当严厉的市场定价。从年内高点到11月低点，公司市值一度回撤约93%。AI叙事祛魅、行业估值溢价收缩，是行业压力；而M3表现不及预期、开发者反馈不佳，以及市场对后续模型迭代能力的担忧，则进一步加剧了MiniMax的股价压力。 （图表制作：虎嗅妙投） 但随着新一代模型M4的推出，MiniMax处境开始反转，市场对其态度也从&ldquo;牛夫人&rdquo;变回了&ldquo;小甜甜&rdquo;。 M4拥有2.74万亿参数，支持百万 To",
      "source": "虎嗅",
-     "zh": "大模型，更残酷的一仗来了"
+     "zh": "大模型，更残酷的一仗要来了"
     },
     {
      "title": "花样收费的代价：汽水逆袭，网易被迫砸钱获客，腾讯系音乐月活暴跌7000万",
@@ -1762,28 +1826,20 @@ window.INDUSTRY_DATA = {
      "zh": "花样收费的代价：汽水逆袭，网易被迫砸钱获客，腾讯系音乐月活暴跌7000万"
     },
     {
+     "title": "2026 贺岁档电影总票房破 7 亿，《复仇者联盟 5》暂时领跑",
+     "link": "https://www.ithome.com/1/041/279.htm",
+     "pubDate": "Sun, 13 Dec 2026 23:32:58 GMT",
+     "summary": "IT之家 12 月 14 日消息，据猫眼专业版数据， 2026 年贺岁档（11 月 27 日-12 月 31 日）总票房破 7 亿 ，《复仇者联盟 5》《泥面人》《王俊凯“当 · 潮汐漫溢”演唱会》暂列贺岁档票房榜前三位。 截至目前，2026 年贺岁档有近 70 部新片定档，档期观影人次超千万，放映场次超 768 万场。IT之家注意到，2026 年度电影总票房也已突破 329 亿元。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！",
+     "source": "IT之家",
+     "zh": "2026 贺岁档电影总票房破 7 亿，《复仇者联盟 5》暂时领跑"
+    },
+    {
      "title": "微软总裁史密斯呼吁美国国会加快人工智能监管步伐",
      "link": "https://www.ithome.com/1/041/278.htm",
      "pubDate": "Sun, 13 Dec 2026 23:26:16 GMT",
      "summary": "IT之家 12 月 14 日消息，微软公司总裁布拉德 · 史密斯（Brad Smith）呼吁即将上任的美国民主党主导的国会加快人工智能监管的步伐。他表示，需要建立法律护栏，让美国民众相信人工智能可以成为一股向善的力量。 史密斯在接受福克斯新闻（Fox News）《周日简报》节目采访时表示：“我们确实正面临一场‘完美风暴’。”他指出，网络攻击事件激增，导致“正常的、优秀的机构已经无力跟上所有必需的补丁更新和网络安全措施”。 上周，史密斯发表了一篇全面的博文，加入了日益壮大的呼吁加强前沿 AI 模型监管的行列。他表示，这项技术的发展速度“已经超过了我们集体保障公众安全的能力”。 在周日，他特别指出",
      "source": "IT之家",
      "zh": "微软总裁史密斯呼吁美国国会加快人工智能监管步伐"
-    },
-    {
-     "title": "IT早报 1214：11 月国内手机出货同比降三成；国内多家大模型与华为昇腾达成合作；日本相机对华出货量同比接近腰斩；徐直军称明后年华为终端或遇暂时困难...",
-     "link": "https://www.ithome.com/1/041/277.htm",
-     "pubDate": "Sun, 13 Dec 2026 23:25:24 GMT",
-     "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 14 日星期一，今天的重要科技资讯有： 1. 中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7% 中国信通院 12 月 13 日公布数据，2026 年 11 月，国内市场手机出货量 2090.3 万部，同比下降 30.7%。>> 查看详情 2. 出货量近乎腰斩，日本相机在中国市场 10 月同比暴跌 49% CIPA 最新数据显示，10 月全球数码相机出货同比降 23%，对华出货仅 13.81 万台，同比暴跌 49%。可换镜头相机全球出货降 28.7%，中国市场持续低迷。>> 查看详情 3. D",
-     "source": "IT之家",
-     "zh": "IT早报 1214：11 月国内手机出货同比降三成；国内多家大模型与华为昇腾达成合作；日本相机对华出货量同比接近腰斩；徐直军称明后年华为终端或遇暂时困难..."
-    },
-    {
-     "title": "美国部分城市执法部门开始启用新型“藤壶车锁”：吸附挡风玻璃上，可阻挡车辆驾驶员视线",
-     "link": "https://www.ithome.com/1/041/276.htm",
-     "pubDate": "Sun, 13 Dec 2026 23:25:00 GMT",
-     "summary": "IT之家 12 月 14 日消息，据外媒 Carscoops 报道，近年来美国部分城市执法部门使用一种新型停车处罚装置对违停车辆进行打击。其名为 The Barnacle（藤壶车锁），能够直接吸附在汽车挡风玻璃上，从而阻挡驾驶员视线，导致车辆无法安全行驶。 据报道，The Barnacle 由美国 Barnacle 公司（又称 ITSA Solutions）研发，对于经常违规停车的车主而言堪称噩梦。这款体积较大、颜色鲜艳的黄色装置展开后，可以通过吸盘以约 1,000 磅（约 454 千克）的吸附力固定在汽车挡风玻璃上。 与传统车轮锁不同，The Barnacle 实际上并不会从机械层面阻止车辆",
-     "source": "IT之家",
-     "zh": "美国部分城市执法部门开始启用新型“藤壶车锁”：吸附挡风玻璃上，可阻挡车辆驾驶员视线"
     },
     {
      "title": "【钛晨报】中国央行部署2027年五方面重点工作：降准降息、股债稳市在列；A股多只重要指数今日迎调整；拼多多创始人黄峥拟减持5.81亿元股份",
@@ -1794,60 +1850,12 @@ window.INDUSTRY_DATA = {
      "zh": "【钛晨报】中国央行部署2027年五方面重点工作：降准降息、股债稳市在列；A股多只重要指数今日迎调整；拼多多创始人黄峥拟减持5.81亿元股份"
     },
     {
-     "title": "Anthropic 调查：用户担忧丧失独立思考能力",
-     "link": "https://www.ithome.com/1/041/275.htm",
-     "pubDate": "Sun, 13 Dec 2026 23:19:33 GMT",
-     "summary": "IT之家 12 月 14 日消息，许多 AI 用户已经发现，自己在日常生活中对这项技术产生了过度依赖。 在 Anthropic 针对 180 个国家共 490,074 名 Claude 用户展开的调查（当地时间 12 月 10 日发布）中，有 215,038 名参与者在没有被直接问及的情况下，主动提出了 AI 依赖问题。IT之家注意到，在这部分人群中，62% 的人表示已经观察到了过度依赖的迹象：其中 30% 仅在自身看到了这种现象，22% 仅在他人身上看到了这种现象，还有 10% 的人表示自己和他人都有。其余 38% 的人则担心这种情况可能会发生。 据 Anthropic 称，许多受访者最害怕",
-     "source": "IT之家",
-     "zh": "Anthropic 调查：用户担忧丧失独立思考能力"
-    },
-    {
-     "title": "新规实施后开机广告并未消失，央视披露“一键看电视”还有哪些门槛",
-     "link": "https://www.ithome.com/1/041/274.htm",
-     "pubDate": "Sun, 13 Dec 2026 23:19:32 GMT",
-     "summary": "IT之家 12 月 14 日消息，今年 11 月 27 日， 国家广播电视总局《有线广播电视运营服务管理规定》《交互式网络电视运营服务管理暂行规定》正式施行 。 这两项规章均明确，有线电视与 IPTV 运营服务提供者应坚持直播优先原则，实现开机看全屏直播功能，设置频道回看入口，不得播放开机广告。违规者由县级以上广播电视主管部门责令改正，给予警告、通报批评；情节严重的，并处 1 万元以上 10 万元以下罚款。 图源：Pexels 然而，新规实施半个多月后，有不少用户反馈， “开机广告”似乎并未彻底消失 。央视新闻今日报道披露了“一键看电视”还有哪些门槛。报道提到，电视开机广告有两个来源： 其一是",
-     "source": "IT之家",
-     "zh": "新规实施后开机广告并未消失，央视披露“一键看电视”还有哪些门槛"
-    },
-    {
-     "title": "外媒整理 Epic 游戏商城数据，预测 2026 年度冬季假日免费游戏“每日喜加一”作品类型详情",
-     "link": "https://www.ithome.com/1/041/273.htm",
-     "pubDate": "Sun, 13 Dec 2026 23:14:12 GMT",
-     "summary": "IT之家 12 月 14 日消息，Epic 游戏商城 2026 年冬季假日神秘免费游戏活动已经正式开启，首款免费游戏为《碧海黑帆》豪华版（Skull and Bones Deluxe Edition）。第二款神秘游戏预计将于 12 月 17 日上线。 按照 Epic 过去几年的假日促销安排，每日免费游戏通常仅提供 24 小时领取时间，活动结束后便会公布下一款作品。这意味着从 12 月 17 日开始，玩家每天都可能迎来一款新的免费游戏。 外媒 EGData 结合 Epic 游戏商城此前 2023 年、2024 年和 2025 年的活动安排，对今年的免费游戏数量、发布时间以及可能的游戏类型进行预测",
-     "source": "IT之家",
-     "zh": "外媒整理 Epic 游戏商城数据，预测 2026 年度冬季假日免费游戏“每日喜加一”作品类型详情"
-    },
-    {
      "title": "最近他说了什么？",
      "link": "https://www.huxiu.com/article/4913186.html?f=rss",
      "pubDate": "Mon, 14 Dec 2026 07:09:39 +0800",
      "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起 在2026年12月6日a16z播客中，奥特曼开篇就点明：我们正站在奇点前夜，我连2029年会发生什么都无法做出有把握的判断。 正是以这个判断为前提，他将自己的切身感受概括为一种“时间感的崩塌”：“到目前为止，亲历奇点前夜最奇怪的体验，是时间变得多么怪异。这比这项技术带给生活的任何其他单一变化，给我的冲击都更强烈。” 这意味着什么？ 需要给AI设上限，有节奏地放缓 奥特曼这里说的设上限的意思不是禁止变强、不是要踩急刹车。他认为最重要的，是模型相对人类智能的领先幅度，以及这个差距被允许拉大的速度。换言之，设上限的意思，是能力差距拉大到哪一步就必",
      "source": "虎嗅",
      "zh": "最近他说了什么？"
-    },
-    {
-     "title": "生意中，影响价格的主因是竞争，次因才是成本",
-     "link": "https://www.huxiu.com/article/4913184.html?f=rss",
-     "pubDate": "Mon, 14 Dec 2026 07:08:43 +0800",
-     "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “评估一门生意，最重要的单一判断标准就是定价权。如果你能提价，却不会把客户拱手送给对手，那这就是一门极好的生意。如果你连涨0.1美分之前都要祈祷一番，那这就是一门很差的生意。两种生意我都经历过，我清楚差别。” ——沃伦·巴菲特 价值投资的知识体系是挺简洁的，只是很多话都需要多年实践，反复咀嚼才会后知后觉，变成你的“内功”，而不是纸面知识。 今年是加深了几句话的理解： 一句是老巴的：“经济特许权来自一类产品或服务：（1）是顾客需要或者渴望得到；（2）顾客认为没有近似替代品；（3）不受（国家行政）价格管制。这三个条件同时成立的证明，就是企业可以主",
-     "source": "虎嗅",
-     "zh": "生意中，影响价格的主因是竞争，次因才是成本"
-    },
-    {
-     "title": "AI狂欢，手机遭殃",
-     "link": "https://www.huxiu.com/article/4913183.html?f=rss",
-     "pubDate": "Mon, 14 Dec 2026 07:07:31 +0800",
-     "summary": "本文来自微信公众号： 涌流商业 ，作者：林耕 12月10日晚，小米发布了新一代旗舰手机。在介绍产品之前，小米集团总裁卢伟冰先谈起了过去一年的经历。 这是他从业20多年来压力最大的一年。过去一年，手机内存成本的涨幅接近四倍。 小米18标准版的官方起售价为5499元，比上一代产品的首发价格贵了整整1000元。 一年多以前，小米就已经遇到过类似的问题。2025年10月23日发布的REDMI K90，两款手机的运行内存都是12GB，256GB和512GB存储版本的价格却相差了600元。 消费者不太满意。发布会第二天，雷军和卢伟冰先后在社交媒体上回应，小米决定将512GB版本的首销月价格降低300元。 ",
-     "source": "虎嗅",
-     "zh": "AI狂欢，手机遭殃"
-    },
-    {
-     "title": "算电协同重塑西部产业生态",
-     "link": "https://www.huxiu.com/article/4913182.html?f=rss",
-     "pubDate": "Mon, 14 Dec 2026 07:05:05 +0800",
-     "summary": "本文来自微信公众号： 企业管理杂志 ，作者：王月 等 “十五五”规划纲要提出“深入推进东数西算工程，构建多层次算力设施体系和全国一体化算力网”，并明确“推动绿色电力与算力协同布局”。本期专题梳理西部算电协同产业生态，呈现企业依托电力全产业链能力、以绿电直连促进源荷协同的实践探索，共同探讨算电协同新价值。 ——编者 当前，人工智能大模型爆发式增长，推动算力需求急剧攀升，对电力系统的承载能力提出更高要求。西部地区能源资源富集、风光禀赋突出，可为算力规模化布局提供坚实的能源支撑。然而，西部地区新能源占比高，电源出力具有显著的时变波动特征，与算力的持续稳定可靠供电需求之间存在结构性矛盾。 面对上述供需",
-     "source": "虎嗅",
-     "zh": "算电协同重塑西部产业生态"
     },
     {
      "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
@@ -1869,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Native macOS on OnePlus Pad 2 Pro",
      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
      "pubDate": "Sun, 13 Dec 2026 21:00:41 +0000",
-     "summary": "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 69 # Comments: 24",
+     "summary": "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 74 # Comments: 30",
      "source": "Hacker News",
      "zh": "Native macOS on OnePlus Pad 2 Pro"
     },
@@ -1877,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenDNS Service Unavailable to Users in Belgium",
      "link": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
      "pubDate": "Sun, 13 Dec 2026 21:00:34 +0000",
-     "summary": "Article URL: https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519 Comments URL: https://news.ycombinator.com/item?id=50881179 Points: 12 # Comments: 3",
+     "summary": "Article URL: https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519 Comments URL: https://news.ycombinator.com/item?id=50881179 Points: 14 # Comments: 5",
      "source": "Hacker News",
      "zh": "OpenDNS Service Unavailable to Users in Belgium"
     },
@@ -1901,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
      "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
      "pubDate": "Sun, 13 Dec 2026 20:14:45 +0000",
-     "summary": "Article URL: https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/ Comments URL: https://news.ycombinator.com/item?id=50880582 Points: 49 # Comments: 43",
+     "summary": "Article URL: https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/ Comments URL: https://news.ycombinator.com/item?id=50880582 Points: 55 # Comments: 48",
      "source": "Hacker News",
      "zh": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026"
     },
@@ -1917,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Ask HN: What are you working on? (December 2026)",
      "link": "https://news.ycombinator.com/item?id=50880426",
      "pubDate": "Sun, 13 Dec 2026 19:58:37 +0000",
-     "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 107 # Comments: 384",
+     "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 113 # Comments: 403",
      "source": "Hacker News",
      "zh": "Ask HN: What are you working on? (December 2026)"
     },
@@ -1925,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "Global Azure Outage",
      "link": "https://azure.status.microsoft/en-us/status",
      "pubDate": "Sun, 13 Dec 2026 19:57:19 +0000",
-     "summary": "Article URL: https://azure.status.microsoft/en-us/status Comments URL: https://news.ycombinator.com/item?id=50880412 Points: 132 # Comments: 25",
+     "summary": "Article URL: https://azure.status.microsoft/en-us/status Comments URL: https://news.ycombinator.com/item?id=50880412 Points: 137 # Comments: 26",
      "source": "Hacker News",
      "zh": "Global Azure Outage"
     },
@@ -2242,52 +2250,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "当网络安全遭遇AI冲击",
-     "link": "https://stock.eastmoney.com/news/11134,202612143954406345.html",
-     "pubDate": "Mon, 14 Dec 2026 07:34:43 +0800",
-     "summary": "网络安全 近期成为全球关注焦点。 从社会关注度看，随着AI自主调用工具、获取权限并执行任务，越权操作、规避监控等问题逐渐显现，加上密码破解、数据泄露，不断刷新社会对于 网络安全 边界的认知。近日，美国多家科技巨头呼吁全球尽快 向后量子密码迁移 。海外头部大模型公司也主动推迟下一代大模型训练、增设安全等待期，多国同步加快AI安全规则搭建，从企业自律到国家标准，全力应对AI对既有安全体系的冲击。 风险信号快速传导至二级市场，海外 网络安全 标的率先走强，防火墙、云安全、密码技术等概念股受到资金追捧， 派拓网络 、 思科 、 防特网 等纷纷大涨。A股市场同样不遑多让， 电科网安 、 三未信安 、 山",
+     "title": "长时储能需求加速释放 头部企业订单排产至明年底",
+     "link": "https://stock.eastmoney.com/news/11219,202612143954401813.html",
+     "pubDate": "Mon, 14 Dec 2026 07:46:00 +0800",
+     "summary": "临近年底，在便携式储能等消费级市场迎来年末需求小高峰的同时， 电站级大容量储能领域也进入信息密集释放期 ：海外长时储能项目接连签约，新产品、新方案集中发布。 近日， 宁德时代 新能源 科技股份有限公司与可再生能源开发商Qair签署储能系统供货协议，将为其波兰两个项目供货，合计规模 超200MW/800MWh ，采用4小时系统。 12月12日，厦门海辰储能科技股份有限公司（以下简称“海辰储能”）在深圳举办的第四届海辰储能生态日上发布大型长时储能场站解决方案，以及10MWh大容量储能舱、10MW变流升压一体机两款核心产品。据公司介绍，以250MW/1GWh（吉瓦时）储能电站为例，与上一代方案相比，",
      "source": "东方财富股票",
-     "zh": "当网络安全遭遇AI冲击"
+     "zh": "长时储能需求加速释放 头部企业订单排产至明年底"
     },
     {
-     "title": "美股年底反弹梦碎?华尔街警惕再探底：市场悲观情绪尚未到位 或需经历更猛烈“出清”",
-     "link": "https://stock.eastmoney.com/news/1768,202612143954428038.html",
-     "pubDate": "Mon, 14 Dec 2026 07:33:35 +0800",
-     "summary": "数月以来，投资者一直在一系列关键事件中苦苦寻找能够重新点燃华尔街风险偏好、并推动美股在年底前反弹的契机，但始终未能如愿。美国中期选举、 人工智能 (AI)交易的退潮、 Anthropic (ANT.US)创纪录规模的上市、 英伟达 (NVDA.US)首席执行官黄仁勋迅速重返公司掌舵、以及上周公布的通胀数据和美联储议息会议——这些事件都未能形成交易员所说的“出清事件”，也未能由此推动一轮持续性上涨行情。 结果便是，标普500指数始终难以重新获得上涨动能。目前，该指数仍徘徊在10月6日创下的历史高点下方近10%的位置，接近市场通常所称的10%技术性回调门槛。这也令市场对年底行情的期待蒙上阴影。而数",
+     "title": "风水轮流转 多只消费基金下半年涨超20%",
+     "link": "https://stock.eastmoney.com/news/11215,202612143954410382.html",
+     "pubDate": "Mon, 14 Dec 2026 07:44:00 +0800",
+     "summary": "今年下半年以来，A股市场风格切换特征显著。科技板块高位震荡之际，资金向低估值、高分红等领域回流，消费板块走出修复行情，消费主题基金业绩随之水涨船高。 Wind数据显示，截至12月11日， 25只主动权益基金下半年收益率超过20% ，其中 消费风格 基金占比超过六成。不过，多位基金经理表示，消费板块尚未出现行业性贝塔趋势，此轮行情更多体现为估值低点上的边际改善预期；后市结构性机会已浮现，部分行业有望走出周期底部。 多只消费基金下半年涨超20% Wind数据显示，今年下半年以来， 食品饮料 （申万）指数收益率为21.26% ，在全部31个申万一级行业中排名第一，甚至小幅领先 银行 （申万）指数。此",
      "source": "东方财富股票",
-     "zh": "美股年底反弹梦碎?华尔街警惕再探底：市场悲观情绪尚未到位 或需经历更猛烈“出清”"
+     "zh": "风水轮流转 多只消费基金下半年涨超20%"
     },
     {
-     "title": "新成果新产品集中亮相 量子科技与产业化加速攻坚",
-     "link": "https://stock.eastmoney.com/news/11134,202612143954406576.html",
-     "pubDate": "Mon, 14 Dec 2026 07:32:01 +0800",
-     "summary": "日前召开的科技部党组会议提出，加强 量子科技 、生物科技、 脑机接口 等前沿技术研发。近期全球热议量子安全与密码迁移让 量子科技 再次成为市场关注焦点。 12月12日至14日，2026 量子科技 和产业大会在合肥举行， 量子科技十大科技和产业成果集中发布 ， 总规模百亿元的量子科技基金落地 。从大会成果看，量子科技的技术突破、资金投入、供应链国产化正同步取得进展，算法设计、 人工智能 、器件研制等各环节协同发力的产学研用协同创新格局加快形成。 不过，多位专家提醒，行业升温之际更需务实发展、保持理性。 新产品、新成果集中亮相 大会开幕式上，量子科技十大科技和产业成果集中发布，覆盖量子计算、量子 ",
+     "title": "连续三年“更加积极” 明年财政支出盘子怎么看？",
+     "link": "https://finance.eastmoney.com/news/1352,202612143954418482.html",
+     "pubDate": "Mon, 14 Dec 2026 07:42:20 +0800",
+     "summary": "“ 扩大财政支出盘子 ”是近两年“更加积极”财政政策的鲜明特征。2027年，中国将连续第三年坚持这一取向，且更强调政策“有效”。尽管财政收支平衡压力加大，市场机构仍普遍预计，新一年的财政总支出规模将不低于近两年水平。 财政赤字率 是社会各界观察财政政策力度的风向标。2025年、2026年我国 财政赤字率 均维持在4%左右。考虑到财政政策取向延续，为稳定社会预期和保持政策连续性，受访专家普遍认为，明年 财政赤字率 将继续维持在4%左右，赤字规模将随着名义国内生产总值（GDP）的增长而相应扩大。 上海财经大学财税投资学院副教授汪峰对证券时报记者表示，明年财政赤字率大概率维持在4%左右，赤字规模将增",
      "source": "东方财富股票",
-     "zh": "新成果新产品集中亮相 量子科技与产业化加速攻坚"
+     "zh": "连续三年“更加积极” 明年财政支出盘子怎么看？"
     },
     {
-     "title": "中信建投：国模迭代持续，国芯与网安响应需求扩容",
-     "link": "https://finance.eastmoney.com/news/1355,202612143954427774.html",
-     "pubDate": "Mon, 14 Dec 2026 07:31:27 +0800",
-     "summary": "中信建投 研报指出，OpenAI与 Anthropic 预训练损失下降提速，叠加强化学习投入扩大及模型辅助研发能力提升，前沿模型迭代仍具较大空间。MiniMax M4专业任务表现接近初代GPT-6 Astra，单次测试费用低约89%，国产模型在OpenRouter平台的编程支出份额持续提升。DeepSeek、MiniMax及Kimi加速适配国产芯片，推动国产算力向大规模推理及训练环节拓展。网安方面，Kimi K3.1 Pro部分安全评测表现接近Claude Mythos 5， 微软 11月潜在漏洞报告量同比增长超16倍，叠加国内智能体产品认证启动，自动化安全运营及AI自身防护需求有望加速释放。",
+     "title": "OpenAI公布12篇数学论文 教授惊叹：几乎看不到人类数学的影子",
+     "link": "https://finance.eastmoney.com/news/1351,202612143954428938.html",
+     "pubDate": "Mon, 14 Dec 2026 07:40:58 +0800",
+     "summary": "北京时间12月14日，据科技媒体The Decoder报道， OpenAI于12月12日公布了12篇新的数学研究论文，其中包括对扩展黎曼猜想（Extended Riemann Hypothesis）的拟议证明。 有数学家发现，OpenAI采用的证明方法已经很难从人类熟悉的数学理论中找到对应路径。 这篇证明论文长约150页，但高度依赖另外两篇由AI生成的数学论文，后者篇幅分别超过200页和100页。 数学教授阿比舍克·萨哈（Abhishek Saha）在X平台发文评价称： “OpenAI的这份证明读起来就像是一个由超人类AI编织的迷幻梦境，与人类能够辨认的数学几乎没有相似之处。” 萨哈指出，与 ",
      "source": "东方财富股票",
-     "zh": "中信建投：国模迭代持续，国芯与网安响应需求扩容"
+     "zh": "OpenAI公布12篇数学论文 教授惊叹：几乎看不到人类数学的影子"
     },
     {
-     "title": "澳大利亚辅助生殖机构Monash IVF患者隐私数据遭网络犯罪分子公开",
-     "link": "https://finance.eastmoney.com/news/11790,202612143954427647.html",
-     "pubDate": "Mon, 14 Dec 2026 07:31:27 +0800",
-     "summary": "当地时间12月13日，澳大利亚 辅助生殖 机构Monash IVF集团发布公告称，此前披露的 网络安全 事件中被窃取的数据已被网络犯罪分子发布至网上，涉及患者隐私信息。 该公司已向新南威尔士州最高法院申请并获得临时禁令，以阻止相关数据被进一步访问、发布、传播或推广。 Monash IVF表示，正与有关部门及 网络安全 专家合作评估泄露信息及其对患者的影响。该公司旗下诊所、实验室和日间 医院 均正常运营，储存的卵子、精子、胚胎及卵巢组织未受影响。 （文章来源：界面新闻）",
+     "title": "微软Azure多区域存储基础设施故障，预计全面恢复至少需3小时",
+     "link": "https://finance.eastmoney.com/news/1416,202612143954428839.html",
+     "pubDate": "Mon, 14 Dec 2026 07:39:27 +0800",
+     "summary": "当地时间12月13日， 微软 表示，Azure部分存储基础设施在多个地区出现故障，导致部分存储资源无法访问，并影响依赖相关基础设施的其他云服务。故障于当日17时30分（UTC）左右开始。 微软 初步调查发现，负责管理Azure存储底层服务器的Host Agent（RDAgent）软件组件出现异常终止或无法启动，导致服务器进入不健康状态。 微软 表示，目前没有证据表明此次事件与 网络安全 攻击有关，故障可能与近期软件或配置变更有关，具体原因仍在调查。 微软已暂停常规部署活动，并启动服务器恢复程序。截至22时37分（UTC），部分客户服务已逐步恢复，但仍有用户受到影响。微软初步预计，所有受影响客户",
      "source": "东方财富股票",
-     "zh": "澳大利亚辅助生殖机构Monash IVF患者隐私数据遭网络犯罪分子公开"
+     "zh": "微软Azure多区域存储基础设施故障，预计全面恢复至少需3小时"
     },
     {
-     "title": "中信建投：内需政策升温，顺周期继续占优",
-     "link": "https://stock.eastmoney.com/news/11215,202612143954427581.html",
-     "pubDate": "Mon, 14 Dec 2026 07:31:27 +0800",
-     "summary": "中信建投 研报指出，本周A股风格由AI硬件切向内需服务，31个申万一级行业25涨6跌、首尾差12.79pct， 美容护理 +8.83%、 社会服务 +8.56%领涨， 通信 3.96%居末。主因是12月9日至10日中央经济工作会议把内需列为首要问题，政策由商品补贴转向居民增收，政策方向确立而工具细节待验；同期FOMC 加息 25bp、点阵图2027年中值升至4.6%，Nscale因融资未到位暂停 数据中心 施工。展望：政策及市场偏好转向内需，红利保持不变，增量只给内需消费。由于工具细节仍待观察，化工需提示交易难度上升：PPI环比转负、布伦特周跌7.49%，品种价差扩大，宜降低换手。 （文章来源",
+     "title": "特朗普：将会见法国和意大利领导人",
+     "link": "https://finance.eastmoney.com/news/1351,202612143954429930.html",
+     "pubDate": "Mon, 14 Dec 2026 07:39:16 +0800",
+     "summary": "特朗普：将会见法国和意大利领导人。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "中信建投：内需政策升温，顺周期继续占优"
+     "zh": "特朗普：将会见法国和意大利领导人"
+    },
+    {
+     "title": "突然跌破45%！资金大出逃！两大芯片巨头发生了什么？",
+     "link": "https://finance.eastmoney.com/news/1344,202612143954430261.html",
+     "pubDate": "Mon, 14 Dec 2026 07:34:25 +0800",
+     "summary": "韩国芯片巨头股价接连受挫！ 最新数据显示，随着股价大幅下跌，韩国芯片巨头三星 电子 和 SK海力士 的合计市值占韩国 综合 股价指数（KOSPI）总市值的比重已跌破45%，创下7个月以来最低水平。 据韩国交易所数据，7月至12月11日，外国投资者为三星 电子 和 SK海力士 最大净卖出方，分别净卖出17.977万亿和44.646万亿韩元，成为两家芯片巨头下跌主因之一。 市值占比跌破45% 截至上周五（12月11日），三星 电子 和 SK海力士 合计市值为1851.78万亿韩元，占KOSPI总市值4152.35万亿韩元的44.596%，为5月6日以来最低占比。今年上半年，受 半导体 超级周期提振",
+     "source": "东方财富资讯",
+     "zh": "突然跌破45%！资金大出逃！两大芯片巨头发生了什么？"
     },
     {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月14日",
@@ -2472,14 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "日前，海关总署党委召开扩大会议，传达学习中央经济工作会议精神，研究部署海关系统贯彻落实工作。会议要求，“提高跨境贸易便利化水平，推动绿色贸易、数字贸易创新发展”。 中央财经大学副教授刘春生在接受《证券日报》记者采访时表示，数字贸易已成为我国外贸高质量发展的新引擎。推动数字贸易创新发展，有助于进一步培育贸易新形态与新商业模式，为外贸稳规模优结构提供支撑，促进数实融合加速演进。 商务部发...",
      "source": "经济观察网",
      "zh": "各方多措并举创新发展数字贸易"
-    },
-    {
-     "title": "超55万人观展第十六届中国航展落幕",
-     "link": "http://www.eeo.com.cn/2026/1214/1124708.shtml",
-     "pubDate": "Mon, 14 Dec 2026 01:52:17 +0800",
-     "summary": "新华社广州12月13日电（记者王浩明）第十六届中国国际航空航天博览会13日在广东珠海落幕，本届中国航展签订总值约2980亿元人民币合作协议，主展区吸引55.4万人参观。 第十六届中国航展执委会提供的数据显示，在为期七天的展览中，共有来自50个国家和地区的1146家企业参展，参展飞机超250架，现役舰艇及先进船舶实装约10艘，地面武器装备超100辆（套），举办各类会议论坛活动254场。 本届中国航展构建了“空、海、陆...",
-     "source": "经济观察网",
-     "zh": "超55万人观展第十六届中国航展落幕"
     }
    ]
   },
