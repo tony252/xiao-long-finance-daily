@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 15:58:32",
+ "generated_at": "2026/12/13 16:01:51",
  "recent_days": 7,
  "industries": [
   {
@@ -1778,22 +1778,6 @@ window.INDUSTRY_DATA = {
      "zh": "岚图汽车换帅，卢放留下了怎样的家底？"
     },
     {
-     "title": "传音推出 itel VistaTab 32 平板：11 英寸 2.5K 屏幕、联发科 Helio G200 芯片",
-     "link": "https://www.ithome.com/1/041/179.htm",
-     "pubDate": "Sun, 13 Dec 2026 07:47:01 GMT",
-     "summary": "IT之家 12 月 13 日消息，传音现已在印尼市场推出 itel VistaTab 32 平板电脑。新机采用联发科 Helio G200 芯片，配备 6GB 内存， 起售价为 329.9 万印尼盾（IT之家注：现汇率合人民币 1197.00 元） 。 据介绍，该平板配备一块 11 英寸屏幕，分辨率为 2560 × 1600，峰值亮度 450nits，对比度 1500:1，屏占比达到 86%。 同时，该平板搭载联发科 Helio G200 处理器，拥有 6GB 内存。机身为全金属设计，厚度 6.8mm，重约 380g，内置 8200mAh 电池，支持 10W 充电。满电状态下，该平板最长可连续",
-     "source": "IT之家",
-     "zh": "传音推出 itel VistaTab 32 平板：11 英寸 2.5K 屏幕、联发科 Helio G200 芯片"
-    },
-    {
-     "title": "特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”",
-     "link": "https://www.ithome.com/1/041/178.htm",
-     "pubDate": "Sun, 13 Dec 2026 07:46:54 GMT",
-     "summary": "IT之家 12 月 13 日消息，博主 Dylan Barket 于前天发布一段视频，配文称“Cybercab 被一只猫咪‘挟持’”，视频展示了显示一只猫咪坐在 Cybercab 前方，迟迟不肯离开，导致车辆无法继续前进。 ▲ Dylan Barket 视频截取帧 Barket 在评论中透露，事发地点位于美国迈阿密 SW 13th Avenue 街道，这条街上不仅有猫，还有不少鸡，有时候公鸡也会站在道路中央，直到司机缓慢向前行驶才肯让路。 对此，特斯拉 CEO 埃隆・马斯克回应称，相关改进措施正在准备中。不过其并未透露特斯拉具体准备如何解决这一问题，也没有给出相关改进措施的发布时间。 这段视频",
-     "source": "IT之家",
-     "zh": "特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”"
-    },
-    {
      "title": "抵制还是拥抱？当AI成为一种技术信仰",
      "link": "https://www.huxiu.com/article/4913127.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 15:43:40 +0800",
@@ -1856,6 +1840,22 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 投资界 ，作者：周佳丽 新晋排队王。 报道/投资界PEdaily 从一起工商变更说起。 近日，湖南探索者品牌管理有限公司发生工商变更，新增股东红杉中国。前者正是今年爆红的新鲜零食品牌金粒门。 始于湖南长沙，金粒门背后是两位年纪相仿的创始人——刘畅、陶峰。2015年，他们在长沙街头开了一家叫“金栗门”的现炒板栗店，直到2021年品牌更名为“金粒门”，主打新鲜零食，被称作“山姆平替”。今年5月，金粒门走出湖南，半年内一路开到南京、无锡、杭州、上海、深圳等地，已坐拥超50家门店。 此时此刻，硬科技板块正经历波动，算得清现金流的消费投资似乎又回来了。 山姆平替火爆 红杉投了金粒门",
      "source": "虎嗅",
      "zh": "红杉中国，投了山姆平替"
+    },
+    {
+     "title": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机",
+     "link": "https://www.ithome.com/1/041/172.htm",
+     "pubDate": "Sun, 13 Dec 2026 07:25:42 GMT",
+     "summary": "IT之家 12 月 13 日消息，2026 昇腾开源软件大会昨日（12 日）召开。软通动力联合华为发布 首个基于 MindAgent 的智能体一体机 —— 软通动力智能体一体机。 ▲ 华为边缘计算和一体机开发部长张俊怡（右）、软通动力副总裁于涛（左） IT之家注：MindAgent 是 华为推出的企业级 Agent 使能套件 ，基于 JiuwenAgentOS 构建 。 华为称 MindAgent 把通用能力提前做好，企业和伙伴无需耗费大量时间精力投入重复建设， 只需围绕真实业务流程做定制、对接和验证，就能快速赋能业务，实现 AI 提效落地 。 软通动力宣称，该一体机并非仅仅是一台“装了大模型",
+     "source": "IT之家",
+     "zh": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机"
+    },
+    {
+     "title": "消息称小米 5C 充电桩已开启站点实装，现场照曝光",
+     "link": "https://www.ithome.com/1/041/171.htm",
+     "pubDate": "Sun, 13 Dec 2026 07:24:39 GMT",
+     "summary": "IT之家 12 月 13 日消息，今年 11 月底， 博主 @神店通缉令 发文透露，小米要自己建 5C 充电桩 。博主还曝光了小米 5C 充电桩的工厂实物图。从图片来看，小米 5C 充电桩采用白色机身 + 柱体设计，正面印有小米的品牌标识，同时标注了“5C”和“800A”字样。 据网友“皮皮虾谈恋爱”分享， 小米 5C 充电桩已开启站点实装 。该网友还透露了实物情况： 看了一下就是把以前这个位置两个特来电的桩换了一下而已， 铭牌也还是特来电 。 据IT之家此前报道，早在 2024 年 3 月的小米汽车上市发布会上，小米创办人、董事长兼 CEO 雷军就表示 要建设小米超级充电站，采用 600kW",
+     "source": "IT之家",
+     "zh": "消息称小米 5C 充电桩已开启站点实装，现场照曝光"
     },
     {
      "title": "印度电商外资限制下，合规排期怎么排才不拖垮小团队？",
@@ -2250,6 +2250,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "羲禾科技：将举行科创板IPO网上路演",
+     "link": "https://finance.eastmoney.com/news/11134,202612133954314076.html",
+     "pubDate": "Sun, 13 Dec 2026 15:47:21 +0800",
+     "summary": "每经AI快讯，12月13日， 羲禾科技 公告称，公司首次公开发行A股并在科创板上市的申请已获上交所上市委审议通过及证监会同意注册，本次公开发行新股3254.7420万股，占发行后总股本的25.00%，不设老股转让，采用战略配售、网下发行与网上发行相结合的方式。公司及主承销商 国泰海通 证券将于2026年12月15日14:00-17:00在上证路演中心、中国证券网举行网上路演，发行人管理层主要成员及主承销商相关人员将参会。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "羲禾科技：将举行科创板IPO网上路演"
+    },
+    {
+     "title": "厦门空港：翔安机场已具备投用条件 计划于2027年1月21日零时起投入运营",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954314240.html",
+     "pubDate": "Sun, 13 Dec 2026 15:47:04 +0800",
+     "summary": "厦门空港 (600897.SH)公告称，公司控股股东厦门翔业集团发布公告，厦门翔安国际 机场 （简称“翔安 机场 ”）已具备投用条件，目前正有序推进转场工作，计划于2027年1月21日零时起投入运营。届时公司运营的厦门高崎国际 机场 将同步关闭。公司拟通过“专业化经营+资产购买+资产 租赁 ”组合模式参与翔安机场经营。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "厦门空港：翔安机场已具备投用条件 计划于2027年1月21日零时起投入运营"
+    },
+    {
+     "title": "钶锐锶：拟使用不超5.5亿元闲置募集资金进行现金管理",
+     "link": "https://finance.eastmoney.com/news/11134,202612133954313618.html",
+     "pubDate": "Sun, 13 Dec 2026 15:43:48 +0800",
+     "summary": "钶锐锶 (688827.SH)公告称，公司董事会审议通过议案，拟使用总额度不超过5.5亿元的暂时闲置募集资金进行现金管理，投资品种为安全性高、流动性好、期限不超过12个月的保本型产品，自董事会审议通过之日起12个月内有效，资金可循环滚动使用。该事项无需提交股东会审议。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "钶锐锶：拟使用不超5.5亿元闲置募集资金进行现金管理"
+    },
+    {
+     "title": "博迈科：全资子公司签订22亿元-28亿元海上浮式生产储卸油船上部模块建造合同",
+     "link": "https://finance.eastmoney.com/news/11219,202612133954313967.html",
+     "pubDate": "Sun, 13 Dec 2026 15:42:54 +0800",
+     "summary": "博迈科 12月13日公告，公司全资子公司天津 博迈科 海洋工程有限公司与Single Buoy MooringsInc.（以下简称“SBM”）及SBM集团关联公司签署了海上浮式生产储卸油船（FPSO）上部模块的建造合同。主要工作范围涵盖FPSO上部模块的设计、材料采购、建造等工作，合同金额约为22-28亿元人民币，由固定价格部分和基于当前预估工作量计算的可变价格部分组成。最终的合同金额将根据合同履行完毕时双方确认的实际完成工作量核算确定。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "博迈科：全资子公司签订22亿元-28亿元海上浮式生产储卸油船上部模块建造合同"
+    },
+    {
+     "title": "三星电子会长李在镕长女入职谷歌 担任数据科学家",
+     "link": "https://finance.eastmoney.com/news/1360,202612133954312949.html",
+     "pubDate": "Sun, 13 Dec 2026 15:42:54 +0800",
+     "summary": "12月13日消息，据报道，三星 电子 会长李在镕的长女李元珠（Lee Won-ju，英文名 Madison Lee）已入职谷歌，担任数据科学家。该职位主要负责分析 海量数据 ，从中提取可用于商业决策或产品开发的洞察与信息。 业内人士透露，李元珠本周早些时候已在谷歌位于美国硅谷的总部开始工作。 报道称，李元珠今年从美国芝加哥大学毕业，主修数据科学。在芝加哥大学就读期间，她曾在 半导体 公司 高通 等企业实习，并参与过多个数据科学项目。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "三星电子会长李在镕长女入职谷歌 担任数据科学家"
+    },
+    {
+     "title": "冰山冷热：公司2026年截至目前冰雪场馆业务尚未确认收入",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954313789.html",
+     "pubDate": "Sun, 13 Dec 2026 15:42:52 +0800",
+     "summary": "冰山冷热 12月13日公告，公司股票连续两个交易日内（2026年12月10日、12月11日）日收盘价格涨幅偏离值累计超过20％，根据深圳证券交易所的有关规定，属于股票交易异常波动的情形公司关注到近期市场对“ 冰雪经济 ”、“ 数据中心 液冷”相关热点概念关注度较高。 经核查，公司2026年截至目前冰雪场馆业务尚未确认收入，对公司2026年度营业收入、利润影响较小；公司产品不涉及造雪机。 同时，公司液冷相关业务主要处于研发试制、初步推广阶段，相关产品2026年收入低于100万元，营收占比极低，部分产品可投入商用时间尚不确定，不会对公司经营业绩产生重大影响。请投资者理性投资，注意投资风险。 （文章",
+     "source": "东方财富股票",
+     "zh": "冰山冷热：公司2026年截至目前冰雪场馆业务尚未确认收入"
+    },
+    {
+     "title": "美联储大消息！欧洲央行、日本央行、英国央行将发布！",
+     "link": "https://stock.eastmoney.com/news/11722,202612133954310836.html",
+     "pubDate": "Sun, 13 Dec 2026 15:26:03 +0800",
+     "summary": "美联储官员“鹰”声四起！ 近日，多位美联储官员就通胀与利率前景发声， 整体基调偏鹰 。芝加哥联储主席古尔斯比警告称，若通胀恶化，美联储可能需要采取更激进的加息行动。 另外，从日程安排看，本周 全球央行“超级加息周” 仍将延续：欧洲央行周四、日本央行周五加息的概率均接近100%，英国央行周四加息的概率也很大。 美联储的加息警告 当地时间11日，古尔斯比在芝加哥联储年度经济展望研讨会上表示：“往前看，这可能意味着需要采取更激进的行动。起决定作用的是通胀，因为我们目前并不处于失业率过高和通胀过高需要权衡取舍的局面。”他指出，通胀回落方面的进展充其量只是停滞， 服务业通胀“几乎令人不安” ——服务业通",
+     "source": "东方财富资讯",
+     "zh": "美联储大消息！欧洲央行、日本央行、英国央行将发布！"
+    },
+    {
      "title": "“买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司",
      "link": "https://wallstreetcn.com/articles/3787977",
      "pubDate": "Sun, 13 Dec 2026 14:45:27 +0800",
@@ -2266,6 +2322,22 @@ window.INDUSTRY_DATA = {
      "zh": "欧英日央行，下周或集体加息"
     },
     {
+     "title": "下周1只新股可申购 系AI硅光集成芯片龙头之一",
+     "link": "https://stock.eastmoney.com/news/11134,202612133954306626.html",
+     "pubDate": "Sun, 13 Dec 2026 14:05:00 +0800",
+     "summary": "A股打新投资者注意啦！ 根据目前发行安排，下周有1只新股可申购，即上交所科创板新股 羲禾科技 ，具体申购时间为12月16日。 羲禾科技 ：在全球硅光集成芯片市场占有率约13% 羲禾科技 的申购代码是787815，发行价与发行市盈率均尚未披露，参考行业市盈率为 62.32倍 。 羲禾科技此次发行股份总数为3255万股，网上发行股份数量为781万股。投资者参与网上申购羲禾科技，申购股份数量上限为0.75万股，顶格申购需配沪市市值7.50万元。 羲禾科技专注于硅光集成技术的研发及商业化，主要产品为高性能硅光集成芯片，下游用户涵盖全球头部光模块厂商及云服务厂商。 目前，羲禾科技的主要产品在AI集群及超",
+     "source": "东方财富资讯",
+     "zh": "下周1只新股可申购 系AI硅光集成芯片龙头之一"
+    },
+    {
+     "title": "周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
+     "link": "https://finance.eastmoney.com/news/1345,202612133954304639.html",
+     "pubDate": "Sun, 13 Dec 2026 14:00:12 +0800",
+     "summary": "本周末影响市场的重要资讯有：习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会；国常会重磅部署，靠前发力保持明年经济平稳运行；央行表态支持中央汇金公司发挥“类平准基金”功能，坚定维护金融市场稳定运行；财政部定调实施更加积极有效的财政政策，更加注重惠民生、促消费、增后劲；沪深北交易所发文，住宅 房地产开发 企业可以发行公司债券募集资金用于偿还存量债券；特朗普称将延长对华“贸易休战”，外交部回应；黄仁勋承诺将通过加强监管措施，防止芯片流入中国，中方回应。 宏观经济 习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会 12月13日上午，国家主席习近平乘专机离开北京，应美国总统特朗普邀请，赴迈阿密",
+     "source": "东方财富资讯",
+     "zh": "周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行"
+    },
+    {
      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
      "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
      "pubDate": "Sun, 13 Dec 2026 06:00:01 GMT",
@@ -2280,6 +2352,14 @@ window.INDUSTRY_DATA = {
      "summary": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
      "source": "CNBC",
      "zh": "Auto industry slump gives booming defense sector a hiring boost"
+    },
+    {
+     "title": "罕见集体大跌！资金抛售 警报拉响！美股这一板块发生了什么？",
+     "link": "https://stock.eastmoney.com/news/11228,202612133954298539.html",
+     "pubDate": "Sun, 13 Dec 2026 13:14:28 +0800",
+     "summary": "美国银行 股的跌势仍未止息。 最近几个月，美股 银行 股遭遇猛烈抛售。上周（12月7日至11日），追踪美国主要 银行 机构及上市公司资产表现的 KBW 银行 指数大跌逾6%，KBW地区银行指数大跌近7% 。上述两大银行指数均已从夏季创下的历史高点下跌超过20%， 双双跌入熊市 。 自7月创下纪录以来， 高盛 集团股价已下跌31%， 摩根士丹利 已下跌29% 。这轮抛售也使追踪贷款机构的最大纯做多ETF——Invesco KBW银行ETF在2026年下跌7.6%，并可能创下自2022年以来最差年度表现。与此同时，标普500指数今年上涨3.2%。 危险信号？ 彭博社指出， 美国银行 在金融体系中占",
+     "source": "东方财富资讯",
+     "zh": "罕见集体大跌！资金抛售 警报拉响！美股这一板块发生了什么？"
     },
     {
      "title": "AI重构汽车研发：效率红利背后的边界在哪",
@@ -2346,12 +2426,20 @@ window.INDUSTRY_DATA = {
      "zh": "The horribly high cost of jerks at work"
     },
     {
-     "title": "Defence deals hit record as race for modern battlefield tech heats up",
+     "title": "Defence deals hit a high as race for modern battlefield tech heats up",
      "link": "https://www.ft.com/content/808c78dc-30e4-42fb-932b-45c7bfd6c61a?syn-25a6b1a6=1",
      "pubDate": "Sun, 13 Dec 2026 05:00:09 GMT",
      "summary": "Arms groups and investors deploy cash from booming order books to step up M&A",
      "source": "Financial Times",
-     "zh": "Defence deals hit record as race for modern battlefield tech heats up"
+     "zh": "Defence deals hit a high as race for modern battlefield tech heats up"
+    },
+    {
+     "title": "大模型股反弹超160%！多只互联网龙头股被大资金盯上",
+     "link": "https://stock.eastmoney.com/news/11134,202612133954297168.html",
+     "pubDate": "Sun, 13 Dec 2026 12:51:54 +0800",
+     "summary": "南向资金最新动向出炉。 大模型股获港股通 买卖总额近300亿港元 本周（12月7日至12月11日）港股市场主要股指涨跌不一，恒生指数累计跌0.2%，恒生科技指数涨2.63%， 恒生中国企业 指数涨1%。 据证券时报·数据宝统计，本周南向资金合计净买入50.71亿港元。 从本周上榜成交活跃股名单来看，本周共有17只港股上榜， MINIMAX-W 本周港股通合计买卖总额最高，达到 291.81亿港元 ； 智谱 紧随其后，为236.58亿港元； 中芯国际 、 腾讯控股 、 华虹宏力 本周港股通买卖总额均超过100亿港元。 从成交净买入金额来看，本周上榜的成交活跃股获南向资金买卖不一， 腾讯控股 获南",
+     "source": "东方财富资讯",
+     "zh": "大模型股反弹超160%！多只互联网龙头股被大资金盯上"
     },
     {
      "title": "专访海康威视胡扬忠：不临绝地 再越山丘",
@@ -2368,6 +2456,14 @@ window.INDUSTRY_DATA = {
      "summary": "中新经纬12月13日电 据英国《金融时报》中文网12月12日报道，Anthropic的首位主要投资者指责这家估值达万亿美元的公司及其他领先人工智能实验室，让市场压力凌驾于安全考量之上，并呼吁暂停训练新模型。 报道称，共同创立网络电话服务Skype、并于2021年领投Anthropic首轮融资的Jaan Tallinn认为，当前的AI正处于一个“恰到好处”的阶段：它已经足够强大，能够帮助提升模型安全性，最终还可以更详细地解释自身的工作原理。...",
      "source": "经济观察网",
      "zh": "Anthropic遭早期投资者指责：将利润置于安全之上，呼吁暂停训练新模型"
+    },
+    {
+     "title": "冯骥谈GPT-6.3“惨绝人寰” 但他劝你别焦虑 靠AI获得竞争力基本是幻觉",
+     "link": "https://finance.eastmoney.com/news/1360,202612133954290696.html",
+     "pubDate": "Sun, 13 Dec 2026 11:32:03 +0800",
+     "summary": "12月12日下午，游戏科学创始人、《黑神话：悟空》制作人冯骥（ 微博 ID：Yocar-冯骥）发文，谈及自己观看“GPT-6.3 Astra”许愿实测后的感受，引发关注。截至目前，该 微博 的 视频观看量已超56万 。 冯骥坦言，即便自认对AI的情绪“已相当稳定”，看到这一波实测仍“很难完全平静”。他表示，仅看AI自己干活时的过程输出，“也是一种降维打击”，并用“ 惨绝人寰 ”四个字概括这种感受——取四个字拆开后的字面意思。 他判断，AI的覆盖率目前仍受先进制程产能瓶颈、组织惯性与“原子世界摩擦力”的限制，在各行各业渗透率还非常低，“ 真正的大冲击还远远没有开始，真正的大风暴还根本没有到岸 。",
+     "source": "东方财富资讯",
+     "zh": "冯骥谈GPT-6.3“惨绝人寰” 但他劝你别焦虑 靠AI获得竞争力基本是幻觉"
     },
     {
      "title": "AI退潮后资金挤爆“Cloud 9”！美银Hartnett：美国若“硬着陆”，这是最佳美股做空对象",
@@ -2392,102 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月13日 - 12月21日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： G20峰会开幕。 14日至15日在迈阿密举行，特朗普主持。据新华社，中方将出席。俄方由拉夫罗夫率团，普京是否出席未定；场边还有美墨贸易谈判。 日本央行预计加息。 市场预期加息25个基点至1.5%，为1995年以来最高，央行行长对2027年路径的表述是看点。欧洲和英国央行利率决议同周出炉。 国内数据落地。 11月工业增加值、社零与固定资产投资等经济数据出炉，10月三项为4.8%、0.4%、-21.6%，中金与华创预计工业回升至4.9%；国新办随后举行发布会。 海光国产高端GPU有望亮相。 光合",
      "source": "华尔街见闻",
      "zh": "下周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报"
-    },
-    {
-     "title": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势",
-     "link": "https://wallstreetcn.com/articles/3787972",
-     "pubDate": "Sun, 13 Dec 2026 09:51:25 +0800",
-     "summary": "美股价值股今年跑赢高成长股的幅度创2000年以来新高。据道琼斯市场数据，年初至今，罗素1000价值指数涨18%，同期罗素1000成长指数跌9.8%。 过去几年推动美股屡创新高的AI交易近期全面下挫，资金正大举涌入估值更低、现金流稳定的金融、能源、工业与公用事业等“老经济”板块避险。 罗素1000价值指数权重股显著受益：埃克森美孚今年涨27%，强生涨25%，沃尔玛涨超11%；坐拥铁路、糖果和儿童玩具业务的伯克希尔·哈撒韦A类股亦涨11%。 不过，部分分析师已发出警示：这轮反弹并非无懈可击，价值股也已不再便宜。 AI基建遇冷叠加加息，退潮远未结束 不少华尔街人士认为，近几周科技股重挫不同于过去两年",
-     "source": "华尔街见闻",
-     "zh": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势"
-    },
-    {
-     "title": "资深央行记者：压不住通胀，美联储可能扼杀美国经济",
-     "link": "https://wallstreetcn.com/articles/3787971",
-     "pubDate": "Sun, 13 Dec 2026 09:46:49 +0800",
-     "summary": "尽管美国经济依然保持强劲增长且失业率处于低位，但由于通胀问题迟迟未解，衰退风险正在显著上升。美联储已准备好持续加息直至击退通胀，这使其成为当前美国经济扩张面临的最大威胁。 这一威胁在近期被进一步放大。美联储在上周将基准利率上调25个基点至4%至4.25%区间，为年内第二次加息。更关键的是， 决策者明确释放信号，指出高通胀将持续存在，未来还需进行多次加息。由美联储主席Kevin Warsh领导的央行，正顶住来自特朗普总统要求降息的私下施压，将抗击通胀作为首要任务。 货币紧缩政策已对金融市场产生直接冲击。随着投资者对人工智能（AI）前景的乐观情绪降温，股市已从高点下跌约10%。同时，高盛编制的金融",
-     "source": "华尔街见闻",
-     "zh": "资深央行记者：压不住通胀，美联储可能扼杀美国经济"
-    },
-    {
-     "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-     "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 23:00:00 GMT",
-     "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-     "source": "MarketWatch",
-     "zh": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
-    },
-    {
-     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 22:45:00 GMT",
-     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-     "source": "MarketWatch",
-     "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
-    },
-    {
-     "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-     "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 22:30:00 GMT",
-     "summary": "“I finally decided on two separate brokerage accounts.”",
-     "source": "MarketWatch",
-     "zh": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?"
-    },
-    {
-     "title": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ",
-     "link": "https://seekingalpha.com/news/4681916-pepsico-board-evaluating-replacements-for-ceo-ramon-laguarta---wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 17:13:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ"
-    },
-    {
-     "title": "Trump signs funding bill to avoid government shutdown",
-     "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-     "pubDate": "Sat, 12 Dec 2026 22:01:53 GMT",
-     "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
-     "source": "CNBC",
-     "zh": "Trump signs funding bill to avoid government shutdown"
-    },
-    {
-     "title": "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit",
-     "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-     "pubDate": "Sat, 12 Dec 2026 20:28:14 GMT",
-     "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
-     "source": "CNBC",
-     "zh": "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit"
-    },
-    {
-     "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-     "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 19:50:00 GMT",
-     "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-     "source": "MarketWatch",
-     "zh": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse."
-    },
-    {
-     "title": "SA Asks: What should Tesla investors be watching for near term?",
-     "link": "https://seekingalpha.com/news/4681915-sa-asks-what-should-tesla-investors-be-watching-for-near-term?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 14:48:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SA Asks: What should Tesla investors be watching for near term?"
-    },
-    {
-     "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-     "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 19:16:00 GMT",
-     "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-     "source": "MarketWatch",
-     "zh": "Over 65? You have 2 years left to convert to a Roth with this tax break."
-    },
-    {
-     "title": "U.S. govt. shutdown averted as Trump signs short-term funding bill",
-     "link": "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 14:15:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "U.S. govt. shutdown averted as Trump signs short-term funding bill"
     }
    ]
   },
