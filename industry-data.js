@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/14 07:54:48",
+ "generated_at": "2026/12/14 08:04:57",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+     "link": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
+     "pubDate": "Mon, 14 Dec 2026 00:02:00 +0000",
+     "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughpu",
+     "source": "Semiconductor Engineering",
+     "zh": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)"
+    },
+    {
+     "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
+     "link": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems/",
+     "pubDate": "Sun, 13 Dec 2026 23:54:54 +0000",
+     "summary": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation.” Abstract excerpt “Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simu",
+     "source": "Semiconductor Engineering",
+     "zh": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)"
+    },
+    {
      "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
      "link": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/",
      "pubDate": "Sun, 13 Dec 2026 23:45:18 +0000",
@@ -370,28 +386,12 @@ window.INDUSTRY_DATA = {
      "zh": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip"
     },
     {
-     "title": "ecsn predicts growth for early 2027 but slow in second half",
-     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/ecsn-predicts-growth-for-early-2027-but-slow-in-second-half-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 17:01:10 +0000",
-     "summary": "The latest forecast released today by ecsn’s leadership group is for continued and quick growth for the UK and Ireland in the first half of 2027 but this will slow […] The post ecsn predicts growth for early 2027 but slow in second half appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "ecsn predicts growth for early 2027 but slow in second half"
-    },
-    {
      "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/",
      "pubDate": "Fri, 11 Dec 2026 16:00:55 +0000",
      "summary": "An AI accelerator can perform enormous numbers of calculations, but it can only work as fast as its memory supplies the data. Making the transistors smaller can improve the compute engine. Moving memory closer and giving it a wider connection can improve how much of that engine gets used. That secon",
      "source": "SemiWiki",
      "zh": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race"
-    },
-    {
-     "title": "Antaris space AI company raises $3m investment for expansion",
-     "link": "https://www.electronicsweekly.com/news/business/finance/antaris-space-ai-company-raises-3m-investment-for-expansion-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 15:35:45 +0000",
-     "summary": "Antaris, a space AI company, has raised $3 million in funding from Japanese investors including the Mirai Creation Fund IV managed by SPARX Asset Management. The Los Altos, California-based company […] The post Antaris space AI company raises $3m investment for expansion appeared first on Electronic",
-     "source": "Electronics Weekly",
-     "zh": "Antaris space AI company raises $3m investment for expansion"
     },
     {
      "title": "Sabi and AMD Control AI with Your Thoughts",
@@ -402,44 +402,12 @@ window.INDUSTRY_DATA = {
      "zh": "Sabi and AMD Control AI with Your Thoughts"
     },
     {
-     "title": "Dissension In Comms",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dissension-in-comms-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 14:20:12 +0000",
-     "summary": "There was dissension in the ranks over the forthcoming mobile variant of the WiMAX 802.16e wireless access standard at the 1996 3GSM World Congress. “The mass market is for ‘e’ […] The post Dissension In Comms appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Dissension In Comms"
-    },
-    {
      "title": "Panther Lake: Intel’s First Chip on 18A",
      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377310-panther-lake-intels-first-chip-on-18a/",
      "pubDate": "Fri, 11 Dec 2026 14:00:26 +0000",
      "summary": "A processor launch makes years of engineering look like a single event. Intel Technology’s Talking Tech documentary The Making of Panther Lake stretches that moment back out, following the chip that became Intel Core Ultra Series 3 from product planning to its first customer shipment. Interviews rec",
      "source": "SemiWiki",
      "zh": "Panther Lake: Intel’s First Chip on 18A"
-    },
-    {
-     "title": "Raytheon completes radar manufacturing facility expansion for LTAMDS",
-     "link": "https://www.electronicsweekly.com/news/business/raytheon-completes-radar-manufacturing-facility-expansion-for-ltamds-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 11:20:12 +0000",
-     "summary": "Raytheon has completed a 23,000 square-foot expansion of its radar manufacturing facility in Andover, Massachusetts. Supported by a $53 million capital investment, it will speed production of its Lower Tier […] The post Raytheon completes radar manufacturing facility expansion for LTAMDS appeared fi",
-     "source": "Electronics Weekly",
-     "zh": "Raytheon completes radar manufacturing facility expansion for LTAMDS"
-    },
-    {
-     "title": "UK Space Agency calls for proposals to update hydrographic PNT capability",
-     "link": "https://www.electronicsweekly.com/news/business/uk-space-agency-calls-for-proposals-to-update-hydrographic-pnt-capability-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 10:06:52 +0000",
-     "summary": "The UK Space Agency (UKSA) is making a call for proposals to deliver what it describes as a critical PNT (Position, Navigation and Timing) capability for hydrographic studies. For example, […] The post UK Space Agency calls for proposals to update hydrographic PNT capability appeared first on Electr",
-     "source": "Electronics Weekly",
-     "zh": "UK Space Agency calls for proposals to update hydrographic PNT capability"
-    },
-    {
-     "title": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-elektra-winners-tsmc-fab-airbus-and-toshiba-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 10:06:37 +0000",
-     "summary": "The most popular articles on the site cover electric propulsion for hydrogen-powered aircraft, UK semiconductor funding increasing sixfold, and Nscale postponing its IPO to Q1 2027. The post Most Read – Elektra winners, TSMC fab, Airbus and Toshiba appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba"
     },
     {
      "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
@@ -496,6 +464,30 @@ window.INDUSTRY_DATA = {
      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "The Future Of Memory: Where HBM Goes Next"
+    },
+    {
+     "title": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/modulight-091226.shtml",
+     "pubDate": "Wed, 9 Dec 2026 12:52:05 GMT",
+     "summary": "Modulight Corp of Tampere, Finland (an ISO-certified designer and manufacturer of biomedical lasers and systems for genetics, oncology and ophthalmology, as well as flow cytometry, microscopy, semiconductor, quantum, and defense applications) has received production supplier status for its first pro",
+     "source": "Semiconductor Today",
+     "zh": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers"
+    },
+    {
+     "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
+     "pubDate": "Wed, 9 Dec 2026 11:11:27 GMT",
+     "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power electronic devices (Science and Technology of Advanced Materia",
+     "source": "Semiconductor Today",
+     "zh": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide"
+    },
+    {
+     "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/scintil-seminex-081226.shtml",
+     "pubDate": "Tue, 8 Dec 2026 22:16:28 GMT",
+     "summary": "Scintil Photonics of Grenoble, France (a fabless firm developing and commercializing silicon photonic integrated circuits with integrated lasers for AI data centers) and SemiNex Corp of Danvers, MA, USA – which designs and makes indium phosphide (InP) semiconductor optical amplifiers (SOAs), DFB las",
+     "source": "Semiconductor Today",
+     "zh": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects"
     }
    ]
   },
@@ -842,6 +834,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Europe’s Energy Crisis Forces a Return to Fossil Fuels",
+     "link": "https://oilprice.com/Energy/Energy-General/Europes-Energy-Crisis-Forces-a-Return-to-Fossil-Fuels.html",
+     "pubDate": "Sun, 13 Dec 2026 18:00:00 -0600",
+     "summary": "The European Union has less than three weeks left to access Russian gas before its ban on all purchases takes effect on January 1. Germany is burning coal and fuel oil because there is not enough wind to power the turbines. Gas in storage is at a record low for this time of the year—but emissions ar",
+     "source": "OilPrice",
+     "zh": "Europe’s Energy Crisis Forces a Return to Fossil Fuels"
+    },
+    {
      "title": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo",
      "link": "https://oilprice.com/Energy/Crude-Oil/Exxon-Hits-11-Million-Bpd-in-Guyana-but-Its-Newest-Block-Is-in-Limbo.html",
      "pubDate": "Sun, 13 Dec 2026 16:00:00 -0600",
@@ -928,14 +928,6 @@ window.INDUSTRY_DATA = {
      "summary": "While the United Nations’ COP31 climate summit may have ended with little consensus on next steps to tackle climate change, China, Europe, and several other countries left with plans for greater electrification. While the move is expected to help drive down global emissions, the lack of concrete con",
      "source": "OilPrice",
      "zh": "China and Europe Lead a Global Push for Electrification"
-    },
-    {
-     "title": "64% of Britons Say New Data Centers Would Hurt the Environment",
-     "link": "https://oilprice.com/Energy/Energy-General/64-of-Britons-Say-New-Data-Centers-Would-Hurt-the-Environment.html",
-     "pubDate": "Sat, 12 Dec 2026 12:00:00 -0600",
-     "summary": "The BBC show Not MY Problem sees two “online satirists” discussing “the weird and worrying things happening in the world.” Watch a clip of the two hosts discussing data centres and “weird and worrying” is exactly what comes to mind. Thanks to the BBC, they’re also very much happening. In a recent ep",
-     "source": "OilPrice",
-     "zh": "64% of Britons Say New Data Centers Would Hurt the Environment"
     },
     {
      "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
@@ -1754,6 +1746,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "一个必答题：2027年，还缺算力吗？",
+     "link": "https://www.huxiu.com/article/4913185.html?f=rss",
+     "pubDate": "Mon, 14 Dec 2026 07:50:19 +0800",
+     "summary": "本文来自微信公众号： 腾讯科技 ，作者：吴梓豪（蓉和半导体咨询CEO），编辑：苏扬，题图来自：腾讯科技 最近一个多月，问我算力是不是要过剩的人，比过去两年加起来都多。 首先，北美几家云厂商单季度的资本开支加起来两千亿美元，同比翻了一倍还多，但谷歌财报当天股价跌了12%，因为自由现金流连续两个季度为负。同时，OpenAI的年化收入两个月停留在500亿美元，再加上英伟达这一个多月又风波不断。 在这里，我先抛一个观点： 算力没有到头，2027年依然短缺，但缺的东西在变。 如果我们回头看，过去两年大家比的是谁抢到的卡多，从明年开始，大家将更聚焦于同样一度电、同样一块钱，谁能产出更多的token。事实上",
+     "source": "虎嗅",
+     "zh": "一个必答题：2027年，还缺算力吗？"
+    },
+    {
+     "title": "乌兰察布：优刻得们的应许之地",
+     "link": "https://www.huxiu.com/article/4913191.html?f=rss",
+     "pubDate": "Mon, 14 Dec 2026 07:47:28 +0800",
+     "summary": "本文来自微信公众号： 财报纪 ，作者：专注财报分析的 自大厂入局以来，国产三方云厂商一直以来都被认为缺乏定价能力。但是现如今三方云厂商的商业模式，似乎有了更优解。 2026年前三季度，国内最大的三方独立云厂商之一的优刻得，录得营业收入15.91亿元，同比增长29.67%；归母净利润2483.07万元，较上年同期亏损8342.52万元改善超1.08亿元；扣非归母净利润111.75万元，实现转正。 拆开季度看，真正拐点在第三季度，上半年扣非亏损1685.71万元，第三季度单季跳升至1797.46万元，高于当季1675.35万元的归母净利润，直接填平上半年的主业亏空。 要知道，自2020年以来，优刻",
+     "source": "虎嗅",
+     "zh": "乌兰察布：优刻得们的应许之地"
+    },
+    {
      "title": "消息称 Sweet Baby“多元化文化咨询”DEI 顾问公司转向游戏开发",
      "link": "https://www.ithome.com/1/041/283.htm",
      "pubDate": "Sun, 13 Dec 2026 23:45:22 GMT",
@@ -1818,14 +1826,6 @@ window.INDUSTRY_DATA = {
      "zh": "大模型，更残酷的一仗要来了"
     },
     {
-     "title": "花样收费的代价：汽水逆袭，网易被迫砸钱获客，腾讯系音乐月活暴跌7000万",
-     "link": "https://www.huxiu.com/article/4913188.html?f=rss",
-     "pubDate": "Mon, 14 Dec 2026 07:33:00 +0800",
-     "summary": "本文来自微信公众号： 大橘财经 ，作者：汤普济 截至12月11日收盘，腾讯音乐港股连续第五个交易日收涨，报41.76港元/股，市值1379亿港元。但较其去年8月13日创下的104港元盘中高点，仍跌去近六成。 根据财报，去年三季度，腾讯音乐营收同比增长20.6%，归母净利润同比增长36%。到了今年三季度，营收增速降至5.6%，归母净利润几乎原地踏步。 这一年间，腾讯音乐的单季会员服务收入从45.64亿元增至49.85亿元。集团归母净利润从21.53亿元增至21.54亿元，只多了100万元。 很显然，移动音乐行业用户规模增长放缓的背景下，老牌平台与新玩家的此消彼长正变得更为残酷。 易观千帆12月1",
-     "source": "虎嗅",
-     "zh": "花样收费的代价：汽水逆袭，网易被迫砸钱获客，腾讯系音乐月活暴跌7000万"
-    },
-    {
      "title": "2026 贺岁档电影总票房破 7 亿，《复仇者联盟 5》暂时领跑",
      "link": "https://www.ithome.com/1/041/279.htm",
      "pubDate": "Sun, 13 Dec 2026 23:32:58 GMT",
@@ -1848,14 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "MiniMax订阅上线DeepSeek Flash模型；华为徐直军：2026年昇腾发货量突破百万，未来5年有望取得10倍增长；“木头姐”连续减持英伟达；OpenAI连发12篇论文，再出黎曼猜想与abc猜想新证明；中国证监会严肃查处晶华微财务造假案件，上交所将依法启动退市程序；职工医保个账有望买商保产品。",
      "source": "钛媒体",
      "zh": "【钛晨报】中国央行部署2027年五方面重点工作：降准降息、股债稳市在列；A股多只重要指数今日迎调整；拼多多创始人黄峥拟减持5.81亿元股份"
-    },
-    {
-     "title": "最近他说了什么？",
-     "link": "https://www.huxiu.com/article/4913186.html?f=rss",
-     "pubDate": "Mon, 14 Dec 2026 07:09:39 +0800",
-     "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起 在2026年12月6日a16z播客中，奥特曼开篇就点明：我们正站在奇点前夜，我连2029年会发生什么都无法做出有把握的判断。 正是以这个判断为前提，他将自己的切身感受概括为一种“时间感的崩塌”：“到目前为止，亲历奇点前夜最奇怪的体验，是时间变得多么怪异。这比这项技术带给生活的任何其他单一变化，给我的冲击都更强烈。” 这意味着什么？ 需要给AI设上限，有节奏地放缓 奥特曼这里说的设上限的意思不是禁止变强、不是要踩急刹车。他认为最重要的，是模型相对人类智能的领先幅度，以及这个差距被允许拉大的速度。换言之，设上限的意思，是能力差距拉大到哪一步就必",
-     "source": "虎嗅",
-     "zh": "最近他说了什么？"
     },
     {
      "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
@@ -2250,52 +2242,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "长时储能需求加速释放 头部企业订单排产至明年底",
-     "link": "https://stock.eastmoney.com/news/11219,202612143954401813.html",
-     "pubDate": "Mon, 14 Dec 2026 07:46:00 +0800",
-     "summary": "临近年底，在便携式储能等消费级市场迎来年末需求小高峰的同时， 电站级大容量储能领域也进入信息密集释放期 ：海外长时储能项目接连签约，新产品、新方案集中发布。 近日， 宁德时代 新能源 科技股份有限公司与可再生能源开发商Qair签署储能系统供货协议，将为其波兰两个项目供货，合计规模 超200MW/800MWh ，采用4小时系统。 12月12日，厦门海辰储能科技股份有限公司（以下简称“海辰储能”）在深圳举办的第四届海辰储能生态日上发布大型长时储能场站解决方案，以及10MWh大容量储能舱、10MW变流升压一体机两款核心产品。据公司介绍，以250MW/1GWh（吉瓦时）储能电站为例，与上一代方案相比，",
+     "title": "日本央行短观调查：日本企业预计未来一年CPI上涨2.5%",
+     "link": "https://finance.eastmoney.com/news/1351,202612143954434922.html",
+     "pubDate": "Mon, 14 Dec 2026 07:55:21 +0800",
+     "summary": "日本央行周一公布的一项调查显示，日本企业预计，未来一年消费者价格平均上涨2.5%，低于三个月前的预期。三个月前，企业预计未来一年物价将上涨2.6%。日本央行12月短观调查的详细数据显示，企业还预计，未来三年和五年的消费者价格年均涨幅均为2.5%。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "长时储能需求加速释放 头部企业订单排产至明年底"
+     "zh": "日本央行短观调查：日本企业预计未来一年CPI上涨2.5%"
     },
     {
-     "title": "风水轮流转 多只消费基金下半年涨超20%",
-     "link": "https://stock.eastmoney.com/news/11215,202612143954410382.html",
-     "pubDate": "Mon, 14 Dec 2026 07:44:00 +0800",
-     "summary": "今年下半年以来，A股市场风格切换特征显著。科技板块高位震荡之际，资金向低估值、高分红等领域回流，消费板块走出修复行情，消费主题基金业绩随之水涨船高。 Wind数据显示，截至12月11日， 25只主动权益基金下半年收益率超过20% ，其中 消费风格 基金占比超过六成。不过，多位基金经理表示，消费板块尚未出现行业性贝塔趋势，此轮行情更多体现为估值低点上的边际改善预期；后市结构性机会已浮现，部分行业有望走出周期底部。 多只消费基金下半年涨超20% Wind数据显示，今年下半年以来， 食品饮料 （申万）指数收益率为21.26% ，在全部31个申万一级行业中排名第一，甚至小幅领先 银行 （申万）指数。此",
+     "title": "AI风险拉满？美科技界大佬接连警告：这项技术发展太快、难以预测！",
+     "link": "https://finance.eastmoney.com/news/1416,202612143954435388.html",
+     "pubDate": "Mon, 14 Dec 2026 07:54:37 +0800",
+     "summary": "财联社12月14日讯（编辑黄君芝） 随着 人工智能 （AI）技术愈发普遍、安全问题频发，来自行业领袖的警告声也接连不断。 就在刚刚过去的周末， 微软 公司总裁布拉德·史密斯呼吁即将由民主党掌控的国会加快 人工智能 监管步伐， 并称需要法律保障措施来让美国人相信 人工智能 可以成为一股向善的力量。 史密斯在福克斯新闻的一档节目中表示： “我们真的看到了一场完美的风暴”，其中包括网络攻击的激增， 导致“正常的、良好的机构无法跟上所有必要的补丁和 网络安全 措施”。 上周，史密斯发表了一篇博客文章，加入了越来越多呼吁加强对尖端人工智能模型监管的声音，称这项技术“发展速度超过了我们保护公众安全的能力”",
      "source": "东方财富股票",
-     "zh": "风水轮流转 多只消费基金下半年涨超20%"
+     "zh": "AI风险拉满？美科技界大佬接连警告：这项技术发展太快、难以预测！"
     },
     {
-     "title": "连续三年“更加积极” 明年财政支出盘子怎么看？",
-     "link": "https://finance.eastmoney.com/news/1352,202612143954418482.html",
-     "pubDate": "Mon, 14 Dec 2026 07:42:20 +0800",
-     "summary": "“ 扩大财政支出盘子 ”是近两年“更加积极”财政政策的鲜明特征。2027年，中国将连续第三年坚持这一取向，且更强调政策“有效”。尽管财政收支平衡压力加大，市场机构仍普遍预计，新一年的财政总支出规模将不低于近两年水平。 财政赤字率 是社会各界观察财政政策力度的风向标。2025年、2026年我国 财政赤字率 均维持在4%左右。考虑到财政政策取向延续，为稳定社会预期和保持政策连续性，受访专家普遍认为，明年 财政赤字率 将继续维持在4%左右，赤字规模将随着名义国内生产总值（GDP）的增长而相应扩大。 上海财经大学财税投资学院副教授汪峰对证券时报记者表示，明年财政赤字率大概率维持在4%左右，赤字规模将增",
+     "title": "红利赛道涌入“新玩家”！“抱着交易的目的而来 追求快准狠”",
+     "link": "https://stock.eastmoney.com/news/11215,202612133954364017.html",
+     "pubDate": "Mon, 14 Dec 2026 07:54:00 +0800",
+     "summary": "市场阴晴不定，与科技成长各在“跷跷板”一端的红利资产，并未因为科技赛道走弱而趁势扬起，而是同样走出跌宕起伏的走势。 其背后的一个重要原因是，当机构在争论“红利还贵不贵”“红利会不会扩散”等问题时，现实情况是，红利赛道上已经新来了一批“玩家”： 大量交易型选手进入红利赛道 。 聚焦红利资产配置，中国证券报记者对多位以科技成长为“标签”的基金经理进行了调研。调研结果显示，进入下半年，尤其是四季度以来，这些“成长猎手”多在红利资产上有不小手笔，“配置比例显著提升”“卫星仓位买了不少红利资产”“风险偏好向红利稳健偏移”等，是他们给出的答复。 这些红利赛道的新选手，并未遵循红利投资“低估值、高分红”的传",
      "source": "东方财富股票",
-     "zh": "连续三年“更加积极” 明年财政支出盘子怎么看？"
+     "zh": "红利赛道涌入“新玩家”！“抱着交易的目的而来 追求快准狠”"
     },
     {
-     "title": "OpenAI公布12篇数学论文 教授惊叹：几乎看不到人类数学的影子",
-     "link": "https://finance.eastmoney.com/news/1351,202612143954428938.html",
-     "pubDate": "Mon, 14 Dec 2026 07:40:58 +0800",
-     "summary": "北京时间12月14日，据科技媒体The Decoder报道， OpenAI于12月12日公布了12篇新的数学研究论文，其中包括对扩展黎曼猜想（Extended Riemann Hypothesis）的拟议证明。 有数学家发现，OpenAI采用的证明方法已经很难从人类熟悉的数学理论中找到对应路径。 这篇证明论文长约150页，但高度依赖另外两篇由AI生成的数学论文，后者篇幅分别超过200页和100页。 数学教授阿比舍克·萨哈（Abhishek Saha）在X平台发文评价称： “OpenAI的这份证明读起来就像是一个由超人类AI编织的迷幻梦境，与人类能够辨认的数学几乎没有相似之处。” 萨哈指出，与 ",
+     "title": "估值调整之后 北交所价值重估看什么",
+     "link": "https://stock.eastmoney.com/news/11215,202612143954417738.html",
+     "pubDate": "Mon, 14 Dec 2026 07:53:22 +0800",
+     "summary": "北证50指数今年11月末在750点附近企稳，12月8日单日上涨3.75%，至12月11日收报810.76点。今年以来，该指数 最大回撤一度超过50% ，近期进入震荡修复阶段。与此同时，高层会议多次提出完善资本市场稳市机制，北证50ETF、新股市值配售等改革举措也在推进。 北交所估值回落之后，哪些公司的成长已有业绩支撑，哪些仍待盈利改善，成为受访机构关注的重点。机构认为，接下来的市场定价，既要看交易制度能否带来持续的配置需求，也要看企业增长能否转化为利润和现金流。 市场重估盈利预期 Wind数据显示，截至12月7日，北证50指数滚动市盈率为 34.3倍 ，处于近三年27.7%分位。这意味着过去三",
      "source": "东方财富股票",
-     "zh": "OpenAI公布12篇数学论文 教授惊叹：几乎看不到人类数学的影子"
+     "zh": "估值调整之后 北交所价值重估看什么"
     },
     {
-     "title": "微软Azure多区域存储基础设施故障，预计全面恢复至少需3小时",
-     "link": "https://finance.eastmoney.com/news/1416,202612143954428839.html",
-     "pubDate": "Mon, 14 Dec 2026 07:39:27 +0800",
-     "summary": "当地时间12月13日， 微软 表示，Azure部分存储基础设施在多个地区出现故障，导致部分存储资源无法访问，并影响依赖相关基础设施的其他云服务。故障于当日17时30分（UTC）左右开始。 微软 初步调查发现，负责管理Azure存储底层服务器的Host Agent（RDAgent）软件组件出现异常终止或无法启动，导致服务器进入不健康状态。 微软 表示，目前没有证据表明此次事件与 网络安全 攻击有关，故障可能与近期软件或配置变更有关，具体原因仍在调查。 微软已暂停常规部署活动，并启动服务器恢复程序。截至22时37分（UTC），部分客户服务已逐步恢复，但仍有用户受到影响。微软初步预计，所有受影响客户",
+     "title": "2027年医保工作“划重点” 实行新上市药品首发价格形成机制",
+     "link": "https://finance.eastmoney.com/news/1352,202612143954418729.html",
+     "pubDate": "Mon, 14 Dec 2026 07:52:07 +0800",
+     "summary": "12月12日，2026年全国医疗保障工作会议在京召开。这次会议既亮出了今年的医保工作“成绩单”，也为新一年医保工作“划重点”。会议提出，扎实做好2027年医保重点工作，扩大医保基金即时结算覆盖范围，加快完成年度清算，全面推进季度清算；将实行新上市药品首发价格形成机制，滚动推进耗材价格集中治理。 基本医保基金运行安全平稳 数据显示，今年1至11月，基本医保统筹基金（含生育保险）总收入2.81万亿元、总支出2.14万亿元，当期结存6656.18亿元，累计结存4.96万亿元，基本医保基金运行安全平稳。生育保险基金支出1243.67亿元，享受待遇4232.25万人次，其中生育津贴支出958.51亿元。",
      "source": "东方财富股票",
-     "zh": "微软Azure多区域存储基础设施故障，预计全面恢复至少需3小时"
+     "zh": "2027年医保工作“划重点” 实行新上市药品首发价格形成机制"
     },
     {
-     "title": "特朗普：将会见法国和意大利领导人",
-     "link": "https://finance.eastmoney.com/news/1351,202612143954429930.html",
-     "pubDate": "Mon, 14 Dec 2026 07:39:16 +0800",
-     "summary": "特朗普：将会见法国和意大利领导人。 （文章来源：新浪财经快讯）",
+     "title": "日本第四季度短观小型制造业景气判断指数 18，预期15，前值14",
+     "link": "https://finance.eastmoney.com/news/1351,202612143954432831.html",
+     "pubDate": "Mon, 14 Dec 2026 07:51:21 +0800",
+     "summary": "日本第四季度短观小型制造业景气判断指数 18，预期15，前值14。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "特朗普：将会见法国和意大利领导人"
+     "zh": "日本第四季度短观小型制造业景气判断指数 18，预期15，前值14"
     },
     {
      "title": "突然跌破45%！资金大出逃！两大芯片巨头发生了什么？",
@@ -2304,14 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "韩国芯片巨头股价接连受挫！ 最新数据显示，随着股价大幅下跌，韩国芯片巨头三星 电子 和 SK海力士 的合计市值占韩国 综合 股价指数（KOSPI）总市值的比重已跌破45%，创下7个月以来最低水平。 据韩国交易所数据，7月至12月11日，外国投资者为三星 电子 和 SK海力士 最大净卖出方，分别净卖出17.977万亿和44.646万亿韩元，成为两家芯片巨头下跌主因之一。 市值占比跌破45% 截至上周五（12月11日），三星 电子 和 SK海力士 合计市值为1851.78万亿韩元，占KOSPI总市值4152.35万亿韩元的44.596%，为5月6日以来最低占比。今年上半年，受 半导体 超级周期提振",
      "source": "东方财富资讯",
      "zh": "突然跌破45%！资金大出逃！两大芯片巨头发生了什么？"
-    },
-    {
-     "title": "华尔街见闻早餐FM-Radio | 2026年12月14日",
-     "link": "https://wallstreetcn.com/articles/3787950",
-     "pubDate": "Mon, 14 Dec 2026 07:07:30 +0800",
-     "summary": "华见早安之声 要闻精选 中国 中国国家主席 12月13日抵达迈阿密出席二十国集团领导人第二十一次峰会 ，蔡奇、王毅、何立峰等陪同出访。 何立峰 ：健全用好资本市场稳市机制，促进资本市场平稳运行。 中国央行 ：发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准基金”功能。 国常会 听取要素市场化配置综合改革试点进展汇报，审议通过修改和废止部分行政法规决定草案。 商务部 部署推动消费扩容提质，优化消费品以旧换新政策，实施零售业创新提升工程。 徐直军 ：今年 华为 营收有望首破万亿 ， 昇腾发货超百万 、剑指五年十倍增长； 要有底线思维 ，提前做好AI关键供应产能准备和国产化替代。",
-     "source": "华尔街见闻",
-     "zh": "华尔街见闻早餐FM-Radio | 2026年12月14日"
     },
     {
      "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
@@ -2421,7 +2405,7 @@ window.INDUSTRY_DATA = {
      "title": "Serbia steps up security as it seeks cause of arms factory explosions",
      "link": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
      "pubDate": "Sun, 13 Dec 2026 18:29:31 GMT",
-     "summary": "Increased protection of military and defence sites comes after thirteen people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured",
+     "summary": "Increased protection of military and defence sites comes after 13 people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured",
      "source": "Financial Times",
      "zh": "Serbia steps up security as it seeks cause of arms factory explosions"
     },
@@ -2488,6 +2472,14 @@ window.INDUSTRY_DATA = {
      "summary": "日前，海关总署党委召开扩大会议，传达学习中央经济工作会议精神，研究部署海关系统贯彻落实工作。会议要求，“提高跨境贸易便利化水平，推动绿色贸易、数字贸易创新发展”。 中央财经大学副教授刘春生在接受《证券日报》记者采访时表示，数字贸易已成为我国外贸高质量发展的新引擎。推动数字贸易创新发展，有助于进一步培育贸易新形态与新商业模式，为外贸稳规模优结构提供支撑，促进数实融合加速演进。 商务部发...",
      "source": "经济观察网",
      "zh": "各方多措并举创新发展数字贸易"
+    },
+    {
+     "title": "超55万人观展第十六届中国航展落幕",
+     "link": "http://www.eeo.com.cn/2026/1214/1124708.shtml",
+     "pubDate": "Mon, 14 Dec 2026 01:52:17 +0800",
+     "summary": "新华社广州12月13日电（记者王浩明）第十六届中国国际航空航天博览会13日在广东珠海落幕，本届中国航展签订总值约2980亿元人民币合作协议，主展区吸引55.4万人参观。 第十六届中国航展执委会提供的数据显示，在为期七天的展览中，共有来自50个国家和地区的1146家企业参展，参展飞机超250架，现役舰艇及先进船舶实装约10艘，地面武器装备超100辆（套），举办各类会议论坛活动254场。 本届中国航展构建了“空、海、陆...",
+     "source": "经济观察网",
+     "zh": "超55万人观展第十六届中国航展落幕"
     }
    ]
   },
