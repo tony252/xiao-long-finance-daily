@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/17 07:15:57",
+ "generated_at": "2026/12/17 07:23:15",
  "recent_days": 7,
  "industries": [
   {
@@ -114,6 +114,30 @@ window.INDUSTRY_DATA = {
      "zh": "Bots have taken over the internet. The data confirms it"
     },
     {
+     "title": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081103&idx=3&sn=131163c4ff76babb58fc6d7121ad76ba",
+     "pubDate": "Wed, 16 Dec 2026 21:43:00 +0800",
+     "summary": "直接取出递归骨干里现成的 CLS token 隐状态，在中间检查点做 PCA 和二均值聚类（K-means），把隐空间划成「成功富集区」和「失败富集区」。",
+     "source": "机器之心",
+     "zh": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成"
+    },
+    {
+     "title": "Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081103&idx=2&sn=1b67ebd1fc90ac938ca1f70d485afd06",
+     "pubDate": "Wed, 16 Dec 2026 21:43:00 +0800",
+     "summary": "AI 时代，一个人就是一支队伍。",
+     "source": "机器之心",
+     "zh": "Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍"
+    },
+    {
+     "title": "火山引擎亮出Managed Agents！一个API搞定Agent托管",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081103&idx=1&sn=e8fb054b654d0b4080d73bd880194be8",
+     "pubDate": "Wed, 16 Dec 2026 21:43:00 +0800",
+     "summary": "大模型时代的云生意，在Agent身上再做一遍。",
+     "source": "机器之心",
+     "zh": "火山引擎亮出Managed Agents！一个API搞定Agent托管"
+    },
+    {
      "title": "Modernizing enterprise infrastructure for AI",
      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
      "pubDate": "Wed, 16 Dec 2026 13:30:00 +0000",
@@ -224,30 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting w",
      "source": "arXiv cs.AI",
      "zh": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act"
-    },
-    {
-     "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-     "link": "https://arxiv.org/abs/2612.22994",
-     "pubDate": "Wed, 16 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural lan",
-     "source": "arXiv cs.AI",
-     "zh": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging"
-    },
-    {
-     "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-     "link": "https://arxiv.org/abs/2612.22997",
-     "pubDate": "Wed, 16 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task difficu",
-     "source": "arXiv cs.AI",
-     "zh": "Chain-of-Thought Reliance does not Guarantee Monitorability"
-    },
-    {
-     "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
-     "link": "https://arxiv.org/abs/2612.23011",
-     "pubDate": "Wed, 16 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial Verification Protocol that fixes the event universe be",
-     "source": "arXiv cs.AI",
-     "zh": "Contractible Industrial AI: Evidence and Conditional Adoption"
     }
    ]
   },
@@ -362,28 +362,12 @@ window.INDUSTRY_DATA = {
      "zh": "From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters"
     },
     {
-     "title": "Using Chatbots For Accessing News",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/using-chatbots-for-accessing-news-2026-12/",
-     "pubDate": "Wed, 16 Dec 2026 14:30:52 +0000",
-     "summary": "According to the Reuters Institute‘s latest Digital News Report, 10 percent of the more than 90,000 respondents surveyed globally use AI chatbots for news on a weekly basis, with the […] The post Using Chatbots For Accessing News appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Using Chatbots For Accessing News"
-    },
-    {
      "title": "Synopsys Sentaurus II Links Transistor Physics With Package Simulation",
      "link": "https://semiwiki.com/eda/synopsys/377394-synopsys-sentaurus-ii-links-transistor-physics-with-package-simulation/",
      "pubDate": "Wed, 16 Dec 2026 14:00:22 +0000",
      "summary": "Synopsys announced Sentaurus II on December 10, pairing its semiconductor process and device simulators with Ansys multiphysics analysis, GPU acceleration, and AI-assisted workflows. The technology computer-aided design (TCAD) platform gives foundries, integrated device manufacturers, and fabless R&",
      "source": "SemiWiki",
      "zh": "Synopsys Sentaurus II Links Transistor Physics With Package Simulation"
-    },
-    {
-     "title": "What an AI-generated RTL draft does not teach a new engineer",
-     "link": "https://www.electronicsweekly.com/news/business/what-an-ai-generated-rtl-draft-does-not-teach-a-new-engineer-2026-12/",
-     "pubDate": "Wed, 16 Dec 2026 12:00:28 +0000",
-     "summary": "Figure 1: Illustrative timing sketch showing a clock signal (top), asynchronous reset release (middle), and state response (bottom). Routine digital simulation may not reveal recovery/removal timing or reset-domain-crossing risks. The […] The post What an AI-generated RTL draft does not teach a new ",
-     "source": "Electronics Weekly",
-     "zh": "What an AI-generated RTL draft does not teach a new engineer"
     },
     {
      "title": "Imec’s 28V 200mm RF GaN-on-Si HEMTs demonstrate record 5.9W/mm CW power density at 13GHz",
@@ -402,28 +386,12 @@ window.INDUSTRY_DATA = {
      "zh": "SGS Wins Top Security Platform Award"
     },
     {
-     "title": "Get the Gadget Master newsletter!",
-     "link": "https://www.electronicsweekly.com/blogs/gadget-master/general/sign-up-for-the-newsletter-2-2026-12/",
-     "pubDate": "Wed, 16 Dec 2026 10:01:29 +0000",
-     "summary": "Ensure you receive the latest and greatest Gadget Master posts, hot and fresh, straight into your inbox! The post Get the Gadget Master newsletter! appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Get the Gadget Master newsletter!"
-    },
-    {
      "title": "Phlux appoints semiconductor industry veteran Mike Noonen as chair",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/phlux-161226.shtml",
      "pubDate": "Wed, 16 Dec 2026 09:54:45 GMT",
      "summary": "Phlux Technology — which was spun off from the University of Sheffield in 2020 and designs and manufactures 1550nm avalanche photodiode (APD) infrared (IR) sensors — has appointed Mike Noonen as chair of its board of directors. Noonen has 30 years of semiconductor industry leadership, including exec",
      "source": "Semiconductor Today",
      "zh": "Phlux appoints semiconductor industry veteran Mike Noonen as chair"
-    },
-    {
-     "title": "ST extends InP supply deal with AWS",
-     "link": "https://www.electronicsweekly.com/news/business/st-extends-inp-supply-deal-with-aws-2026-12/",
-     "pubDate": "Wed, 16 Dec 2026 09:01:06 +0000",
-     "summary": "ST today announced a further expanded strategic collaboration with Amazon Web Services (AWS) through a second multi-year, multi-billion USD commercial engagement serving AWS’s optical interconnect technology platform. ST will invest […] The post ST extends InP supply deal with AWS appeared first on ",
-     "source": "Electronics Weekly",
-     "zh": "ST extends InP supply deal with AWS"
     },
     {
      "title": "Dutch Photonic Memory Startup Raises Pre-Seed",
@@ -448,22 +416,6 @@ window.INDUSTRY_DATA = {
      "summary": "ADAS validation; CXL across chiplets; orbital data centers; vehicle-in-the-loop; vector search; fab cycle time. The post Blog Review: Dec. 16 appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Blog Review: Dec. 16"
-    },
-    {
-     "title": "TSMC chooses Brazos, Texas for $22.6bn fab-site",
-     "link": "https://www.electronicsweekly.com/news/business/tsmc-chooses-brazos-texas-for-22-6bn-fab-site-2026-12/",
-     "pubDate": "Wed, 16 Dec 2026 06:16:05 +0000",
-     "summary": "Yesterday, the Governor of Texas, Greg Abbott, announced that TSMC has selected Brazos County for a new $22.6 billion semiconductor manufacturing campus. The governor’s office says they investment will create […] The post TSMC chooses Brazos, Texas for $22.6bn fab-site appeared first on Electronics ",
-     "source": "Electronics Weekly",
-     "zh": "TSMC chooses Brazos, Texas for $22.6bn fab-site"
-    },
-    {
-     "title": "Microchip implementing NSA PQC strategy",
-     "link": "https://www.electronicsweekly.com/news/business/microchip-implementing-nsa-pqc-strategy-2026-12/",
-     "pubDate": "Wed, 16 Dec 2026 06:12:31 +0000",
-     "summary": "Microchip Technology is helping customers cope with the advisory issued by the US National Security Agency (NSA) which urged an immediate acceleration of the transition to post-quantum cryptography (PQC), citing […] The post Microchip implementing NSA PQC strategy appeared first on Electronics Weekl",
-     "source": "Electronics Weekly",
-     "zh": "Microchip implementing NSA PQC strategy"
     },
     {
      "title": "Navitas and X-FAB expand SiC partnership for next-gen AI infrastructure market",
@@ -496,6 +448,46 @@ window.INDUSTRY_DATA = {
      "summary": "PicoJool Inc of Palo Alto, CA, USA (which is developing optical chips and modules for high-bandwidth, low-cost VCSEL-based connectivity in hyperscale AI data centers) says that Ajit Barve has joined it as vice president of engineering. He will lead all engineering, with a focus on the company’s core",
      "source": "Semiconductor Today",
      "zh": "PicoJool names Ajit Barve as VP of engineering"
+    },
+    {
+     "title": "Finwave announces global distribution agreement with Mouser",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/finwave-151226.shtml",
+     "pubDate": "Tue, 15 Dec 2026 10:07:05 GMT",
+     "summary": "Finwave Semiconductor Inc of Waltham, MA, USA has announced a global distribution agreement with Mouser Electronics...",
+     "source": "Semiconductor Today",
+     "zh": "Finwave announces global distribution agreement with Mouser"
+    },
+    {
+     "title": "What Comes After AXI Bridges",
+     "link": "https://semiengineering.com/what-comes-after-axi-bridges/",
+     "pubDate": "Tue, 15 Dec 2026 08:15:33 +0000",
+     "summary": "Simplifying and speeding up data movement in multi-die assemblies. The post What Comes After AXI Bridges appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "What Comes After AXI Bridges"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 15",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15/",
+     "pubDate": "Tue, 15 Dec 2026 08:01:52 +0000",
+     "summary": "Gain-cell memory for 2.5D AI accelerators; low-k boron nitride dielectrics; wafer-scale RTL simulation; HBF for LLM inference; faster processing-using-DRAM; microLED chiplet self-assembly; GPU hardware side channels. The post Chip Industry Technical Paper Roundup: Dec. 15 appeared first on Semicondu",
+     "source": "Semiconductor Engineering",
+     "zh": "Chip Industry Technical Paper Roundup: Dec. 15"
+    },
+    {
+     "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
+     "link": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
+     "pubDate": "Mon, 14 Dec 2026 21:36:42 +0000",
+     "summary": "Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable",
+     "source": "Semiconductor Engineering",
+     "zh": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)"
+    },
+    {
+     "title": "Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL)",
+     "link": "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel/",
+     "pubDate": "Mon, 14 Dec 2026 21:11:08 +0000",
+     "summary": "Researchers at The University of Texas at Austin and Tokyo Electron published “Room-temperature plasma-enhanced growth of low-κ amorphous boron nitride thin films integrated on silicon.” Abstract excerpt “Here, we show that plasma-enhanced growth with borazine at 25 °C produces stoichiometric a-BN f",
+     "source": "Semiconductor Engineering",
+     "zh": "Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL)"
     }
    ]
   },
@@ -1482,6 +1474,14 @@ window.INDUSTRY_DATA = {
      "zh": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites"
     },
     {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
+     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week"
+    },
+    {
      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
      "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
      "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
@@ -1496,6 +1496,14 @@ window.INDUSTRY_DATA = {
      "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
+    },
+    {
+     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
+     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
     },
     {
      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
@@ -1514,36 +1522,20 @@ window.INDUSTRY_DATA = {
      "zh": "What comes next for the Space Development Agency"
     },
     {
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
+    },
+    {
      "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
      "link": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
      "pubDate": "Fri, 11 Dec 2026 02:11:23 +0000",
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
-    },
-    {
-     "title": "Space Force targets budget and procurement rules in next phase of reforms",
-     "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-     "pubDate": "Thu, 10 Dec 2026 15:36:06 +0000",
-     "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "Space Force targets budget and procurement rules in next phase of reforms"
-    },
-    {
-     "title": "A new test for Space Force acquisition",
-     "link": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-     "pubDate": "Thu, 10 Dec 2026 15:03:03 +0000",
-     "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "A new test for Space Force acquisition"
-    },
-    {
-     "title": "SpaceX launches classified payload for the National Reconnaissance Office",
-     "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-     "pubDate": "Thu, 10 Dec 2026 02:03:43 +0000",
-     "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches classified payload for the National Reconnaissance Office"
     }
    ]
   },
@@ -1769,6 +1761,14 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "香港楼市为何一个月变天？",
+     "link": "https://www.huxiu.com/article/4914138.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 07:17:17 +0800",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：锂铍硼，题图来自：视觉中国 短短一个月，香港楼市在&ldquo;盛夏&rdquo;与&ldquo;寒冬&rdquo;之间完成了一次毫无征兆的急转弯。 把时间拨回11月，香港各大新盘售楼处还是一派久违的沸腾景象：红磡开盘现场人潮蜿蜒出商场几百米，启德新盘两轮推售两度&ldquo;日光&rdquo;，中介举着支票本在人群里小跑，认购登记表像雪片一样飞进开发商的票箱。 可一脚踏进12月，空气仿佛在一夜之间冻住了。 刚过去的周末，被视为香港二手楼市风向标的&ldquo;十大屋苑&rdquo;全线熄火，两天加起来只成交了区区3宗，按周暴跌七成，其中更有7个大型屋",
+     "source": "虎嗅",
+     "zh": "香港楼市为何一个月变天？"
+    },
     {
      "title": "消息称 SpaceX 正与博通自研 AI 芯片，以降低对英伟达依赖",
      "link": "https://www.ithome.com/1/043/190.htm",
@@ -2000,14 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 01Founder ，编辑：Max，作者：一直在路上的Max 大家好，我是Max。 我今天人在上海，来参加字节火山引擎冬季FORCE原动力大会。 这次大会字节一口气发了好几个新模型，连Seedance2.6都掏出来了。 再一次轻松碾压其他的视频生成模型。 搁平时，我早就在各个群里问开了。 「Seedance2.6哪有便宜的渠道能玩？」 但今天我坐在底下，满脑子就一个念头。 怎么还不散会啊。 不知道你们小时候有没有过这种经历。 晚上打游戏，有一关死活过不去。第二天去上学，上着上着课，突然想到，诶，昨天那个地方我要是换个走法，是不是就过去了？ 然后抬头看了一眼课表。 靠，怎么",
      "source": "虎嗅",
      "zh": "一手实测OpenAI刚发布的Skydive，我第一次觉得自己离失业这么近。"
-    },
-    {
-     "title": "《Squadron 42》将于 6 月 30 日发售",
-     "link": "https://www.solidot.org/story?sid=86188",
-     "pubDate": "Thu, 17 Dec 2026 01:12:26 +0800",
-     "summary": "《星际公民(Star Citizen)》的独立单机战役《Squadron 42》宣布于 2027 年 6 月 30 日发售。鉴于开发商 Cloud Imperium Games 的历史， 这个日期是否完全不会变很多人还是抱有怀疑态度。《星际公民》由《银河飞将》创始人 Chris Roberts 领导开发，试图复兴太空模拟飞行游戏，允许玩家在广袤的宇宙空间内探险，交易和战斗。它于 2012 年在 Kickstarter 上成功众筹，原计划的交付时间是 2014 年。但在 Kickstarter 众筹结束后，开发团队继续在官方网站上进行募资，许多募资其实就是销售游戏内的虚拟物品如各种型号的飞船。和",
-     "source": "Solidot",
-     "zh": "《Squadron 42》将于 6 月 30 日发售"
     }
    ]
   },
@@ -2266,6 +2258,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+     "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+     "pubDate": "Wed, 16 Dec 2026 23:18:14 GMT",
+     "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+     "source": "CNBC",
+     "zh": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan"
+    },
+    {
+     "title": "消费股年末反弹了 有消费基金遗憾先撤了",
+     "link": "https://fund.eastmoney.com/news/11246,202612173957252754.html",
+     "pubDate": "Thu, 17 Dec 2026 07:15:18 +0800",
+     "summary": "年末消费板块在 白酒 股的带动下，终于迎来反弹 ，不少重仓基金明显“回血”。不过，也有一些发起式消费基金遗憾先撤了。在新规落地前的过渡期内，多只发起式“迷你基”仍面临严峻的“三年大考”。 有消费基金先撤了 近期，消费板块走出了久违的反弹行情，不少重仓消费板块的基金结束了此前被科技板块“压制”的局面，在年末实现了业绩回血。 然而，也有个别基金“倒在黎明前”。12月8日，国寿安保基金发布公告称，旗下 国寿安保品质消费股票发起式已触发基金合同终止情形 ，将进入基金财产清算程序，12月7日为最后运作日。 从公告来看，该基金清盘原因是 规模不足 ，作为一只发起式基金，截至12月7日日终，该基金 资产净值",
+     "source": "东方财富股票",
+     "zh": "消费股年末反弹了 有消费基金遗憾先撤了"
+    },
+    {
+     "title": "欧洲理事会主席科斯塔：欧盟领导人下次会议将于1月21日举行",
+     "link": "https://stock.eastmoney.com/news/1438,202612173957296598.html",
+     "pubDate": "Thu, 17 Dec 2026 07:13:07 +0800",
+     "summary": "欧洲理事会主席 科斯塔 称，欧盟领导人下次会议将于1月21日举行，讨论欧盟七年预算。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "欧洲理事会主席科斯塔：欧盟领导人下次会议将于1月21日举行"
+    },
+    {
+     "title": "谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化",
+     "link": "https://stock.eastmoney.com/news/1768,202612173957295936.html",
+     "pubDate": "Thu, 17 Dec 2026 07:12:27 +0800",
+     "summary": "随着AI辅助网络攻击激增，谷歌正将 网络安全 打造为AI商业化的新战场。 12月16日，谷歌宣布推出旗下迄今最先进的 网络安全 AI模型Gemini Titanium，具备漏洞发现、验证及修复等七项核心能力。据谷歌披露，在为期48小时的早期测试中，五名 网络安全 研究人员及研究团队借助该模型发现并报告了超过100个零日漏洞。 考虑到模型兼具网络攻击与防御能力，谷歌将通过新设立的Fairwind Beacon层级，向经过严格审核的合作伙伴开放Titanium，暂无计划将其作为主流Gemini模型向公众推出。该模型API定价为每百万输入Token 6美元、每百万输出Token 30美元。 据CNB",
+     "source": "东方财富股票",
+     "zh": "谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化"
+    },
+    {
+     "title": "半数主动ETF跑出超额收益 主动管理效果初见分晓",
+     "link": "https://stock.eastmoney.com/news/11215,202612173957251846.html",
+     "pubDate": "Thu, 17 Dec 2026 07:12:22 +0800",
+     "summary": "首批主动交易型开放式指数基金（ETF）上市尚未满月，但主动管理的“成色”已在调仓路径中初步呈现。 截至12月16日，18只产品持仓样本数量小幅增加，前十大重仓集中度小幅下降； 贵州茅台 、 中国神华 等部分大盘 权重股 配置降低，医药、 军工 及中小市值方向则获得加仓。 上市以来，多只主动ETF通过扩围、分散和结构微调优化组合跑出超额收益，量化等特色产品也展现出策略迭代优势。整体看，首批主动ETF运行平稳，透明、可追踪的调仓路径，初步呈现出公募基金在场内选股、组合构建与动态再平衡上的主动管理能力。 减仓金融加仓医药 根据12月16日盘前申购赎回清单（PCF）的统计分析，18只主动ETF中，持股",
+     "source": "东方财富股票",
+     "zh": "半数主动ETF跑出超额收益 主动管理效果初见分晓"
+    },
+    {
+     "title": "国家卫健委：“十五五”时期拟新增配置大型医用设备4009台",
+     "link": "https://finance.eastmoney.com/news/1355,202612173957253070.html",
+     "pubDate": "Thu, 17 Dec 2026 07:11:50 +0800",
+     "summary": "12月16日，国家卫生健康委印发“十五五”大型医用设备配置的规划数量和标准的通知（以下简称“通知”）。总体目标是立足“十五五”时期重要战略定位，落实健康优先发展战略要求，充分发挥大型医用设备配置管理宏观调控作用，推动优质医疗资源扩容下沉和区域均衡布局，增强 医疗服务 均衡性和可及性，提升设备配置质量和使用效益，促进卫生健康事业高质量发展，支持和服务健康中国建设。 通知指出，“十五五”时期，规划全国 新增配置大型医用设备4009台 ， 较“十四五”增长10% 。其中：甲类大型医用设备118台，乙类大型医用设备3891台。规划数量实行动态管理，执行过程中根据需要按程序调整。 国家卫生健康委依据《甲",
+     "source": "东方财富股票",
+     "zh": "国家卫健委：“十五五”时期拟新增配置大型医用设备4009台"
+    },
+    {
+     "title": "更加积极的财政政策如何更加“有效”落地？",
+     "link": "https://fund.eastmoney.com/news/11383,202612173957252940.html",
+     "pubDate": "Thu, 17 Dec 2026 07:10:50 +0800",
+     "summary": "2027年，我国将实施 更加积极有效的财政政策 。在延续“更加积极”取向、确保财政支出规模只增不减的同时，如何让财政资金花出更大效果，将成为明年政策实施的关键考验。 从“提质增效、更可持续”，到“提升效能，更加注重精准、可持续”，再到“加力提效”“适度加力、提质增效”，近年来财政政策始终强调政策效能。随着我国财政治理能力不断提升，“有效”的内涵也在不断丰富。 综合 来看，明年的“有效”财政政策主要落脚在 三个层面 ，并将筑牢债务风险底线。 一是 资金投向 ，也就是钱能否“花对地方”。在有限的资金盘子里，财政支出要有保有压、突出重点。明年是经济转型发展的关键之年，科技创新、产业转型、民生保障、债",
+     "source": "东方财富股票",
+     "zh": "更加积极的财政政策如何更加“有效”落地？"
+    },
+    {
      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
      "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
      "pubDate": "Wed, 16 Dec 2026 23:10:02 GMT",
@@ -2274,52 +2322,12 @@ window.INDUSTRY_DATA = {
      "zh": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement"
     },
     {
-     "title": "马来西亚东海岸铁路首段开通 十年建设打通马来半岛东西通道",
-     "link": "https://finance.eastmoney.com/news/11219,202612173957292833.html",
-     "pubDate": "Thu, 17 Dec 2026 07:06:49 +0800",
-     "summary": "作为中马共建“ 一带一路 ”的旗舰工程，中国企业海外在建的最大单体交通基础设施项目——马来西亚东海岸铁路项目（East Coast Rail Link，简称ECRL，以下简称“马东铁路”） 哥打巴鲁—鹅唛段12月12日正式投入商业客运服务 。这条全长520公里的首段线路通车，标志着马来西亚这条历时10年的超级工程迎来实质性落地，这也是中国标准轨距客运动车组首次在马来西亚投入商业运用。 马东铁路由中交集团承建并参与运营。项目最早于2016年11月签署合作协议，2017年8月9日在关丹举行开工仪式，业主为马来西亚政府专门设立的马来西亚铁路衔接公司，项目 初始总投资约550亿林吉特 ，折合人民币85",
-     "source": "东方财富股票",
-     "zh": "马来西亚东海岸铁路首段开通 十年建设打通马来半岛东西通道"
-    },
-    {
-     "title": "安永2026财年ESG报告：实现机构绿色运营碳中和",
-     "link": "https://finance.eastmoney.com/news/1354,202612173957293021.html",
-     "pubDate": "Thu, 17 Dec 2026 07:06:33 +0800",
-     "summary": "当今世界格局加速演进，绿色转型与数字变革深度共振，可持续发展已从理念共识，全面升级为驱动全球商业变革、引领高质量发展的底层逻辑。近日，安永大中华区发布《安永大中华区2026财年环境、社会和治理报告》（以下简称“《报告》”），系统披露安永在环境、社会与治理领域的实践。 《报告》指出，2026财年，安永大中华区持续落实全球环境战略，向2050年或更早实现净零排放目标迈进。本财年范围一温室气体排放量为472吨，范围二排放量为6403吨，范围一、范围二运营碳排放同比减少158吨。通过采购国际自愿碳标准项目（VCS）及绿色 电力 证书，安永大中华区达成 机构绿色运营碳中和 目标。 安永中国主席、大中华区",
-     "source": "东方财富股票",
-     "zh": "安永2026财年ESG报告：实现机构绿色运营碳中和"
-    },
-    {
-     "title": "星座组网加速 陆海协同发射 我国商业航天迎来规模化应用关键期",
-     "link": "https://finance.eastmoney.com/news/1355,202612173957254774.html",
-     "pubDate": "Thu, 17 Dec 2026 07:06:07 +0800",
-     "summary": "12月16日11时21分，中科宇航力箭一号遥十六运载火箭搭乘“东方航天港”号发射船在山东日照附近海域点火升空，将 中国移动 03星、泰景六号卫星精准送入530公里高度、倾角为55度的轨道。短短半个月内， 力箭一号连续两次完成海上发射 。 星座组网加速推进，发射母港提速建设……当前我国商业 航天发展 正呈现陆海协同、加速奔跑的新态势。 陆海协同： 发射场布局在“家门口” 广州南沙，中科宇航火箭生产基地一期工厂内一派繁忙，生产线在满负荷运转。近日，上海证券报记者走进厂房看到，新的一发力箭一号火箭在这里完成总装测试，后续将运抵广东阳江，在附近海域进行发射。由此，“本地产，本地发”的新路径跑通。 “我",
-     "source": "东方财富股票",
-     "zh": "星座组网加速 陆海协同发射 我国商业航天迎来规模化应用关键期"
-    },
-    {
-     "title": "AI硬件运输成新增长极 航空货运竞争逻辑迭代",
-     "link": "https://stock.eastmoney.com/news/11219,202612173957253472.html",
-     "pubDate": "Thu, 17 Dec 2026 07:05:09 +0800",
-     "summary": "受海外消费季拉动、年末外贸集中出货等因素影响，今年 航空运输 旺季的尾声比往年持续更久。同时，AI硬件等高货值产品运输接过增长接力棒，推动货运需求结构发生变化。市场逻辑随之迭代，业内人士认为，航空货运行业告别单纯拼舱位、拼低价的规模竞赛，转向稳定履约、能够提供一体化供应链的价值竞争。 AI硬件托起运价 临近年底，全球航空货运运价再度上行。WorldACD初步统计数据显示，11月全球航空货运量同比增长2%，为3月以来最低增速，前11个月平均增速为5%。11月，全球航空货运全市场平均运价为 3.49美元/公斤 ，同比上涨31%；即期运价环比上涨11%，同比涨幅达42%，升至 4.06美元/公斤 。",
-     "source": "东方财富股票",
-     "zh": "AI硬件运输成新增长极 航空货运竞争逻辑迭代"
-    },
-    {
-     "title": "纽约期金突破3680美元/盎司，日内涨1.13%",
-     "link": "https://finance.eastmoney.com/news/1351,202612173957292780.html",
-     "pubDate": "Thu, 17 Dec 2026 07:03:32 +0800",
-     "summary": "纽约期金突破3680美元/盎司，日内涨1.13%。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "纽约期金突破3680美元/盎司，日内涨1.13%"
-    },
-    {
-     "title": "以色列新政府首次批准在约旦河西岸扩建犹太人定居点",
-     "link": "https://finance.eastmoney.com/news/1351,202612173957289621.html",
-     "pubDate": "Thu, 17 Dec 2026 07:02:48 +0800",
-     "summary": "当地时间16日，以色列国防部下属负责审批以色列犹太人定居点建设的委员会批准在约旦河西岸多个定居点推进新住房建设规划。这是以色列总理埃森科特领导的新政府12月10日宣誓就职以来首次批准扩建以色列犹太人定居点。 据悉，该委员会当天最终批准建造938套犹太人定居点住房，并推进另外2090套住房的早期规划。获批项目分布在约旦河西岸中部和北部多个定居点，其中包括前任政府在约旦河西岸北部新设的三个定居点。 以色列国防部长利伯曼办公室当天公布上述审批结果。据悉，埃森科特政府中多名成员支持加强以色列犹太人定居点建设。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "以色列新政府首次批准在约旦河西岸扩建犹太人定居点"
+     "title": "美联储鲍曼：抗通胀仍为首要任务，警惕AI网络攻击与循环融资",
+     "link": "https://wallstreetcn.com/articles/3788292",
+     "pubDate": "Thu, 17 Dec 2026 07:09:55 +0800",
+     "summary": "美联储理事、金融监管副主席鲍曼表示，控制由能源冲击与AI热潮引发的持续性通胀仍是她的首要任务。 12月16日周三，美国纽约举行的耶鲁CEO峰会上，美联储理事鲍曼（Michelle Bowman）指出， 若近期能源价格的跌势得以延续，且AI基础设施建设的狂热势头出现放缓，将可能改变她对明年利率路径的评估。 不过鲍曼警告称， AI数据中心复杂的循环融资模式及潜在的信用紧缩，不仅可能抑制经济增长与通胀，更对整体金融稳定构成实质性风险。 鲍曼指出当前通胀比预期更具黏性，她预计11月核心PCE将上涨3.4%，整体PCE通胀率将达到3.7%。与此同时， 美联储正对AI行业潜在的泡沫破裂进行压力测试，并将防",
+     "source": "华尔街见闻",
+     "zh": "美联储鲍曼：抗通胀仍为首要任务，警惕AI网络攻击与循环融资"
     },
     {
      "title": "SideChannel outlines plan for positive operating cash flow in fiscal 2027 amid going concern disclosure",
@@ -2426,14 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "谷歌AI扩张遭遇监管挫折：同意支付10亿美元创纪录罚款，允许学校关闭搜索AI功能"
     },
     {
-     "title": "Charles Schwab&apos;s Thinkorswim trading platform experiencing outage",
-     "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-     "pubDate": "Wed, 16 Dec 2026 22:11:21 GMT",
-     "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
-     "source": "CNBC",
-     "zh": "Charles Schwab&apos;s Thinkorswim trading platform experiencing outage"
-    },
-    {
      "title": "Meta发布新一代图像和视频生成模型，支持生成最长30秒有声视频",
      "link": "https://wallstreetcn.com/articles/3788290",
      "pubDate": "Thu, 17 Dec 2026 06:03:56 +0800",
@@ -2490,20 +2490,12 @@ window.INDUSTRY_DATA = {
      "zh": "报道：SpaceX联手博通研发AI芯片，目标2028年完成设计，台积电或负责代工"
     },
     {
-     "title": "全球市场：纳指、标普500均涨超1% 费城半导体指数涨近6% 云服务商延续升势",
-     "link": "https://stock.eastmoney.com/news/11784,202612173957270122.html",
-     "pubDate": "Thu, 17 Dec 2026 05:15:41 +0800",
-     "summary": "美股市场： 美股三大指数12月16日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨202.91点，收于47916.42点，涨幅为0.43%； 标准普尔 500种股票指数上涨80.62点，收于6974.08点，涨幅为1.17%； 纳斯达克 综合 指数上涨342.07点，收于23448.5点，涨幅为1.48%。 半导体 、光 通信 板块大幅上涨，费城 半导体 指数涨5.99%，创逾三周来最大涨幅。个股方面，Ciena涨超13%， 闪迪 、 希捷科技 、 西部数据 涨超11%，ARM、 超微电脑 、 SK海力士 涨超9%， 美光科技 、Lumentum、 高通 涨超7%， 迈威尔科技 、",
+     "title": "据悉OpenAI最新一轮融资仍未完成",
+     "link": "https://finance.eastmoney.com/news/1351,202612173957271262.html",
+     "pubDate": "Thu, 17 Dec 2026 05:20:38 +0800",
+     "summary": "据报道，投资者和OpenAI前员工透露，OpenAI最新一轮融资仍未完成。OpenAI正寻求以1.25万亿美元的估值融资至多200亿美元。这一估值目标此前曾被下调，此前公司的目标估值至少为1.4万亿美元。一名投资者透露，OpenAI已于11月初完成本轮融资中的110亿美元，但目前仍难以筹集剩余资金，越来越多的投资者开始对公司的高估值持怀疑态度。 （文章来源：财联社）",
      "source": "东方财富资讯",
-     "zh": "全球市场：纳指、标普500均涨超1% 费城半导体指数涨近6% 云服务商延续升势"
-    },
-    {
-     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-     "pubDate": "Wed, 16 Dec 2026 21:15:00 GMT",
-     "summary": "“I cannot get my head around spending.”",
-     "source": "MarketWatch",
-     "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+     "zh": "据悉OpenAI最新一轮融资仍未完成"
     }
    ]
   },
