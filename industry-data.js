@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/17 07:09:19",
+ "generated_at": "2026/12/17 07:15:57",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing",
+     "link": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+     "pubDate": "Wed, 16 Dec 2026 23:04:41 GMT",
+     "summary": "Taiwan Semiconductor Manufacturing Co. (TSMC) on Wednesday confirmed plans to build and operate a $22.6 billion fab in Brazos County, Texas, using its 2-nanometer technology. Four of its biggest US customers endorsed the project in the company's announcement: Apple, AMD, Broadcom and Qualcomm. Nvidi",
+     "source": "DIGITIMES",
+     "zh": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing"
+    },
+    {
      "title": "IBM Explains How Quantum Will Make Billions by 2030",
      "link": "https://www.eetimes.com/ibm-explains-how-quantum-will-make-billions-by-2030/",
      "pubDate": "Wed, 16 Dec 2026 23:00:00 +0000",
@@ -328,14 +336,6 @@ window.INDUSTRY_DATA = {
      "summary": "Major industry research firms broadly expect the supply of application-specific integrated circuits (ASICs) to double in 2027. They also expect ASICs to overtake general-purpose GPUs in 2028 and become the largest category of AI chip on the market. Whether shipments will actually be that strong is a",
      "source": "DIGITIMES",
      "zh": "ASIC shipments set to double in 2027, overtake GPUs in 2028, but power, financing stand in the way"
-    },
-    {
-     "title": "Cheaper memory won't mean cheaper PCs yet, says Acer's Jason Chen",
-     "link": "https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html",
-     "pubDate": "Wed, 16 Dec 2026 16:10:00 GMT",
-     "summary": "Low-end memory is no longer in short supply, but high-end memory will stay tight through 2027, according to Jason Chen, chairman and CEO of Acer and chairman of the Taipei Computer Association (TCA). As a result, he said, softer memory spot prices will not quickly lead to lower prices for end produc",
-     "source": "DIGITIMES",
-     "zh": "Cheaper memory won't mean cheaper PCs yet, says Acer's Jason Chen"
     },
     {
      "title": "What do the ‘typical’ or ‘maximum’ network switch power consumption figures actually mean in reality?",
@@ -658,6 +658,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+     "link": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+     "pubDate": "Wed, 16 Dec 2026 23:10:24 +0000",
+     "summary": "Tesla has suspended service in Round Rock, Texas, just north of Austin, just two weeks after expanding into the area. The suspension comes after a Cybercab crashed into a highway guardrail, in a manner reminiscent of one of the first fatal Autopilot crashes almost a decade ago – though seemingly wit",
+     "source": "Electrek",
+     "zh": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service"
+    },
+    {
+     "title": "Rivian Officially Starts Rolling Out Its Answer To Tesla's Full Self-Driving",
+     "link": "https://insideevs.com/news/819135/rivian-point-to-point-launch/",
+     "pubDate": "Wed, 16 Dec 2026 23:09:52 +0000",
+     "summary": "Rivian started offering its Point to Point driver assistance system to select owners in California and Florida on Wednesday.",
+     "source": "InsideEVs",
+     "zh": "Rivian Officially Starts Rolling Out Its Answer To Tesla's Full Self-Driving"
+    },
+    {
      "title": "Octopus Energy snaps up two solar farms in its $2B US clean energy push",
      "link": "https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push/",
      "pubDate": "Wed, 16 Dec 2026 22:35:13 +0000",
@@ -738,28 +754,12 @@ window.INDUSTRY_DATA = {
      "zh": "Why Now Is A Great Time To Get A Used EV Deal"
     },
     {
-     "title": "BMW can’t build the new iX3 fast enough after a record start",
-     "link": "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/",
-     "pubDate": "Wed, 16 Dec 2026 17:29:14 +0000",
-     "summary": "BMW’s new iX3 is off to a record-breaking start, and it looks like the automaker has its hands full trying to keep up. It took less than a year for BMW to build its 100,000th iX3, marking the fastest production ramp-up in company history. With 800-volt technology, 400 kW fast charging, and over 430 ",
-     "source": "Electrek",
-     "zh": "BMW can’t build the new iX3 fast enough after a record start"
-    },
-    {
      "title": "The Kia EV3 Is A Cheap EV That Actually Feels Cool. That’s Why It’s An Editor’s Choice",
      "link": "https://insideevs.com/features/818960/2027-kia-ev3-editors-choice/",
      "pubDate": "Wed, 16 Dec 2026 17:15:00 +0000",
      "summary": "The 2027 Kia EV3 is one of America's cheapest EVs. Its great style, comfortable ride, and long range also make it one of the best.",
      "source": "InsideEVs",
      "zh": "The Kia EV3 Is A Cheap EV That Actually Feels Cool. That’s Why It’s An Editor’s Choice"
-    },
-    {
-     "title": "The BMW iX3 Solved Range Anxiety. That's Why It's An InsideEVs' Editors' Choice",
-     "link": "https://insideevs.com/features/818965/bmw-ix3-editors-choice/",
-     "pubDate": "Wed, 16 Dec 2026 16:30:00 +0000",
-     "summary": "The iX3 is engaging to drive, comfortable to sit in, and easy to road trip. It's a very easy car to like once you get past its quirks.",
-     "source": "InsideEVs",
-     "zh": "The BMW iX3 Solved Range Anxiety. That's Why It's An InsideEVs' Editors' Choice"
     },
     {
      "title": "CATL wins 1.64 GWh energy storage order for Mexico's first GWh-scale project",
@@ -1770,12 +1770,60 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "消息称 SpaceX 正与博通自研 AI 芯片，以降低对英伟达依赖",
+     "link": "https://www.ithome.com/1/043/190.htm",
+     "pubDate": "Wed, 16 Dec 2026 23:09:07 GMT",
+     "summary": "IT之家 12 月 17 日消息，据路透社报道，两名知情人士透露，埃隆 · 马斯克旗下的 SpaceX 正在与博通（Broadcom）合作开发一款 AI 芯片，此举有望降低 SpaceX 对英伟达（Nvidia）的依赖。 其中一名知情人士透露，SpaceX 计划最早于 2028 年年中投产该芯片。但两名知情人士表示，SpaceX 和博通可能要到 2029 年才能准备好用于代工的芯片设计。 知情人士称，正在开发轨道数据中心的 SpaceX 将在地球上的数据中心中使用这款芯片。 其中一名知情人士透露，SpaceX 的计划包括将芯片的代工制造外包给台积电（TSMC）。两人均表示，该计划并不包含使用特",
+     "source": "IT之家",
+     "zh": "消息称 SpaceX 正与博通自研 AI 芯片，以降低对英伟达依赖"
+    },
+    {
+     "title": "LV输给了Zara",
+     "link": "https://www.huxiu.com/article/4914140.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 07:09:07 +0800",
+     "summary": "本文来自微信公众号： 涌流商业 ，作者：Priscilla Zara老板要做LV房东了。 12月2日，西班牙媒体报道，90岁的阿曼西奥·奥尔特加（Amancio Ortega）正洽谈一笔价值2.8亿欧元的地产交易。 他看中了德国法兰克福奢侈品商业区的一栋大楼，楼里的租户包括Louis Vuitton、Prada、Omega。这栋建筑每年可为业主带来约1400万欧元的租金收入。 这不是奥尔特加第一次向奢侈品公司收租。 2014年，他花了1亿多美元，买下美国比弗利山庄一栋三层建筑。整栋楼只有一个租户——Gucci。 西班牙富豪用卖平价衣服赚来的钱，购买奢侈品开店的昂贵物业。 2026年，Zara母",
+     "source": "虎嗅",
+     "zh": "LV输给了Zara"
+    },
+    {
+     "title": "一家企业是如何构建自己的护城河的？",
+     "link": "https://www.huxiu.com/article/4914139.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 07:09:00 +0800",
+     "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “长期来讲，低成本是靠不住的，差异化最重要，专一是产生差异化的基本点。” ——段永平 马老师有一句经典的话：“很多人输就输在，对于新兴事物，第一看不见，第二看不起，第三看不懂，第四来不及。” 另一个角度看，这其实是一家成长型公司之所以能够构建护城河的原因。 巨头比你有钱，比你的人聪明，比你有资源，如果是同一起跑线，你懂的他都懂的话，你取代他的概率是很低的。 早年有一位知名的风险投资人，他对所投公司CEO的警告就是：“好好做你的业务，不要想着到处去分享，消费者不会听，去听的都是你的竞争对手。” 最近在看Netflix这个机会，我基本上完全放弃了",
+     "source": "虎嗅",
+     "zh": "一家企业是如何构建自己的护城河的？"
+    },
+    {
+     "title": "联想首款 RTX Spark 游戏本：Legion 7n 渲染图曝光，1440p 超百帧畅玩 3A 游戏",
+     "link": "https://www.ithome.com/1/043/189.htm",
+     "pubDate": "Wed, 16 Dec 2026 23:06:20 GMT",
+     "summary": "IT之家 12 月 17 日消息，科技媒体 Windows Latest 昨日（12 月 16 日）发布博文，分享了一组渲染图，展示了联想 Legion 7n 游戏笔记本电脑，上市后预估成为 联想首款搭载英伟达 RTX Spark 超级芯片的电竞笔记本电脑。 IT之家注：英伟达 RTX Spark 是英伟达面向 Windows on Arm 笔记本推出的超级芯片方案，在单颗芯片上集成 CPU、GPU 与统一内存，主打本地 AI 运算与高性能图形处理。 核心配置上，RTX Spark 采用 20 核 Grace CPU 搭配 Blackwell 架构 GPU，拥有 6,144 个 CUDA 核心",
+     "source": "IT之家",
+     "zh": "联想首款 RTX Spark 游戏本：Legion 7n 渲染图曝光，1440p 超百帧畅玩 3A 游戏"
+    },
+    {
      "title": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
      "link": "https://www.techmeme.com/261216/p68#a261216p68",
      "pubDate": "Wed, 16 Dec 2026 18:05:01 -0500",
      "summary": "Jyoti Mann / The Information : Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs &nbsp; &mdash;&nbsp; Meta Platforms is rolling out monthly AI token budgets for full-time employees starting in Janua",
      "source": "Techmeme",
      "zh": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)"
+    },
+    {
+     "title": "Meta 发布 Muse Video 2 和 Muse Image 2 模型，支持生成最长 30 秒音画同步视频",
+     "link": "https://www.ithome.com/1/043/188.htm",
+     "pubDate": "Wed, 16 Dec 2026 23:02:43 GMT",
+     "summary": "IT之家 12 月 17 日消息，Meta 已经把 Muse Video 2 和 Muse Image 2 模型上架到了自家的 API 平台，这意味着开发者现在可以直接调用公司最新的图像和视频生成器了。 这两个模型已于当地时间 2026 年 12 月 16 日通过 Meta Model API 正式开放。这次最大的升级在于视频时长：Muse Video 2 现在能生成最长 30 秒的视频片段，并且音频能与画面完美同步。 如果你想讲述更长的故事，只需下达一个指令，Muse 就会为你生成多个场景的片段，并将它们自动拼接成一段完整的视频。 借助 Muse Video 2，你可以在 Muse 中直接延",
+     "source": "IT之家",
+     "zh": "Meta 发布 Muse Video 2 和 Muse Image 2 模型，支持生成最长 30 秒音画同步视频"
+    },
+    {
+     "title": "谷歌发布 Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型",
+     "link": "https://www.ithome.com/1/043/187.htm",
+     "pubDate": "Wed, 16 Dec 2026 22:51:49 GMT",
+     "summary": "IT之家 12 月 17 日消息，在当地时间 12 月 2 日发布 Gemini 4 Live 之后，谷歌正用一款名为 Gemini Live 1 的新音频模型将其取代。此外，谷歌今天还推出了 Gemini Live Duplex 1，这是其“首款能够同时看、听、说的全双工模型”。 据IT之家了解，Gemini Live 1 和 Gemini Live Duplex 1“共享了基于 [谷歌] Gemini 4 Live 模型的升级底座”。不过，此次采用了全新的命名方案，旨在标志着“随着 [该公司] 在该领域研究的不断加速，音频模型迎来了一个新时代”。 Gemini Live Duplex 1 ",
+     "source": "IT之家",
+     "zh": "谷歌发布 Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型"
     },
     {
      "title": "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)",
@@ -1786,20 +1834,20 @@ window.INDUSTRY_DATA = {
      "zh": "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)"
     },
     {
+     "title": "Steam 客户端 12-16 更新发布：告别启动卡死，断网离线体验史诗级进化",
+     "link": "https://www.ithome.com/1/043/185.htm",
+     "pubDate": "Wed, 16 Dec 2026 22:46:41 GMT",
+     "summary": "IT之家 12 月 17 日消息， Valve 现已推送 12 月 16 日新版 Steam 客户端正式版更新，更新包将自动下载安装。 本次更新覆盖离线体验、通用性能、成就系统、Remote Play 远程游玩、Steam Input 手柄支持等多个模块，核心亮点是为客户端持久连接引入了后量子密码学 ML-KEM 密钥交换机制。 据IT之家此前报道，该批改动最初于 11 月至 12 月间在 Beta 通道陆续验证，此次正式面向全体用户推送。IT之家附 Steam 官方公告链接（ https://store.steampowered.com/news/group/4145017 ）。 断网与离线",
+     "source": "IT之家",
+     "zh": "Steam 客户端 12-16 更新发布：告别启动卡死，断网离线体验史诗级进化"
+    },
+    {
      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
      "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
      "pubDate": "Wed, 16 Dec 2026 22:40:04 +0000",
      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
      "source": "TechCrunch",
      "zh": "Fintech VC Ribbit Capital eyes $1.5B across three new funds"
-    },
-    {
-     "title": "微软发布 Win11 Experimental 频道 Build 26340.10280 预览版：Windows 搜索新增内联计算、单位换算等能力",
-     "link": "https://www.ithome.com/1/043/186.htm",
-     "pubDate": "Wed, 16 Dec 2026 22:34:18 GMT",
-     "summary": "IT之家 12 月 17 日消息，微软昨天（12 月 16 日）发布博文，邀请 Experimental 频道的 Windows Insider 项目成员，测试适用于 Windows 11 的预览版更新，包含 Build 26340.10280 更新。 本次推送是继周一向 Beta、Beta（26H1）以及 Experimental（Future Platforms）通道发布更新之后的又一次预览版推送。 本次推送的版本为： Experimental 频道（26H2）：Build 26340.10280 IT之家附 Windows 11 改进进展如下： 1、全新 Windows 搜索持续扩展能力",
-     "source": "IT之家",
-     "zh": "微软发布 Win11 Experimental 频道 Build 26340.10280 预览版：Windows 搜索新增内联计算、单位换算等能力"
     },
     {
      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
@@ -1845,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenCode – Degraded Performance",
      "link": "https://opencode.ai/status/",
      "pubDate": "Wed, 16 Dec 2026 20:58:30 +0000",
-     "summary": "Article URL: https://opencode.ai/status/ Comments URL: https://news.ycombinator.com/item?id=50926021 Points: 17 # Comments: 6",
+     "summary": "Article URL: https://opencode.ai/status/ Comments URL: https://news.ycombinator.com/item?id=50926021 Points: 20 # Comments: 6",
      "source": "Hacker News",
      "zh": "OpenCode – Degraded Performance"
     },
@@ -1869,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "Muse Ember 1.1",
      "link": "https://dev.meta.ai/models/muse-ember",
      "pubDate": "Wed, 16 Dec 2026 20:31:53 +0000",
-     "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 70 # Comments: 25",
+     "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 81 # Comments: 26",
      "source": "Hacker News",
      "zh": "Muse Ember 1.1"
     },
@@ -1877,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Gemini Live 1 and Gemini Live Duplex 1",
      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
      "pubDate": "Wed, 16 Dec 2026 20:07:25 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 168 # Comments: 66",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 182 # Comments: 70",
      "source": "Hacker News",
      "zh": "Gemini Live 1 and Gemini Live Duplex 1"
     },
@@ -1885,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "Own Your Phone Initiative",
      "link": "https://www.ownyourphone.org/",
      "pubDate": "Wed, 16 Dec 2026 19:58:25 +0000",
-     "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 425 # Comments: 141",
+     "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 468 # Comments: 157",
      "source": "Hacker News",
      "zh": "Own Your Phone Initiative"
     },
@@ -1893,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Xorg-Server 26.1.0",
      "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
      "pubDate": "Wed, 16 Dec 2026 19:55:58 +0000",
-     "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 99 # Comments: 20",
+     "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 109 # Comments: 26",
      "source": "Hacker News",
      "zh": "Xorg-Server 26.1.0"
     },
@@ -1909,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
      "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
      "pubDate": "Wed, 16 Dec 2026 19:34:37 +0000",
-     "summary": "Article URL: https://github.com/ClickHouse/ClickHouse/pull/140426 Comments URL: https://news.ycombinator.com/item?id=50924795 Points: 25 # Comments: 8",
+     "summary": "Article URL: https://github.com/ClickHouse/ClickHouse/pull/140426 Comments URL: https://news.ycombinator.com/item?id=50924795 Points: 29 # Comments: 9",
      "source": "Hacker News",
      "zh": "ClickHouse: Add the `KDB` table engine and the `kdb` table function"
     },
@@ -1960,54 +2008,6 @@ window.INDUSTRY_DATA = {
      "summary": "《星际公民(Star Citizen)》的独立单机战役《Squadron 42》宣布于 2027 年 6 月 30 日发售。鉴于开发商 Cloud Imperium Games 的历史， 这个日期是否完全不会变很多人还是抱有怀疑态度。《星际公民》由《银河飞将》创始人 Chris Roberts 领导开发，试图复兴太空模拟飞行游戏，允许玩家在广袤的宇宙空间内探险，交易和战斗。它于 2012 年在 Kickstarter 上成功众筹，原计划的交付时间是 2014 年。但在 Kickstarter 众筹结束后，开发团队继续在官方网站上进行募资，许多募资其实就是销售游戏内的虚拟物品如各种型号的飞船。和",
      "source": "Solidot",
      "zh": "《Squadron 42》将于 6 月 30 日发售"
-    },
-    {
-     "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
-     "link": "https://www.ithome.com/1/043/183.htm",
-     "pubDate": "Wed, 16 Dec 2026 16:16:02 GMT",
-     "summary": "IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium ，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能。 模型定价： 输入：每百万 Tokens 6 美元 （IT之家注：现汇率约合 40.3 元人民币） 输出：每百万 Tokens 30 美元 （现汇率约合 201.3 元人民币） Titanium 将通过全新的 Fairwind Beacon 层级提供给获批合作伙伴，该层级是 Fairwind 网络防御项目中治理最严",
-     "source": "IT之家",
-     "zh": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入"
-    },
-    {
-     "title": "分享一个能让生活彻底变好的心态",
-     "link": "https://www.huxiu.com/article/4914132.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 00:10:28 +0800",
-     "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston 前些年，我有过很长一段，活得极其紧绷的日子。就是那种，虽然看起来挺努力，生活工作也很顺利，但是内心深处，好像总有一种说不清的疲惫。 自我分析了一下，这种状态源于，我心理好像一直有一台无形的打分机。而我每天最重要的任务，就是拼尽全力，去拿一个及格以上的分数。 直到后来，我完成了一次非常底层的心态切换。坦白说，它没有让我一夜之间变得无所不能，但它实实在在地，让我的焦虑少了一大半。也让我在工作和关系里的底气，肉眼可见地变多了。 今天，我想把这个让我的生活彻底变好的心态，毫无保留地分享给你。 它其实很简单，用一句话来概括，就",
-     "source": "虎嗅",
-     "zh": "分享一个能让生活彻底变好的心态"
-    },
-    {
-     "title": "AMD 发布 26.12.1 肾上腺素驱动：新增微软 DXCGC 支持，修复使命召唤等游戏崩溃问题",
-     "link": "https://www.ithome.com/1/043/182.htm",
-     "pubDate": "Wed, 16 Dec 2026 16:01:12 GMT",
-     "summary": "IT之家 12 月 17 日消息，AMD 现已发布 Adrenalin Edition 26.12.1 WHQL 正式版显卡驱动，面向 Windows 10 / 11 64 位系统（21H2 及以上版本），覆盖 Radeon RX 9000 / 7000 / 6000 / 5000 系列桌面与移动显卡、Radeon PRO 专业卡，以及带核显的锐龙系列 APU。 IT之家附官方下载地址（ whql-amd-software-adrenalin-edition-26.12.1-win11-c.exe ）。 新特性与游戏支持 新增对微软 DirectX Compute Graph Compiler",
-     "source": "IT之家",
-     "zh": "AMD 发布 26.12.1 肾上腺素驱动：新增微软 DXCGC 支持，修复使命召唤等游戏崩溃问题"
-    },
-    {
-     "title": "将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布",
-     "link": "https://www.ithome.com/1/043/181.htm",
-     "pubDate": "Wed, 16 Dec 2026 15:40:53 GMT",
-     "summary": "IT之家 12 月 16 日消息，一款名为 Pironman 5 Ultra 的树莓派 5 专用机箱最近在海外发布，该产品可将树莓派 5 化身成迷你 NAS 或入门级 AI 工作站。 据介绍， 这款机型正面配备两颗 RGB 风扇 ，可配合铝制散热器让树莓派 5 工作得更加稳定。内置两个 M.2 SSD 插槽，可以扩展树莓派 5 的存储空间。 同时， 该设备还带有 2000mAh 备用电池 ， 可作为 UPS（不间断电源）使用 。其正面还带有 0.96 英寸 OLED 小屏，用于显示树莓派 5 的 CPU 温度、内存占用率。机箱内附带立体声扬声器、两个 HDMI 接口，机箱背面还带有原主板的 I",
-     "source": "IT之家",
-     "zh": "将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布"
-    },
-    {
-     "title": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制",
-     "link": "https://www.ithome.com/1/043/180.htm",
-     "pubDate": "Wed, 16 Dec 2026 15:32:48 GMT",
-     "summary": "IT之家 12 月 16 日消息，据路透社今日援引知情人士消息，OpenAI 寻求在 IPO（首次公开募股）前获得更多信贷支持， 但遭到部分银行抵制 。 两名知情人士透露，OpenAI 近几周已接洽多家银行，希望扩大循环信贷额度。该公司曾在今年 3 月表示，该笔信贷额度已增至 52 亿美元 （IT之家注：现汇率约合 348.78 亿元人民币） 左右，提供银行包括摩根大通、花旗集团、高盛和摩根士丹利等。 部分银行对该计划表达担忧 ，随着投资者对长距离盈利企业愈发谨慎， 这些银行也不愿进一步增加对 OpenAI 的风险敞口 。 据悉，投资者们一直担心 OpenAI、甲骨文和软银等企业的盈利能力、现",
-     "source": "IT之家",
-     "zh": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制"
-    },
-    {
-     "title": "飞牛推出 EVO6 PRO 六盘位 NAS：AMD R7 H255、英特尔 i5-13500H 双平台可选，285W 内置电源 + 万兆网口",
-     "link": "https://www.ithome.com/1/043/167.htm",
-     "pubDate": "Wed, 16 Dec 2026 15:16:48 GMT",
-     "summary": "IT之家 12 月 16 日消息，飞牛宣布推出全新六盘位 NAS 新品 EVO6 PRO，具体价格将于 12 月 18 日 16:00 开售时公布。 该产品提供 AMD 与 Intel 两种计算平台版本，分别搭载 R7 H255 和 i5-13500H 处理器。AMD 版本配备 Radeon 780M 核显，Intel 版本还支持 Quick Sync 媒体加速。 IT之家注意到，其整机采用 285W 内置电源和双风扇散热设计，用于为多块硬盘供电并维持长时间运行时的散热。 商品页面显示，除了 AMD 与 Intel 两种平台版本外，该机还提供 16GB 内存和 32GB 内存两种配置，默认搭载",
-     "source": "IT之家",
-     "zh": "飞牛推出 EVO6 PRO 六盘位 NAS：AMD R7 H255、英特尔 i5-13500H 双平台可选，285W 内置电源 + 万兆网口"
     }
    ]
   },
@@ -2266,6 +2266,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+     "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+     "pubDate": "Wed, 16 Dec 2026 23:10:02 GMT",
+     "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+     "source": "CNBC",
+     "zh": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement"
+    },
+    {
+     "title": "马来西亚东海岸铁路首段开通 十年建设打通马来半岛东西通道",
+     "link": "https://finance.eastmoney.com/news/11219,202612173957292833.html",
+     "pubDate": "Thu, 17 Dec 2026 07:06:49 +0800",
+     "summary": "作为中马共建“ 一带一路 ”的旗舰工程，中国企业海外在建的最大单体交通基础设施项目——马来西亚东海岸铁路项目（East Coast Rail Link，简称ECRL，以下简称“马东铁路”） 哥打巴鲁—鹅唛段12月12日正式投入商业客运服务 。这条全长520公里的首段线路通车，标志着马来西亚这条历时10年的超级工程迎来实质性落地，这也是中国标准轨距客运动车组首次在马来西亚投入商业运用。 马东铁路由中交集团承建并参与运营。项目最早于2016年11月签署合作协议，2017年8月9日在关丹举行开工仪式，业主为马来西亚政府专门设立的马来西亚铁路衔接公司，项目 初始总投资约550亿林吉特 ，折合人民币85",
+     "source": "东方财富股票",
+     "zh": "马来西亚东海岸铁路首段开通 十年建设打通马来半岛东西通道"
+    },
+    {
+     "title": "安永2026财年ESG报告：实现机构绿色运营碳中和",
+     "link": "https://finance.eastmoney.com/news/1354,202612173957293021.html",
+     "pubDate": "Thu, 17 Dec 2026 07:06:33 +0800",
+     "summary": "当今世界格局加速演进，绿色转型与数字变革深度共振，可持续发展已从理念共识，全面升级为驱动全球商业变革、引领高质量发展的底层逻辑。近日，安永大中华区发布《安永大中华区2026财年环境、社会和治理报告》（以下简称“《报告》”），系统披露安永在环境、社会与治理领域的实践。 《报告》指出，2026财年，安永大中华区持续落实全球环境战略，向2050年或更早实现净零排放目标迈进。本财年范围一温室气体排放量为472吨，范围二排放量为6403吨，范围一、范围二运营碳排放同比减少158吨。通过采购国际自愿碳标准项目（VCS）及绿色 电力 证书，安永大中华区达成 机构绿色运营碳中和 目标。 安永中国主席、大中华区",
+     "source": "东方财富股票",
+     "zh": "安永2026财年ESG报告：实现机构绿色运营碳中和"
+    },
+    {
+     "title": "星座组网加速 陆海协同发射 我国商业航天迎来规模化应用关键期",
+     "link": "https://finance.eastmoney.com/news/1355,202612173957254774.html",
+     "pubDate": "Thu, 17 Dec 2026 07:06:07 +0800",
+     "summary": "12月16日11时21分，中科宇航力箭一号遥十六运载火箭搭乘“东方航天港”号发射船在山东日照附近海域点火升空，将 中国移动 03星、泰景六号卫星精准送入530公里高度、倾角为55度的轨道。短短半个月内， 力箭一号连续两次完成海上发射 。 星座组网加速推进，发射母港提速建设……当前我国商业 航天发展 正呈现陆海协同、加速奔跑的新态势。 陆海协同： 发射场布局在“家门口” 广州南沙，中科宇航火箭生产基地一期工厂内一派繁忙，生产线在满负荷运转。近日，上海证券报记者走进厂房看到，新的一发力箭一号火箭在这里完成总装测试，后续将运抵广东阳江，在附近海域进行发射。由此，“本地产，本地发”的新路径跑通。 “我",
+     "source": "东方财富股票",
+     "zh": "星座组网加速 陆海协同发射 我国商业航天迎来规模化应用关键期"
+    },
+    {
+     "title": "AI硬件运输成新增长极 航空货运竞争逻辑迭代",
+     "link": "https://stock.eastmoney.com/news/11219,202612173957253472.html",
+     "pubDate": "Thu, 17 Dec 2026 07:05:09 +0800",
+     "summary": "受海外消费季拉动、年末外贸集中出货等因素影响，今年 航空运输 旺季的尾声比往年持续更久。同时，AI硬件等高货值产品运输接过增长接力棒，推动货运需求结构发生变化。市场逻辑随之迭代，业内人士认为，航空货运行业告别单纯拼舱位、拼低价的规模竞赛，转向稳定履约、能够提供一体化供应链的价值竞争。 AI硬件托起运价 临近年底，全球航空货运运价再度上行。WorldACD初步统计数据显示，11月全球航空货运量同比增长2%，为3月以来最低增速，前11个月平均增速为5%。11月，全球航空货运全市场平均运价为 3.49美元/公斤 ，同比上涨31%；即期运价环比上涨11%，同比涨幅达42%，升至 4.06美元/公斤 。",
+     "source": "东方财富股票",
+     "zh": "AI硬件运输成新增长极 航空货运竞争逻辑迭代"
+    },
+    {
+     "title": "纽约期金突破3680美元/盎司，日内涨1.13%",
+     "link": "https://finance.eastmoney.com/news/1351,202612173957292780.html",
+     "pubDate": "Thu, 17 Dec 2026 07:03:32 +0800",
+     "summary": "纽约期金突破3680美元/盎司，日内涨1.13%。 （文章来源： 东方财富 (国际)快讯）",
+     "source": "东方财富股票",
+     "zh": "纽约期金突破3680美元/盎司，日内涨1.13%"
+    },
+    {
+     "title": "以色列新政府首次批准在约旦河西岸扩建犹太人定居点",
+     "link": "https://finance.eastmoney.com/news/1351,202612173957289621.html",
+     "pubDate": "Thu, 17 Dec 2026 07:02:48 +0800",
+     "summary": "当地时间16日，以色列国防部下属负责审批以色列犹太人定居点建设的委员会批准在约旦河西岸多个定居点推进新住房建设规划。这是以色列总理埃森科特领导的新政府12月10日宣誓就职以来首次批准扩建以色列犹太人定居点。 据悉，该委员会当天最终批准建造938套犹太人定居点住房，并推进另外2090套住房的早期规划。获批项目分布在约旦河西岸中部和北部多个定居点，其中包括前任政府在约旦河西岸北部新设的三个定居点。 以色列国防部长利伯曼办公室当天公布上述审批结果。据悉，埃森科特政府中多名成员支持加强以色列犹太人定居点建设。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "以色列新政府首次批准在约旦河西岸扩建犹太人定居点"
+    },
+    {
      "title": "SideChannel outlines plan for positive operating cash flow in fiscal 2027 amid going concern disclosure",
      "link": "https://seekingalpha.com/news/4683628-sidechannel-outlines-plan-for-positive-operating-cash-flow-in-fiscal-2027-amid-going-concern?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 16 Dec 2026 18:00:50 -0500",
@@ -2280,54 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Here are the major earnings before the open Thursday"
-    },
-    {
-     "title": "Anthropic携手Arm推动AI智能体硬件标准，拟向开源发展",
-     "link": "https://finance.eastmoney.com/news/1354,202612173957288084.html",
-     "pubDate": "Thu, 17 Dec 2026 06:56:36 +0800",
-     "summary": "当地时间12月16日， Anthropic 宣布，正与芯片设计公司Arm及霍华德·休斯医学研究所珍利亚研究园区合作，推动模型硬件标准（MHS）在更多设备中应用。该标准允许 AI智能体 通过统一接口安全操控 传感器 、 机器人 等实体设备，并为不同设备设置安全限制。目前，英飞凌、恩智浦、优傲 机器人 ，以及 亚马逊 云科技和 甲骨文 等企业正探索或推进相关集成。 Anthropic 表示，MHS目前处于研究预览阶段，正与合作伙伴测试和完善，并计划将其开源，以便硬件开发商将设备接入 AI智能体 。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "Anthropic携手Arm推动AI智能体硬件标准，拟向开源发展"
-    },
-    {
-     "title": "低温蓝色预警：多地日平均气温较历史同期偏低5℃以上",
-     "link": "https://finance.eastmoney.com/news/11790,202612173957287869.html",
-     "pubDate": "Thu, 17 Dec 2026 06:56:35 +0800",
-     "summary": "中央气象台12月17日06时继续发布低温蓝色预警： 受连续雨雪和冷空气的共同影响，预计17日08时至20日08时，湖北、湖南、贵州中北部、重庆南部和东部、云南北部、广西北部、江西西北部、安徽西南部、河南南部及川西高原北部、青海中东部、甘肃中东部、宁夏、陕西、内蒙古中西部、山西西北部、新疆西部和北部、西藏东北部和南部等地的日平均气温较历史同期偏低5℃以上，其中，湖北南部、湖南北部、甘肃南部、川西高原北部、新疆北部、西藏南部等地局地偏低7℃以上，最低气温0℃线将位于云南北部、贵州南部、广西北部至江西北部一带。 防御指南： 1.人员要注意添衣保暖，在生产生活上做好对低温天气的防御准备，尽量减少户外活",
-     "source": "东方财富股票",
-     "zh": "低温蓝色预警：多地日平均气温较历史同期偏低5℃以上"
-    },
-    {
-     "title": "问题猪肉疑流入宠粮产业链：行业如何守住安全防线",
-     "link": "https://finance.eastmoney.com/news/11215,202612173957287629.html",
-     "pubDate": "Thu, 17 Dec 2026 06:55:53 +0800",
-     "summary": "中经记者党鹏李正豪北京报道 从黑龙江哈尔滨到山东临沂，一条涉嫌宰杀、销售濒死病猪的产业黑链，不仅搅动着餐桌安全，也搅动了宠物 食品安全 。 近日，一则媒体的暗访报道，让这个链条曝光：哈尔滨两家生猪屠宰企业涉嫌宰杀、销售濒死病猪，除了销往哈尔滨本地及吉林外，还流入山东等外地市场。 《中国经营报》记者注意到，其中接收问题猪肉的企业就有临沂宝利食品有限公司（以下简称“宝利食品”），该公司是 出口备案 宠物食品 厂 ，同时在当地投资控股了一家山东家旺 宠物食品 有限公司（以下简称“家旺宠物”）。就此，记者多次拨打该公司相关负责人手机，一直未有人接听。目前，当地已经成立调查组进驻相关企业，至于涉及多少批",
-     "source": "东方财富股票",
-     "zh": "问题猪肉疑流入宠粮产业链：行业如何守住安全防线"
-    },
-    {
-     "title": "哥伦比亚总统：已完成与美国的对等贸易协定谈判",
-     "link": "https://finance.eastmoney.com/news/1351,202612173957288141.html",
-     "pubDate": "Thu, 17 Dec 2026 06:54:38 +0800",
-     "summary": "哥伦比亚总统：已完成与美国的对等贸易协定谈判。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "哥伦比亚总统：已完成与美国的对等贸易协定谈判"
-    },
-    {
-     "title": "哥伦比亚总统：总额近21亿美元的出口商品将不再被征收12.5%的关税",
-     "link": "https://finance.eastmoney.com/news/1351,202612173957287933.html",
-     "pubDate": "Thu, 17 Dec 2026 06:54:38 +0800",
-     "summary": "哥伦比亚总统：总额近21亿美元的出口商品将不再被征收12.5%的关税。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "哥伦比亚总统：总额近21亿美元的出口商品将不再被征收12.5%的关税"
-    },
-    {
-     "title": "哥伦比亚总统：该协议包括对花卉、服装、棕榈油、祖母绿和手工艺品等产品实行零对等关税",
-     "link": "https://finance.eastmoney.com/news/1351,202612173957287736.html",
-     "pubDate": "Thu, 17 Dec 2026 06:54:38 +0800",
-     "summary": "哥伦比亚总统：该协议包括对花卉、服装、棕榈油、祖母绿和手工艺品等产品实行零对等关税。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "哥伦比亚总统：该协议包括对花卉、服装、棕榈油、祖母绿和手工艺品等产品实行零对等关税"
     },
     {
      "title": "Meta rolls out Muse Video 2 and Muse Image 2 models",
@@ -2480,14 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX正加快AI算力布局。 12月16日，据路透社报道， SpaceX正在与博通合作开发自研AI芯片，目标是在2028年完成设计，并计划交由台积电负责制造。 如果消息属实，这将标志着SpaceX在AI硬件领域进一步向上游延伸。 这一消息也为博通近期留下的一个市场悬念提供了线索。 华尔街见闻提及 ，12月9日博通财报电话会上， CEO陈福阳（Hock Tan）曾透露公司正在与美国五家领先的前沿AI实验室合作，但没有公布全部客户名单。 此前，分析师已确认其中四家客户分别为谷歌、Meta、OpenAI和Anthropic。SpaceX被认为可能是第五家，但双方尚未公开确认合作关系，相关报道也未",
      "source": "华尔街见闻",
      "zh": "报道：SpaceX联手博通研发AI芯片，目标2028年完成设计，台积电或负责代工"
-    },
-    {
-     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-     "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-     "pubDate": "Wed, 16 Dec 2026 21:29:28 GMT",
-     "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-     "source": "CNBC",
-     "zh": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement"
     },
     {
      "title": "全球市场：纳指、标普500均涨超1% 费城半导体指数涨近6% 云服务商延续升势",
