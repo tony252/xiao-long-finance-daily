@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/17 18:20:02",
+ "generated_at": "2026/12/17 18:26:53",
  "recent_days": 7,
  "industries": [
   {
@@ -110,7 +110,7 @@
      "pubDate": "Thu, 17 Dec 2026 04:53:24 +0000",
      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
      "source": "TechCrunch AI",
-     "zh": "Higgsfield 如何围绕 AI 视频打造快速增长的业务"
+     "zh": "Higgsfield 如何围绕 AI 视频建立快速增长的业务"
     },
     {
      "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
@@ -256,6 +256,14 @@
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications",
+     "link": "https://www.eetimes.com/simplifying-sensor-selection-accelerating-design-and-enabling-smarter-applications/",
+     "pubDate": "Thu, 17 Dec 2026 10:23:34 +0000",
+     "summary": "Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "简化传感器选择、加速设计并实现更智能的应用"
+    },
     {
      "title": "Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S)",
      "link": "https://www.eetimes.com/building-smarter-more-secure-automation-networks-with-single-pair-ethernet-10base-t1s/",
@@ -473,14 +481,6 @@
      "zh": "用于信号完整性和 EMI 的差分对布线：高速 PCB 布局的实用现场指南"
     },
     {
-     "title": "From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters",
-     "link": "https://www.eetimes.com/from-phase-noise-to-jitter-choosing-a-clock-source-for-high-speed-data-converters/",
-     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
-     "summary": "The clock that drives a high-speed data converter can set its performance limit, ahead of the converter itself. Timing error at the sampling instant becomes voltage error, and the effect grows with input frequency and resolution. Clock datasheets publish phase noise as a table of offsets, while conv",
-     "source": "EE Times",
-     "zh": "从相位噪声到抖动：为高速数据转换器选择时钟源"
-    },
-    {
      "title": "Synopsys Sentaurus II Links Transistor Physics With Package Simulation",
      "link": "https://semiwiki.com/eda/synopsys/377394-synopsys-sentaurus-ii-links-transistor-physics-with-package-simulation/",
      "pubDate": "Wed, 16 Dec 2026 14:00:22 +0000",
@@ -646,7 +646,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:52:24 +0000",
      "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-r",
      "source": "Robohub",
-     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian 合作"
+     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian"
     }
    ]
   },
@@ -694,7 +694,7 @@
      "pubDate": "Thu, 17 Dec 2026 08:28:34 +0000",
      "summary": "The Denza Z completed a lap of the Nürburgring Nordschleife in 6:50.964, beating the Porsche Taycan Turbo GT by 4.569 seconds. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "比亚迪腾势Z从保时捷手中夺回纽博格林量产电动车圈速记录"
+     "zh": "比亚迪腾势Z从保时捷手中夺回纽博格林量产电动车圈速纪录"
     },
     {
      "title": "Nio to debut new steering tech on next-gen ET5T with longer wheelbase but tighter turning radius",
@@ -806,7 +806,7 @@
      "pubDate": "Wed, 16 Dec 2026 18:00:00 +0000",
      "summary": "The top five EVs we drove this year, plus the ones that didn't quite earn a spot on the list.",
      "source": "InsideEVs",
-     "zh": "这些是我们在 2026 年驾驶过的最好的电动汽车（以及那些没有晋级的）"
+     "zh": "这些是我们在 2026 年驾驶过的最好的电动汽车（以及那些没有晋级的电动汽车）"
     },
     {
      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
@@ -1038,7 +1038,7 @@
      "pubDate": "Wed, 16 Dec 2026 15:00:00 -0500",
      "summary": "A developer’s 18-year quest to build a wood-burning power plant in a Massachusetts city known for its high asthma rates has come to an end. In November letters posted to the city of Springfield’s website last week, Palmer Renewable Energy and site owner Palmer Paving informed local leadership that t",
      "source": "Canary Media",
-     "zh": "一项长期奋斗的燃烧木材发电的计划最终在马萨诸塞州宣告失败"
+     "zh": "一项长期奋斗的燃烧木材发电的计划最终在马萨诸塞州夭折"
     },
     {
      "title": "Fervo gets $4.8B boost from Trump’s DOE to expand next-gen geothermal",
@@ -1046,7 +1046,7 @@
      "pubDate": "Wed, 16 Dec 2026 14:51:00 -0500",
      "summary": "Fervo Energy has secured a $4.8 billion loan commitment from the U.S. Department of Energy to expand its flagship geothermal power project in southwestern Utah. On Wednesday, Fervo said that the DOE’s Office of Energy Dominance Financing had issued a conditional commitment for a loan to help Fervo b",
      "source": "Canary Media",
-     "zh": "Fervo 获得特朗普能源部 4.8B 美元的资助，以扩大下一代地热能"
+     "zh": "Fervo 获得特朗普能源部 4.8B 美元的资助，以扩大下一代地热发电"
     },
     {
      "title": "Highland Electric Fleets adding edge compute to school bus yards",
@@ -1329,6 +1329,14 @@
      "zh": "泰拉的离别镜头"
     },
     {
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "欧空局将开发载人运输以寻求增强的太空自主性，并寻求网关硬件的新用途"
+    },
+    {
      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
      "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
      "pubDate": "Wed, 16 Dec 2026 23:03:19 +0000",
@@ -1441,12 +1449,12 @@
      "zh": "iSEE 筹集 1100 万欧元种子资金用于建造雷达主导的保镖卫星"
     },
     {
-     "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
      "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
      "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
-     "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
      "source": "Spaceflight Now",
-     "zh": "现场报道：SpaceX 猎鹰将为美国太空军发射数据卫星"
+     "zh": "SpaceX 猎鹰为美国太空部队发射数据卫星"
     },
     {
      "title": "Building at the Extremes: Manufacturing for a New Era of Spaceflight",
@@ -1481,6 +1489,14 @@
      "zh": "Rocket Lab 赢得 160 台 Flatellites 价值 5.91 亿美元的 Viasat 订单"
     },
     {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "pubDate": "Mon, 14 Dec 2026 22:58:33 +0000",
+     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "发射预览：SatNet、Starlink 和 Amazon Leo 计划在繁忙的发射周期间执行任务"
+    },
+    {
      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
      "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
      "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
@@ -1495,6 +1511,14 @@
      "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX 为太空军发射卫星以帮助追踪空中目标"
+    },
+    {
+     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+     "pubDate": "Sun, 13 Dec 2026 13:23:52 +0000",
+     "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "星舰 16 号航班完成飞行前测试，助推器 24 抵达肯尼迪航天中心"
     },
     {
      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
@@ -1513,28 +1537,12 @@
      "zh": "太空发展局的下一步是什么"
     },
     {
-     "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
-     "link": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
-     "pubDate": "Fri, 11 Dec 2026 02:11:23 +0000",
-     "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
-     "source": "Spaceflight Now",
-     "zh": "亚马逊确保 Relativity 未飞行的 Terran R 火箭至少进行 70 次发射"
-    },
-    {
-     "title": "Space Force targets budget and procurement rules in next phase of reforms",
-     "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-     "pubDate": "Thu, 10 Dec 2026 15:36:06 +0000",
-     "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "天军下一阶段改革的目标是预算和采购规则"
-    },
-    {
-     "title": "A new test for Space Force acquisition",
-     "link": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-     "pubDate": "Thu, 10 Dec 2026 15:03:03 +0000",
-     "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "太空部队采购的新测试"
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo的MPO和MMO在水星轨道成功分离，为调试活动做准备"
     }
    ]
   },
@@ -1761,6 +1769,30 @@
    "total": 18,
    "items": [
     {
+     "title": "月入过万的深圳外卖单王，有多拼？",
+     "link": "https://www.huxiu.com/article/4914346.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 18:18:45 +0800",
+     "summary": "本文来自微信公众号： 深圳微时光 ，作者：白粥 晚上11点，深圳的夜宵时段刚刚过半，小姚刚下班回到家，随口扒拉着晚饭。 电话接通后，被问起当天的收成，这个23岁的年轻人答得颇为随意：“没多少单，今天就跑了400块钱。” 另一个深夜，顺哥接起电话时，时钟已经指向凌晨0点。他通常晚上11点到12点收工，脱下头盔、洗漱完毕，一天里真正属于自己的时间才刚刚开始。 顺哥27岁，小姚23岁。一个跑了近10年外卖，一个入行刚满一年。上个月，他们都跑出了1700单以上的成绩，扣税后分别拿到约1.4万元和1.29万元。 如果只看收入，他们很容易成为“深圳骑手月入过万”的例证。 但把工资条往前翻，数字的另一面，是",
+     "source": "虎嗅",
+     "zh": "月入过万的深圳外卖单王，有多拼？"
+    },
+    {
+     "title": "一笔1.5万亿元的沉淀资金，一个亟待寻找增量的保险市场",
+     "link": "https://www.huxiu.com/article/4914345.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 18:15:18 +0800",
+     "summary": "本文来自微信公众号： 和讯 ，作者：和讯财经研究 超过1.5万亿元，相当于中国商业健康险市场一年保费收入的1.5倍。这笔钱，积存在全国职工医保个人账户里。 过去五年，医保个账累计结存增加近5000亿元，商业健康险保费却连续多年增速放缓。如今，两笔账之间的资金通道有望进一步拓宽。 近日，2026年全国医疗保障工作会议释放出新的政策信号：持续探索拓展职工医保个人账户资金使用范围，支持职工用个账资金购买符合条件的商业健康保险，并逐步扩大医保商保同步结算范围。 从浙江率先探索到多地支持个账购买惠民保，这项改革已有十年。此次政策再度加码，正在为增长放缓的商业健康险市场打开新的空间。据受访专家测算，若进一",
+     "source": "虎嗅",
+     "zh": "一笔1.5万亿元的沉淀资金，一个亟待寻找增量的保险市场"
+    },
+    {
+     "title": "AI泡沫为何体感犹在，这场圆桌对话给出最新产业判断",
+     "link": "https://www.huxiu.com/article/4914343.html?f=rss",
+     "pubDate": "Thu, 17 Dec 2026 18:14:41 +0800",
+     "summary": "本文来自微信公众号： 和讯 ，作者：康嘉林 站在2026年的末尾，AI行业正处在一个信号密集的节点上。英伟达股价较历史高点累跌超42%，算力租赁价格首次环比下跌，市场对“泡沫”的追问已经从估值争论进入了财务可信度的层面。而在算力博弈的另一面，DeepSeek开源昇腾推理代码、国产芯片适配从“个案”走向“行业趋势”。 一边是资本退潮的寒意，一边是产业纵深处的真实推进，从业者也愈发关心四个问题，即巨额投资与真实回报中间的泡沫温差、就业冲击带来的结构性焦虑、隐私泄露叠加物理失控的安全问题，以及大国之间的科技博弈。 在财经中国2026年会暨第24届财经风云榜的AI“泡沫论”之辩及行业发展方向对话论坛上",
+     "source": "虎嗅",
+     "zh": "AI泡沫为何体感犹在，这场圆桌对话给出最新产业判断"
+    },
+    {
      "title": "侯晓楠不想阅文只赚IP掐尖的钱",
      "link": "https://www.huxiu.com/article/4914340.html?f=rss",
      "pubDate": "Thu, 17 Dec 2026 18:11:05 +0800",
@@ -1785,36 +1817,12 @@
      "zh": "哪座城市的上市公司最热衷出海？不是深圳"
     },
     {
-     "title": "越南制造业的套利窗口正在关闭",
-     "link": "https://www.huxiu.com/article/4914333.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 18:00:15 +0800",
-     "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 2026年前11个月，越南出口增长31%，却录得近年罕见的贸易逆差。 越南国家统计局数据显示，前11个月商品出口总额达5646.8亿美元，同比增长31%；商品进口总额达5724.9亿美元，同比增长39.5%。 进口增速高出出口8.5个百分点，商品贸易余额从去年同期顺差206.3亿美元转为逆差78.1亿美元，一年内减少284.4亿美元。 拆解主要贸易伙伴数据，结构性错位更加清晰。前11个月，越南对美贸易顺差达1576.7亿美元，同比增长29.5%；对华贸易逆差达1495.3亿美元，同比增长43%。 对韩贸易逆差达543.8亿美元，同",
-     "source": "虎嗅",
-     "zh": "越南制造业的套利窗口正在关闭"
-    },
-    {
      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
      "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
      "pubDate": "Thu, 17 Dec 2026 10:00:00 +0000",
      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
      "source": "WIRED",
      "zh": "这些夫妻治疗师正在拥抱人工智能来帮助解决关系冲突"
-    },
-    {
-     "title": "中产大玩具，钢琴为何被抛弃？",
-     "link": "https://www.huxiu.com/article/4913379.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 18:00:00 +0800",
-     "summary": "过去二十年，附加在钢琴身上的东西实在太多了。它曾经是一套新房装修时的门面，是一张通往重点学校的门票，也是一代父母盼着阶层跃升的寄托。",
-     "source": "虎嗅",
-     "zh": "中产大玩具，钢琴为何被抛弃？"
-    },
-    {
-     "title": "独家｜美的逼宫，小米生态入口保卫战打响",
-     "link": "https://www.huxiu.com/article/4914332.html?f=rss",
-     "pubDate": "Thu, 17 Dec 2026 17:57:21 +0800",
-     "summary": "本文来自微信公众号： 资本不熬夜 ，作者：不熬夜研究院，原文标题：《独家｜美的逼宫，小米生态入口保卫战打响》 美的已经不止一次向小米施压放开生态。 从此前推动行业互联互通标准，到今年两会再次提出制定强制性国家标准，全国人大代表、美的集团副总裁兼首席财务官钟铮一直在推动打破智能家居的品牌壁垒。过去，各家都想守住自己的生态入口，小米也不愿轻易向美的开放。 但形势正在变化，《资本不熬夜》独家获悉，小米并不愿意接入美的生态，如今在国标推进的压力下，不得不配合美的方进行调整。 对小米而言，开放设备连接，意味着必须重新面对一个问题，生态入口还能不能继续由自己说了算？ 一位了解项目进展的人士向《资本不熬夜》",
-     "source": "虎嗅",
-     "zh": "独家｜美的逼宫，小米生态入口保卫战打响"
     },
     {
      "title": "高盛：明年三星 HBM 均价料大涨 163%，2028 年或转跌",
@@ -2009,6 +2017,14 @@
    "total": 7,
    "items": [
     {
+     "title": "Realme 17 Ultra teased with \"185 AceFPS\" and shorter frame intervals",
+     "link": "https://www.gsmarena.com/realme_17_ultra_teased_with_185_acefps_and_shorter_frame_intervals-news-75947.php",
+     "pubDate": "Thu, 17 Dec 2026 11:19:02 +0100",
+     "summary": "Realme is teasing the arrival of the first Ultra phone in the number series and has chosen to focus on gaming as the key selling point. It even changed its slogan to “Own Your Game”. And now the company has revealed that the Realme 17 Ultra will have a 185fps display. The Realme 17 Ultra promises a ",
+     "source": "GSMArena",
+     "zh": "Realme 17 Ultra 预告“185 AceFPS”和更短的帧间隔"
+    },
+    {
      "title": "YouTube Music finally lets you save a song to multiple playlists at once",
      "link": "https://www.androidauthority.com/youtube-music-save-to-multiple-playlists-3747596/",
      "pubDate": "Thu, 17 Dec 2026 10:07:33 +0000",
@@ -2145,14 +2161,6 @@
      "zh": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账"
     },
     {
-     "title": "Check out the iQOO 16s' camera samples",
-     "link": "https://www.gsmarena.com/iqoo_16s_camera_samples-news-75933.php",
-     "pubDate": "Thu, 17 Dec 2026 03:09:02 +0100",
-     "summary": "The iQOO 16s, unveiled last week, will debut in India on January 7 alongside the iQOO 16. The iQOO 16s is powered by the Snapdragon 8s Gen 4 SoC and features four cameras - a 32MP selfie camera on the front and a triple-camera setup on the rear, comprising a 50MP primary (OIS), a 50MP 3x periscope t",
-     "source": "GSMArena",
-     "zh": "查看 iQOO 16s 的相机样张"
-    },
-    {
      "title": "Samsung’s tiny P7 Wander SSD solves some problems for creators, but not the biggest one: price",
      "link": "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price/",
      "pubDate": "Thu, 17 Dec 2026 01:55:58 +0000",
@@ -2190,7 +2198,7 @@
      "pubDate": "Thu, 17 Dec 2026 00:09:01 +0000",
      "summary": "If you subscribe to Apple One , you’re already paying for Apple Arcade . What you might not realize is that even the Individual plan lets you share Apple Arcade with up to five other family members. So what should you play? We’ve rounded up all 297 Apple Arcade games in the US across 16 categories. ",
      "source": "9to5Mac",
-     "zh": "Apple Arcade 通过这些适用于 iPhone、iPad、Mac 等设备的游戏不断变得更好"
+     "zh": "Apple Arcade 不断推出适用于 iPhone、iPad、Mac 等设备的游戏"
     },
     {
      "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
@@ -2256,6 +2264,30 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Klarna's long-time investor Heartland buys 9.2M shares for ~$128M",
+     "link": "https://seekingalpha.com/news/4683732-klarnas-long-time-investor-heartland-buys-92m-shares-for-128m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 05:22:02 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Klarna 的长期投资者 Heartland 以约 1.28 亿美元的价格购买了 920 万股股票"
+    },
+    {
+     "title": "Helix BioPharma Corp. GAAP EPS of -C$0.04",
+     "link": "https://seekingalpha.com/news/4683735-helix-biopharma-corp-gaap-eps-of-c004?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 05:19:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Helix BioPharma Corp. GAAP EPS 为 -C$0.04"
+    },
+    {
+     "title": "Apex Critical Metals Corp. GAAP EPS of -C$0.04",
+     "link": "https://seekingalpha.com/news/4683733-apex-critical-metals-corp-gaap-eps-of-c004?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 05:17:08 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Apex Critical Metals Corp. GAAP EPS 为 -C$0.04"
+    },
     {
      "title": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
@@ -2409,28 +2441,12 @@
      "zh": "香港创业板即将谢幕 港股仍面临流动性考题"
     },
     {
-     "title": "SS&C Technologies to join S&P MidCap 400; KBR, Miami International to join S&P SmallCap 600",
-     "link": "https://seekingalpha.com/news/4683728-ssc-technologies-to-join-sp-midcap-400-kbr-miami-international-to-join-sp-smallcap-600?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 04:42:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SS&C Technologies 加入 S&P MidCap 400； KBR 和迈阿密国际将加入 S&P SmallCap 600"
-    },
-    {
      "title": "HappyWan上线爆火 阿里视频模型收入一周猛增250%",
      "link": "https://finance.eastmoney.com/news/1345,202612173957995770.html",
      "pubDate": "Thu, 17 Dec 2026 17:35:45 +0800",
      "summary": "记者12月17日获悉，目前 阿里巴巴 MaaS ARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标。 今年5月，阿里首次披露其MaaS ARR为80亿元，并提出财年底（2027年3月底）300亿元的目标。8月，这一数字达到160亿元。12月，这一数字又快速增长到300亿元。 据悉，阿里最新推出的视频模型HappyWan上线后迅速爆火，在其推动下，阿里视频模型单日收入一周时间暴增250%。 HappyWan正在改变视频模型市场格局。凭借行业SOTA水平的视频生成能力和具有竞争力的定价，HappyWan迅速吸引了大批企业客户。部分企业已开始削减对其他头部视频模型的",
      "source": "东方财富资讯",
      "zh": "HappyWan上线爆火 阿里视频模型收入一周猛增250%"
-    },
-    {
-     "title": "Nickel 28 Capital GAAP EPS of $0.01",
-     "link": "https://seekingalpha.com/news/4683726-nickel-28-capital-gaap-eps-of-001?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 04:33:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nickel 28 Capital GAAP 每股收益为 0.01 美元"
     },
     {
      "title": "A股又一实控人因行贿获刑 今天国际邵健伟被判四年五个月",
@@ -2447,14 +2463,6 @@
      "summary": "本文来源：时代财经 当地时间12月16日，根据欧莱雅集团、Essilor Luxottica官网公告，乔治·阿玛尼基金会宣布将乔治·阿玛尼集团15%的股份出售给欧莱雅集团、Essilor Luxottica及阿玛尼家族。 其中，欧莱雅将收购阿玛尼集团10%的股份，并获得一个董事会席位；阿玛尼继承人将获得3%的股份；拥有Oakley和Supreme等标志性品牌的Essilor Luxottica将获得剩余2%的股份。公告并未公布具体交易金额。 根据公告，本...",
      "source": "经济观察网",
      "zh": "欧莱雅拟收购阿玛尼集团10%股份，预计明年一季度初完成"
-    },
-    {
-     "title": "Stock futures gain as Wall Street looks to sustain rebound",
-     "link": "https://seekingalpha.com/news/4683725-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 04:22:46 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "华尔街寻求维持反弹，股指期货上涨"
     },
     {
      "title": "美股科技股盘前普涨 芯片股延续反弹 英伟达涨超4%",
@@ -2574,7 +2582,7 @@
      "pubDate": "Wed, 16 Dec 2026 15:30:00 +0000",
      "summary": "Researchers have uncovered genetic variations and unusual DNA patterns that may be linked to the extraordinary longevity of the world's oldest living land animal.",
      "source": "Live Science",
-     "zh": "世界上最古老的陆生动物乔纳森陆龟是如何活到194岁的？"
+     "zh": "世界上最古老的陆地动物乔纳森陆龟是如何活到194岁的？"
     },
     {
      "title": "'The Rottweiler in the raptor world': Newly identified fossils reveal dinosaur species that was more powerful than Velociraptor",
