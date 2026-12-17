@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/18 00:40:24",
+ "generated_at": "2026/12/18 00:48:59",
  "recent_days": 7,
  "industries": [
   {
@@ -505,6 +505,14 @@
    "total": 5,
    "items": [
     {
+     "title": "8 Best Construction Financial Management Software Platforms in 2027",
+     "link": "https://roboticsandautomationnews.com/2026/12/17/8-best-construction-financial-management-software-platforms-in-2027/108852/",
+     "pubDate": "Thu, 17 Dec 2026 16:41:19 +0000",
+     "summary": "TL;DR: Owners, developers and contractors who share financial records across companies need a connected project financials platform. Contractors who need payroll, general ledger and WIP reporting are better served by construction accounting or ERP systems. Smaller builders and trade contractors can ",
+     "source": "Robotics & Automation",
+     "zh": "2027 年 8 个最佳建筑财务管理软件平台"
+    },
+    {
      "title": "How to win your first customers in robotics",
      "link": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
      "pubDate": "Thu, 17 Dec 2026 15:55:53 +0000",
@@ -559,14 +567,6 @@
      "summary": "Researchers have developed an experimental rolling robot made from edible materials, combining a food-based structure with a chemical power source that eliminates the need for electronic components in its locomotion system. The study, published in Nature Communications on December 2, describes a ten",
      "source": "Robotics & Automation",
      "zh": "研究人员开发出由化学反应驱动的可食用机器人"
-    },
-    {
-     "title": "AutoStore reaches 400-site milestone in North America",
-     "link": "https://roboticsandautomationnews.com/2026/12/16/autostore-reaches-400-site-milestone-in-north-america/108818/",
-     "pubDate": "Wed, 16 Dec 2026 23:28:32 +0000",
-     "summary": "AutoStore says it has sold systems for 400 sites across North America, adding 100 to the total in less than 18 months.",
-     "source": "Robotics & Automation",
-     "zh": "AutoStore 在北美的站点数量达到 400 个里程碑"
     },
     {
      "title": "The best of times, the worst of times: robotics investing in 2026",
@@ -656,6 +656,22 @@
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
+     "link": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
+     "pubDate": "Thu, 17 Dec 2026 16:46:38 +0000",
+     "summary": "A driverless Tesla Cybercab left the road in Miami Beach on Wednesday and drove down the Beachwalk, a promenade reserved for pedestrians and cyclists. It only stopped when a cyclist got ahead of it and parked his bike against its hood. Nobody was hurt. But Miami Beach Police now say they’re working ",
+     "source": "Electrek",
+     "zh": "特斯拉 Cyber​​cab 驶入迈阿密海滩行人专用道，被骑自行车的人拦住"
+    },
+    {
+     "title": "Which $30,000 EV gives you the most bang for your buck?",
+     "link": "https://electrek.co/2026/12/17/30000-ev-most-bang-for-your-buck/",
+     "pubDate": "Thu, 17 Dec 2026 16:40:21 +0000",
+     "summary": "You don’t have to spend a fortune to get a good electric car anymore. The Kia EV3 , Chevy Bolt, and Nissan Leaf all make a compelling case starting at around $30,000, but which one gives you the most bang for your buck? more…",
+     "source": "Electrek",
+     "zh": "哪一款 30,000 美元的电动汽车最划算？"
+    },
     {
      "title": "The Fiat Topolino Is A Charming Accessory, Even If It Isn't A Real Car",
      "link": "https://insideevs.com/reviews/819238/fiat-topolino-first-drive-review/",
@@ -775,22 +791,6 @@
      "summary": "The popular convenience store and gas station chain unveiled its latest location, featuring chargers managed by Ionna.",
      "source": "InsideEVs",
      "zh": "娃娃目前拥有超过300个充电站"
-    },
-    {
-     "title": "The verdict is in: Rosenbauer RT electric fire truck SLASHES departmet response times",
-     "link": "https://electrek.co/2026/12/16/the-verdict-is-in-rosenbauer-rt-electric-fire-truck-slashes-departmet-response-times/",
-     "pubDate": "Wed, 16 Dec 2026 23:39:07 +0000",
-     "summary": "Electric fire trucks make a ton of sense: they’re quick, quiet, powerful, and don’t add to the smoke and smog they’re sent to fight. But at airports , emergencies can combine high speeds, volatile fuels, and hundreds of people. In a crisis, response times are everything. Now, the results of a yearlo",
-     "source": "Electrek",
-     "zh": "结论如下：Rosenbauer RT 电动消防车缩短了部门响应时间"
-    },
-    {
-     "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-     "link": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
-     "pubDate": "Wed, 16 Dec 2026 23:10:24 +0000",
-     "summary": "Tesla has suspended service in Round Rock, Texas, just north of Austin, just two weeks after expanding into the area. The suspension comes after a Cybercab crashed into a highway guardrail, in a manner reminiscent of one of the first fatal Autopilot crashes almost a decade ago – though thankfully wi",
-     "source": "Electrek",
-     "zh": "特斯拉在德克萨斯州朗德罗克的 Robotaxi 服务仅两周后发生事故后暂停运营"
     },
     {
      "title": "Rivian Officially Starts Rolling Out Its Answer To Tesla's Full Self-Driving",
@@ -1140,7 +1140,7 @@
      "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
      "link": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/",
      "pubDate": "Thu, 17 Dec 2026 15:21:05 +0000",
-     "summary": "Plus news about Eli Lilly, PeptiDream, Menarini, Beam Therapeutics, Editas, Rezolute, Rainier Acquisition Corp., Climb Bio, Boehringer Ingelheim, OSE Immunotherapeutics and Damora Therapeutics. Zealand Pharma halts Phase 1 obesity trial: The pharmaceutical company has temporarily ...",
+     "summary": "Plus, news about Eli Lilly, PeptiDream, Menarini, Beam Therapeutics, Editas, Rezolute, Rainier Acquisition Corp., Climb Bio, Boehringer Ingelheim, OSE Immunotherapeutics and Damora Therapeutics. Zealand Pharma halts Phase 1 obesity trial: The pharmaceutical company has temporarily ...",
      "source": "Endpoints News",
      "zh": "新西兰停止肥胖试验； Tenaya 停止基因治疗；抗菌药物交易"
     },
@@ -1788,7 +1788,7 @@
      "title": "Howard Lutnick deflects responsibility for the flow of Nvidia chips to China, instead blaming Scott Bessent, US trade rep Jamieson Greer, and agencies like DOD (Alan Rappeport/New York Times)",
      "link": "https://www.techmeme.com/261217/p42#a261217p42",
      "pubDate": "Thu, 17 Dec 2026 11:20:02 -0500",
-     "summary": "Alan Rappeport / New York Times : Howard Lutnick deflects responsibility for the flow of Nvidia chips to China, instead blaming Scott Bessent, US trade rep Jamieson Greer, and agencies like DOD &nbsp; &mdash;&nbsp; Commerce Secretary Howard Lutnick said he expected indictments of Alice Huang, who ha",
+     "summary": "Alan Rappeport / New York Times : Howard Lutnick deflects responsibility for the flow of Nvidia chips to China, instead blaming Scott Bessent, US trade rep Jamieson Greer, and agencies like DOD &nbsp; &mdash;&nbsp; Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was &ldq",
      "source": "Techmeme",
      "zh": "霍华德·卢特尼克 (Howard Lutnick) 推卸了英伟达芯片流向中国的责任，转而指责斯科特·贝森特 (Scott Bessent)、美国贸易代表杰米森·格里尔 (Jamieson Greer) 以及国防部等机构（Alan Rappeport/纽约时报）"
     },
@@ -2017,6 +2017,22 @@
    "total": 7,
    "items": [
     {
+     "title": "Deals: All-time lows hit Google Fitbit Air and Fitbit Edge, Belkin 25W Pixel/Galaxy UltraCharge Dock $43, new Kindle, more",
+     "link": "https://9to5google.com/2026/12/17/deals-google-fitbit-air-fitbit-edge-belkin-dock-kindle/",
+     "pubDate": "Thu, 17 Dec 2026 16:43:31 +0000",
+     "summary": "Today’s 9to5Toys Lunch Break is headlined by some very rare discounts on Google’s 2026 Fitbit releases with the Fitbit Air and Fitbit Edge both now down at Amazon all-time low pricing – we also have even better prices on open-box units below as well. Those deals join the ongoing $100 price drops on ",
+     "source": "9to5Google",
+     "zh": "优惠：Google Fitbit Air 和 Fitbit Edge 降价历史新低、Belkin 25W Pixel/Galaxy UltraCharge Dock 43 美元、新款 Kindle 等"
+    },
+    {
+     "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
+     "link": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+     "pubDate": "Thu, 17 Dec 2026 16:37:24 +0000",
+     "summary": "These things are showing up just about everywhere.",
+     "source": "Engadget",
+     "zh": "警方在失窃的牵引拖车中发现了价值 2 亿美元的 NVIDIA 芯片"
+    },
+    {
      "title": "Deals: Apple Watch Series 12 $100 off, Ceramic $110 off, M5 MacBook Air $999, AirPods, more",
      "link": "https://9to5mac.com/2026/12/17/deals-apple-watch-series-12-macbook-air-airpods/",
      "pubDate": "Thu, 17 Dec 2026 16:37:23 +0000",
@@ -2225,14 +2241,6 @@
      "zh": "荣耀X90 Pro Max开启预购"
     },
     {
-     "title": "The new Apple products and services you can expect in 2027",
-     "link": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
-     "pubDate": "Thu, 17 Dec 2026 13:15:00 +0000",
-     "summary": "In 2026, Apple released its first foldable iPhone, debuted Siri AI and brought OLED to the iPad Mini, among others. Next year looks like it'll be even bigger.",
-     "source": "Engadget",
-     "zh": "2027 年您可以期待的 Apple 新产品和服务"
-    },
-    {
      "title": "Hasselblad’s XCD 65mm F1.7 is the company’s fastest medium format prime",
      "link": "https://www.dpreview.com/news/hasselblad-xcd-65-1p7-e-announcement/",
      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
@@ -2247,14 +2255,6 @@
      "summary": "It’s been over a year since Samsung tested the waters with its Galaxy Z TriFold and despite high consumer demand, the device was discontinued in just under four months. Talks of a successor began circulating back in March and South Korean publication The Elec has now shared a new set of details for ",
      "source": "GSMArena",
      "zh": "报告：Galaxy Z TriFold 2 将带来更短更宽的显示屏"
-    },
-    {
-     "title": "NVIDIA’s rumored Shield TV 2 is a rare product for people, not data centers",
-     "link": "https://9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers/",
-     "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
-     "summary": "Good morning. Today I’m reading, and rereading, this gorgeous and hopeful XKCD comic about the internet’s ability to unite, isolate, and revive people. I’m also drowning in all the scathing Doomsday reviews (and happy, therefore, to have tickets for the better movie ). And, finally, I’m watching MKB",
-     "source": "9to5Google",
-     "zh": "传闻中的 NVIDIA Shield TV 2 对于人们来说是一款罕见的产品，而不是数据中心"
     }
    ]
   },
@@ -2265,20 +2265,100 @@
    "total": 13,
    "items": [
     {
-     "title": "Circle Internet Group climbs 9% amid broad market rally and peer gains",
-     "link": "https://seekingalpha.com/news/4683974-circle-internet-group-climbs-9-percent-amid-broad-market-rally-and-peer-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 11:35:31 -0500",
+     "title": "EquipmentShare.com gains 10% alongside Forbes best-in-state recognition",
+     "link": "https://seekingalpha.com/news/4683977-equipmentshare-com-gains-10-percent-alongside-forbes-best-in-state-recognition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 11:42:16 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Circle Internet Group 因大盘上涨和同行上涨而上涨 9%"
+     "zh": "EquipmentShare.com 上涨 10%，并荣获《福布斯》州最佳奖"
     },
     {
-     "title": "AST SpaceMobile gains 12% amid FirstNet service-readiness progress",
-     "link": "https://seekingalpha.com/news/4683916-ast-spacemobile-gains-12-percent-amid-firstnet-service-readiness-progress?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 11:34:16 -0500",
+     "title": "OIO Group advances 12%, extending recent gains",
+     "link": "https://seekingalpha.com/news/4683957-oio-group-advances-12-percent-extending-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 11:41:27 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "FirstNet 服务准备工作取得进展，AST SpaceMobile 上涨 12%"
+     "zh": "OIO Group 上涨 12%，延续近期涨幅"
+    },
+    {
+     "title": "ERock gains 13% alongside broad market advance",
+     "link": "https://seekingalpha.com/news/4683970-erock-gains-13-percent-alongside-broad-market-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 11:40:56 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ERock 上涨 13%，市场大涨"
+    },
+    {
+     "title": "Apnimed climbs 12%, extending Wednesday's gain",
+     "link": "https://seekingalpha.com/news/4683960-apnimed-climbs-12-extending-wednesdays-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 11:40:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Apnimed 上涨 12%，延续周三涨幅"
+    },
+    {
+     "title": "Senseonics Holdings advances 10% as recent losses reverse",
+     "link": "https://seekingalpha.com/news/4683955-senseonics-holdings-advances-10-percent-as-recent-losses-reverse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 11:40:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Senseonics Holdings 上涨 10%，扭转近期跌势"
+    },
+    {
+     "title": "Accelevation Holdings advances 12% as broader market climbs",
+     "link": "https://seekingalpha.com/news/4683959-accelevation-holdings-advances-12-percent-as-broader-market-climbs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 11:39:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "随着大盘上涨，Acceleration Holdings 上涨 12%"
+    },
+    {
+     "title": "市场加大对英国央行加息的押注；倾向于认为明年将有三次25个基点的加息",
+     "link": "https://finance.eastmoney.com/news/1351,202612183958300312.html",
+     "pubDate": "Fri, 18 Dec 2026 00:37:17 +0800",
+     "summary": "市场加大对英国央行加息的押注；倾向于认为明年将有三次25个基点的加息。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "市场加大对英国央行加息的押注；倾向于认为明年将有三次25个基点的加息"
+    },
+    {
+     "title": "普京说欧洲渲染“俄罗斯威胁”旨在掩盖自身发展问题",
+     "link": "https://finance.eastmoney.com/news/1351,202612183958299635.html",
+     "pubDate": "Fri, 18 Dec 2026 00:36:03 +0800",
+     "summary": "俄罗斯总统普京17日在首都莫斯科说，欧洲渲染“俄罗斯威胁”论调旨在掩盖其自身发展问题。 普京当天在出席俄国防部部务会扩大会议时说，欧洲精英渲染“俄罗斯威胁”论调，只是为了将其自身造成的本国发展问题归咎于俄罗斯，转嫁本国民众对这些问题的不满。欧洲国家持续推行遏制俄罗斯的政策，“这是对俄采取的侵略性行动”。 普京说，北约发展军事设施以及在俄边境附近部署打击性武器已经成为一种系统性行为，北约官方文件更是明确将俄列为长期威胁。俄罗斯充分认识到自身面临的外部威胁，将继续增强陆军和海军力量。他还说，俄武装部队人数的增加是对北约扩张的回应。 谈及俄武装 力量发展 问题时，普京说，俄武装部队的军事化转型必须加",
+     "source": "东方财富股票",
+     "zh": "普京说欧洲渲染“俄罗斯威胁”旨在掩盖自身发展问题"
+    },
+    {
+     "title": "美国至12月17日8周国债竞拍-投标倍数 2.81，前值2.53",
+     "link": "https://finance.eastmoney.com/news/1351,202612183958301583.html",
+     "pubDate": "Fri, 18 Dec 2026 00:35:18 +0800",
+     "summary": "美国至12月17日8周国债竞拍-投标倍数 2.81，前值2.53。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国至12月17日8周国债竞拍-投标倍数 2.81，前值2.53"
+    },
+    {
+     "title": "美国至12月17日8周国债竞拍-得标利率 4.245%，前值4.20%",
+     "link": "https://finance.eastmoney.com/news/1351,202612183958301410.html",
+     "pubDate": "Fri, 18 Dec 2026 00:35:18 +0800",
+     "summary": "美国至12月17日8周国债竞拍-得标利率 4.245%，前值4.20%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国至12月17日8周国债竞拍-得标利率 4.245%，前值4.20%"
+    },
+    {
+     "title": "美国参议院扫清最后程序障碍，即将就农业法案通过进行表决",
+     "link": "https://finance.eastmoney.com/news/1351,202612183958301029.html",
+     "pubDate": "Fri, 18 Dec 2026 00:35:18 +0800",
+     "summary": "美国参议院扫清最后程序障碍，即将就农业法案通过进行表决。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国参议院扫清最后程序障碍，即将就农业法案通过进行表决"
+    },
+    {
+     "title": "美国商务部长卢特尼克：如果英伟达(NVDA.O)未能履行“了解你的客户”义务，将面临民事责任",
+     "link": "https://stock.eastmoney.com/news/1611,202612183958301115.html",
+     "pubDate": "Fri, 18 Dec 2026 00:35:17 +0800",
+     "summary": "美国商务部长卢特尼克：如果 英伟达 (NVDA.O)未能履行“了解你的客户”义务，将面临民事责任。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国商务部长卢特尼克：如果英伟达(NVDA.O)未能履行“了解你的客户”义务，将面临民事责任"
     },
     {
      "title": "House votes to override Trump veto of Epstein files bill",
@@ -2287,38 +2367,6 @@
      "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
      "source": "CNBC",
      "zh": "众议院投票推翻特朗普对爱泼斯坦文件法案的否决"
-    },
-    {
-     "title": "ECB officials leave door open to further rate hikes - report",
-     "link": "https://seekingalpha.com/news/4683950-ecb-officials-leave-door-open-to-further-rate-hikes---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 11:30:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "报告称欧洲央行官员为进一步加息敞开大门"
-    },
-    {
-     "title": "Iambic rallies as Takeda deal triggers $4M milestone payment",
-     "link": "https://seekingalpha.com/news/4683953-iambic-jumps-takeda-deal-triggers-4m-payment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 11:30:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "武田 (Takeda) 交易触发 400 万美元里程碑付款，Iambic 上涨"
-    },
-    {
-     "title": "Tech sector on track for biggest two-day gain since April 2025",
-     "link": "https://seekingalpha.com/news/4683952-tech-sector-on-track-for-biggest-two-day-gain-since-april-2025?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 11:30:17 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "科技股有望创 2025 年 4 月以来最大两日涨幅"
-    },
-    {
-     "title": "General Mills, Hormel Foods among worst momentum-rated consumer staples, down 34%, 21% YTD",
-     "link": "https://seekingalpha.com/news/4683182-general-mills-hormel-foods-among-worst-momentum-rated-consumer-staples-down-34-21-ytd?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 11:30:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "通用磨坊 (General Mills) 和荷美尔食品 (Hormel Foods) 是必需消费品势头最差的公司，年初至今分别下跌 34% 和 21%"
     },
     {
      "title": "72年来首次！美国净国际移民人数转负，人口增速创历史新低",
@@ -2455,54 +2503,6 @@
      "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making inflation worse.",
      "source": "MarketWatch",
      "zh": "人工智能的繁荣正在以有记录以来最快的速度推高美国关键进口产品的成本"
-    },
-    {
-     "title": "美国商务部长卢特尼克：不认为黄仁勋应被起诉",
-     "link": "https://stock.eastmoney.com/news/1611,202612173958290578.html",
-     "pubDate": "Thu, 17 Dec 2026 23:54:11 +0800",
-     "summary": "美国商务部长卢特尼克：不认为黄仁勋应被起诉。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国商务部长卢特尼克：不认为黄仁勋应被起诉"
-    },
-    {
-     "title": "Revolut launches credit cards in the UK",
-     "link": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Thu, 17 Dec 2026 15:53:00 GMT",
-     "summary": "Revolut has launched its first credit cards in the UK as it continues its assault on traditional high street lenders.",
-     "source": "Finextra",
-     "zh": "Revolut 在英国推出信用卡"
-    },
-    {
-     "title": "美联储哈马克预计明年还需加息数次 古尔斯比警告AI热潮推高通胀",
-     "link": "https://stock.eastmoney.com/news/11722,202612173958288530.html",
-     "pubDate": "Thu, 17 Dec 2026 23:51:14 +0800",
-     "summary": "周四（12月17日），克利夫兰联储主席贝丝·哈马克（Beth Hammack）表示，为遏制持续高企的通胀，美联储明年可能还需要加息几次。 同日，芝加哥联储主席奥斯坦·古尔斯比（Austan Goolsbee）也对通胀前景表达了担忧。他尤其担心， 人工智能 （AI）基础设施建设热潮带来的通胀压力可能正在向经济其他领域蔓延。 近六年来，美国通胀率一直高于美联储设定的2%目标。今年以来，通胀压力进一步扩散。 上周，联邦公开市场委员会（FOMC）一致决定将联邦基金利率目标区间上调25个基点至4%至4.25%，这是美联储继今年9月之后的第二次加息。 会后公布的利率点阵图显示，按美联储官员的预测中值计算，",
-     "source": "东方财富股票",
-     "zh": "美联储哈马克预计明年还需加息数次 古尔斯比警告AI热潮推高通胀"
-    },
-    {
-     "title": "30万级SUV市场标杆之争：大空间不再是唯一答案，体验才是新战场",
-     "link": "https://finance.eastmoney.com/news/11219,202612173958288432.html",
-     "pubDate": "Thu, 17 Dec 2026 23:50:02 +0800",
-     "summary": "问界新M7又站到了新的产品周期节点上。新车售价 28.98万元起 ，首销权益至高32000元，大幅增配降价带着诚意而来。 这个拥有超48万累计交付量的车型，曾是国民 新能源 SUV的代表作。 问界M7贡献了问界近四成交付量，至今仍是问界与鸿蒙智行体系内交付量最大的单一车型。 “问界是鸿蒙智行第一个合作伙伴，到今天，问界品牌累计交付已超126万辆，问界M7累计交付超48万辆。”华为常务董事、产品投资评审委员会主任、终端BG董事长余承东在问界新M7发布会上说。 家庭市场一直是中国SUV最重要的销量场景之一。对多数家庭来说，一辆车要承担通勤、接送孩子、采购和节假日满载出行等需求，空间、舒适、续航与智",
-     "source": "东方财富股票",
-     "zh": "30万级SUV市场标杆之争：大空间不再是唯一答案，体验才是新战场"
-    },
-    {
-     "title": "冯德莱恩：由于塞尔维亚已实施必要改革，欧盟将于1月份向其发放2.25亿欧元资金",
-     "link": "https://finance.eastmoney.com/news/1351,202612173958290256.html",
-     "pubDate": "Thu, 17 Dec 2026 23:49:45 +0800",
-     "summary": "欧盟委员会主席冯德莱恩：由于塞尔维亚已实施必要改革，欧盟将于1月份向其发放2.25亿欧元资金。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "冯德莱恩：由于塞尔维亚已实施必要改革，欧盟将于1月份向其发放2.25亿欧元资金"
-    },
-    {
-     "title": "智利环境监管机构表示，英美资源集团的事故不会对民众健康或灌溉造成风险",
-     "link": "https://finance.eastmoney.com/news/1351,202612173958289768.html",
-     "pubDate": "Thu, 17 Dec 2026 23:48:40 +0800",
-     "summary": "智利环境监管机构表示，英美资源集团的事故不会对民众健康或灌溉造成风险。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "智利环境监管机构表示，英美资源集团的事故不会对民众健康或灌溉造成风险"
     }
    ]
   },
