@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/18 00:48:59",
+ "generated_at": "2026/12/18 00:53:08",
  "recent_days": 7,
  "industries": [
   {
@@ -262,7 +262,7 @@
      "pubDate": "Thu, 17 Dec 2026 16:00:11 +0000",
      "summary": "In SemiWiki’s panel on whether AI is ready to transform pre-silicon modeling, engineers and toolmakers described how they are using it to build and test virtual representations of chips before fabrication. Teams at AMD and Samsung are using AI to produce models earlier, explore more design options, ",
      "source": "SemiWiki",
-     "zh": "在第一块芯片问世之前，人工智能对芯片设计意味着什么"
+     "zh": "在第一颗芯片问世之前，人工智能对芯片设计意味着什么"
     },
     {
      "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
@@ -302,7 +302,7 @@
      "pubDate": "Thu, 17 Dec 2026 14:21:23 +0000",
      "summary": "There was once a tech CEO who, in his 15 year tenure, presided over a rise in the company’s market cap of over $4.5 trillion. It represented an increase in […] The post Fable: The CEO Who Created Value appeared first on Electronics Weekly .",
      "source": "Electronics Weekly",
-     "zh": "寓言：创造价值的CEO"
+     "zh": "寓言：创造价值的首席执行官"
     },
     {
      "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
@@ -366,7 +366,7 @@
      "pubDate": "Thu, 17 Dec 2026 13:12:12 GMT",
      "summary": "Foxconn has fired employees accused of stealing customer products from an AI server plant run by its subsidiary Ingrasys Technology in northern Taiwan. The company said it reported the case to police as soon as it discovered the problem.",
      "source": "DIGITIMES",
-     "zh": "富士康因涉嫌盗窃人工智能产品（据报道英伟达芯片）而解雇工人"
+     "zh": "富士康因涉嫌盗窃人工智能产品（据报道称英伟达芯片）而解雇工人"
     },
     {
      "title": "Infineon launches next-gen medium-voltage GaN portfolio",
@@ -646,7 +646,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:52:24 +0000",
      "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-r",
      "source": "Robohub",
-     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian 合作"
+     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian"
     }
    ]
   },
@@ -782,7 +782,7 @@
      "pubDate": "Thu, 17 Dec 2026 08:28:34 +0000",
      "summary": "The Denza Z completed a lap of the Nürburgring Nordschleife in 6:50.964, beating the Porsche Taycan Turbo GT by 4.569 seconds. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "比亚迪腾势Z从保时捷手中夺回纽博格林量产电动车圈速记录"
+     "zh": "比亚迪腾势Z从保时捷手中夺回纽博格林量产电动车圈速纪录"
     },
     {
      "title": "Wawa Now Has More Than 300 Charging Stations",
@@ -982,7 +982,7 @@
      "pubDate": "Thu, 17 Dec 2026 13:12:04 +0000",
      "summary": "Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December).",
      "source": "Energy Storage News",
-     "zh": "Statkraft 和 Verano 推进智利太阳能+储能项目，拥有 1GWh BESS 容量"
+     "zh": "Statkraft 和 Verano 推进智利太阳能加储能项目，拥有 1GWh BESS 容量"
     },
     {
      "title": "US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031",
@@ -1006,7 +1006,7 @@
      "pubDate": "Thu, 17 Dec 2026 12:43:10 +0000",
      "summary": "As renewable energy penetration increases, industrial infrastructure may need to be designed around a new paradigm: shifting electricity consumption rather than storing electricity itself. From desalination plants to cold storage and industrial heat, demand-side flexibility could become a key driver",
      "source": "pv magazine",
-     "zh": "如果我们储存水、冷和热而不是电会怎么样？"
+     "zh": "如果我们储存水、冷和热而不是电会怎样？"
     },
     {
      "title": "Developer Arevon raises US$566 million for in-construction California BESS project",
@@ -1198,7 +1198,7 @@
      "pubDate": "Thu, 17 Dec 2026 12:00:46 +0000",
      "summary": "While Poplar Therapeutics shut down less than 12 months after extending its Series A, some of the main executives behind that startup have quickly reunited in a new venture ...",
      "source": "Endpoints News",
-     "zh": "Airfield 斥资 2.85 亿美元推出了来自中国的 TSLPxIL-33 双特异性药物，Chip Baird 掌舵"
+     "zh": "Airfield 斥资 2.85 亿美元推出了来自中国的 TSLPxIL-33 双特异性药物，由 Chip Baird 掌舵"
     },
     {
      "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
@@ -1574,7 +1574,7 @@
      "pubDate": "Thu, 17 Dec 2026 10:01:11 -0500",
      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
      "source": "BleepingComputer",
-     "zh": "NemesIIS 漏洞利用：从侦察到勒索软件"
+     "zh": "NemesIIS 利用：从侦察到勒索软件"
     },
     {
      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
@@ -1950,7 +1950,7 @@
      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
      "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
      "source": "TechCrunch",
-     "zh": "Crux 筹集了 1 亿美元的 C 轮融资，为人工智能建设提供资金支持"
+     "zh": "Crux 筹集了 1 亿美元的 C 轮资金，为人工智能建设提供资金支持"
     },
     {
      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
@@ -2038,7 +2038,7 @@
      "pubDate": "Thu, 17 Dec 2026 16:37:23 +0000",
      "summary": "Joining the ongoing $179 low, MacBook Neo from $629 , and Apple’s latest AirTag 2 from $19 each. Everything else awaits below. more…",
      "source": "9to5Mac",
-     "zh": "优惠：Apple Watch Series 12 立减 100 美元，Ceramic 立减 110 美元，M5 MacBook Air 立减 999 美元，AirPods 等"
+     "zh": "特惠：Apple Watch Series 12 立减 100 美元，Ceramic 立减 110 美元，M5 MacBook Air 立减 999 美元，AirPods 等"
     },
     {
      "title": "Google opens sign-ups to try out future Googlebook features in new beta program",
@@ -2265,52 +2265,76 @@
    "total": 13,
    "items": [
     {
-     "title": "EquipmentShare.com gains 10% alongside Forbes best-in-state recognition",
-     "link": "https://seekingalpha.com/news/4683977-equipmentshare-com-gains-10-percent-alongside-forbes-best-in-state-recognition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 11:42:16 -0500",
+     "title": "COMPASS Pathways gains 14% amid planned VA therapy donation",
+     "link": "https://seekingalpha.com/news/4683965-compass-pathways-gains-14-percent-amid-planned-va-therapy-donation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 11:48:57 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "EquipmentShare.com 上涨 10%，并荣获《福布斯》州最佳奖"
+     "zh": "COMPASS Pathways 因计划 VA 治疗捐赠而上涨 14%"
     },
     {
-     "title": "OIO Group advances 12%, extending recent gains",
-     "link": "https://seekingalpha.com/news/4683957-oio-group-advances-12-percent-extending-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 11:41:27 -0500",
+     "title": "Lucky Strike Entertainment climbs 8% amid broad market gains",
+     "link": "https://seekingalpha.com/news/4683964-lucky-strike-entertainment-climbs-8-percent-amid-broad-market-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 11:48:22 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "OIO Group 上涨 12%，延续近期涨幅"
+     "zh": "Lucky Strike Entertainment 股价大涨 8%"
     },
     {
-     "title": "ERock gains 13% alongside broad market advance",
-     "link": "https://seekingalpha.com/news/4683970-erock-gains-13-percent-alongside-broad-market-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 11:40:56 -0500",
+     "title": "Aeva Technologies gains 10% alongside CES 2027 LiDAR showcase announcement",
+     "link": "https://seekingalpha.com/news/4683956-aeva-technologies-gains-10-percent-alongside-ces-2027-lidar-showcase-announcement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 11:47:40 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "ERock 上涨 13%，市场大涨"
+     "zh": "Aeva Technologies 在 CES 2027 LiDAR 展示发布会上股价上涨 10%"
     },
     {
-     "title": "Apnimed climbs 12%, extending Wednesday's gain",
-     "link": "https://seekingalpha.com/news/4683960-apnimed-climbs-12-extending-wednesdays-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 11:40:28 -0500",
+     "title": "Nasdaq upgraded to Buy equivalent at KBW",
+     "link": "https://seekingalpha.com/news/4683983-nasdaq-upgraded-to-buy-equivalent-at-kbw?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 11:47:36 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Apnimed 上涨 12%，延续周三涨幅"
+     "zh": "纳斯达克指数上调至买入等值价格 KBW"
     },
     {
-     "title": "Senseonics Holdings advances 10% as recent losses reverse",
-     "link": "https://seekingalpha.com/news/4683955-senseonics-holdings-advances-10-percent-as-recent-losses-reverse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 11:40:22 -0500",
+     "title": "IREN gains 12% alongside launch of first managed-services capacity",
+     "link": "https://seekingalpha.com/news/4683978-iren-gains-12-percent-alongside-launch-of-first-managed-services-capacity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 11:46:58 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Senseonics Holdings 上涨 10%，扭转近期跌势"
+     "zh": "随着首个托管服务能力的推出，IREN 上涨 12%"
     },
     {
-     "title": "Accelevation Holdings advances 12% as broader market climbs",
-     "link": "https://seekingalpha.com/news/4683959-accelevation-holdings-advances-12-percent-as-broader-market-climbs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 17 Dec 2026 11:39:41 -0500",
+     "title": "BKV Corporation advances 10% amid $300 million Banpu North America investment",
+     "link": "https://seekingalpha.com/news/4683976-bkv-corporation-advances-10-percent-amid-300-million-banpu-north-america-investment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 17 Dec 2026 11:46:15 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "随着大盘上涨，Acceleration Holdings 上涨 12%"
+     "zh": "BKV Corporation 在 Banpu North America 的 3 亿美元投资中上涨 10%"
+    },
+    {
+     "title": "美国商务部长卢特尼克：从未与英伟达(NVDA.O)CEO黄仁勋讨论过商务部调查事宜",
+     "link": "https://stock.eastmoney.com/news/1611,202612183958301711.html",
+     "pubDate": "Fri, 18 Dec 2026 00:41:17 +0800",
+     "summary": "美国商务部长卢特尼克：从未与 英伟达 (NVDA.O)CEO黄仁勋讨论过商务部调查事宜。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国商务部长卢特尼克：从未与英伟达(NVDA.O)CEO黄仁勋讨论过商务部调查事宜"
+    },
+    {
+     "title": "美国联邦通信委员会投票决定放宽地方电视台和广播电台的所有权限制",
+     "link": "https://finance.eastmoney.com/news/1351,202612183958301838.html",
+     "pubDate": "Fri, 18 Dec 2026 00:39:17 +0800",
+     "summary": "美国联邦 通信 委员会投票决定放宽地方电视台和广播电台的所有权限制。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国联邦通信委员会投票决定放宽地方电视台和广播电台的所有权限制"
+    },
+    {
+     "title": "沙特领导的联军：拦截并摧毁了也门胡塞武装向利雅得省发射的两架无人机",
+     "link": "https://finance.eastmoney.com/news/1351,202612183958301652.html",
+     "pubDate": "Fri, 18 Dec 2026 00:39:17 +0800",
+     "summary": "沙特领导的联军：拦截并摧毁了也门胡塞武装向利雅得省发射的两架 无人机 。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "沙特领导的联军：拦截并摧毁了也门胡塞武装向利雅得省发射的两架无人机"
     },
     {
      "title": "市场加大对英国央行加息的押注；倾向于认为明年将有三次25个基点的加息",
@@ -2321,44 +2345,28 @@
      "zh": "市场加大对英国央行加息的押注；倾向于认为明年将有三次25个基点的加息"
     },
     {
-     "title": "普京说欧洲渲染“俄罗斯威胁”旨在掩盖自身发展问题",
-     "link": "https://finance.eastmoney.com/news/1351,202612183958299635.html",
-     "pubDate": "Fri, 18 Dec 2026 00:36:03 +0800",
-     "summary": "俄罗斯总统普京17日在首都莫斯科说，欧洲渲染“俄罗斯威胁”论调旨在掩盖其自身发展问题。 普京当天在出席俄国防部部务会扩大会议时说，欧洲精英渲染“俄罗斯威胁”论调，只是为了将其自身造成的本国发展问题归咎于俄罗斯，转嫁本国民众对这些问题的不满。欧洲国家持续推行遏制俄罗斯的政策，“这是对俄采取的侵略性行动”。 普京说，北约发展军事设施以及在俄边境附近部署打击性武器已经成为一种系统性行为，北约官方文件更是明确将俄列为长期威胁。俄罗斯充分认识到自身面临的外部威胁，将继续增强陆军和海军力量。他还说，俄武装部队人数的增加是对北约扩张的回应。 谈及俄武装 力量发展 问题时，普京说，俄武装部队的军事化转型必须加",
+     "title": "得州电网拟将数据中心接入审查推迟至明年4月启动 涉及逾百吉瓦项目",
+     "link": "https://finance.eastmoney.com/news/1355,202612183958302478.html",
+     "pubDate": "Fri, 18 Dec 2026 00:36:47 +0800",
+     "summary": "得州 数据中心 的并网等待期可能再延长约半年。当地电网运营商拟将 136个大型用电项目 的研究推迟至2027年4月启动，届时主张限制 数据中心 扩张的新州长已经上任。 据媒体当地时间2026年12月16日报道，得州 电力 可靠性委员会（ERCOT）提议，2027年4月再开始审查申请并网的 数据中心 。部分项目进度可能因此推迟数月。 该时间表尚未最终敲定，仍需得州 公用事业 监管机构同意。 ERCOT向监管机构提交的文件显示，审查结果预计于2027年10月公布，开发商届时才能知道项目多快可以接入电网。按照此前的目标，审查本应最晚于2027年4月完成。 136个项目待审，用电需求达107.3吉瓦 ",
      "source": "东方财富股票",
-     "zh": "普京说欧洲渲染“俄罗斯威胁”旨在掩盖自身发展问题"
+     "zh": "得州电网拟将数据中心接入审查推迟至明年4月启动 涉及逾百吉瓦项目"
     },
     {
-     "title": "美国至12月17日8周国债竞拍-投标倍数 2.81，前值2.53",
-     "link": "https://finance.eastmoney.com/news/1351,202612183958301583.html",
-     "pubDate": "Fri, 18 Dec 2026 00:35:18 +0800",
-     "summary": "美国至12月17日8周国债竞拍-投标倍数 2.81，前值2.53。 （文章来源：金十数据快讯）",
+     "title": "300427，连续六年财务造假，公司及多名高管被提起公诉",
+     "link": "https://finance.eastmoney.com/news/11215,202612183958302191.html",
+     "pubDate": "Fri, 18 Dec 2026 00:36:15 +0800",
+     "summary": "红相股份 （300427.SZ，股价5.23元）及其实际控制人、前高管涉嫌刑事犯罪一案有了最新司法进展。2026年12月17日， 红相股份 发布公告称，公司收到福建省厦门市人民检察院出具的《起诉书》，公司及杨成（时任上市公司董事长、总经理）等4名当事人被依法提起公诉。 检察机关认为， 红相股份 连续六年披露含有虚假财务会计报告的年报，且在发行文件中编造重大虚假内容。 公告称，目前该案件处于公诉起诉阶段，尚未开庭审理，最终判决结果仍存在不确定性。 检方指控 红相股份 原董事长杨成为主犯 根据公告披露的诉讼信息，本案由厦门市公安局侦查终结。公安机关于2026年5月29日将案件移送福建省厦门市人民检",
      "source": "东方财富股票",
-     "zh": "美国至12月17日8周国债竞拍-投标倍数 2.81，前值2.53"
+     "zh": "300427，连续六年财务造假，公司及多名高管被提起公诉"
     },
     {
-     "title": "美国至12月17日8周国债竞拍-得标利率 4.245%，前值4.20%",
-     "link": "https://finance.eastmoney.com/news/1351,202612183958301410.html",
-     "pubDate": "Fri, 18 Dec 2026 00:35:18 +0800",
-     "summary": "美国至12月17日8周国债竞拍-得标利率 4.245%，前值4.20%。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国至12月17日8周国债竞拍-得标利率 4.245%，前值4.20%"
-    },
-    {
-     "title": "美国参议院扫清最后程序障碍，即将就农业法案通过进行表决",
-     "link": "https://finance.eastmoney.com/news/1351,202612183958301029.html",
-     "pubDate": "Fri, 18 Dec 2026 00:35:18 +0800",
-     "summary": "美国参议院扫清最后程序障碍，即将就农业法案通过进行表决。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国参议院扫清最后程序障碍，即将就农业法案通过进行表决"
-    },
-    {
-     "title": "美国商务部长卢特尼克：如果英伟达(NVDA.O)未能履行“了解你的客户”义务，将面临民事责任",
-     "link": "https://stock.eastmoney.com/news/1611,202612183958301115.html",
-     "pubDate": "Fri, 18 Dec 2026 00:35:17 +0800",
-     "summary": "美国商务部长卢特尼克：如果 英伟达 (NVDA.O)未能履行“了解你的客户”义务，将面临民事责任。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国商务部长卢特尼克：如果英伟达(NVDA.O)未能履行“了解你的客户”义务，将面临民事责任"
+     "title": "美股三大指数集体上涨 纳指涨超3% 费城半导体指数涨超6% 英伟达涨超9%",
+     "link": "https://finance.eastmoney.com/news/1345,202612173958243956.html",
+     "pubDate": "Fri, 18 Dec 2026 00:35:14 +0800",
+     "summary": "美东时间周四，美股三大指数集体上涨，截至发稿，道琼斯指数涨1.82%， 纳斯达克 综合 指数 涨3.51%， 标普500指数 涨2.66%。 芯片股走强，费城 半导体 指数涨超6%，ARM涨超11%， 英伟达 涨超9%，AMD、 希捷科技 、 西部数据 涨超8%， 拉姆研究 、 应用材料 涨超6%， 台积电 涨超5%， 阿斯麦 、 闪迪 涨超4%。 美股AI 云计算 公司走强，IREN涨超11%，Nebius、CoreWeave涨超10%， 甲骨文 涨超6%。 其他个股方面，Wolfspeed涨超36%，公司与美光宣布一项总额6亿美元的战略合作。Moderna涨超25%，其与默克合作公布的膀胱",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数集体上涨 纳指涨超3% 费城半导体指数涨超6% 英伟达涨超9%"
     },
     {
      "title": "House votes to override Trump veto of Epstein files bill",
@@ -2414,7 +2422,7 @@
      "pubDate": "Thu, 17 Dec 2026 16:17:21 GMT",
      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
      "source": "CNBC",
-     "zh": "查尔斯·施瓦布 (Charles Schwab) 表示 Thinkorswim 中断是由于网络安全审查期间发现的可疑活动造成的"
+     "zh": "嘉信理财 (Charles Schwab) 表示 Thinkorswim 中断是由于网络安全审查期间发现的可疑活动造成的"
     },
     {
      "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
@@ -2430,7 +2438,7 @@
      "pubDate": "Thu, 17 Dec 2026 16:04:38 GMT",
      "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
      "source": "CNBC",
-     "zh": "伊朗升级对中东油轮的袭击 油价飙升3%"
+     "zh": "伊朗升级袭击中东油轮 油价飙升3%"
     },
     {
      "title": "House votes to override Trump’s veto of Epstein bill",
@@ -2495,14 +2503,6 @@
      "summary": "作者 | 周智宇 2026年极氪省掉了不少新车的线下发布会，7月末极氪9X五座版就是一张海报直接上市。但12月17日晚，极氪还是把发布会开到了上海“世界会客厅”。 当晚上市的焕新极氪009光辉系列有三个版本，入门版79.9万元，典藏版89.9万元，全球限量99台、中国内地市场限量发售66台的敦煌限定版定价139.9万元。普通版计划于2027年1月开启交付，典藏版和敦煌限定版预计于2月陆续交付。极氪还首次发布了独立的“光辉”徽标，对标奔驰-迈巴赫。 今年8月5日，鸿蒙智行与江淮汽车联合打造的尊界V800上市，顶配指导价101.6万元，先于极氪把国产MPV的内地原厂指导价拉破百万。139.9万元的",
      "source": "华尔街见闻",
      "zh": "卖到139.9万，极氪从尊界手里抢走“最贵国产MPV”"
-    },
-    {
-     "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-     "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-     "pubDate": "Thu, 17 Dec 2026 15:57:00 GMT",
-     "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making inflation worse.",
-     "source": "MarketWatch",
-     "zh": "人工智能的繁荣正在以有记录以来最快的速度推高美国关键进口产品的成本"
     }
    ]
   },
