@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 01:49:11",
+ "generated_at": "2026/12/19 01:50:57",
  "recent_days": 7,
  "industries": [
   {
@@ -42,12 +42,28 @@ window.INDUSTRY_DATA = {
      "zh": "Google DeepMind 发布用于生物医学嵌入模型的 EmbeddingGemma"
     },
     {
+     "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+     "link": "https://www.qbitai.com/2026/12/517984.html",
+     "pubDate": "Fri, 18 Dec 2026 14:40:25 +0000",
+     "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+     "source": "量子位",
+     "zh": "创造奇迹！腾势Z量产电车纽北圈速第一"
+    },
+    {
      "title": "我LibTV里拷打Seedance 2.6：机器人在新模型加持下也学会演戏了",
      "link": "https://zhidx.com/p/621895.html",
      "pubDate": "Fri, 18 Dec 2026 22:00:34 +0800",
      "summary": "智东西 作者 | 毕伟豪 编辑｜漠影 最近， 视频生成模型战场简直可以用惨烈来形容 。从画质、运镜到动作表现等等，各家可谓八仙过海，各显神通。 今天，LibTV正式上线字节跳动最新一代视频生成模型Seedance 2.6。这一次，字节选择了两个有些刁钻、却直接决定影视作品质量的突破方向—— 演技和导演能力 。 话不多说，先来看一段视频。我们 没有给出详细的分镜和表演指令 ，仅仅提供了剧情，剩下的都交给模型自由发挥。 除夕夜，一名留在消防站值班的年轻消防员，意外吃到了妈妈亲手包的饺子。 类似的内容，或许我们在短视频平台上已经刷到过无数次了，但几乎每一次都会被不同的人和相同的情节所感动， 因为足够",
      "source": "智东西",
      "zh": "我LibTV里拷打Seedance 2.6：机器人在新模型加持下也学会演戏了"
+    },
+    {
+     "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+     "link": "https://www.qbitai.com/2026/12/517972.html",
+     "pubDate": "Fri, 18 Dec 2026 13:33:17 +0000",
+     "summary": "大Bench理论是对的",
+     "source": "量子位",
+     "zh": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创"
     },
     {
      "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
@@ -72,6 +88,30 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 云鹏 编辑 | 心缘 智东西12月18日广州现场报道，今日，TCL召开全球技术创新大会（TIC 2026）。TCL科技CEO王成先报了一组数据：过去三年， AI在企业应用里累计给TCL带来约25亿元收益。 目前全集团跑着超 1万个智能体， 年Token调用量突破 14万亿， 超500名员工进入AI业务流程认证，认证 AI人才约2000人。 ▲TCL科技CEO王成 同期披露的研发投入是近五年累计 750亿元， 全球设有 50家研发中心、 超 2万名研发 人员，累计 专利申请超13万件， 其中PCT专利2万件、量子点专利3482件。 相比11月已亮相的星智大模型4.0、显示研发“",
      "source": "智东西",
      "zh": "1万个Agent上岗！AI三年创收25亿，年Token调用量超14万亿，TCL晒出AI成绩单"
+    },
+    {
+     "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+     "link": "https://www.qbitai.com/2026/12/517873.html",
+     "pubDate": "Fri, 18 Dec 2026 09:38:37 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞"
+    },
+    {
+     "title": "对话陈安妮：搞破产了都要做仿生Agent",
+     "link": "https://www.qbitai.com/2026/12/517876.html",
+     "pubDate": "Fri, 18 Dec 2026 09:38:27 +0000",
+     "summary": "Livo要做仿生大脑。",
+     "source": "量子位",
+     "zh": "对话陈安妮：搞破产了都要做仿生Agent"
+    },
+    {
+     "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+     "link": "https://www.qbitai.com/2026/12/517864.html",
+     "pubDate": "Fri, 18 Dec 2026 09:32:41 +0000",
+     "summary": "还是算力的问题",
+     "source": "量子位",
+     "zh": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权"
     },
     {
      "title": "穆拉蒂发新模型：能听出空气里的“尴尬”，边聊边生成网页",
@@ -208,46 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！"
-    },
-    {
-     "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
-     "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
-     "pubDate": "Fri, 18 Dec 2026 02:26:21 +0000",
-     "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises ap",
-     "source": "MarkTechPost",
-     "zh": "CopilotKit 发布 OpenBot：企业的免费 G​​rok Bot 替代品"
-    },
-    {
-     "title": "Thinking Machines launches its real-time AI model in limited preview",
-     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-     "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
-     "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-     "source": "TechCrunch AI",
-     "zh": "Thinking Machines 在有限预览版中推出了实时人工智能模型"
-    },
-    {
-     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-     "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-     "pubDate": "Fri, 18 Dec 2026 01:02:00 +0000",
-     "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-     "source": "TechCrunch AI",
-     "zh": "印度深层次的科技野心与其风险投资公司的风险偏好相冲突"
-    },
-    {
-     "title": "Market beyond your means",
-     "link": "https://openai.com/index/market-beyond-your-means",
-     "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-     "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-     "source": "OpenAI",
-     "zh": "市场超出你的能力"
-    },
-    {
-     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-     "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-     "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码"
     }
    ]
   },
@@ -402,14 +402,6 @@ window.INDUSTRY_DATA = {
      "zh": "Innexis ANA 现已在 Google Cloud 上运行"
     },
     {
-     "title": "The Backside of Future Chips Will Do More Than Deliver Power",
-     "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
-     "pubDate": "Thu, 17 Dec 2026 19:26:05 +0000",
-     "summary": "Today’s chips are getting congested. So why not flip the wafer over, and double the available area? This week at the IEEE International Electron Devices Meeting in San Francisco, researchers discussed early research that shows the potential of this promising idea. For the past year, Intel Foundry ha",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "未来芯片的背面将不仅仅提供电力"
-    },
-    {
      "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
      "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
      "pubDate": "Thu, 17 Dec 2026 19:10:12 +0000",
@@ -458,14 +450,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nordic 融入边缘人工智能的无声革命"
     },
     {
-     "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
-     "link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
-     "pubDate": "Thu, 17 Dec 2026 15:05:16 GMT",
-     "summary": "How ChipBook data led us to Tesla's Fort Bend and SpaceX's Bastrop solar fabs, why the tools arrived years early, the HJT and TOPCon split, and what 2,102 crystal pullers mean in gigawatts and land",
-     "source": "SemiAnalysis",
-     "zh": "我们信任的锭：马斯克迈向美国太阳能霸主地位"
-    },
-    {
      "title": "De-Risk Electronics Design with Material Characterization",
      "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
@@ -496,6 +480,22 @@ window.INDUSTRY_DATA = {
      "summary": "TrendForce’s latest smartphone industry research indicates that low-cost memory inventories were largely depleted in third-quarter 2026, while memory contract prices continued to climb. Against this backdrop, global smartphone production fell to 263 million units, down about 4.5% quarter-on-quarter ",
      "source": "Semiconductor Today",
      "zh": "第三季度智能手机产量同比下降19.9%至2.63亿部"
+    },
+    {
+     "title": "Infineon launches next-gen medium-voltage GaN portfolio",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 12:08:23 GMT",
+     "summary": "Infineon Technologies AG of Munich, Germany has introduced its next-generation medium-voltage gallium nitride GaN technology with the launch of the CoolGaN Transistor 100V G5 (IGC016K10S2, is available now). Production of the devices is planned to transition to 300mm wafers by the end of 2027, reinf",
+     "source": "Semiconductor Today",
+     "zh": "英飞凌推出下一代中压 GaN 产品组合"
+    },
+    {
+     "title": "CEA-Leti presents first CMOS-compatible hybrid bonding of active GaN RF transistors onto 300mm BiCMOS silicon wafer",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/leti-171226.shtml",
+     "pubDate": "Thu, 17 Dec 2026 09:21:55 GMT",
+     "summary": "Micro/nanotechnology R&D center CEA-Leti of Grenoble, France has demonstrated the first known CMOS-compatible hybrid bonding of active gallium nitride (GaN) radio frequency (RF) transistors onto a 300mm silicon wafer...",
+     "source": "Semiconductor Today",
+     "zh": "CEA-Leti 推出首个 CMOS 兼容混合键合技术，将有源 GaN RF 晶体管集成到 300mm BiCMOS 硅晶圆上"
     }
    ]
   },
@@ -505,6 +505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "New Jersey Institute of Technology introduces robotics engineering degree",
+     "link": "https://roboticsandautomationnews.com/2026/12/18/new-jersey-institute-of-technology-introduces-robotics-engineering-degree/108906/",
+     "pubDate": "Fri, 18 Dec 2026 17:49:20 +0000",
+     "summary": "The New Jersey Institute of Technology is launching an undergraduate robotics engineering degree in fall 2027, as demand grows for engineers capable of designing, building and programming robots. The Bachelor of Science program will be offered through NJIT’s Newark College of Engineering. According ",
+     "source": "Robotics & Automation",
+     "zh": "新泽西理工学院推出机器人工程学位"
+    },
     {
      "title": "Volvo expands service network ahead of driverless truck launch",
      "link": "https://roboticsandautomationnews.com/2026/12/18/volvo-expands-service-network-ahead-of-driverless-truck-launch/108905/",
@@ -552,14 +560,6 @@ window.INDUSTRY_DATA = {
      "summary": "Misumi Americas and MagLev Aero have announced a manufacturing partnership intended to move magnetic levitation-based electric propulsion technology from prototypes toward volume production. The collaboration focuses on MagLev Aero’s HyperDrive propulsion platform and the manufacturing and supply ch",
      "source": "Robotics & Automation",
      "zh": "Misumi 与 MagLev Aero 合作扩大电动飞机推进制造规模"
-    },
-    {
-     "title": "Pneura develops soft robotic arm for automatic home EV charging",
-     "link": "https://roboticsandautomationnews.com/2026/12/17/pneura-develops-soft-robotic-arm-for-automatic-home-ev-charging/108888/",
-     "pubDate": "Thu, 17 Dec 2026 22:37:51 +0000",
-     "summary": "Pneura is preparing to demonstrate a home electric vehicle charging robot that connects and disconnects a charging plug automatically. The system, called Arc, uses a flexible robotic arm designed to accommodate variations in how a vehicle is parked. Initial support is planned for Tesla vehicles, wit",
-     "source": "Robotics & Automation",
-     "zh": "Pneura 开发用于自动家用电动汽车充电的软机械臂"
     },
     {
      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
@@ -1266,14 +1266,6 @@ window.INDUSTRY_DATA = {
      "zh": "想看更多的夜空吗？尝试这个违反直觉的观星技巧"
     },
     {
-     "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-     "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-     "pubDate": "Fri, 18 Dec 2026 16:56:28 +0000",
-     "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrat",
-     "source": "NASA",
-     "zh": "美国宇航局蜻蜓号准备好逐个元素探测泰坦"
-    },
-    {
      "title": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’",
      "link": "https://payloadspace.com/life-excerpt-isaacman-is-not-here-to-burn-it-all-down/",
      "pubDate": "Fri, 18 Dec 2026 16:11:42 +0000",
@@ -1312,6 +1304,14 @@ window.INDUSTRY_DATA = {
      "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement",
      "source": "NASA",
      "zh": "丝带：用于太阳极地观测的结构自由帆"
+    },
+    {
+     "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+     "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+     "pubDate": "Fri, 18 Dec 2026 15:23:15 +0000",
+     "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unpr",
+     "source": "NASA",
+     "zh": "火星天地全球智能探测器（MAGGIE）"
     },
     {
      "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
@@ -1394,6 +1394,22 @@ window.INDUSTRY_DATA = {
      "zh": "地面系统问题阻碍了欧洲阿丽亚娜 6 号火箭极轨气象卫星的发射"
     },
     {
+     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
+     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
+     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "阿丽亚娜 6 取消了与 MetOp-SGB1 气象卫星一起发射的计划"
+    },
+    {
+     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
+     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Terran R 在 2027 年首次亮相之前实现了主要测试和佛罗里达垫里程碑"
+    },
+    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1434,6 +1450,14 @@ window.INDUSTRY_DATA = {
      "zh": "FCC 监管机构敦促国会对 ODC 审批进行监督"
     },
     {
+     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
+     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "欧空局将开发载人运输以寻求增强的太空自主性，并寻求网关硬件的新用途"
+    },
+    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1464,30 +1488,6 @@ window.INDUSTRY_DATA = {
      "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX 猎鹰为美国太空部队发射数据卫星"
-    },
-    {
-     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
-     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
-    },
-    {
-     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
-     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX 为太空部队发射卫星以帮助跟踪空中目标"
-    },
-    {
-     "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-     "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-     "pubDate": "Sun, 13 Dec 2026 12:59:40 +0000",
-     "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
-     "source": "Spaceflight Now",
-     "zh": "观看直播：首艘前往佛罗里达州发射的星舰助推器在肯尼迪发射"
     }
    ]
   },
@@ -1705,6 +1705,14 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+     "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+     "pubDate": "Fri, 18 Dec 2026 17:45:32 +0000",
+     "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+     "source": "Ars Technica",
+     "zh": "提醒：在我们的年度慈善活动抽奖活动中捐款赢取奖品"
+    },
     {
      "title": "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times)",
      "link": "https://www.techmeme.com/261218/p23#a261218p23",
@@ -1936,14 +1944,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。 该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕这一模型，B站设计了 面向昇腾 Atlas 800T A2 的原生训练技术方案 ，其自回归基座模型的训练链路覆盖前期数据预处理与后续大规模训练， 各环节均基于昇腾 AI 基础软硬件平台完成 。 在性能优化方面，据介绍，团队按 M1 至 M5 的顺序逐项开展优化治理，最终 step",
      "source": "IT之家",
      "zh": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练"
-    },
-    {
-     "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
-     "link": "https://www.ithome.com/1/044/340.htm",
-     "pubDate": "Fri, 18 Dec 2026 15:13:06 GMT",
-     "summary": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告， 92% 的欧洲受访者认为应主动放缓 AI 发展速度 ，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。 该报告由 IE 大学变革治理中心发布。调查于 2026 年 10 月开展，覆盖爱沙尼亚、法国、德国、意大利、荷兰、波兰、罗马尼亚、西班牙、瑞典、英国共 10 个欧洲国家，回收 3000 多份成年受访者样本，样本按年龄、性别、地区和教育水平做全国代表性抽样。报告披露的 AI 相关结论如下： 90% ",
-     "source": "IT之家",
-     "zh": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度"
     }
    ]
   },
@@ -2202,6 +2202,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+     "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+     "pubDate": "Fri, 18 Dec 2026 17:50:23 GMT",
+     "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+     "source": "CNBC",
+     "zh": "评论家严厉批评《复仇者联盟：世界末日》。真正的考验在上映周末后到来"
+    },
+    {
+     "title": "ICZOOM Group GAAP EPS of -$4.91, revenue of $501.7M",
+     "link": "https://seekingalpha.com/news/4684614-iczoom-group-gaap-eps-of-4_91-revenue-of-501_7m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 12:48:03 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ICZOOM 集团 GAAP 每股收益 - 4.91 美元，收入 5.017 亿美元"
+    },
+    {
+     "title": "NewHold Investment Corp III Wts 21/09/31 (to Sub For Ord) GAAP EPS of -€0.43, revenue of €9.95M",
+     "link": "https://seekingalpha.com/news/4684612-newhold-investment-corp-iii-wts-210931-to-sub-for-ord-gaap-eps-of--043-revenue-of-995m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 18 Dec 2026 12:46:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NewHold Investment Corp III Wts 21/09/31（转为 Sub For Ord） GAAP 每股收益 - 0.43 欧元，收入 995 万欧元"
+    },
+    {
      "title": "Here’s the setup for tech stocks to rally through the end of the year",
      "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
      "pubDate": "Fri, 18 Dec 2026 17:44:00 GMT",
@@ -2242,36 +2266,12 @@ window.INDUSTRY_DATA = {
      "zh": "联合能源公司公布第三季度初步业绩"
     },
     {
-     "title": "Midday Need to Know: U.S. consumer sentiment improves, memory stocks retreat & more",
-     "link": "https://seekingalpha.com/news/4684549-midday-need-to-know-us-consumer-sentiment-improves-memory-stocks-retreat-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 12:39:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "午间须知：美国消费者信心改善、内存股回落等"
-    },
-    {
-     "title": "Leifras Co., Ltd. GAAP EPS of $0.07, revenue of $60.7M",
-     "link": "https://seekingalpha.com/news/4684606-leifras-co-ltd-gaap-eps-of-0_07-revenue-of-60_7m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 12:39:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Leifras Co., Ltd. GAAP 每股收益为 0.07 美元，收入为 6,070 万美元"
-    },
-    {
      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to &apos;Lake America&apos;",
      "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
      "pubDate": "Fri, 18 Dec 2026 17:37:18 GMT",
      "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
      "source": "CNBC",
      "zh": "诉讼试图撤销特朗普将安大略湖更名为“美国湖”的决定"
-    },
-    {
-     "title": "‘Avengers: Doomsday’ is getting rough reviews. Here’s why it&apos;s not hurting opening weekend",
-     "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-     "pubDate": "Fri, 18 Dec 2026 17:34:21 GMT",
-     "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
-     "source": "CNBC",
-     "zh": "《复仇者联盟：世界末日》受到了严厉的批评。这就是为什么它不会影响首周末"
     },
     {
      "title": "法国多地将举行游行示威 我使领馆发布领事提醒",
