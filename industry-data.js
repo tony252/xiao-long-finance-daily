@@ -1887,7 +1887,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 19 Dec 2026 14:06:24 +0000",
      "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 730 # Comments: 282",
      "source": "Hacker News",
-     "zh": "Anthropic is becoming one of the greatest threats to scientific freedom"
+     "zh": "Why Anthropic is in panic now"
     },
     {
      "title": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)",
@@ -2424,14 +2424,6 @@ window.INDUSTRY_DATA = {
      "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
      "source": "CNBC",
      "zh": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds"
-    },
-    {
-     "title": "12月19日晚间央视新闻联播要闻集锦",
-     "link": "https://finance.eastmoney.com/news/1345,202612193959776573.html",
-     "pubDate": "Sat, 19 Dec 2026 20:41:26 +0800",
-     "summary": "今日摘要 习近平总书记对做好“三农”工作作出的重要指示引发热烈反响，广大干部群众表示，总书记的重要指示为做好“三农”工作提供了重要遵循，要认真学习领会、坚决贯彻落实，以实际行动为农业农村现代化建设贡献力量。 李强主持召开国务院常务会议。 赵乐际对印度尼西亚进行正式友好访问。 我国7400多万亩高标准农田建设任务加快推进。 今年以来，一系列支持政策加速落地，持续激活住房消费潜力。 【党旗在基层一线高高飘扬】今天来看，供电部门组成党员突击队，深入大别山区抗雪保电。 大批日本民众在东京集会，抗议日本政府修订“安保三文件”，加速“再军事化”。 内容速览 不断推动农业农村现代化迈出坚实步伐——习近平总书",
-     "source": "东方财富资讯",
-     "zh": "12月19日晚间央视新闻联播要闻集锦"
     },
     {
      "title": "XT-6之外，萨洛蒙下一阶段增长靠什么？",
