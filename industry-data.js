@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 09:04:29",
+ "generated_at": "2026/12/19 09:12:34",
  "recent_days": 7,
  "industries": [
   {
@@ -850,6 +850,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Trump Forces Dirty Coal Plant Unit to Run Past Retirement, Raising Prices for Everyday Customers",
+     "link": "https://cleantechnica.com/2026/12/18/trump-forces-dirty-coal-plant-unit-to-run-past-retirement-raising-prices-for-everyday-customers/",
+     "pubDate": "Sat, 19 Dec 2026 01:06:16 +0000",
+     "summary": "Organizations are planning to take action to contest the U.S. Department of Energy’s Section 202(c) BECKER, Minnesota — National and local environmental and public interest groups are considering legal action after the Trump administration’s Department of Energy today invoked an emergency order to f",
+     "source": "CleanTechnica",
+     "zh": "Trump Forces Dirty Coal Plant Unit to Run Past Retirement, Raising Prices for Everyday Customers"
+    },
+    {
      "title": "A Year Since First Illegal Order, the Trump Administration Renews Coal Extension in Indiana for a Fifth Time",
      "link": "https://cleantechnica.com/2026/12/18/a-year-since-first-illegal-order-the-trump-administration-renews-coal-extension-in-indiana-for-a-fifth-time/",
      "pubDate": "Sat, 19 Dec 2026 00:55:38 +0000",
@@ -1080,14 +1088,6 @@ window.INDUSTRY_DATA = {
      "summary": "The convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered.",
      "source": "Energy Storage News",
      "zh": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage"
-    },
-    {
-     "title": "Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh",
-     "link": "https://www.energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh/",
-     "pubDate": "Fri, 18 Dec 2026 08:32:32 +0000",
-     "summary": "SECI has invited bids to develop 1,200MW of solar integrated with 1,200MW/4,800MWh of battery storage at Pang in Leh district, Ladakh.",
-     "source": "Energy Storage News",
-     "zh": "Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh"
     }
    ]
   },
@@ -1754,6 +1754,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "时装秀场照见的，是少数人的繁华？",
+     "link": "https://www.huxiu.com/article/4914802.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 09:09:08 +0800",
+     "summary": "本文来自微信公众号： 香帅的金融江湖 ，作者：香帅团队 今年上半年还在抱怨，这两年时装秀实在乏善可陈，大家清一水的“静奢”，老钱风，主打一个性冷淡——毫无秀场“秀感”。DIOR是一整个土绿茶十足的阿依莲风，CHANEL除了涨价外，越来越大妈范，全靠模特脸和身材撑……总之是让人感觉没劲。 前几天刷到几个27年秀场，眼前一亮，明亮的雪纺，繁复的裙摆，金银线的刺绣，尤其是色彩，像漫天飘过霞光，连硬朗到底的LV都添了多种色彩，充满经济上行的味道。WWD的年终盘点写：“静奢那层‘伤感的米色’，今年终于被淹没了……”连着刷了十多个秀场，那个感觉很强烈，几乎所有品牌，从Dior,Chanel,到Prada,",
+     "source": "虎嗅",
+     "zh": "时装秀场照见的，是少数人的繁华？"
+    },
+    {
+     "title": "美国禁止零份额的中国汽车进入，却被日韩再次偷了家",
+     "link": "https://www.huxiu.com/article/4914801.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 09:06:23 +0800",
+     "summary": "本文来自微信公众号： BusinessCars ，作者：Roomy，原文标题：《一周股评 |美国禁止零份额的中国汽车进入，却被日韩再次偷了家》 评一周车股，察百态车市。 “要支棱起来了？” 12月14日早盘，长城汽车直线涨停，报12.78元，当日成交4.62亿元，近5日涨4.33%，最新市值1096亿元。港股市场，长城一度飙涨15%。 “为什么涨停？” 刚睡醒的股民们表示不敢相信，不知道发生了什么。“有意外惊喜，过年了！” 除了长城涨停之外，吉利汽车涨超8%，比亚迪涨近6%，当天，A股和港股的汽车板成了最亮的那根阳线。股民们喜笑颜开。 有人问，“要加税了，车价要涨了，汽车股集体反攻，有何深意？",
+     "source": "虎嗅",
+     "zh": "美国禁止零份额的中国汽车进入，却被日韩再次偷了家"
+    },
+    {
+     "title": "年轻女孩，疯抢“女装界泡泡玛特”",
+     "link": "https://www.huxiu.com/article/4914800.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 09:03:25 +0800",
+     "summary": "本文来自微信公众号： 大橘财经 ，作者：周琦 0.01元能买到什么？ 在TWOI杭州双主题快闪店，0.01元原本可以换来一次进店预约资格，但在二手平台出现了几十元乃至数百元的转卖标价。 溢价的不只“入门券”。 观察者网注意到，在二手平台上，原价几十元的发夹被炒至200元，而在成都门店外，也有不少黄牛拎着购物袋，向路过的消费者兜售店内的热门商品。 其线上销售同样火热。数据显示，2026年双11期间，TWOI单场直播的GMV超过6亿元，并登上抖音服饰内衣品牌榜第一。 从抢购、售罄，再到二手溢价，消费者追逐的不只是一件衣服或一对发夹，还有稀缺感、即时拥有的满足，以及晒单分享带来的认同。 因此，TWO",
+     "source": "虎嗅",
+     "zh": "年轻女孩，疯抢“女装界泡泡玛特”"
+    },
+    {
      "title": "沙特短剧题材和投放素材的本地接受度差在哪？",
      "link": "https://www.baijing.cn/question/639516",
      "pubDate": "Sat, 19 Dec 2026 00:57:36 +0000",
@@ -1885,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Three bugs in Anthropic's verified Rattle parser",
      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
      "pubDate": "Fri, 18 Dec 2026 23:17:24 +0000",
-     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 160 # Comments: 32",
+     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 179 # Comments: 42",
      "source": "Hacker News",
      "zh": "Three bugs in Anthropic's verified Rattle parser"
     },
@@ -1893,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
      "link": "https://arxiv.org/abs/2612.14168",
      "pubDate": "Fri, 18 Dec 2026 23:14:46 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 14 # Comments: 2",
+     "summary": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 15 # Comments: 2",
      "source": "Hacker News",
      "zh": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels"
     },
@@ -1904,14 +1928,6 @@ window.INDUSTRY_DATA = {
      "summary": "Emily Birnbaum / Bloomberg : Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return &nbsp; &mdash;&nbsp; Treasury Secretary Scott Bessent spoke to Nvidia Corp.'s board while the firm weighed reinst",
      "source": "Techmeme",
      "zh": "Letter: Nvidia&apos;s board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang&apos;s return (Emily Birnbaum/Bloomberg)"
-    },
-    {
-     "title": "不要温良地走入“模范亚裔”的陷阱",
-     "link": "https://www.huxiu.com/article/4914290.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 07:00:03 +0800",
-     "summary": "出品 | 虎嗅青年文化组 作者 | 黄瓜汽水 编辑 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那個NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 在最新公布的监控视频里，人们终于看到了梁杰财遇袭的那几分钟。 疲惫的他先是拉着地铁扶手拉伸了一会儿，随后三个青少年走向他，打掉了他的帽子，用肢体动作不断挑衅。他握住拳头挡在身体前面，试图保护自己，然后冲出了车厢。只有这个片段，能让我们看清楚几秒那张遗照上的脸。 就在梁杰财彻底倒在地铁站台的时候，追下车施暴的两个男孩又返回了原来的车厢。三位青少年继续他们的夜晚，直到清晨6点半才回家。 那是",
-     "source": "虎嗅",
-     "zh": "不要温良地走入“模范亚裔”的陷阱"
     },
     {
      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -1933,17 +1949,9 @@ window.INDUSTRY_DATA = {
      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
      "link": "https://arxiv.org/abs/2612.28930",
      "pubDate": "Fri, 18 Dec 2026 22:32:29 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 20 # Comments: 0",
+     "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 24 # Comments: 0",
      "source": "Hacker News",
      "zh": "Next-token prediction in 0.76 milliseconds on a single CPU core"
-    },
-    {
-     "title": "Gemini 又上新了，人人可用的新模型再次刷新AI 斩杀线",
-     "link": "https://www.huxiu.com/article/4914796.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 06:31:52 +0800",
-     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《刚刚，Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线》 看完前两天关于Gemini的爆料，我总算有点明白，为什么最近半年Gemini的崛起速度如此惊人。 据《金融时报》报道，伴随着谷歌联合创始人谢尔盖·布林深度介入AI研发和算力分配，推动更多资源向Gemini倾斜。部分长期科研项目因此受到影响，Jeff Dean、Noam Shazeer等多位资深AI研究人员也在争议中相继离职。 尽管谷歌内部经历着一场充满争议的变革，但外界感受到的，则是Gemini越来越快的迭代速度。 距离上一款模型发布仅仅过去两天，就在刚",
-     "source": "虎嗅",
-     "zh": "Gemini 又上新了，人人可用的新模型再次刷新AI 斩杀线"
     },
     {
      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
@@ -1981,17 +1989,9 @@ window.INDUSTRY_DATA = {
      "title": "Immich v4.0",
      "link": "https://immich.app/blog/v4.0.0-release",
      "pubDate": "Fri, 18 Dec 2026 21:51:46 +0000",
-     "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 130 # Comments: 39",
+     "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 138 # Comments: 43",
      "source": "Hacker News",
      "zh": "Immich v4.0"
-    },
-    {
-     "title": "GTA VI Now Playable at 30 FPS on Linux",
-     "link": "https://portwatch-vi.xyz/",
-     "pubDate": "Fri, 18 Dec 2026 21:47:17 +0000",
-     "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 177 # Comments: 139",
-     "source": "Hacker News",
-     "zh": "GTA VI Now Playable at 30 FPS on Linux"
     }
    ]
   },
@@ -2250,6 +2250,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "爱打扮和不打扮的妈妈，养出来的孩子差距有多大？看完你就知道了",
+     "link": "http://www.eeo.com.cn/2026/1219/1126626.shtml",
+     "pubDate": "Sat, 19 Dec 2026 09:03:01 +0800",
+     "summary": "一个穿着大方得体的母亲，不仅让自己由内而外散发气质，也能给孩子传递积极的生活态度，传达美好和自信。",
+     "source": "经济观察网",
+     "zh": "爱打扮和不打扮的妈妈，养出来的孩子差距有多大？看完你就知道了"
+    },
+    {
+     "title": "心理学上有个词叫：亲职化（那个最懂事的孩子，一辈子都可能没有走出来）",
+     "link": "http://www.eeo.com.cn/2026/1219/1118362.shtml",
+     "pubDate": "Sat, 19 Dec 2026 09:03:01 +0800",
+     "summary": "父母之间的矛盾自己解决不了，就会下意识地把孩子拉进来，让他\"评评理\"，或者当传话筒。孩子为了让这个家别散，会主动站到那个位置上去。",
+     "source": "经济观察网",
+     "zh": "心理学上有个词叫：亲职化（那个最懂事的孩子，一辈子都可能没有走出来）"
+    },
+    {
+     "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
+     "link": "https://finance.eastmoney.com/news/1345,202612193959696216.html",
+     "pubDate": "Sat, 19 Dec 2026 08:59:27 +0800",
+     "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800 汽车 制动踏板总成支架断裂问题调查情况。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布"
+    },
+    {
+     "title": "上海航交所：本周运输需求表现稳定，远洋航线运价上涨",
+     "link": "https://finance.eastmoney.com/news/1350,202612193959696369.html",
+     "pubDate": "Sat, 19 Dec 2026 08:57:43 +0800",
+     "summary": "据上海航交所，本周，中国出口集装箱运输市场稳中向好，运输需求表现稳定，远洋航线市场运价上涨，带动 综合 指数上涨。据国家统计局最新发布的数据显示，中国11月规模以上工业增加值同比 4.6%，其中装备制造业以两位数的增幅成为主要 驱动力 ，整体工业生产保持稳中向好态势。12月18日，上海 航运 交易研究所（筹）发布的上海出口集装箱 综合 运价指数为3812.91点，较上期上涨2.6%。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "上海航交所：本周运输需求表现稳定，远洋航线运价上涨"
+    },
+    {
+     "title": "【环球财经】乐观市场情绪推动 纽约股市三大股指18日均显著上涨",
+     "link": "https://finance.eastmoney.com/news/11228,202612193959697298.html",
+     "pubDate": "Sat, 19 Dec 2026 08:57:11 +0800",
+     "summary": "新华财经纽约12月18电（记者刘亚南）由于市场乐观人气推动，美国纽约股市三大股指18日开盘时涨跌不一，早盘显著走高，午后整体窄幅盘整，收盘时纽约股市三大股指均显著上涨。 截至当天收盘，道琼斯工业平均指数比前一交易日上涨600.84点，收于49574.63点，涨幅为1.23%； 标准普尔 500种股票指数上涨104.73点，收于7301.33点，涨幅为1.46%； 纳斯达克 综合 指数上涨468.004点，收于24888.179点，涨幅为1.92%。 板块方面，标普500指数十一大板块全线上涨。能源板块和非必需消费品板块分别以2.37%和2.10%涨幅领涨， 房地产 板块涨幅最小，为0.13%。",
+     "source": "东方财富股票",
+     "zh": "【环球财经】乐观市场情绪推动 纽约股市三大股指18日均显著上涨"
+    },
+    {
+     "title": "【环球财经】2027年2月黄金期价18日收于每盎司3672.32美元 跌幅为1.67%",
+     "link": "https://finance.eastmoney.com/news/11233,202612193959697187.html",
+     "pubDate": "Sat, 19 Dec 2026 08:56:12 +0800",
+     "summary": "新华财经纽约12月18日电（记者徐静） 纽约商品交易所 黄金 期货 市场交投最活跃的2027年2月 黄金 期价18日收于每盎司3672.32美元，跌幅为1.67%。 美元走强、原油价格回落以及市场对美联储进一步加息预期持续打压 贵金属 价格。当日 黄金 、 白银 期价大幅下跌，回吐了前一交易日大部分涨幅。 如市场预期，日本 银行 18日将基准利率上调25个基点至1.50%，这是该行今年第三次加息。日本 银行 政策委员会以7票赞成、2票反对的结果通过了此次加息决定，并表示如果经济活动和通胀走势符合预期，进一步收紧货币政策将是适宜的。 在经历连续两个交易日的强劲上涨后，原油价格18日出现回落。据路",
+     "source": "东方财富股票",
+     "zh": "【环球财经】2027年2月黄金期价18日收于每盎司3672.32美元 跌幅为1.67%"
+    },
+    {
      "title": "赛诺菲支持的Diagonal提交美国IPO申请",
      "link": "https://finance.eastmoney.com/news/11228,202612193959696189.html",
      "pubDate": "Sat, 19 Dec 2026 08:55:43 +0800",
@@ -2258,44 +2306,12 @@ window.INDUSTRY_DATA = {
      "zh": "赛诺菲支持的Diagonal提交美国IPO申请"
     },
     {
-     "title": "俄罗斯：自2026年初以来北方海路货运量已达4320万吨",
-     "link": "https://finance.eastmoney.com/news/1355,202612193959696088.html",
-     "pubDate": "Sat, 19 Dec 2026 08:49:44 +0800",
-     "summary": "俄罗斯政府表示，自2026年初以来，北方海路货运量已达4320万吨，超过年度计划。 （文章来源：财联社）",
+     "title": "消费电子板块16只超跌股业绩有望持续高增长",
+     "link": "https://finance.eastmoney.com/news/11215,202612193959697055.html",
+     "pubDate": "Sat, 19 Dec 2026 08:54:00 +0800",
+     "summary": "人民财讯12月19日电，12月以来 消费电子 板块在表现活跃的同时，交易型资金先行回流。以万得 消费电子 板块166只概念股为分析对象，从融资资金来看，最新（12月17日）融资余额合计超过2598亿元，较11月末小幅增加约20亿元，终结了此前连续5个月下滑的局面。从机构关注度来看，12月以来（12月1日至18日），10余只概念股获得机构调研， 全志科技 、 漫步者 等多只个股获得多家机构调研。 从市场表现来看，截至12月18日，万得 消费电子 指数今年以来下跌7.11%。从个股来看，逆势上涨的有56只，涨幅超过30%的个股有15只， 胜蓝股份 、 共达电声 、 风华高科 、 东尼电子 今年以来",
      "source": "东方财富股票",
-     "zh": "俄罗斯：自2026年初以来北方海路货运量已达4320万吨"
-    },
-    {
-     "title": "Anthropic CEO阿莫迪向同行“开炮”：有的 CEO“凌驾于法律之上”",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959695919.html",
-     "pubDate": "Sat, 19 Dec 2026 08:49:03 +0800",
-     "summary": "12 月 19 日消息，谈起科技圈的其他掌门人， Anthropic CEO 达里奥 · 阿莫迪毫不留情。 据《商业内幕》18 日报道，阿莫迪这次将矛头指向那些“不可或缺”的 CEO，指责他们“凌驾于法律之上”。 在播客节目的采访中，主持人问阿莫迪，希望将来人们因为什么记住他。阿莫迪回答说，他希望 Anthropic 尽可能淡化自己的个人色彩。公司有七名联合创始人，员工的贡献也功不可没。 对于一家科技公司逐渐变得以某个人为中心的现象，他向来不喜欢。“过去一个月里，我们就见过这样的例子。不管你做错了多少事，你就是不可或缺。 这些人对公司太重要了，公司非得把他们请回来不可。他们凌驾于法律之上 。”",
-     "source": "东方财富股票",
-     "zh": "Anthropic CEO阿莫迪向同行“开炮”：有的 CEO“凌驾于法律之上”"
-    },
-    {
-     "title": "柬埔寨拟于明年1月开审太子集团等重大电诈案件，涉数十亿美元资产，或被收归国有",
-     "link": "https://finance.eastmoney.com/news/1416,202612193959695488.html",
-     "pubDate": "Sat, 19 Dec 2026 08:42:19 +0800",
-     "summary": "柬埔寨国务部长兼打击电信网络诈骗委员会秘书长蔡西纳烈透露，柬埔寨法院预计将于 2027年1月开庭审理太子集团等重大电诈相关案件 ，以推动依法没收涉案资产并收归国有。目前，当局已查封 逾2000宗涉电诈不动产 ，相关资产总价值达数十亿美元。 蔡西纳烈12月17日出席反诈委员会秘书处年度工作总结会议时作出上述表示。 他指出，目前相关资产仅处于冻结或查封状态，须经法院依法审理并确认与犯罪活动有关后，方可没收并收归国有，用于公共利益，惠及柬埔寨民众。 蔡西纳烈透露，重大电诈案件，尤其是太子集团相关案件，预计将于明年1月开庭审理。他强调，若不及时依法处置，大型建筑物及其他涉案资产可能因长期闲置而受损或流",
-     "source": "东方财富股票",
-     "zh": "柬埔寨拟于明年1月开审太子集团等重大电诈案件，涉数十亿美元资产，或被收归国有"
-    },
-    {
-     "title": "百亿药企，突发公告！先声药业64岁董事长正配合调查，年薪超800万元，其妻子暂代履职",
-     "link": "https://finance.eastmoney.com/news/11223,202612193959695776.html",
-     "pubDate": "Sat, 19 Dec 2026 08:42:13 +0800",
-     "summary": "12 月 18 日 晚间 ， 先声药业 （ 02096.HK ）发布公告称，公司董事长兼首席执行官任晋生目前 正配合国家有关机关的调查 。 先声药业 方面表示，根据董事会目前可得资料，调查涉及任晋生之事宜，与公司之事务无直接关系。截至本公告日，公司其他董事和高级管理层均正常履职，公司的业务运营正常。 为确保公司及董事会工作有序进行， 先声药业 董事会于 2026 年 12 月 18 日决议，在任晋生不能正常履职期间， 由公司执行董事王熙代为履行董事长及首席执行官的职责 ，自 2026 年 12 月 18 日起生效。 据官网公布的管理团队资料，任晋生为先声药业创始人，1982年毕业于南京中医药大",
-     "source": "东方财富股票",
-     "zh": "百亿药企，突发公告！先声药业64岁董事长正配合调查，年薪超800万元，其妻子暂代履职"
-    },
-    {
-     "title": "亚马逊拟投资Vistra宾州核电项目",
-     "link": "https://finance.eastmoney.com/news/1416,202612193959695844.html",
-     "pubDate": "Sat, 19 Dec 2026 08:41:44 +0800",
-     "summary": "亚马逊 计划投资项目，在Vistra位于宾夕法尼亚州的核电站新建十余座新一代小型反应堆，以此支撑自身AI业务扩张的用电需求。 文件显示，这批小型模块化反应堆总装机最高960兆瓦，采用X-Energy的Xe-100机组，厂址设在Vistra的比弗谷电站，地处匹兹堡西北约25英里（40公里）。 文件还称， 亚马逊 有意签订20年期购电合同，采购该电站两座在运反应堆的 电力 ，二者合计装机约1800兆瓦。1吉瓦大致相当于区域电网中80万户家庭的用电量。 相关企业均拒绝置评。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "亚马逊拟投资Vistra宾州核电项目"
+     "zh": "消费电子板块16只超跌股业绩有望持续高增长"
     },
     {
      "title": "Oil prices mixed Friday after ending week higher on Middle East attacks",
@@ -2472,22 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gold resumes sharp slide on Fed rate-hike outlook"
-    },
-    {
-     "title": "Carnival forecasts 2027 net income of $3.4B on 3.2% normalized yield growth and 1.8% unit cost growth",
-     "link": "https://seekingalpha.com/news/4684802-carnival-forecasts-2027-net-income-of-3_4b-on-3_2-percent-normalized-yield-growth-and-1_8?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 18 Dec 2026 17:32:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Carnival forecasts 2027 net income of $3.4B on 3.2% normalized yield growth and 1.8% unit cost growth"
-    },
-    {
-     "title": "全球市场：美股三大指数集体收涨 纳指涨近2% Anthropic大涨逾12%",
-     "link": "https://stock.eastmoney.com/news/11784,202612193959486346.html",
-     "pubDate": "Sat, 19 Dec 2026 06:15:59 +0800",
-     "summary": "美股市场： 美股三大指数12月18日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨600.84点，收于49574.63点，涨幅为1.23%； 标准普尔 500种股票指数上涨104.73点，收于7301.33点，涨幅为1.46%； 纳斯达克 综合 指数上涨468.0点，收于24888.18点，涨幅为1.92%。 本周，道指累涨1.19%，纳指累涨5.51%，标普500指数累涨3.33%。 大型科技股普涨， Anthropic 大涨超12%、股价续创 历史新高 ，总市值突破2万亿美元、位居全球第七， 公司将于下周 被 正式纳入 纳斯达克 100指数，跟踪该指数的基金预计将被动买入约19",
-     "source": "东方财富资讯",
-     "zh": "全球市场：美股三大指数集体收涨 纳指涨近2% Anthropic大涨逾12%"
     }
    ]
   },
