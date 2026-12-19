@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/20 04:34:31",
+ "generated_at": "2026/12/20 05:28:52",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "pubDate": "Sat, 19 Dec 2026 20:43:28 +0000",
+     "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+     "source": "TechCrunch AI",
+     "zh": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
+    },
     {
      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
      "source": "KDnuggets",
      "zh": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict"
-    },
-    {
-     "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-     "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
-     "pubDate": "Fri, 18 Dec 2026 11:58:44 +0000",
-     "summary": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost .",
-     "source": "MarkTechPost",
-     "zh": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To"
     }
    ]
   },
@@ -506,52 +506,52 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Skyports partners with Korea Airports Corporation to develop vertiport infrastructure",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/skyports-partners-with-korea-airports-corporation-to-develop-vertiport-infrastructure/109042/",
+     "pubDate": "Sat, 19 Dec 2026 21:04:43 +0000",
+     "summary": "Skyports Infrastructure has signed a memorandum of understanding with Korea Airports Corporation (KAC) to support the development of vertiport technology and infrastructure for future urban air mobility services in South Korea. The agreement, signed on December 16 at KAC’s headquarters at Gimpo Airp",
+     "source": "Robotics & Automation",
+     "zh": "Skyports partners with Korea Airports Corporation to develop vertiport infrastructure"
+    },
+    {
+     "title": "BCMPA identifies onshoring, automation and resilience as manufacturing priorities for 2027",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/bcmpa-identifies-onshoring-automation-and-resilience-as-manufacturing-priorities-for-2027/109041/",
+     "pubDate": "Sat, 19 Dec 2026 21:03:05 +0000",
+     "summary": "UK brands and retailers are likely to place greater emphasis on domestic manufacturing partnerships, automation and digital systems in 2027, according to the BCMPA, the Association for Contract Manufacturing, Packing, Fulfilment & Logistics. The trade association expects companies facing rising cost",
+     "source": "Robotics & Automation",
+     "zh": "BCMPA identifies onshoring, automation and resilience as manufacturing priorities for 2027"
+    },
+    {
+     "title": "Dürr and UniverCell test dry coating technology for battery manufacturing",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/durr-and-univercell-test-dry-coating-technology-for-battery-manufacturing/109040/",
+     "pubDate": "Sat, 19 Dec 2026 21:01:56 +0000",
+     "summary": "Industrial equipment maker Dürr and German battery cell manufacturer UniverCell have begun a six-month development partnership to test whether solvent-free electrode coating can be used to manufacture finished battery cells at an industrial scale. The program will evaluate Dürr’s X.Cellify DC dry co",
+     "source": "Robotics & Automation",
+     "zh": "Dürr and UniverCell test dry coating technology for battery manufacturing"
+    },
+    {
+     "title": "LEAP 3D prints rocket engine as a single component using Nikon SLM technology",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/leap-3d-prints-rocket-engine-as-a-single-component-using-nikon-slm-technology/109039/",
+     "pubDate": "Sat, 19 Dec 2026 20:59:26 +0000",
+     "summary": "Colorado-based aerospace logistics company LEAP has partnered with Nikon SLM Solutions to manufacture its Serrano rocket engine as a single metal 3D-printed component, illustrating the potential for additive manufacturing to reduce the number of parts and assembly operations involved in aerospace pr",
+     "source": "Robotics & Automation",
+     "zh": "LEAP 3D prints rocket engine as a single component using Nikon SLM technology"
+    },
+    {
+     "title": "Interview: Ador Welding’s Lajpat Yadav on the future of robotic welding in India",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/interview-ador-weldings-lajpat-yadav-on-the-future-of-robotic-welding-in-india/109038/",
+     "pubDate": "Sat, 19 Dec 2026 20:57:39 +0000",
+     "summary": "India’s ambition to become a more competitive global manufacturing center is bringing greater attention to the processes that underpin industrial production – and to the role that welding automation can play in improving productivity, quality and consistency. The country’s Make in India initiative a",
+     "source": "Robotics & Automation",
+     "zh": "Interview: Ador Welding’s Lajpat Yadav on the future of robotic welding in India"
+    },
+    {
      "title": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027",
      "link": "https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032/",
      "pubDate": "Sat, 19 Dec 2026 18:52:00 +0000",
      "summary": "Venture capital firm Bessemer Venture Partners sees 2027 as a pivotal year for physical artificial intelligence and robotics, as companies seek to move beyond demonstrating new capabilities and put them to productive use in commercial environments. Talia Goldberg, a partner at Bessemer, has identifi",
      "source": "Robotics & Automation",
      "zh": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027"
-    },
-    {
-     "title": "China’s engineering advantage: How millions of engineers are transforming global manufacturing",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/chinas-engineering-advantage-how-millions-of-engineers-are-transforming-global-manufacturing/109028/",
-     "pubDate": "Sat, 19 Dec 2026 18:08:44 +0000",
-     "summary": "Look around you. From the car parked outside your home to the building you live in, the clothes you wear and even the shopping cart you push around a supermarket, almost everything you encounter has required the work of an engineer somewhere along the way. This simple observation may help explain on",
-     "source": "Robotics & Automation",
-     "zh": "China’s engineering advantage: How millions of engineers are transforming global manufacturing"
-    },
-    {
-     "title": "Coolshop to introduce pallet automation system with Geekplus and STL",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/coolshop-to-introduce-pallet-automation-system-with-geekplus-and-stl/109018/",
-     "pubDate": "Sat, 19 Dec 2026 17:36:29 +0000",
-     "summary": "Danish online retailer Coolshop is expanding its warehouse automation program with a pallet-handling system developed by Geekplus and Nordic intralogistics integrator STL that combines high-density pallet storage with order picking. The planned installation will use Geekplus’ SkyCube technology and ",
-     "source": "Robotics & Automation",
-     "zh": "Coolshop to introduce pallet automation system with Geekplus and STL"
-    },
-    {
-     "title": "Japanese startup MoveEz develops autonomous driving technology for snow-covered roads",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/japanese-startup-moveez-develops-autonomous-driving-technology-for-snow-covered-roads/109020/",
-     "pubDate": "Sat, 19 Dec 2026 17:34:44 +0000",
-     "summary": "Japanese autonomous driving startup MoveEz is developing technology for driverless vehicles that can navigate snow-covered roads, including in conditions where conventional lane markings are hidden. Based on research carried out at Kanazawa University, the company is developing perception and decisi",
-     "source": "Robotics & Automation",
-     "zh": "Japanese startup MoveEz develops autonomous driving technology for snow-covered roads"
-    },
-    {
-     "title": "A&C Systems automates inbound logistics with XYZ Robotics in Belgium",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/ac-systems-automates-inbound-logistics-with-xyz-robotics-in-belgium/109019/",
-     "pubDate": "Sat, 19 Dec 2026 17:32:29 +0000",
-     "summary": "Belgian logistics and electronics distribution company A&C Systems has installed an integrated robotic system from XYZ Robotics at its warehouse in Aarschot, Belgium, to automate the movement of incoming goods from shipping containers to pallets ready for storage. The installation combines the robot",
-     "source": "Robotics & Automation",
-     "zh": "A&C Systems automates inbound logistics with XYZ Robotics in Belgium"
-    },
-    {
-     "title": "WeRide introduces mass-produced right-hand-drive robotaxi",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/weride-introduces-mass-produced-right-hand-drive-robotaxi/109001/",
-     "pubDate": "Sat, 19 Dec 2026 16:48:02 +0000",
-     "summary": "Chinese autonomous driving technology company WeRide says its first factory-integrated right-hand-drive GXR robotaxi has rolled off the production line, expanding the company’s range of vehicles designed for mass production. The company developed the right-hand-drive version with the Geely Farizon R",
-     "source": "Robotics & Automation",
-     "zh": "WeRide introduces mass-produced right-hand-drive robotaxi"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -1346,14 +1346,6 @@ window.INDUSTRY_DATA = {
      "zh": "Doomsday is here! 5 sci-fi movies where the world actually does end"
     },
     {
-     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
-    },
-    {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
      "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
@@ -1458,22 +1450,6 @@ window.INDUSTRY_DATA = {
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
-     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite"
-    },
-    {
-     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
-     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
-    },
-    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1514,14 +1490,6 @@ window.INDUSTRY_DATA = {
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
-    },
-    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1536,6 +1504,38 @@ window.INDUSTRY_DATA = {
      "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
      "source": "SpaceNews",
      "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
+    },
+    {
+     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
+    },
+    {
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+    },
+    {
+     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
+     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     }
    ]
   },
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Amazon&apos;s AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+     "link": "https://www.techmeme.com/261219/p14#a261219p14",
+     "pubDate": "Sat, 19 Dec 2026 16:00:50 -0500",
+     "summary": "Esther Fung / Wall Street Journal : Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 &nbsp; &mdash;&nbsp; They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to s",
+     "source": "Techmeme",
+     "zh": "Amazon&apos;s AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)"
+    },
+    {
      "title": "<img src=x onerror=\"fetch('//api-admin.huxiu.com/article_api/weixin_template/detail',{method:'POST',credentials:'include',body:new URLSearchParams('platform=admin&aid=4914990')}).then(r=>r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\">",
      "link": "https://www.huxiu.com/article/4914992.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 03:53:53 +0800",
@@ -1765,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
      "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
      "pubDate": "Sat, 19 Dec 2026 19:26:41 +0000",
-     "summary": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 36 # Comments: 5",
+     "summary": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 68 # Comments: 17",
      "source": "Hacker News",
      "zh": "License plate cameras appear to violate Pennsylvania law against surveillance"
     },
@@ -1786,14 +1794,6 @@ window.INDUSTRY_DATA = {
      "zh": "Seedance 2.6更强了，但HappyWan更香？"
     },
     {
-     "title": "It's Time to Declaude",
-     "link": "https://twitter.com/ylecun/status/2134295429923676256",
-     "pubDate": "Sat, 19 Dec 2026 18:51:14 +0000",
-     "summary": "Article URL: https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50968602 Points: 99 # Comments: 18",
-     "source": "Hacker News",
-     "zh": "It's Time to Declaude"
-    },
-    {
      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
      "link": "https://news.ycombinator.com/item?id=50968353",
      "pubDate": "Sat, 19 Dec 2026 18:29:30 +0000",
@@ -1805,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
      "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
      "pubDate": "Sat, 19 Dec 2026 18:23:30 +0000",
-     "summary": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 69 # Comments: 20",
+     "summary": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 102 # Comments: 36",
      "source": "Hacker News",
      "zh": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say"
     },
@@ -1818,12 +1818,12 @@ window.INDUSTRY_DATA = {
      "zh": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free"
     },
     {
-     "title": "Brilliant Computer Chip Diné Weaving",
+     "title": "Brilliant computer chip Diné weaving",
      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
      "pubDate": "Sat, 19 Dec 2026 17:58:06 +0000",
-     "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 64 # Comments: 10",
+     "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 92 # Comments: 14",
      "source": "Hacker News",
-     "zh": "Brilliant Computer Chip Diné Weaving"
+     "zh": "Brilliant computer chip Diné weaving"
     },
     {
      "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
@@ -1832,6 +1832,14 @@ window.INDUSTRY_DATA = {
      "summary": "Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain &nbsp; &mdash;&nbsp; Anthropic has released Rattle, a Rust-like programming language that incorporates formal ",
      "source": "Techmeme",
      "zh": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)"
+    },
+    {
+     "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+     "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+     "pubDate": "Sat, 19 Dec 2026 17:41:49 +0000",
+     "summary": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50967791 Points: 116 # Comments: 16",
+     "source": "Hacker News",
+     "zh": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis"
     },
     {
      "title": "为什么汽车上的塑料件越来越多？",
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "很多动物会在冬季冬眠，这种适应机制帮助它们在寒冷天气和食物匮乏的环境中生存下来。包括人类在内的灵长类动物通常不会冬眠。阿姆斯特丹大学医学中心 Chun-Xia Yi 副教授领导的团队报告了一个不同寻常的病例：一名女性会在冬季进入某种类冬眠综合征。每逢冬季她会反复出现体温过低和活动量减少。她的体温有时会降至 31 摄氏度。对大多数人而言，这会导致器官衰竭甚至死亡，但她却能反复恢复，且未留下任何并发症。她于 57 岁时因肺炎去世，肺炎与类冬眠综合征无关。尸检结果显示，患者下丘脑名为突触素（synaptophysin）的化学物质含量较低，冬眠动物也观察到类似的情况。研究团队正对她的基因组进行测序，以",
      "source": "Solidot",
      "zh": "一名女性在冬天会进入类冬眠状态"
-    },
-    {
-     "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
-     "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
-     "pubDate": "Sat, 19 Dec 2026 12:30:00 +0000",
-     "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
-     "source": "WIRED",
-     "zh": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story"
     }
    ]
   },
@@ -2001,6 +2001,30 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
+     "link": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
+     "pubDate": "Sat, 19 Dec 2026 21:00:00 +0000",
+     "summary": "Change what the Galaxy Watch quick button does, from the stopwatch or flashlight to your favorite workout, using the watch or the Galaxy Wearable app.",
+     "source": "Engadget",
+     "zh": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button"
+    },
+    {
+     "title": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
+     "link": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
+     "pubDate": "Sat, 19 Dec 2026 20:55:20 +0000",
+     "summary": "Ever since the opening of the Find My network to third-party accessory makers, there’s been a boatload of options to choose from on the market. Many of the options have been going for unique form factors, such as one that can fit into your wallet. more…",
+     "source": "9to5Mac",
+     "zh": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My"
+    },
+    {
+     "title": "You can mass-delete all of your iCloud emails in only a few clicks",
+     "link": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/",
+     "pubDate": "Sat, 19 Dec 2026 20:30:00 +0000",
+     "summary": "A cluttered inbox can eat into your iCloud storage fast. Here's how the Mail app on your iPhone or iPad can help you clean house in a few taps.",
+     "source": "Engadget",
+     "zh": "You can mass-delete all of your iCloud emails in only a few clicks"
+    },
     {
      "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
      "link": "https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data/",
@@ -2048,22 +2072,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Samsung Galaxy S26 Ultra launched at $1,300 for a 12/256GB model and $1,500 for a 12/512GB upgrade. However, component prices forced Samsung to bump those prices up to $1,400 and $1,600, respectively. Based on rumors, the upcoming S27 Ultra will likely keep the higher prices when it arrives in F",
      "source": "GSMArena",
      "zh": "Deal: the Samsung Galaxy S26 Ultra is under $1,000 again"
-    },
-    {
-     "title": "Why you should never buy a video doorbell without two-factor authentication",
-     "link": "https://www.engadget.com/2345271/why-never-buy-video-doorbell-without-two-factor-authentication/",
-     "pubDate": "Sat, 19 Dec 2026 19:00:00 +0000",
-     "summary": "It's a must for protecting your sensitive footage.",
-     "source": "Engadget",
-     "zh": "Why you should never buy a video doorbell without two-factor authentication"
-    },
-    {
-     "title": "These Android apps can stop video playback when you accidentally fall asleep",
-     "link": "https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/",
-     "pubDate": "Sat, 19 Dec 2026 18:45:00 +0000",
-     "summary": "Drifted off mid-video and woke up to a dead battery? See how Android apps like SleepGuard and StillAsleep pause playback when you fall asleep.",
-     "source": "Engadget",
-     "zh": "These Android apps can stop video playback when you accidentally fall asleep"
     },
     {
      "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
@@ -2136,14 +2144,6 @@ window.INDUSTRY_DATA = {
      "summary": "It turns out that you miss even little improvements when they're gone.",
      "source": "DPReview",
      "zh": "Revisiting the Ricoh GR IIIx made me even more excited for the GR IVx"
-    },
-    {
-     "title": "Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more",
-     "link": "https://9to5mac.com/2026/12/19/christmas-apple-deals-airpods-macbook/",
-     "pubDate": "Sat, 19 Dec 2026 12:59:57 +0000",
-     "summary": "While shipping times are starting to slip beyond the big day now, that’s not the case for everything and there are, either way, still some seriously notable Apple deals at the ready this weekend with Amazon’s Super Saturday Sale in full swing. It’s almost hard to believe you can still score AirPods ",
-     "source": "9to5Mac",
-     "zh": "Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more"
     },
     {
      "title": "Your new phone might not be as new as you think. Here’s how to check",
@@ -2258,12 +2258,28 @@ window.INDUSTRY_DATA = {
      "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
     },
     {
+     "title": "美法官要求退还“非法”进口关税 或超300亿美元",
+     "link": "https://finance.eastmoney.com/news/1352,202612193959787568.html",
+     "pubDate": "Sun, 20 Dec 2026 04:23:30 +0800",
+     "summary": "或超300亿美元，美法官要求退还 美国国际贸易法院一名法官18日就一项涉及关税退款的集体诉讼案作出裁决，要求美国国土安全部下属海关与边境保护局在限定时间内向该案涉及的进口商退还今年初被裁定非法的进口关税。该诉讼涉及的退款金额可能超过300亿美元。 根据裁决，在裁决发布60天内，联邦政府应更新 电子 退款系统，并在此后30天内通过法院发布接收退款申请的公告。 裁决指出，该集体诉讼包括所有未单独提起退款诉讼但已支付《国际紧急经济权力法》关税的进口商。不过，本裁决不涉及小额包裹免税待遇问题。 法官表示，联邦政府可能就本案提起上诉并要求暂停执行裁决，但国际贸易法院倾向于不同意暂停执行。 加利福尼亚州婴",
+     "source": "东方财富股票",
+     "zh": "美法官要求退还“非法”进口关税 或超300亿美元"
+    },
+    {
      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
      "pubDate": "Sat, 19 Dec 2026 20:15:00 GMT",
      "summary": "“I cannot get my head around spending.”",
      "source": "MarketWatch",
      "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+    },
+    {
+     "title": "光伏组件退役潮来了 回收产业爆发",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959789758.html",
+     "pubDate": "Sun, 20 Dec 2026 04:10:49 +0800",
+     "summary": "据中国光伏行业协会预计，2030年后国内光伏组件废弃量将迎来高峰，年废弃量约140万吨。近年来，部分光伏组件已经到达退役年限，技术升级也带来了大批量的组件换新，组件“退役潮”正加速到来。 在江苏常州一家光伏组件回收企业，记者注意到，退役光伏组件已经基本堆满了仓库。企业负责人告诉记者，今年光伏组件退役量增长较快，企业也加紧在周边地区收货，目前仓库的库存能满足3个月以上的产能消耗。 据了解，前几年光伏退役组件量少价低，不具备规模效应，运输成本有时甚至比组件的成本还要高。今年银、 铜 等金属价格在高位震荡，回收效益有所提高，企业也在提高有价资源的回收率。 业内人士判断，光伏组件回收是光伏全产业链绿色",
+     "source": "东方财富股票",
+     "zh": "光伏组件退役潮来了 回收产业爆发"
     },
     {
      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
@@ -2290,6 +2306,22 @@ window.INDUSTRY_DATA = {
      "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
     },
     {
+     "title": "法国总统安全组车辆涉嫌撞死行人",
+     "link": "https://finance.eastmoney.com/news/1351,202612203959793158.html",
+     "pubDate": "Sun, 20 Dec 2026 03:30:44 +0800",
+     "summary": "据法国方面19日消息，一辆载有两名法国总统安全组成员的公务车当地时间18日晚涉嫌在巴黎以西的伊夫林省撞倒一名行人，致其死亡。该省检方已就此展开调查。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "法国总统安全组车辆涉嫌撞死行人"
+    },
+    {
+     "title": "中外专家共议具身智能落地“最后一公里”",
+     "link": "https://finance.eastmoney.com/news/1355,202612193959788655.html",
+     "pubDate": "Sun, 20 Dec 2026 03:10:08 +0800",
+     "summary": "“2026北京人形全球生态伙伴大会暨品牌焕新发布”19日在北京举行，中外专家与产业人士围绕具身智能从实验室、赛场走向真实场景的“最后一公里”展开对话。与会专家判断，具身智能模型泛化能力有望在2027年大幅提升，真实场景中的可靠性是落地关键。 2024年图灵奖得主理查德·萨顿(Richard Sutton)在视频致辞中表示，中国在 机器人 硬件创新和大规模制造方面是全球领导者。北京相关生态系统正蓬勃兴起，涌现出许多令人兴奋的项目，如世界人形 机器人 运动会展示了 机器人 惊人的速度和敏捷性。 8月26日，第二届世界 人形机器人 运动会100米决赛在北京国家速滑馆举行。在100米大型组的比赛中，来",
+     "source": "东方财富股票",
+     "zh": "中外专家共议具身智能落地“最后一公里”"
+    },
+    {
      "title": "儿童手表该做加法还是减法 《儿童手表安全技术要求》明年落地 AI功能受监管",
      "link": "https://hk.eastmoney.com/news/11362,202612203959791848.html",
      "pubDate": "Sun, 20 Dec 2026 02:50:07 +0800",
@@ -2304,38 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "当地时间12月19日，俄罗斯外交部官网刊登副外长加卢津接受专访的文章。加卢津表示， 俄方愿意在条件成熟时参加下一轮乌克兰问题俄美 乌三方谈判。 他表示，此类会晤已取得实际成效，尤其是在人道主义方面，但现在讨论会谈时间和地点还为时尚早。 加卢津表示，此前俄美乌三方谈判时，欧洲方面以各种借口试图插手，但未能提出任何建设性建议。加卢津表示，俄方并未拒绝与欧洲对话，也未对整个欧洲关闭大门。 俄副外长：若立陶宛关闭边境俄将立即作出反应 在回答有关俄罗斯与白俄罗斯如何评估立陶宛关闭边境的可能性、加里宁格勒过境运输是否面临现实威胁的相关提问时，加卢津表示，俄方密切关注立陶宛旨在通过阻碍正常货运和客运流来恶化",
      "source": "东方财富股票",
      "zh": "俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判"
-    },
-    {
-     "title": "蓝箭航天旗下蓝塔光传增资至2.42亿元 IDG、红杉等18家机构进场",
-     "link": "https://finance.eastmoney.com/news/1355,202612203959792259.html",
-     "pubDate": "Sun, 20 Dec 2026 02:10:10 +0800",
-     "summary": "投资机构的押注，正从火箭端向卫星载荷端延伸。 工商登记信息显示，北京蓝塔光传智能科技有限公司（下称“蓝塔光传”）于12月14日完成工商变更， 注册资本由1.61亿元增至约2.42亿元 ，新增注册资本约8082.29万元，新增股东18家。 新增股东背后涉及 IDG资本、华创资本、红杉中国 、砺思资本、朗玛峰 创投 、高榕 创投 、西安国资及明势资本等机构，风电上市公司 金风科技 亦被列入相关投资方。本轮融资金额及投后估值均未披露。 变更完成后，蓝箭航天空间科技股份有限公司（下称“蓝箭航天”）对蓝塔光传 持股约20.68%，仍为第一大股东 。 蓝塔光传成立于2025年4月，是蓝箭航天旗下控股子公司",
-     "source": "东方财富股票",
-     "zh": "蓝箭航天旗下蓝塔光传增资至2.42亿元 IDG、红杉等18家机构进场"
-    },
-    {
-     "title": "乌方称袭击俄罗斯南部一处炼油厂",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959792915.html",
-     "pubDate": "Sun, 20 Dec 2026 01:50:59 +0800",
-     "summary": "乌克兰武装部队总参谋部19日在社交媒体发文说，18日晚至19日凌晨，乌军袭击了位于俄罗斯克拉斯诺达尔边疆区的伊利斯基炼油厂。 乌军总参谋部称，过去一夜，伊利斯基炼油厂所在的谢韦尔斯基区发生多起爆炸和火灾。该炼油厂是俄南部最大的炼油厂之一，每年加工石油约660万吨，为俄罗斯军队供应燃料。 此外，过去一夜，乌军还袭击了克拉斯诺达尔边疆区滨海阿赫塔尔斯克市一处 无人机 港。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "乌方称袭击俄罗斯南部一处炼油厂"
-    },
-    {
-     "title": "零元接手、连亏两年、今年未录收入，东易日盛这份算力大礼值不值",
-     "link": "https://finance.eastmoney.com/news/11215,202612203959792861.html",
-     "pubDate": "Sun, 20 Dec 2026 01:37:25 +0800",
-     "summary": "源自：企业公告 从 零元受让股权 ，到 2000万元现金落账 ，再到 7000万元增资 。一家前三季度亏损近5000万元的家装公司，正在控股股东的资产腾挪中切换赛道。 12月14日晚间， 东易日盛 家居装饰集团股份有限公司（002713.SZ，下称“ 东易日盛 ”）接连披露两份公告。 一份宣告控股股东华著科技（集团）有限公司（下称华著集团）捐赠的北京华著智算科技有限公司（下称华著智算）85%股权已完成交割与工商变更，2000万元现金捐赠款同步到账，这笔零对价关联交易全部落定。 另一份则显示， 东易日盛 拟以自有资金7000万元向华著智算增资，持股比例由85%升至94.49%，尚待股东大会审议。",
-     "source": "东方财富股票",
-     "zh": "零元接手、连亏两年、今年未录收入，东易日盛这份算力大礼值不值"
-    },
-    {
-     "title": "以军空袭加沙地带南部 致至少3人死亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959792422.html",
-     "pubDate": "Sun, 20 Dec 2026 01:30:47 +0800",
-     "summary": "据加沙地带医疗部门当地时间19日消息，以色列军队当天傍晚空袭加沙地带南部汗尤尼斯马瓦西地区，造成至少3名巴勒斯坦人死亡、另有多人受伤。 以色列方面对此暂无回应。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "以军空袭加沙地带南部 致至少3人死亡"
     },
     {
      "title": "Real estate stocks rise alongside broader markets; 2027 may hold positive surprises",
