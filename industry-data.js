@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 14:47:49",
+ "generated_at": "2026/12/19 14:55:32",
  "recent_days": 7,
  "industries": [
   {
@@ -1754,6 +1754,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
+     "link": "https://www.techmeme.com/261219/p5#a261219p5",
+     "pubDate": "Sat, 19 Dec 2026 01:50:01 -0500",
+     "summary": "Cristina Criddle / Financial Times : Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature &nbsp; &mdash;&nbsp; Staff have discussed whether sentient AI might one day be entitled to moral right",
+     "source": "Techmeme",
+     "zh": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)"
+    },
+    {
+     "title": "日本手游预约期买量，回款周期拖到T+60怎么扛？",
+     "link": "https://www.baijing.cn/question/639531",
+     "pubDate": "Sat, 19 Dec 2026 06:49:23 +0000",
+     "summary": "刚上线一款二次元卡牌手游，日本预约期投Google UAC和Meta，单CPI从180日元涨到420日元，预约转化率只有3%。更麻烦的是支付侧：日本便利店渠道结算回款周期T+60，信用卡T+30，预约期充值预扣款要等上线后45天才到账。我们月预算800万日元，已试过找本地支付聚合商谈缩短账期，但对方要求保证金。现在卡在预约期买量要垫资、回款又慢，这个账期结构下，预约期该压买量还是换支付通道？",
+     "source": "白鲸出海",
+     "zh": "日本手游预约期买量，回款周期拖到T+60怎么扛？"
+    },
+    {
      "title": "OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户",
      "link": "https://www.huxiu.com/article/4914877.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 14:38:51 +0800",
@@ -1946,14 +1962,6 @@ window.INDUSTRY_DATA = {
      "zh": "Daraz巴基斯坦站回款从7天拖到21天，是物流签收还是COD结算卡住了？"
     },
     {
-     "title": "TikTok Shop 沙特直播佣金拉高后，备货和退货还能撑住吗？",
-     "link": "https://www.baijing.cn/question/639525",
-     "pubDate": "Sat, 19 Dec 2026 04:35:58 +0000",
-     "summary": "美妆个护刚在沙特站起量，团队8人，主推一款洁面仪，上月直播GMV约18万里亚尔，但平台佣金从5%调到8%后，净利被压到只剩4%。备货走的是国内工厂直发+利雅得海外仓补货，退货率12%，退回品有近三成包装破损只能折价清。试过把直播改到本地晚8点档、加投短视频引流，转化率从1.1%升到1.6%，但仓里压了2万件库存。现在卡在要不要为佣金结构重新选品、把SKU砍到3个以内，判断标准该怎么定？",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop 沙特直播佣金拉高后，备货和退货还能撑住吗？"
-    },
-    {
      "title": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
      "link": "https://www.techmeme.com/261218/p48#a261218p48",
      "pubDate": "Fri, 18 Dec 2026 23:05:06 -0500",
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 147 # Comments: 41",
      "source": "Hacker News",
      "zh": "Ask HN: How can one help improve open models?"
-    },
-    {
-     "title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
-     "link": "https://www.techmeme.com/261218/p47#a261218p47",
-     "pubDate": "Fri, 18 Dec 2026 22:05:01 -0500",
-     "summary": "OpenAI : OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time &nbsp; &mdash;&nbsp; the key decisions shaping AI to AI itself.&nbsp; Making evidence-based decisions, especially regarding safety an",
-     "source": "Techmeme",
-     "zh": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)"
     }
    ]
   },
@@ -2250,6 +2250,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "研究揭示海洋热浪“助燃”北欧热浪的机制",
+     "link": "https://finance.eastmoney.com/news/1351,202612193959740457.html",
+     "pubDate": "Sat, 19 Dec 2026 14:44:44 +0800",
+     "summary": "记者12月19日从兰州大学获悉，该校大气科学学院管晓丹教授团队通过动力学诊断、海洋混合层热收支分析与大气模式试验，追踪了一场 持续70天 的副热带海洋热浪把常年寒冷的北欧推向创纪录高温的全过程，揭示了海洋热浪经由大气阻塞“助燃”北欧热浪的机制。相关成果发表于《自然·通讯》。 近年来，极端高温事件不断增强，连以凉爽著称的北欧在夏季也遭遇创纪录高温，对公众健康、生态环境及当地以保暖为主的基础设施构成挑战。已有研究主要从大气环流异常和局地陆气反馈解释北欧热浪，而低纬度海洋热浪如何影响到高纬度地区的极端高温，其作用机制仍有待厘清。 2025年7月，北欧遭遇创纪录的极端热浪，最强阶段持续13天。当月热浪",
+     "source": "东方财富股票",
+     "zh": "研究揭示海洋热浪“助燃”北欧热浪的机制"
+    },
+    {
+     "title": "欧盟开启乌克兰入盟最后两领域谈判",
+     "link": "https://stock.eastmoney.com/news/1438,202612193959740329.html",
+     "pubDate": "Sat, 19 Dec 2026 14:40:05 +0800",
+     "summary": "欧盟与乌克兰12月18日在布鲁塞尔举行会议，正式开启乌克兰加入欧盟的最后两大领域谈判。至此，乌克兰入盟六大领域谈判已全部开启。当天开启的是“绿色议程与可持续互联互通”和“资源、农业与凝聚”两大领域的谈判。六大领域谈判虽全部开启，乌克兰入盟仍面临诸多挑战。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "欧盟开启乌克兰入盟最后两领域谈判"
+    },
+    {
+     "title": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价 紧盯三大观察窗口",
+     "link": "https://stock.eastmoney.com/news/11215,202612193959739882.html",
+     "pubDate": "Sat, 19 Dec 2026 14:39:25 +0800",
+     "summary": "2026年岁末，A股市场改革持续推进，监管层密集出台稳市政策，引导和激励上市公司提升投资价值，推动资本市场生态持续改善。在一系列稳市政策护航下，上证指数站稳3600点，市场情绪持续修复。 站在岁末年初之际，2027年权益市场将如何演绎成了投资者关注的焦点。在日前召开的策略会上，摩根 资产管理 中国三大权益投资策略团队——成长组、均衡成长组、均衡与价值组的成员代表，结合全球视野与本土投研洞察，分享对新一年权益市场的研判。 “低估板块有望迎来重新定价” 摩根 资产管理 中国CEO王琼慧在会议开场致辞中表示：“从全球视角看，公司对中国权益市场的信心来自积极的政策信号、优质企业成长性，以及主动管理在低",
+     "source": "东方财富股票",
+     "zh": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价 紧盯三大观察窗口"
+    },
+    {
+     "title": "内塔尼亚胡再次号召民众抗议",
+     "link": "https://finance.eastmoney.com/news/1959,202612193959739958.html",
+     "pubDate": "Sat, 19 Dec 2026 14:39:24 +0800",
+     "summary": "当地时间12月18日，以色列前总理内塔尼亚胡再次在社交媒体发布视频，号召民众于19日晚间在特拉维夫游行抗议，反对“充斥着谎言欺骗且背信弃义的”政府。就在12月17日，有抗议者在耶路撒冷举行集会并封堵道路，以色列警方出动水炮驱散人群，并拘押了数名抗议者。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "内塔尼亚胡再次号召民众抗议"
+    },
+    {
+     "title": "青海春天董事长张雪峰：听花与邛崃合作 共同打造世界顶级美酒产区",
+     "link": "https://finance.eastmoney.com/news/11219,202612193959740272.html",
+     "pubDate": "Sat, 19 Dec 2026 14:35:14 +0800",
+     "summary": "12月18日，听花酒与邛崃市项目签约仪式在中国酒业梦工场举行。仪式上， 青海春天 董事长、听花酒首席科学家张雪峰作了《让技术扎根产区让经典焕发新生》发言。他表示，中国酒业正处深度调整期，传统不等于守旧，经典必须创新，出路就是三条： 技术升级、建立新标准、价值创新 。“听花与邛崃因为共同的理想而携手，致力于打造一个世界顶级减害增益美酒产业园。” 按照协议，双方将成立合资公司、减害增益技术公益基金，联手打造美酒智造示范基地， 五年形成“减害增益 白酒 ” 等品类约5万吨产能 ，带动川酒成都产区邛崃升级发展。签约仪式上，成都国际酒类减害增益研究院揭牌成立。 张雪峰说，今年，国家把酿酒业列入历史经典产",
+     "source": "东方财富股票",
+     "zh": "青海春天董事长张雪峰：听花与邛崃合作 共同打造世界顶级美酒产区"
+    },
+    {
      "title": "价格周报｜本周气温继续下降、终端猪肉需求增加 猪价反弹",
      "link": "https://finance.eastmoney.com/news/1344,202612193959739763.html",
      "pubDate": "Sat, 19 Dec 2026 14:32:32 +0800",
@@ -2262,39 +2302,23 @@ window.INDUSTRY_DATA = {
      "link": "https://finance.eastmoney.com/news/1344,202612193959739551.html",
      "pubDate": "Sat, 19 Dec 2026 14:30:44 +0800",
      "summary": "受全球市场波动影响，有着“港版社保”之称的香港强积金年末遭遇明显调整。 MPF Ratings最新数据显示，截至2026年12月15日，香港强积金12月上半月投资回报下跌3.12%，估计投资亏损约503亿港元，相当于每名成员平均亏损约10096港元。 该机构还指出，若跌势延续至月底，强积金2026年全年回报将由盈转亏，预计出现1.86%的负回报。 事实上，仅在四个月前，强积金资产规模还一度创下 历史新高 。但随着全球股市四季度行情反复动荡，此前积累的收益迅速被侵蚀。最新测算预计基金总资产将由8月底约1.71万亿港元回落至12月底约1.57万亿港元，合计蒸发约1400亿港元。 不过，整体上，强积",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "香港强积金年内收益率几近归零 12月上半月骤亏约500亿港元"
     },
     {
-     "title": "部分地区暴雪冰冻，交通运输部持续调度全力防范",
-     "link": "https://finance.eastmoney.com/news/11790,202612193959739341.html",
-     "pubDate": "Sat, 19 Dec 2026 14:18:10 +0800",
-     "summary": "据 交通运输 部消息，12月19日上午， 交通运输 部视频调度湖北、湖南、安徽、江苏、浙江、河南、贵州省 交通运输 厅，及相关交投、高速集团、公路事业发展中心（局），要求各地坚持慎终如始，坚决打赢新一轮降雪主动防御仗；坚持关口前移，抓实跨省协同主动管控；坚持快速响应，做好铲冰除雪保通保畅；坚持暖心保障，做实应急救援和出行服务；坚持复盘提升，补齐风险防控短板弱项。交通运输部将根据天气预警变化，及时调整防御响应等级。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "部分地区暴雪冰冻，交通运输部持续调度全力防范"
-    },
-    {
-     "title": "漳州核电2号机组发电量突破100亿度",
-     "link": "https://finance.eastmoney.com/news/1355,202612193959739217.html",
-     "pubDate": "Sat, 19 Dec 2026 14:17:00 +0800",
-     "summary": "据 中国核电 消息， 中国核电 旗下漳州核电2号机组自2026年1月1日投入商业运行以来，保持安全稳定运行，截至12月19日，累计发电量突破100亿度。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "漳州核电2号机组发电量突破100亿度"
-    },
-    {
-     "title": "印尼马鲁古省附近海域发生5.9级地震",
-     "link": "https://finance.eastmoney.com/news/11790,202612193959739185.html",
-     "pubDate": "Sat, 19 Dec 2026 14:16:09 +0800",
-     "summary": "据印尼气象、气候和地球物理局发布的报告，雅加达时间12月19日13时03分，印尼马鲁古省东塞兰县以南201公里海域发生5.9级地震，震源深度15公里。预计不会有海啸风险。（央视新闻） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "印尼马鲁古省附近海域发生5.9级地震"
+     "title": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场",
+     "link": "https://wallstreetcn.com/articles/3788486",
+     "pubDate": "Sat, 19 Dec 2026 14:18:16 +0800",
+     "summary": "年末这波美股反弹究竟是趋势反转，还是仓位修补，答案更接近后者。 高盛在最新报告中认为， 支撑这轮上涨的养老金再平衡、创纪录期权到期、税收亏损卖盘结束与季节性顺风，都将在1月初同时耗尽，而这恰好落在市场押注的美联储下一次加息窗口上。 标普每上涨一点，金融条件就放松一分，反而让1月加息更容易落地。 12月18日，创纪录期权到期日，标普500开盘后不久就冲过被其称为“最重要数字”的7,250点，盘中站上7,300点。而此前三个交易日，标普与道指刚跌入回调，纳斯达克100触发“死亡交叉”，英伟达自纪录高位腰斩、市值蒸发2.9万亿美元，区域银行创纪录地连续12个交易日下跌，从投资级到超大规模云厂商与数据",
+     "source": "华尔街见闻",
+     "zh": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场"
     },
     {
      "title": "券业大事件！重要评价指标最新修订！",
      "link": "https://finance.eastmoney.com/news/1344,202612193959737438.html",
      "pubDate": "Sat, 19 Dec 2026 14:12:33 +0800",
      "summary": "12月18日，北交所、全国股转公司修订发布了《北京证券交易所全国中小企业股份转让系统证券公司专业质量评价指标及计算方法》及《北京证券交易所全国中小企业股份转让系统证券公司执业质量负面行为清单》，此举是为完善证券公司执业质量评价制度，提高北交所会员和全国股转公司主办券商执业质量。 据悉，本次修订将北交所“发行承销与并购业务”指标（20分值）中，债券类指标权重从20%升至50%，删除了“新股申购倍数”细化指标。将程序化交易管理纳入了负面行为清单。 债券业务评价权重提升 根据新版的《北京证券交易所全国中小企业股份转让系统证券公司专业质量评价指标及计算方法》，大的评价指标一共有三项：分别是北交所业务4",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "券业大事件！重要评价指标最新修订！"
     },
     {
@@ -2322,12 +2346,12 @@ window.INDUSTRY_DATA = {
      "zh": "吉利推进产能全球协同：将借沃尔沃比利时工厂和成都工厂生产车型"
     },
     {
-     "title": "华尔街集体看空欧洲奢侈品 爱马仕遭遇历史性“降级”！三大巨头市一年蒸发近2600亿欧元 涨价“神话”终结",
+     "title": "华尔街集体看空欧洲奢侈品 爱马仕遭遇历史性“降级”！三大巨头市值一年蒸发近2600亿欧元 涨价“神话”终结",
      "link": "https://finance.eastmoney.com/news/1355,202612193959737080.html",
      "pubDate": "Sat, 19 Dec 2026 14:03:42 +0800",
      "summary": "欧洲奢侈品行业正遭遇新一轮压力。 当地时间12月16日，追踪欧洲奢侈品行业10家主要上市公司的奢侈品指数STOXX Europe Luxury 10指数当日 下跌2.6% ，跌至2022年11月以来的最低水平。 巴克莱 、伯恩斯坦、 摩根士丹利 等多家华尔街机构密集下调龙头企业评级与目标价，并对2027年行业前景给出谨慎预判。 被称为奢侈品行业最具韧性的品牌之一的爱马仕也罕见遭到机构下调至“低配”评级。据媒体追踪的分析师评级记录，这是爱马仕 历史上第三次获得“卖出或同等评级” 。 曾经依靠涨价一路高歌的奢侈品行业，正站在增长逻辑切换的关口。 德勤中国消费行业主管合伙人敖方在接受《每日经济新闻》",
      "source": "东方财富资讯",
-     "zh": "华尔街集体看空欧洲奢侈品 爱马仕遭遇历史性“降级”！三大巨头市一年蒸发近2600亿欧元 涨价“神话”终结"
+     "zh": "华尔街集体看空欧洲奢侈品 爱马仕遭遇历史性“降级”！三大巨头市值一年蒸发近2600亿欧元 涨价“神话”终结"
     },
     {
      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
@@ -2336,14 +2360,6 @@ window.INDUSTRY_DATA = {
      "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
      "source": "CNBC",
      "zh": "Countries are racing to build small nuclear reactors. They disagree on who should pay"
-    },
-    {
-     "title": "“尊界V800事件”联合调查结果公布：进行了哪些调查？得出了什么结论？",
-     "link": "https://stock.eastmoney.com/news/11219,202612193959735428.html",
-     "pubDate": "Sat, 19 Dec 2026 13:28:47 +0800",
-     "summary": "尊界V800刹车踏板支架断裂事件调查结果公布。 12月19日，据工信微报，针对网络反映的尊界V800 汽车 制动踏板总成支架断裂问题，工业和信息化部、中央网信办、市场监管总局联合调查组通报调查结论。 经调查，尊界V800制动踏板总成支架断裂发生于销轴（用于连接踏板臂与支架的轴）孔处，断口形貌符合常温下的瞬时过载断裂特征。支架断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改， 江淮汽车 未充分评估制动踏板总成结构变化对支架承载能力的影响， 支架结构强度设计存在问题 。调查未发现制造工艺、装配质量、系统适配、环境与老化等其他导致支架断裂的潜在因素。 江淮汽车 已对相关制动踏",
-     "source": "东方财富资讯",
-     "zh": "“尊界V800事件”联合调查结果公布：进行了哪些调查？得出了什么结论？"
     },
     {
      "title": "热钱退去，具身智能回归商业现实",
@@ -2472,22 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国众议院民主党领袖Hakeem Jeffries公布新一届国会运作后的首个“100小时议程”，将撤销共和党对医疗补助计划的削减、结束对伊朗战事、废除特朗普政府的关税措施列为开局立法优先事项。这是民主党在中期选举后拿下众议院260席多数以来，首次系统勾勒从“100小时”到“100天”再到更长周期的执政路线图，也直接指向进口成本、医保支付与药价三条市场敏感的链条。 据央视新闻，央视记者当地时间12月18日获悉， Jeffries公布的议程包括撤销共和党对医疗补助计划的削减措施、结束对伊朗战事以及废除美政府实施的关税措施。Jeffries预计将于2027年1月3日新一届国会开启后出任众议院议长。 ",
      "source": "华尔街见闻",
      "zh": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”"
-    },
-    {
-     "title": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平",
-     "link": "https://wallstreetcn.com/articles/3788489",
-     "pubDate": "Sat, 19 Dec 2026 11:33:05 +0800",
-     "summary": "美银的全球广度规则本周发出针对风险资产的逆向买入信号，牛熊指标同步回落至中性区间。不过，发出该信号的美银策略师Michael Hartnett团队同时提醒，仓位、盈利与政策这三项条件仍不支持一轮持久反弹； 抄底更像是时长有限、带有战术性的交易，而非趋势反转。 据追风交易台，美银在12月17日发布的《The Flow Show》周报中表示，截至12月15日，全球91%的股票市场指数同时跌破50日和200日均线，净占比为-90.9%。 这一极端读数触发了美银全球广度规则的“买入”信号， 该规则的门槛是MSCI全球指数中净88%的市场同时处于两条均线之下。 美银的统计显示，2001年以来该规则共发出",
-     "source": "华尔街见闻",
-     "zh": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平"
-    },
-    {
-     "title": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本少七成！",
-     "link": "https://wallstreetcn.com/articles/3788483",
-     "pubDate": "Sat, 19 Dec 2026 10:27:12 +0800",
-     "summary": "随着模型竞争焦点从智能上限移向单位任务成本，谷歌在智能体（Agent）时代的调用经济性上重新发力。谷歌DeepMind发布新一代模型Gemini Helium， 在综合智能评分追平Claude Opus 5.5的同时，把单次任务的平均成本压到后者的约三分之一。 当地时间12月18日，谷歌发布Gemini Helium，接替一个月前推出的Gemini 4 Hydrogen。据第三方评测机构Artificial Analysis的Intelligence Index v5.1，Helium在最高思考档位下得55分，高于上一代的50分，超过GPT-6.2 Sol的54分，与Claude Opus 5",
-     "source": "华尔街见闻",
-     "zh": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本少七成！"
     }
    ]
   },
