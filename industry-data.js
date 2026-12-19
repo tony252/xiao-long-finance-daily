@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/19 14:55:32",
+ "generated_at": "2026/12/19 15:03:50",
  "recent_days": 7,
  "industries": [
   {
@@ -850,6 +850,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
+     "link": "https://www.pv-magazine.com/2026/12/19/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs/",
+     "pubDate": "Sat, 19 Dec 2026 07:00:00 +0000",
+     "summary": "MIT spinout Active Surfaces has raised $8 million to scale ultralight solar modules that weigh 0.3 pounds per square foot, targeting buildings and surfaces too weight-constrained for conventional solar panels. The post Active Surfaces raises $8 million to bring ultralight solar to weight-restricted ",
+     "source": "pv magazine",
+     "zh": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs"
+    },
+    {
      "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
      "link": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat/",
      "pubDate": "Sat, 19 Dec 2026 06:30:00 +0000",
@@ -1024,14 +1032,6 @@ window.INDUSTRY_DATA = {
      "summary": "The UK government has intervened in Great Britain’s grid connections reform process, putting offers for projects scheduled to connect after 2030 on hold. Ministers said the volume of projects in the queue remains significantly above deployment targets, raising concerns about unnecessary network inve",
      "source": "pv magazine",
      "zh": "UK government pauses grid connection offers beyond 2030"
-    },
-    {
-     "title": "Sodium-ion battery storage enters China’s data center market",
-     "link": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/",
-     "pubDate": "Fri, 18 Dec 2026 13:22:54 +0000",
-     "summary": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response. The post Sodium-ion battery storage enters China’s data center market appeared first on pv magazine Global .",
-     "source": "pv magazine",
-     "zh": "Sodium-ion battery storage enters China’s data center market"
     },
     {
      "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
@@ -1298,14 +1298,6 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster… The post Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A"
-    },
-    {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
      "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
@@ -1458,22 +1450,6 @@ window.INDUSTRY_DATA = {
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
-     "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite"
-    },
-    {
-     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
-     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
-    },
-    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1514,14 +1490,6 @@ window.INDUSTRY_DATA = {
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
-    },
-    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1536,6 +1504,38 @@ window.INDUSTRY_DATA = {
      "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
      "source": "SpaceNews",
      "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
+    },
+    {
+     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
+    },
+    {
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+    },
+    {
+     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
+     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     }
    ]
   },
@@ -1754,6 +1754,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "摩米士推出 Passport 磁吸移动电源：适配苹果 iPhone Duo 尺寸，提供 5000/10000mAh 版本，373 元起",
+     "link": "https://www.ithome.com/1/044/504.htm",
+     "pubDate": "Sat, 19 Dec 2026 06:54:37 GMT",
+     "summary": "IT之家 12 月 19 日消息，摩米士现已在京东上架 Passport 磁吸移动电源，相应产品尺寸专为苹果 iPhone Duo 设计，可以吸附在机型背面。 京东 摩米士 Passport 移动电源 373 元起 直达链接 其中，5000mAh 版本支持 20W 有线输出和 15W 无线输出， 首发价 373 元 ；10000mAh 版本支持 45W 有线输出和 15W 无线输出， 首发价 438 元 。不过这两款产品为苹果设备无线充电时功率最高仅为 7.5W。 两款产品均采用近方形机身设计，尺寸 86x80mm，其中 5000mAh 版本厚度 10mm，10000mAh 版本厚度 16mm",
+     "source": "IT之家",
+     "zh": "摩米士推出 Passport 磁吸移动电源：适配苹果 iPhone Duo 尺寸，提供 5000/10000mAh 版本，373 元起"
+    },
+    {
+     "title": "怎么把普通内存卖得比HBM还赚钱 有人做到了",
+     "link": "https://www.huxiu.com/article/4914879.html?f=rss",
+     "pubDate": "Sat, 19 Dec 2026 14:51:56 +0800",
+     "summary": "本文来自微信公众号： 冯伟冯大白 ，作者：冯大白，原文标题：《怎么把普通内存卖得比HBM还赚钱 有人做到了》 今年一季度，给AI服务器里的CPU配内存条，一度比给GPU供高带宽内存（HBM）还赚钱。 三星两笔生意都做。4月30日开一季度业绩会，三星说，客户愿意给性能更好的HBM4多付钱，当时已经具备量产条件的HBM4产能全让客户订走了。可同一场业绩会上，聊到外界建议三星多做点服务器用的DDR5，三星也承认，通用DRAM的盈利能力已经超过了HBM。 过去两年，要判断一家内存厂从AI生意里得了多少好处，大家习惯先看看它拿了英伟达多少HBM订单。今年我倒想知道，给英伟达多做一批HBM，得少卖多少内存",
+     "source": "虎嗅",
+     "zh": "怎么把普通内存卖得比HBM还赚钱 有人做到了"
+    },
+    {
+     "title": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回",
+     "link": "https://www.ithome.com/1/044/503.htm",
+     "pubDate": "Sat, 19 Dec 2026 06:50:25 GMT",
+     "summary": "IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人 收到的却是一根台式机电源线 ，后续报警，相应消息引发网友讨论。 对此，顺丰集团在其博文评论区回应称“深表歉意”，要求其通过私信提供相关单号及联系方式。不过王自如直接公开回复了订单号，并询问对方“是机器人客服还是人工客服”，随后顺丰集团回复称“是人工客服，已有反馈同城跟进处理”。 IT之家注意到，“顺丰同城”官方微博在今天 11:49 对此进行回应，称“经核实，当时同一地点有两位用户下单，两位骑手同时取件，导致物品由配送另一个订",
+     "source": "IT之家",
+     "zh": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回"
+    },
+    {
      "title": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
      "link": "https://www.techmeme.com/261219/p5#a261219p5",
      "pubDate": "Sat, 19 Dec 2026 01:50:01 -0500",
@@ -1762,12 +1786,28 @@ window.INDUSTRY_DATA = {
      "zh": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)"
     },
     {
+     "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文",
+     "link": "https://www.ithome.com/1/044/502.htm",
+     "pubDate": "Sat, 19 Dec 2026 06:49:39 GMT",
+     "summary": "IT之家 12 月 19 日消息，深度求索（DeepSeek）昨日（12 月 18 日）更新自研开源分布式文件系统 3FS（Fire-Flyer File System，2025 年 2 月首次开源）， 并将 GitHub 默认分支迁移至 vnext。 此次更新面向数据清洗、训练和在线推理等环节，同时发布了一份 15 页的系统论文，披露了其大模型训练和推理背后的存储基础设施规模。 根据最新披露的系统论文，DeepSeek 日均服务超过 100 万亿 Token。多套 3FS 集群合计存储约 1 EiB 数据，约合 115 万 TB，其中约 100 PiB 专用于推理缓存。 在线推理方面，超过 ",
+     "source": "IT之家",
+     "zh": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文"
+    },
+    {
      "title": "日本手游预约期买量，回款周期拖到T+60怎么扛？",
      "link": "https://www.baijing.cn/question/639531",
      "pubDate": "Sat, 19 Dec 2026 06:49:23 +0000",
      "summary": "刚上线一款二次元卡牌手游，日本预约期投Google UAC和Meta，单CPI从180日元涨到420日元，预约转化率只有3%。更麻烦的是支付侧：日本便利店渠道结算回款周期T+60，信用卡T+30，预约期充值预扣款要等上线后45天才到账。我们月预算800万日元，已试过找本地支付聚合商谈缩短账期，但对方要求保证金。现在卡在预约期买量要垫资、回款又慢，这个账期结构下，预约期该压买量还是换支付通道？",
      "source": "白鲸出海",
      "zh": "日本手游预约期买量，回款周期拖到T+60怎么扛？"
+    },
+    {
+     "title": "去年全年的六倍多！空中客车今年前 8 个月记录 65 个最高优先级安全漏洞",
+     "link": "https://www.ithome.com/1/044/501.htm",
+     "pubDate": "Sat, 19 Dec 2026 06:49:21 GMT",
+     "summary": "IT之家 12 月 19 日消息，当地时间 16 日，据外媒 The Register 报道，空客负责数字化业务的执行副总裁凯瑟琳 · 热斯坦透露，今年前 8 个月，空客记录的 最高优先级安全漏洞就有 65 个 ，去年全年仅有 10 个。她认为，漏洞数量激增与 AI 有关。 这类漏洞的优先级为 P0，一旦发现，空客内部安全团队就得全员出动，尽量减少风险暴露，第一时间修复漏洞。 攻击者下手的速度也快了不少。热斯坦预计，到 2026 年底，从漏洞公开披露到攻击者加以利用， 时间将缩短至 1 小时以内 。“两年前，攻击者要利用一个漏洞 还需要 20 天 ，今年年初缩短到了 大约 1 至 2 天 ，现",
+     "source": "IT之家",
+     "zh": "去年全年的六倍多！空中客车今年前 8 个月记录 65 个最高优先级安全漏洞"
     },
     {
      "title": "OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户",
@@ -1810,14 +1850,6 @@ window.INDUSTRY_DATA = {
      "zh": "沙特海外仓备货新规后，我们的滞销库存该怎么处理？"
     },
     {
-     "title": "小米 REDMI 5 Pro 投影仪广色域版上架预约：首搭 2LCD 显示技术，到手 2599 元",
-     "link": "https://www.ithome.com/1/044/498.htm",
-     "pubDate": "Sat, 19 Dec 2026 06:32:36 GMT",
-     "summary": "IT之家 12 月 19 日消息，小米 REDMI 5 Pro 投影仪广色域版现已上架预约，首发到手价 2599 元起，部分地区可享 10% 国家补贴，将于 12 月 22 日 10:00 现货开售。 京东 小米投影仪 REDMI 5 Pro 广色域 到手价 2599 元 直达链接 该投影仪是小米首款搭载 2LCD 技术的投影仪， 由小米联合华星光电联合研发 ，号称是行业首发的全新 2LCD 投影显示方案。 该方案采用 RG 彩色屏 + Mono 黑白屏的双屏组合，通过双光路实时合光实现全彩输出，突破了传统单片 LCD 投影的亮度与色彩瓶颈，告别“高亮则色淡”的问题，从硬件层面解决了散斑与彩虹",
-     "source": "IT之家",
-     "zh": "小米 REDMI 5 Pro 投影仪广色域版上架预约：首搭 2LCD 显示技术，到手 2599 元"
-    },
-    {
      "title": "核电首获国家级“零碳身份证”",
      "link": "https://www.huxiu.com/article/4914875.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 14:31:03 +0800",
@@ -1834,14 +1866,6 @@ window.INDUSTRY_DATA = {
      "zh": "做了三年企业AI，我越来越在意分寸"
     },
     {
-     "title": "Nothing 旗下神秘新机 A036 现身 Devcheck 平台：6.67 英寸 120Hz 面板、天玑 6300 Apex 处理器",
-     "link": "https://www.ithome.com/1/044/496.htm",
-     "pubDate": "Sat, 19 Dec 2026 06:19:35 GMT",
-     "summary": "IT之家 12 月 19 日消息，Nothing 旗下一款神秘新机 A036 已现身 Devcheck 平台，揭示了该机完整规格信息。该机除了拥有常规 Nothing 版本外，还有一款 CMF 版本 (A035 / 代号“Clefairy”)。 该机配备一块 6.67 英寸 1600x720 分辨率 120Hz 面板（预计为 IPS LCD），匹配 8Mp 前置自拍摄像头，手机后置 50Mp 主摄。 该机采用联发科天玑 6300 Apex 处理器，匹配 4GB RAM 和 128GB 存储空间，搭载 5200mAh 电池。手机支持双 SIM，带有指纹传感器。 ▲ 现款 Nothing Phon",
-     "source": "IT之家",
-     "zh": "Nothing 旗下神秘新机 A036 现身 Devcheck 平台：6.67 英寸 120Hz 面板、天玑 6300 Apex 处理器"
-    },
-    {
      "title": "独家｜智谱研发费用增速从30%提至100%，上市前继续烧钱加码大模型",
      "link": "https://www.huxiu.com/article/4914872.html?f=rss",
      "pubDate": "Sat, 19 Dec 2026 14:19:31 +0800",
@@ -1850,28 +1874,12 @@ window.INDUSTRY_DATA = {
      "zh": "独家｜智谱研发费用增速从30%提至100%，上市前继续烧钱加码大模型"
     },
     {
-     "title": "24 小时近 9 万人爆仓，加密货币市场一夜血雨腥风",
-     "link": "https://www.ithome.com/1/044/495.htm",
-     "pubDate": "Sat, 19 Dec 2026 06:19:04 GMT",
-     "summary": "IT之家 12 月 19 日消息，本周加密货币市场波动加剧。根据 coinglass 网站数据， 过去 24 小时全网爆仓人数达到 89,884 人，爆仓总金额达到 5.39 亿美元 （IT之家注：现汇率约合 36.17 亿元人民币） 。 空头成为此轮行情中受冲击最大的一方，其中空单爆仓金额达到 4.2 亿美元 （现汇率约合 28.18 亿元人民币） ，占比超过八成，说明短时间内价格走高，让不少押注下跌的交易者被动平仓。 单笔最大爆仓出现在 Binance 平台的 ETHUSDT 合约上，价值 1,190 万美元 （现汇率约合 7,985.3 万元人民币） ，成为这一轮爆仓潮中最受关注的个案。",
-     "source": "IT之家",
-     "zh": "24 小时近 9 万人爆仓，加密货币市场一夜血雨腥风"
-    },
-    {
      "title": "尼日利亚本地仓备货后，回款周期拉长到多少天还能承受？",
      "link": "https://www.baijing.cn/question/639529",
      "pubDate": "Sat, 19 Dec 2026 06:16:01 +0000",
      "summary": "做手机配件在尼日利亚，月出货约1.2万单，刚把拉各斯本地仓跑起来，用GIG和本地第三方仓做履约，清关到上架平均18天，已压了约300万元货值。问题是本地仓时效从7天缩到3天，但客户回款周期从21天拉到45天，现金流明显吃紧，也试过预付款和缩短账期，转化掉了12%。现在卡在备货节奏和账期之间的取舍，各位判断本地仓该按多少天回款周期做备货上限？",
      "source": "白鲸出海",
      "zh": "尼日利亚本地仓备货后，回款周期拉长到多少天还能承受？"
-    },
-    {
-     "title": "“史诗级”更新：微软 Win11 截图工具将支持在图片上添加文本",
-     "link": "https://www.ithome.com/1/044/494.htm",
-     "pubDate": "Sat, 19 Dec 2026 06:11:44 GMT",
-     "summary": "IT之家 12 月 19 日消息，微软自带的截图工具功能颇为丰富，既能给截图中的敏感文字打码，也能将截图转换成表格，却一直缺少一项截图软件最该有的功能 —— 在截图上添加文字 。 据外媒 Neowin 今天（19 日）凌晨报道，微软终于在最新版本中补上了这一功能。 微软开始向 Windows 预览体验计划的实验（Experimental）、Beta 和发布预览（Release Preview）频道用户推送 11.2611.29.0 版截图工具 ，除新增文本工具外，还带来了几项实用功能。 新版截图工具支持用户在截图后 直接从工具栏选择“文本”，点击图片任意位置即可插入文本框 。文字样式也有不少自",
-     "source": "IT之家",
-     "zh": "“史诗级”更新：微软 Win11 截图工具将支持在图片上添加文本"
     },
     {
      "title": "Research: AI-related stocks make up 34% of the average US retail investor&apos;s portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)",
@@ -1904,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
      "source": "WIRED",
      "zh": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027"
-    },
-    {
-     "title": "“梁文锋投的项目，一个都看不懂”",
-     "link": "https://www.huxiu.com/article/4914856.html?f=rss",
-     "pubDate": "Sat, 19 Dec 2026 13:55:16 +0800",
-     "summary": "本文来自微信公众号： 投中网 ，作者：曹玮钰，题图来自：AI生成 前两天和投资人朋友聊Deepseek。一位说，梁文锋投的项目看不懂。另一位说，巧了，他也是。 事变得有意思了。首先他们不是没判断力的外行，都是在AI和具身扎挺深的投资人。DeepSeek投具身模型，也不是一点业务逻辑没有。至少跟当年王兴10亿美金重仓理想那种离主营很远的投资不是一码事。 为啥忽然提王兴？这几天不断看到王兴减持理想的新闻。虽然理想正处于市值低点，这仍是一笔10亿美元级回报的案例。几年前我写《底片》研究过这个案子，这才属于那类看不透的投资：不管看投资人动机，还是看产业需求，都缺乏清晰的逻辑。 当然，今天行情不一样。所",
-     "source": "虎嗅",
-     "zh": "“梁文锋投的项目，一个都看不懂”"
     },
     {
      "title": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal)",
@@ -2250,51 +2250,19 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "研究揭示海洋热浪“助燃”北欧热浪的机制",
-     "link": "https://finance.eastmoney.com/news/1351,202612193959740457.html",
-     "pubDate": "Sat, 19 Dec 2026 14:44:44 +0800",
-     "summary": "记者12月19日从兰州大学获悉，该校大气科学学院管晓丹教授团队通过动力学诊断、海洋混合层热收支分析与大气模式试验，追踪了一场 持续70天 的副热带海洋热浪把常年寒冷的北欧推向创纪录高温的全过程，揭示了海洋热浪经由大气阻塞“助燃”北欧热浪的机制。相关成果发表于《自然·通讯》。 近年来，极端高温事件不断增强，连以凉爽著称的北欧在夏季也遭遇创纪录高温，对公众健康、生态环境及当地以保暖为主的基础设施构成挑战。已有研究主要从大气环流异常和局地陆气反馈解释北欧热浪，而低纬度海洋热浪如何影响到高纬度地区的极端高温，其作用机制仍有待厘清。 2025年7月，北欧遭遇创纪录的极端热浪，最强阶段持续13天。当月热浪",
-     "source": "东方财富股票",
-     "zh": "研究揭示海洋热浪“助燃”北欧热浪的机制"
-    },
-    {
-     "title": "欧盟开启乌克兰入盟最后两领域谈判",
-     "link": "https://stock.eastmoney.com/news/1438,202612193959740329.html",
-     "pubDate": "Sat, 19 Dec 2026 14:40:05 +0800",
-     "summary": "欧盟与乌克兰12月18日在布鲁塞尔举行会议，正式开启乌克兰加入欧盟的最后两大领域谈判。至此，乌克兰入盟六大领域谈判已全部开启。当天开启的是“绿色议程与可持续互联互通”和“资源、农业与凝聚”两大领域的谈判。六大领域谈判虽全部开启，乌克兰入盟仍面临诸多挑战。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "欧盟开启乌克兰入盟最后两领域谈判"
-    },
-    {
      "title": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价 紧盯三大观察窗口",
      "link": "https://stock.eastmoney.com/news/11215,202612193959739882.html",
      "pubDate": "Sat, 19 Dec 2026 14:39:25 +0800",
      "summary": "2026年岁末，A股市场改革持续推进，监管层密集出台稳市政策，引导和激励上市公司提升投资价值，推动资本市场生态持续改善。在一系列稳市政策护航下，上证指数站稳3600点，市场情绪持续修复。 站在岁末年初之际，2027年权益市场将如何演绎成了投资者关注的焦点。在日前召开的策略会上，摩根 资产管理 中国三大权益投资策略团队——成长组、均衡成长组、均衡与价值组的成员代表，结合全球视野与本土投研洞察，分享对新一年权益市场的研判。 “低估板块有望迎来重新定价” 摩根 资产管理 中国CEO王琼慧在会议开场致辞中表示：“从全球视角看，公司对中国权益市场的信心来自积极的政策信号、优质企业成长性，以及主动管理在低",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "A股拐点在哪？外资巨头摩根资管展望2027：低估板块有望重新定价 紧盯三大观察窗口"
-    },
-    {
-     "title": "内塔尼亚胡再次号召民众抗议",
-     "link": "https://finance.eastmoney.com/news/1959,202612193959739958.html",
-     "pubDate": "Sat, 19 Dec 2026 14:39:24 +0800",
-     "summary": "当地时间12月18日，以色列前总理内塔尼亚胡再次在社交媒体发布视频，号召民众于19日晚间在特拉维夫游行抗议，反对“充斥着谎言欺骗且背信弃义的”政府。就在12月17日，有抗议者在耶路撒冷举行集会并封堵道路，以色列警方出动水炮驱散人群，并拘押了数名抗议者。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "内塔尼亚胡再次号召民众抗议"
-    },
-    {
-     "title": "青海春天董事长张雪峰：听花与邛崃合作 共同打造世界顶级美酒产区",
-     "link": "https://finance.eastmoney.com/news/11219,202612193959740272.html",
-     "pubDate": "Sat, 19 Dec 2026 14:35:14 +0800",
-     "summary": "12月18日，听花酒与邛崃市项目签约仪式在中国酒业梦工场举行。仪式上， 青海春天 董事长、听花酒首席科学家张雪峰作了《让技术扎根产区让经典焕发新生》发言。他表示，中国酒业正处深度调整期，传统不等于守旧，经典必须创新，出路就是三条： 技术升级、建立新标准、价值创新 。“听花与邛崃因为共同的理想而携手，致力于打造一个世界顶级减害增益美酒产业园。” 按照协议，双方将成立合资公司、减害增益技术公益基金，联手打造美酒智造示范基地， 五年形成“减害增益 白酒 ” 等品类约5万吨产能 ，带动川酒成都产区邛崃升级发展。签约仪式上，成都国际酒类减害增益研究院揭牌成立。 张雪峰说，今年，国家把酿酒业列入历史经典产",
-     "source": "东方财富股票",
-     "zh": "青海春天董事长张雪峰：听花与邛崃合作 共同打造世界顶级美酒产区"
     },
     {
      "title": "价格周报｜本周气温继续下降、终端猪肉需求增加 猪价反弹",
      "link": "https://finance.eastmoney.com/news/1344,202612193959739763.html",
      "pubDate": "Sat, 19 Dec 2026 14:32:32 +0800",
      "summary": "据农业农村部监测，12月18日，全国 农产品 批发市场猪肉平均价格为15.24元/公斤，与上周五（12月11日）的15.02元/公斤相比，上涨1.5%。本周的平均价格为15.38元/公斤，与上周的15.25元/公斤相比，上涨0.8%。 本周国内生猪价格先涨后降再涨，周均价环比上涨。据中国养猪网的数据，12月18日，生猪（外三元）价格为9.82元/公斤，与上周五（12月11日）的9.38元/公斤相比，上涨4.7%。从一周均价来看，本周生猪均价为9.81元/公斤，与上周9.5元/公斤的均价相比，上涨3.3%。 近期的猪肉和生猪价格。制表澎湃新闻 本周全国生猪交易均重微降。 卓创资讯 监测全国生猪平",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "价格周报｜本周气温继续下降、终端猪肉需求增加 猪价反弹"
     },
     {
@@ -2304,14 +2272,6 @@ window.INDUSTRY_DATA = {
      "summary": "受全球市场波动影响，有着“港版社保”之称的香港强积金年末遭遇明显调整。 MPF Ratings最新数据显示，截至2026年12月15日，香港强积金12月上半月投资回报下跌3.12%，估计投资亏损约503亿港元，相当于每名成员平均亏损约10096港元。 该机构还指出，若跌势延续至月底，强积金2026年全年回报将由盈转亏，预计出现1.86%的负回报。 事实上，仅在四个月前，强积金资产规模还一度创下 历史新高 。但随着全球股市四季度行情反复动荡，此前积累的收益迅速被侵蚀。最新测算预计基金总资产将由8月底约1.71万亿港元回落至12月底约1.57万亿港元，合计蒸发约1400亿港元。 不过，整体上，强积",
      "source": "东方财富资讯",
      "zh": "香港强积金年内收益率几近归零 12月上半月骤亏约500亿港元"
-    },
-    {
-     "title": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场",
-     "link": "https://wallstreetcn.com/articles/3788486",
-     "pubDate": "Sat, 19 Dec 2026 14:18:16 +0800",
-     "summary": "年末这波美股反弹究竟是趋势反转，还是仓位修补，答案更接近后者。 高盛在最新报告中认为， 支撑这轮上涨的养老金再平衡、创纪录期权到期、税收亏损卖盘结束与季节性顺风，都将在1月初同时耗尽，而这恰好落在市场押注的美联储下一次加息窗口上。 标普每上涨一点，金融条件就放松一分，反而让1月加息更容易落地。 12月18日，创纪录期权到期日，标普500开盘后不久就冲过被其称为“最重要数字”的7,250点，盘中站上7,300点。而此前三个交易日，标普与道指刚跌入回调，纳斯达克100触发“死亡交叉”，英伟达自纪录高位腰斩、市值蒸发2.9万亿美元，区域银行创纪录地连续12个交易日下跌，从投资级到超大规模云厂商与数据",
-     "source": "华尔街见闻",
-     "zh": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场"
     },
     {
      "title": "券业大事件！重要评价指标最新修订！",
@@ -2482,12 +2442,52 @@ window.INDUSTRY_DATA = {
      "zh": "锚定先进制造业赛道 中豫产投将构建“投验育整”产业投资闭环"
     },
     {
-     "title": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”",
-     "link": "https://wallstreetcn.com/articles/3788491",
-     "pubDate": "Sat, 19 Dec 2026 11:45:10 +0800",
-     "summary": "美国众议院民主党领袖Hakeem Jeffries公布新一届国会运作后的首个“100小时议程”，将撤销共和党对医疗补助计划的削减、结束对伊朗战事、废除特朗普政府的关税措施列为开局立法优先事项。这是民主党在中期选举后拿下众议院260席多数以来，首次系统勾勒从“100小时”到“100天”再到更长周期的执政路线图，也直接指向进口成本、医保支付与药价三条市场敏感的链条。 据央视新闻，央视记者当地时间12月18日获悉， Jeffries公布的议程包括撤销共和党对医疗补助计划的削减措施、结束对伊朗战事以及废除美政府实施的关税措施。Jeffries预计将于2027年1月3日新一届国会开启后出任众议院议长。 ",
-     "source": "华尔街见闻",
-     "zh": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”"
+     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+     "pubDate": "Sat, 19 Dec 2026 00:15:00 GMT",
+     "summary": "“I cannot get my head around spending.”",
+     "source": "MarketWatch",
+     "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+    },
+    {
+     "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+     "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+     "pubDate": "Fri, 18 Dec 2026 23:46:30 GMT",
+     "summary": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
+     "source": "Financial Times",
+     "zh": "Trump holds meeting with feuding cabinet members Lutnick and Bessent"
+    },
+    {
+     "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 23:45:00 GMT",
+     "summary": "“He’s promised to pay me back in full by the end of March.”",
+     "source": "MarketWatch",
+     "zh": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 23:32:00 GMT",
+     "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+     "source": "MarketWatch",
+     "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
+    },
+    {
+     "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+     "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+     "pubDate": "Fri, 18 Dec 2026 23:12:00 GMT",
+     "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+     "source": "MarketWatch",
+     "zh": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion"
+    },
+    {
+     "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+     "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+     "pubDate": "Fri, 18 Dec 2026 22:43:03 GMT",
+     "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+     "source": "CNBC",
+     "zh": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing"
     }
    ]
   },
