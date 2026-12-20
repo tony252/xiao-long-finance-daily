@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/20 10:11:51",
+ "generated_at": "2026/12/20 10:19:05",
  "recent_days": 7,
  "industries": [
   {
@@ -65,6 +65,22 @@
      "zh": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
     },
     {
+     "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+     "link": "https://www.qbitai.com/2026/12/518011.html",
+     "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
+     "summary": "想成为死前发财的游戏界梵高。",
+     "source": "量子位",
+     "zh": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈"
+    },
+    {
+     "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+     "link": "https://www.qbitai.com/2026/12/518009.html",
+     "pubDate": "Sat, 19 Dec 2026 15:56:44 +0000",
+     "summary": "没拍到的东西，也能被AI猜出来了！",
+     "source": "量子位",
+     "zh": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。"
+    },
+    {
      "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
      "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
@@ -105,6 +121,14 @@
      "zh": "即梦首发“六边形战士”Seedance 2.6！死磕动作、画面和镜头控制"
     },
     {
+     "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+     "link": "https://www.qbitai.com/2026/12/517999.html",
+     "pubDate": "Sat, 19 Dec 2026 07:39:59 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元"
+    },
+    {
      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
      "pubDate": "Sat, 19 Dec 2026 01:33:27 +0000",
@@ -119,6 +143,30 @@
      "summary": "智东西 编译 | 毕伟豪 编辑｜云鹏 智东西12月19日消息，刚刚，Meta正式发布Muse Glimmer 1.5，这是一款 拥有300亿参数的多模态稠密模型 ，重点强化了编程、Agent任务执行及多模态理解能力，支持超过100万Token的上下文窗口， 单张消费级显卡即可运行 。 ▲Muse Glimmer 1.5模型卡（图源：Huggingface） Meta首席AI官、超级智能实验室负责人Alexandr Wang下场为新模型宣传，直言Muse Glimmer 1.5在保持300亿参数架构不变的情况下实现了性能的大幅跃升，能够承担更复杂的编程任务，同时依然可以在消费级硬件上本地运行。 ",
      "source": "智东西",
      "zh": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3.1 Pro"
+    },
+    {
+     "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+     "link": "https://www.qbitai.com/2026/12/517993.html",
+     "pubDate": "Sat, 19 Dec 2026 00:48:24 +0000",
+     "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
+     "source": "量子位",
+     "zh": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027"
+    },
+    {
+     "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+     "link": "https://www.qbitai.com/2026/12/517995.html",
+     "pubDate": "Sat, 19 Dec 2026 00:44:48 +0000",
+     "summary": "未来数学论文的价值更多体现在叙事上",
+     "source": "量子位",
+     "zh": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明"
+    },
+    {
+     "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+     "link": "https://www.qbitai.com/2026/12/517989.html",
+     "pubDate": "Sat, 19 Dec 2026 00:38:55 +0000",
+     "summary": "编程成本暴降30%",
+     "source": "量子位",
+     "zh": "刚刚，谷歌发布新一代Gemini：为并行开发而生"
     },
     {
      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -199,54 +247,6 @@
      "summary": "机器人也要在工作中自我进化。",
      "source": "机器之心",
      "zh": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分"
-    },
-    {
-     "title": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=2&sn=407f21c2f10daeccc84124d43530f99c",
-     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
-     "summary": "谁掌握算力，谁就掌握谷歌。",
-     "source": "机器之心",
-     "zh": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光"
-    },
-    {
-     "title": "GPT-6.3 Astra封神视频，被打假了？",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=1&sn=27cf0b9c4717258299d2b946edf38336",
-     "pubDate": "Fri, 18 Dec 2026 22:29:00 +0800",
-     "summary": "演示视频真真假假。",
-     "source": "机器之心",
-     "zh": "GPT-6.3 Astra封神视频，被打假了？"
-    },
-    {
-     "title": "我LibTV里拷打Seedance 2.6：机器人在新模型加持下也学会演戏了",
-     "link": "https://zhidx.com/p/621895.html",
-     "pubDate": "Fri, 18 Dec 2026 22:00:34 +0800",
-     "summary": "智东西 作者 | 毕伟豪 编辑｜漠影 最近， 视频生成模型战场简直可以用惨烈来形容 。从画质、运镜到动作表现等等，各家可谓八仙过海，各显神通。 今天，LibTV正式上线字节跳动最新一代视频生成模型Seedance 2.6。这一次，字节选择了两个有些刁钻、却直接决定影视作品质量的突破方向—— 演技和导演能力 。 话不多说，先来看一段视频。我们 没有给出详细的分镜和表演指令 ，仅仅提供了剧情，剩下的都交给模型自由发挥。 除夕夜，一名留在消防站值班的年轻消防员，意外吃到了妈妈亲手包的饺子。 类似的内容，或许我们在短视频平台上已经刷到过无数次了，但几乎每一次都会被不同的人和相同的情节所感动， 因为足够",
-     "source": "智东西",
-     "zh": "我LibTV里拷打Seedance 2.6：机器人在新模型加持下也学会演戏了"
-    },
-    {
-     "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
-     "link": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
-     "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
-     "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
-     "source": "KDnuggets",
-     "zh": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict"
-    },
-    {
-     "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-     "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
-     "pubDate": "Fri, 18 Dec 2026 11:58:44 +0000",
-     "summary": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost .",
-     "source": "MarkTechPost",
-     "zh": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To"
-    },
-    {
-     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-     "link": "https://openai.com/index/human-oversight-of-ai-research",
-     "pubDate": "Fri, 18 Dec 2026 11:30:00 GMT",
-     "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-     "source": "OpenAI",
-     "zh": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
     }
    ]
   },
@@ -337,14 +337,6 @@
      "zh": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)"
     },
     {
-     "title": "Munich District Court confirms infringement judgement against Innoscience in Infineon GaN patent case",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-innoscience-181226.shtml",
-     "pubDate": "Fri, 18 Dec 2026 22:39:55 GMT",
-     "summary": "The District Court Munich, Germany (Landgericht München I) has issued another judgement in a patent infringement case concerning gallium nitride (GaN) technology between Infineon Technologies AG of Munich, Germany and China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN",
-     "source": "Semiconductor Today",
-     "zh": "Munich District Court confirms infringement judgement against Innoscience in Infineon GaN patent case"
-    },
-    {
      "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
      "link": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford/",
      "pubDate": "Fri, 18 Dec 2026 22:37:50 +0000",
@@ -377,14 +369,6 @@
      "zh": "Spain Creates One Semiconductor Company Every Month"
     },
     {
-     "title": "Mitsubishi Chemical and Japan Steel Works develop 6-inch GaN substrates for power semiconductors",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishichemical-japansteel-181226.shtml",
-     "pubDate": "Fri, 18 Dec 2026 17:54:49 GMT",
-     "summary": "Tokyo-based Mitsubishi Chemical Corp (MCC) and The Japan Steel Works Ltd (JSW) have developed low-dislocation-density 6-inch gallium nitride (GaN) single-crystal substrates for power semiconductors using low-pressure acidic ammonothermal technology...",
-     "source": "Semiconductor Today",
-     "zh": "Mitsubishi Chemical and Japan Steel Works develop 6-inch GaN substrates for power semiconductors"
-    },
-    {
      "title": "The Hidden Cost of Idle Qubits",
      "link": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/",
      "pubDate": "Fri, 18 Dec 2026 16:44:45 +0000",
@@ -415,22 +399,6 @@
      "summary": "TSMC’s late-news paper at IEDM 2026 detailed A14, its 1.4 nm-class CMOS platform for high-performance computing, AI accelerators, and mobile systems-on-chip. In paper 3.2, Shien-Yang Wu and Chih-Hao Chang described how second-generation nanosheet transistors, the NanoFlex Pro standard-cell architect",
      "source": "SemiWiki",
      "zh": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration"
-    },
-    {
-     "title": "IVWorks’ selective regrowth technology enables GaN RF transistor with minimum NF below 0.2dB in Ka-band",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/ivworks-181226.shtml",
-     "pubDate": "Fri, 18 Dec 2026 10:35:46 GMT",
-     "summary": "IVWorks Co Ltd of Daejeon, South Korea – which manufactures 100–200mm gallium nitride (GaN) epitaxial wafers for RF & power electronics applications – says that its reGaN selective regrowth technology has been applied to a GaN radio-frequency transistor that achieved a minimum noise figure (NFmin) o",
-     "source": "Semiconductor Today",
-     "zh": "IVWorks’ selective regrowth technology enables GaN RF transistor with minimum NF below 0.2dB in Ka-band"
-    },
-    {
-     "title": "EML and CW-DFB laser diode chips become strategic assets in AI era",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/trendforce-181226.shtml",
-     "pubDate": "Fri, 18 Dec 2026 09:38:22 GMT",
-     "summary": "TrendForce’s report ‘2027 Infrared Sensing and Optical Communication Market Trends’ finds that the intensifying race for AI computing power has prompted global technology giants such as NVIDIA, Google and Meta to secure upstream laser chip production capacity. This, in turn, has driven suppliers of ",
-     "source": "Semiconductor Today",
-     "zh": "EML and CW-DFB laser diode chips become strategic assets in AI era"
     },
     {
      "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
@@ -495,6 +463,38 @@
      "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
      "source": "EE Times",
      "zh": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI"
+    },
+    {
+     "title": "Scaling Optical Interconnects: The Production Test Challenge",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/",
+     "pubDate": "Thu, 17 Dec 2026 18:00:49 +0000",
+     "summary": "AI infrastructure depends on moving data between accelerators, memory and switches. As those connections demand more bandwidth, their power consumption becomes an increasingly important constraint. Optical technologies offer ways to improve communication efficiency, encouraging designers to bring op",
+     "source": "SemiWiki",
+     "zh": "Scaling Optical Interconnects: The Production Test Challenge"
+    },
+    {
+     "title": "CTO Interview with Wuxi Li of Agentrys",
+     "link": "https://semiwiki.com/eda/377577-cto-interview-with-wuxi-li-of-agentrys/",
+     "pubDate": "Thu, 17 Dec 2026 18:00:11 +0000",
+     "summary": "Dr. Wuxi Li is a founding member of Agentrys. His career has focused on EDA, designing optimization algorithms and building large-scale systems for chip implementation. He got his PhD in ECE at UT Austin, where he worked on FPGA physical design. He then spent about seven years on the Vivado team at ",
+     "source": "SemiWiki",
+     "zh": "CTO Interview with Wuxi Li of Agentrys"
+    },
+    {
+     "title": "What AI Means for Chip Design Before the First Silicon",
+     "link": "https://semiwiki.com/eda/undo/377429-what-ai-means-for-chip-design-before-the-first-silicon/",
+     "pubDate": "Thu, 17 Dec 2026 16:00:11 +0000",
+     "summary": "In SemiWiki’s panel on whether AI is ready to transform pre-silicon modeling, engineers and toolmakers described how they are using it to build and test virtual representations of chips before fabrication. Teams at AMD and Samsung are using AI to produce models earlier, explore more design options, ",
+     "source": "SemiWiki",
+     "zh": "What AI Means for Chip Design Before the First Silicon"
+    },
+    {
+     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
+     "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
+     "pubDate": "Thu, 17 Dec 2026 15:30:09 +0000",
+     "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Nordic Plugs Into Edge AI’s Silent Revolution"
     }
    ]
   },
@@ -1753,6 +1753,22 @@
    "total": 18,
    "items": [
     {
+     "title": "惠普首款 34\" QD-OLED 商用显示器 734wx 上线，集成多功能扩展坞",
+     "link": "https://www.ithome.com/1/044/677.htm",
+     "pubDate": "Sun, 20 Dec 2026 02:12:13 GMT",
+     "summary": "IT之家 12 月 20 日消息，HP（惠普）本月早些时候公布了其首款 34\" QD-OLED 商用显示器。这一型号为 734wx 的产品现已正式上线。 其基于 34\" 1800R QD-OLED Penta Tandem RGB V-Stripe 面板，分辨率 UWQHD (3440×1440)，刷新率 120Hz，SDR 亮度 250nits，获得 VESA DisplayHDR True Black 400 认证。其色域 99% Display P3 / 96% Adobe RGB，色偏 ΔE＜1。 该显示器配备可俯仰、上下、倾斜调节支架；提供 HDMI 2.1 (TMDS)、Displ",
+     "source": "IT之家",
+     "zh": "惠普首款 34\" QD-OLED 商用显示器 734wx 上线，集成多功能扩展坞"
+    },
+    {
+     "title": "尊界 V800 调查结果发布：网友留言“沉冤得雪”，懂车帝测试负责人东门健男回应一个字“唉”",
+     "link": "https://www.ithome.com/1/044/676.htm",
+     "pubDate": "Sun, 20 Dec 2026 02:07:39 GMT",
+     "summary": "IT之家 12 月 20 日消息，工业和信息化部、中央网信办、市场监管总局联合调查组 昨日（12 月 19 日）发布关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况的通报 。 通报指出，尊界 V800 汽车制动踏板“结构强度设计”存在问题，是导致此次断裂的原因；同时，制造工艺没有问题，包括环境与老化也不是事件的成因。江淮汽车已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界 V800 等车型召回方案， 将履行召回法定义务 。 调查结果发布后，不少网友前往懂车帝汽车安全内容负责人、测试负责人东门健男的B站账号 10 月 13 日动态处留言：“赢了”，“沉冤得雪”，还有网友表示，",
+     "source": "IT之家",
+     "zh": "尊界 V800 调查结果发布：网友留言“沉冤得雪”，懂车帝测试负责人东门健男回应一个字“唉”"
+    },
+    {
      "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
      "link": "https://www.ithome.com/1/044/675.htm",
      "pubDate": "Sun, 20 Dec 2026 02:03:00 GMT",
@@ -1815,22 +1831,6 @@
      "summary": "IT之家 12 月 20 日消息，联想今年早些时候推出了拯救者 R9 68 磁轴电竞键盘，初始提供“碳纹黑-拿铁磁轴 Pro”“雾透灰-紫璃磁轴 Pro”两种款式，价格均为 999 元。 而在最近，联想追加推出了拯救者 R9 68 的“晶刃黑”版本。这一变体 搭载星瞳磁轴 Pro、黑色晶刃侧刻键帽 ， 售价降低至 799 元 。 拯救者 R9 68 磁轴键盘拥有阳极 + 喷砂工艺铝合金外壳，集成前侧和左右氛围灯，内部为 6 层填充结构；支持 8kHz 回报率、 0.001mm Rapid Trigger 精度 ，全键扫描率 32kHz、通道扫描率 256kHz，按键平均延迟 0.1ms、最低延",
      "source": "IT之家",
      "zh": "联想拯救者 R9 68 键盘新增晶刃黑款式：搭载星瞳磁轴 Pro，799 元"
-    },
-    {
-     "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
-     "link": "https://www.ithome.com/1/044/671.htm",
-     "pubDate": "Sun, 20 Dec 2026 01:35:48 GMT",
-     "summary": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 Grok Bot 设置使用额度限制的原因。 马斯克表示：“关于 Grok Bot 的使用额度限制，我们遵循的原则是，要么收入至少能够覆盖成本，要么用户必须允许 Grok 使用相关数据进行训练。” “既要亏钱，又无法利用这些数据进行训练、让 Grok 变得更好，这显然是不可持续的。”他补充道。 Grok Bot 是一款能够自主执行复杂任务的 AI 智能体，拥有独立的虚拟计算机，可以代替用户操作应用程序、访问网站，并全天候执行各类任务。 目前，X ",
-     "source": "IT之家",
-     "zh": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI"
-    },
-    {
-     "title": "比亚迪李云飞：方程豹钛 7 全球销量接近 40 万台，将于明年 2 月中旬在澳洲上市",
-     "link": "https://www.ithome.com/1/044/670.htm",
-     "pubDate": "Sun, 20 Dec 2026 01:33:39 GMT",
-     "summary": "IT之家 12 月 20 日消息，比亚迪集团-品牌及公关处总经理李云飞今日发文宣布， 比亚迪 Ti7 （方程豹钛 7）将于明年 2 月中旬在澳洲上市 。 据李云飞披露， 方程豹钛 7 全球销量接近 40 万台 。 据IT之家此前报道， 方程豹钛 7 于 2025 年 9 月 9 日正式上市 ，共推出四款车型，售价 17.98 万元起，全系搭载 1.5T 插电混动系统，提供两驱和四驱版本。 钛 7 EV 闪充版于今年 4 月 29 日上市 ，号称“全球首款闪充纯电大方盒”，售价 19.98 万元起。 2026 年 8 月 18 日， 方程豹钛 7 DM 长续航版正式上市 ，售价 19.58 万元",
-     "source": "IT之家",
-     "zh": "比亚迪李云飞：方程豹钛 7 全球销量接近 40 万台，将于明年 2 月中旬在澳洲上市"
     },
     {
      "title": "FDA批准百癌早筛，近七成癌症：不要回答！",
@@ -2257,14 +2257,6 @@
      "zh": "一块制动踏板从设计到量产要过多少关？"
     },
     {
-     "title": "一家运营12年理财平台突然停兑，警方已介入调查",
-     "link": "http://www.eeo.com.cn/2026/1220/1133022.shtml",
-     "pubDate": "Sun, 20 Dec 2026 09:52:10 +0800",
-     "summary": "近日，多名投资者在社交平台反映，大象国际平台出现提现问题。 12月15日，大象国际发布《大象国际合伙平台转型暨业务调整通知》称，平台已平稳运行十二年，但因不可抗力因素，不得不对平台进行转型调整。 大象国际称，自12月15日起停发产品、关闭充值、取款等功能，但App及网站可正常访问，客服及线下服务人员一直在线。 对于资金如何返还，大象国际表示，目前正在对平台存量资金进行加紧清算，并提出“本息...",
-     "source": "经济观察网",
-     "zh": "一家运营12年理财平台突然停兑，警方已介入调查"
-    },
-    {
      "title": "铜冶炼企业倡议减产超10%！明年长协价或于史上首次转负",
      "link": "https://finance.eastmoney.com/news/1345,202612203959809247.html",
      "pubDate": "Sun, 20 Dec 2026 09:51:10 +0800",
@@ -2487,6 +2479,14 @@
      "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
      "source": "CNBC",
      "zh": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus"
+    },
+    {
+     "title": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州",
+     "link": "https://wallstreetcn.com/articles/3788496",
+     "pubDate": "Sat, 19 Dec 2026 19:48:35 +0800",
+     "summary": "美国数据中心扩张的真正瓶颈，正从电网和设备转向州议会的会期日程。 高盛Carly Davenport团队在最新研报中，按2027年各州会期排出时间表： 全球最大数据中心市场弗吉尼亚会期仅45天，2月27日休会；第二大市场得州两年才开一次会，5月31日前谈不拢，就要等到2029年。 高盛同时给出一个比市场更平静的判断。得州、佐治亚、俄亥俄虽在11月选出民主党州长，但议会分裂，永久暂停数据中心开发更难通过，更可能落地的是一组针对性细则： 谁为新基础设施付费、用户账单、用水、选址与社区影响，以及大概率终结州级税收优惠。 市场影响集中在2028和2029年。弗吉尼亚与得州分别占未来两年美国数据中心需求",
+     "source": "华尔街见闻",
+     "zh": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州"
     }
    ]
   },
