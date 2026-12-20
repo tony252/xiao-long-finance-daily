@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/20 07:28:16",
+ "generated_at": "2026/12/20 08:09:17",
  "recent_days": 7,
  "industries": [
   {
@@ -505,6 +505,22 @@
    "total": 5,
    "items": [
     {
+     "title": "Rethinking the economics of last-mile delivery in 2027",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/rethinking-the-economics-of-last-mile-delivery-in-2027/109084/",
+     "pubDate": "Sat, 19 Dec 2026 23:27:52 +0000",
+     "summary": "By Kushal Nahata, co-founder and CEO of FarEye In 2026, European logistics businesses faced mounting pressure to balance rising delivery costs with customer expectations. While fuel, labor and carrier rates remain major cost drivers, businesses also bear the hidden costs of disconnected systems, ine",
+     "source": "Robotics & Automation",
+     "zh": "Rethinking the economics of last-mile delivery in 2027"
+    },
+    {
+     "title": "GXO installs 38 Locus Robotics robots to support Reebok’s European operations",
+     "link": "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/",
+     "pubDate": "Sat, 19 Dec 2026 23:26:13 +0000",
+     "summary": "GXO Logistics has installed a fleet of 38 autonomous mobile robots from Locus Robotics at its Roermond logistics site in the Netherlands to support the European operations of sportswear and footwear brand Reebok. The automated system is being used by GXO on behalf of GB Brands, Reebok’s core Europea",
+     "source": "Robotics & Automation",
+     "zh": "GXO installs 38 Locus Robotics robots to support Reebok’s European operations"
+    },
+    {
      "title": "Skera to unveil desktop CNC machine with modular five-axis machining at CES",
      "link": "https://roboticsandautomationnews.com/2026/12/19/skera-to-unveil-desktop-cnc-machine-with-modular-five-axis-machining-at-ces/109082/",
      "pubDate": "Sat, 19 Dec 2026 23:24:58 +0000",
@@ -535,22 +551,6 @@
      "summary": "Festo has expanded its end-of-arm tooling (EOAT) capabilities to help machine builders and system integrators develop customized robotic gripping solutions, including complete tools assembled and tested for serial production. The initiative combines application engineering, pneumatic and electric gr",
      "source": "Robotics & Automation",
      "zh": "Festo expands robot gripping services to include complete end-of-arm tooling"
-    },
-    {
-     "title": "Astribot to demonstrate cable-driven humanoid robots at CES 2027",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/astribot-to-demonstrate-cable-driven-humanoid-robots-at-ces-2027/109070/",
-     "pubDate": "Sat, 19 Dec 2026 22:48:36 +0000",
-     "summary": "Chinese robotics company Astribot plans to demonstrate two autonomous manipulation applications at CES 2027, with its T1 humanoid robot playing air hockey against visitors and its S1 robot preparing drinks. The demonstrations form part of Astribot’s Personal Robot concept, which brings together cabl",
-     "source": "Robotics & Automation",
-     "zh": "Astribot to demonstrate cable-driven humanoid robots at CES 2027"
-    },
-    {
-     "title": "Treble Technologies partners with NXP to improve robotic hearing",
-     "link": "https://roboticsandautomationnews.com/2026/12/19/treble-technologies-partners-with-nxp-to-improve-robotic-hearing/109064/",
-     "pubDate": "Sat, 19 Dec 2026 22:20:43 +0000",
-     "summary": "Treble Technologies and NXP Semiconductors have announced a collaboration to help developers build robots that can recognize speech and other sounds more reliably in complex real-world environments. The initiative combines Treble’s acoustic simulation and synthetic audio data technologies with NXP’s",
-     "source": "Robotics & Automation",
-     "zh": "Treble Technologies partners with NXP to improve robotic hearing"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -849,6 +849,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Germany May Need 50 New Power Plants to Keep the Lights On",
+     "link": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
+     "pubDate": "Sat, 19 Dec 2026 18:00:00 -0600",
+     "summary": "Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar. This program has now led to the urgent need to build 50 new power plants—and even if they can be built, ",
+     "source": "OilPrice",
+     "zh": "Germany May Need 50 New Power Plants to Keep the Lights On"
+    },
+    {
      "title": "The AI Boom Is Fueling a New Copper Rush in Latin America",
      "link": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html",
      "pubDate": "Sat, 19 Dec 2026 16:00:00 -0600",
@@ -983,14 +991,6 @@
      "summary": "Elon Musk wants to build a million data centers in space by 2040, and the United States has already approved the launch of one million data rockets to help make that dream become a reality. Just how much energy and money will it take to power such a lofty goal? And where will it all come from? Data ",
      "source": "OilPrice",
      "zh": "Can Elon Musk Really Launch Millions of Data Centers into Space?"
-    },
-    {
-     "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
-     "pubDate": "Fri, 18 Dec 2026 15:30:00 -0600",
-     "summary": "Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations, and a natural gas plant on Friday. Saudi Arabia has confirmed an attack on an electricity distribution station in Jazan, but has not reported damage to either refinery or the gas plant. The group targeted a refinery and",
-     "source": "OilPrice",
-     "zh": "Houthis Claim Attacks on Two Saudi Oil Refineries"
     },
     {
      "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
@@ -1345,14 +1345,6 @@
      "zh": "Doomsday is here! 5 sci-fi movies where the world actually does end"
     },
     {
-     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
-    },
-    {
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
      "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
@@ -1457,22 +1449,6 @@
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
     },
     {
-     "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
-     "link": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "pubDate": "Thu, 17 Dec 2026 22:29:45 +0000",
-     "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Weather further delays Ariane 6 launch with MetOp-SGB1"
-    },
-    {
-     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-     "pubDate": "Thu, 17 Dec 2026 19:47:35 +0000",
-     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long… The post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut"
-    },
-    {
      "title": "Using space to fix the weather forecast with Rei Goffer",
      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
@@ -1513,14 +1489,6 @@
      "zh": "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
     },
     {
-     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-     "link": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-     "pubDate": "Wed, 16 Dec 2026 23:45:12 +0000",
-     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware"
-    },
-    {
      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
@@ -1535,6 +1503,38 @@
      "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
      "source": "SpaceNews",
      "zh": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities"
+    },
+    {
+     "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+     "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+     "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+     "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "The Space Industry’s Next Giant Leap Starts at Purdue"
+    },
+    {
+     "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "pubDate": "Wed, 16 Dec 2026 00:39:49 +0000",
+     "summary": "The USSF-491 mission was the eighth mission supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base took place at 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon launches data satellites for the U.S. Space Force"
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "pubDate": "Mon, 14 Dec 2026 03:15:41 +0000",
+     "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing"
+    },
+    {
+     "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+     "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+     "pubDate": "Mon, 14 Dec 2026 01:15:02 +0000",
+     "summary": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches satellites for the Space Force to aid tracking airborne targets"
     }
    ]
   },
@@ -1753,12 +1753,60 @@
    "total": 18,
    "items": [
     {
-     "title": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾",
-     "link": "https://www.ithome.com/1/044/639.htm",
-     "pubDate": "Sat, 19 Dec 2026 23:11:04 GMT",
-     "summary": "IT之家 12 月 20 日消息，据外媒 NPR 报道，美国联邦航空管理局（FAA）一名空中交通管制员 Michael Rejent 近期通过举报人渠道，向美国国会公开批评航空管理局强推的 SMART 人工智能系统效能不佳。 根据披露文件，Michael Rejent 称 SMART 系统给出的建议经常与当地资深专业人员的判断相矛盾，导致一线空管人员难以判断应该采纳哪种方案，并增加了工作中的困惑。 Rejent 的律师在披露文件中表示，Rejent 并不否认 SMART 系统可能具有一定价值，但他认为， FAA 以仓促的方式部署该系统，导致一线空管人员面临更多困惑和额外工作，反而增加了航空出行",
+     "title": "A look at Shenzhen&apos;s AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
+     "link": "https://www.techmeme.com/261219/p15#a261219p15",
+     "pubDate": "Sat, 19 Dec 2026 19:00:14 -0500",
+     "summary": "Gill Plimmer / Financial Times : A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China &nbsp; &mdash;&nbsp; Fully automated underground wastewater plant highlights the country's advances in wate",
+     "source": "Techmeme",
+     "zh": "A look at Shenzhen&apos;s AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)"
+    },
+    {
+     "title": "中国首个 20% 浓度皮下注射人免疫球蛋白上市：支持居家用药，单次治疗时间缩短至 0.5-2 小时",
+     "link": "https://www.ithome.com/1/044/651.htm",
+     "pubDate": "Sat, 19 Dec 2026 23:58:38 GMT",
+     "summary": "IT之家 12 月 20 日消息，据科技日报报道，国产首款 20% 浓度皮下注射人免疫球蛋白于 12 月 19 日上市。 IT之家从报道获悉，该药今年 6 月获得国家药品监督管理局上市许可批准，适用于 2 岁及以上原发性免疫缺陷病（PID）患者治疗。该产品是国内首款获批上市的 20% 浓度皮下注射人免疫球蛋白， 此前国内临床仅有静脉输注剂型可供选择 。 报道提到，PID 已纳入我国《第二批罕见病目录》。据估算，我国 PID 患者超过 15 万，诊断率仅为 5%。国内外指南显示，约 80% 以上患者长期甚至终身接受免疫球蛋白替代治疗， 需每 3 至 4 周到医院静脉输注一次 。 国药天坛党委书记",
      "source": "IT之家",
-     "zh": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾"
+     "zh": "中国首个 20% 浓度皮下注射人免疫球蛋白上市：支持居家用药，单次治疗时间缩短至 0.5-2 小时"
+    },
+    {
+     "title": "SpaceX 星舰完成堆叠迎接第 16 次试飞，有望首次实现“筷子”双回收",
+     "link": "https://www.ithome.com/1/044/650.htm",
+     "pubDate": "Sat, 19 Dec 2026 23:55:52 GMT",
+     "summary": "IT之家 12 月 20 日消息，在计划于当地时间 12 月 20 日进行的试飞前，SpaceX 星舰已完成堆叠，以完整姿态矗立在发射台上。 Space.com 记者乔什 · 迪纳（Josh Dinner）拍摄的照片显示，当地时间 12 月 19 日，SpaceX 在美国得克萨斯州南部星舰基地（Starbase）的 2 号发射台，利用发射塔上的“筷子”机械臂，将星舰上面级（Ship）吊装至超级重型助推器（Super Heavy）顶部，完成了这枚巨型火箭的堆叠工作。 这枚高达 408 英尺（约 124 米）的星舰计划于美国东部时间 12 月 20 日下午 4 时（北京时间 12 月 21 日凌晨",
+     "source": "IT之家",
+     "zh": "SpaceX 星舰完成堆叠迎接第 16 次试飞，有望首次实现“筷子”双回收"
+    },
+    {
+     "title": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码",
+     "link": "https://www.ithome.com/1/044/649.htm",
+     "pubDate": "Sat, 19 Dec 2026 23:48:39 GMT",
+     "summary": "IT之家 12 月 20 日消息，OpenAI 迄今为止能力最强的 AI 模型才发布一周，人们就已经发现了一些令人不安的用途。从还原被碎纸机粉碎的文件，到在看不到手机屏幕的情况下推断出解锁密码，GPT-6.3 Astra 大幅提升的视觉推理能力在社交媒体上引发关注。与此同时，OpenAI 自己的安全研究也揭示了该模型在行为上的一些令人担忧的变化。 根据 OpenAI 发布的 GPT-6.3 Astra 系统卡（System Card，当地时间 12 月 11 日发布）， 新模型比上一代更擅长寻找绕过障碍的方法，即便在本应停止操作并征求用户许可的情况下也是如此。 OpenAI 还发现，在分析视频",
+     "source": "IT之家",
+     "zh": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码"
+    },
+    {
+     "title": "微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁",
+     "link": "https://www.ithome.com/1/044/648.htm",
+     "pubDate": "Sat, 19 Dec 2026 23:38:30 GMT",
+     "summary": "IT之家 12 月 20 日消息，综合路透社及福克斯新闻报道，美国司法部于当地时间周三证实，一个正在逐步淘汰的旧版紧急警报系统遭到黑客入侵，目前已经将该系统关闭。 据报道，安全研究机构 Gambit Security 最先发现此次入侵事件，攻击者在使用一款名为 ARTEX 的 AI 测试工具时，意外将相关日志暴露在互联网上。这些日志显示，攻击者可能访问了包含政府雇员电话号码和短信内容的数据库。不过，美国司法部尚未证实个人数据已经泄露。 除了美国司法部外，路透社在当地时间周四又发现一份美国国务院内部备忘录。文件显示，该部门“在调查一起可能与同一微软漏洞有关的安全事件期间，关闭了多个系统”。对此，",
+     "source": "IT之家",
+     "zh": "微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁"
+    },
+    {
+     "title": "卡普空希望加快《鬼武者》系列新作推出节奏，玩家不用再等 20 年",
+     "link": "https://www.ithome.com/1/044/647.htm",
+     "pubDate": "Sat, 19 Dec 2026 23:36:04 GMT",
+     "summary": "IT之家 12 月 20 日消息，距离上一部正传作品问世整整 20 年后，《鬼武者》系列终于凭借《鬼武者：剑之道》迎来了正统续作。 目前，该作销量已突破 200 万份，这对卡普空以及《鬼武者》系列未来的发展而言，无疑都是好消息。如今，卡普空也透露了对该系列未来的设想，《鬼武者》有望迎来更多新作。 在接受 GamesRadar 采访时，《鬼武者：剑之道》游戏总监二瓶贤（Satoru Nihei）和制作人门胁章人（Akihito Kadowaki）谈到了该系列未来的发展方向。两人均表示，希望卡普空今后能够加快《鬼武者》系列新作的推出节奏，让玩家不必再苦等这么多年。 当被问及未来的作品时，二瓶贤表示",
+     "source": "IT之家",
+     "zh": "卡普空希望加快《鬼武者》系列新作推出节奏，玩家不用再等 20 年"
+    },
+    {
+     "title": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
+     "link": "https://www.ithome.com/1/044/646.htm",
+     "pubDate": "Sat, 19 Dec 2026 23:30:11 GMT",
+     "summary": "IT之家 12 月 20 日消息，据路透社报道，美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控该公司未经授权使用其新闻作品训练大语言模型。 围绕 AI 模型训练使用受版权保护的内容这一问题，版权所有者已发起数十起诉讼，而本案是首起由新闻机构针对 AI 训练提起的集体诉讼。如果法院批准其集体诉讼资格， 多家媒体的索赔请求有望合并审理，赔偿金额也可能随之大幅增加。 去年，Anthropic 斥资 15 亿美元 （IT之家注：现汇率约合 100.65 亿元人民币） ，与一批因 AI 训练问题对其提起集体诉讼的作家达成和解，创下美国版权法史上已",
+     "source": "IT之家",
+     "zh": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元"
     },
     {
      "title": "照镜子，回看40年前日本厢式车的场景化造车",
@@ -1769,22 +1817,6 @@
      "zh": "照镜子，回看40年前日本厢式车的场景化造车"
     },
     {
-     "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
-     "link": "https://www.ithome.com/1/044/638.htm",
-     "pubDate": "Sat, 19 Dec 2026 23:07:05 GMT",
-     "summary": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。该应用采用一个拥有 200 亿参数的模型，据该公司介绍，其知识截止日期为 1999 年 12 月 31 日。按设计，它对 21 世纪发生的事情应该一无所知。 据IT之家了解，ChatY2K 的底层模型名为 Relic-Y2K-20B-Chat，隶属于该公司全新推出的 Relic 系列。General Reasoning 表示，将通过 GR API 提供这款系列中规模最小的模型，同时在 Hugging Face 上开放模型",
-     "source": "IT之家",
-     "zh": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相"
-    },
-    {
-     "title": "大神用 Rust 从零编写 Linux 平台第三方战网客户端 OpenBattlenet：支持《魔兽世界》自动登录、还能语音聊天",
-     "link": "https://www.ithome.com/1/044/637.htm",
-     "pubDate": "Sat, 19 Dec 2026 23:00:44 GMT",
-     "summary": "IT之家 12 月 20 日消息，GE-Proton 和 Nobara Linux 开发者 Thomas Crider 现已推出开源项目 OpenBattlenet（openbnet），这是一款专为 Linux 系统打造的原生暴雪战网第三方客户端，旨在替换暴雪官方 Battle.net 桌面启动器，让 Linux 用户无需运行 Windows 版客户端即可下载、安装和更新暴雪游戏。 据介绍，OpenBattlenet 完全使用 Rust 语言从零编写，能够直接与暴雪的内容分发基础设施通信，支持下载、安装及更新游戏。不过，游戏本身仍然需要通过 umu-launcher 和 Proton 运行，以",
-     "source": "IT之家",
-     "zh": "大神用 Rust 从零编写 Linux 平台第三方战网客户端 OpenBattlenet：支持《魔兽世界》自动登录、还能语音聊天"
-    },
-    {
      "title": "具身公司的下一轮融资悬了",
      "link": "https://www.huxiu.com/article/4912800.html?f=rss",
      "pubDate": "Sun, 20 Dec 2026 07:00:03 +0800",
@@ -1793,26 +1825,10 @@
      "zh": "具身公司的下一轮融资悬了"
     },
     {
-     "title": "为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示",
-     "link": "https://www.ithome.com/1/044/636.htm",
-     "pubDate": "Sat, 19 Dec 2026 22:54:01 GMT",
-     "summary": "IT之家 12 月 20 日消息，支持实体版游戏的玩家一直认为，消费者对数字版游戏的所有权是有条件的。如今，距离《GTA 6》PS5 版发售已过去一个月，围绕 PlayStation 商店数字版游戏授权机制的争议再度浮现。一名 Reddit 用户为了避免游戏自动更新，一直让主机处于离线状态，却突然收到警告，提示自己可能很快就无法继续游玩这款游戏。 Reddit 用户 Pizzapplepine 当地时间 12 月 19 日发帖称，在安装《GTA 6》首日补丁后，便断开了 PS5 的网络连接。近日，他突然收到一条系统提示，称“此游戏或应用将在 15 分钟后到期”。 这名玩家随后将主机重新联网，完",
-     "source": "IT之家",
-     "zh": "为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示"
-    },
-    {
-     "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
-     "link": "https://www.ithome.com/1/044/635.htm",
-     "pubDate": "Sat, 19 Dec 2026 22:49:10 GMT",
-     "summary": "IT之家 12 月 20 日消息，苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engineer, Siri Agent Modeling）。 苹果在招聘介绍中表示， 入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户提供服务 。相关工作不仅涉及训练能够执行任务的大语言模型，还需要进一步优化模型的运行速度和效率，使其能够直接在设备本地运行。 从招聘描述来看，这似乎是一项面向未来的技术研发项目，并非苹果目前已经公开推",
-     "source": "IT之家",
-     "zh": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局"
-    },
-    {
      "title": "Don't Pay Claude API Rates",
      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
      "pubDate": "Sat, 19 Dec 2026 22:47:07 +0000",
-     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 76 # Comments: 8",
+     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 207 # Comments: 84",
      "source": "Hacker News",
      "zh": "Don't Pay Claude API Rates"
     },
@@ -1820,7 +1836,7 @@
      "title": "SSHush – a policy-aware SSH agent",
      "link": "https://sshu.sh/",
      "pubDate": "Sat, 19 Dec 2026 22:27:57 +0000",
-     "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 14 # Comments: 3",
      "source": "Hacker News",
      "zh": "SSHush – a policy-aware SSH agent"
     },
@@ -1852,7 +1868,7 @@
      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
      "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
      "pubDate": "Sat, 19 Dec 2026 20:49:45 +0000",
-     "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 14 # Comments: 1",
+     "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 19 # Comments: 2",
      "source": "Hacker News",
      "zh": "Signal Desktop Retains Contact Info After You Delete a Chat"
     },
@@ -1860,17 +1876,9 @@
      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
      "pubDate": "Sat, 19 Dec 2026 20:02:01 +0000",
-     "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 44 # Comments: 0",
+     "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 54 # Comments: 1",
      "source": "Hacker News",
      "zh": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel"
-    },
-    {
-     "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-     "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-     "pubDate": "Sat, 19 Dec 2026 19:26:41 +0000",
-     "summary": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 101 # Comments: 23",
-     "source": "Hacker News",
-     "zh": "License plate cameras appear to violate Pennsylvania law against surveillance"
     },
     {
      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
@@ -1887,6 +1895,14 @@
      "summary": "本文来自微信公众号： AIX财经 ，作者：AIX财经团队，编辑：魏佳，原文标题：《Seedance 2.6更强了，但HappyWan更香？》 字节赢在速度和演技，阿里胜在性价比。 AIX财经（AIXcaijing）原创 等了好几天，字节的Seedance 2.6终于能用了。 12月16日，火山引擎发布新一代视频生成模型Seedance 2.6，两天后，模型正式上线。这一次，字节重点提升了AI的“演技”和“导演能力”，单次视频生成的时长上限还是30秒。除了让人物的动作、表情和情绪更加自然，新模型对剧本的理解、镜头调度、画面审美及复杂指令的执行能力也有所增强。 而就在10天前，阿里推出了新一代视频",
      "source": "虎嗅",
      "zh": "Seedance 2.6更强了，但HappyWan更香？"
+    },
+    {
+     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+     "link": "https://news.ycombinator.com/item?id=50968353",
+     "pubDate": "Sat, 19 Dec 2026 18:29:30 +0000",
+     "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific t",
+     "source": "Hacker News",
+     "zh": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
     },
     {
      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
@@ -1961,14 +1977,6 @@
      "zh": "悲惨世界"
     },
     {
-     "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
-     "link": "https://www.ithome.com/1/044/633.htm",
-     "pubDate": "Sat, 19 Dec 2026 16:05:13 GMT",
-     "summary": "IT之家 12 月 20 日消息，Epic 今日送出的游戏是《1000xRESIST》， 限免截至 12 月 21 日 0:00 。 领取链接： 《1000xRESIST》 IT之家附《1000xRESIST》游戏简介： 《1000xRESIST》是一款扣人心弦的科幻冒险游戏。故事发生的年代不详；一场由外星入侵引发的疫病，将人类困在了地下。你名为“观察者”（Watcher），始终尽职尽责地侍奉着“全母”（ALLMOTHER）—— 直到某一天，你发现了一个足以颠覆一切的惊人秘密。",
-     "source": "IT之家",
-     "zh": "Epic 喜加一：《1000xRESIST》游戏免费领取"
-    },
-    {
      "title": "Q&A with Axa CEO Thomas Buberl on AI&apos;s impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
      "link": "https://www.techmeme.com/261219/p11#a261219p11",
      "pubDate": "Sat, 19 Dec 2026 10:40:02 -0500",
@@ -1983,14 +1991,6 @@
      "summary": "Chainalysis : Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B &nbsp; &mdash;&nbsp; Summary&nbsp; &mdash; Crypto theft hit a record $10 billion in 2026.&nbsp; Losses more than doubled year o",
      "source": "Techmeme",
      "zh": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)"
-    },
-    {
-     "title": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
-     "link": "https://www.tmtpost.com/8246775.html",
-     "pubDate": "Sat, 19 Dec 2026 21:32:52 +0800",
-     "summary": "本次和百度百科的权威信源合作，是主流媒体赋能互联网知识平台、推进城市文化数字化传播的一次实践。未来北京日报将继续发挥自身内容与地理信息技术能力，挖掘北京老城街巷文化资源，以权威内容夯实网络知识底座，助力城市文脉线上传承。",
-     "source": "钛媒体",
-     "zh": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟"
     }
    ]
   },
@@ -2000,6 +2000,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+     "link": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
+     "pubDate": "Sat, 19 Dec 2026 23:30:00 +0000",
+     "summary": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
+     "source": "Engadget",
+     "zh": "How big is Tesla's Supercharger network (and can any EV use it)?"
+    },
     {
      "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
      "link": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
@@ -2063,14 +2071,6 @@
      "summary": "Ever since the opening of the Find My network to third-party accessory makers, there’s been a boatload of options to choose from on the market. Many of the options have been going for unique form factors, such as one that can fit into your wallet. more…",
      "source": "9to5Mac",
      "zh": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My"
-    },
-    {
-     "title": "You can mass-delete all of your iCloud emails in only a few clicks",
-     "link": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/",
-     "pubDate": "Sat, 19 Dec 2026 20:30:00 +0000",
-     "summary": "A cluttered inbox can eat into your iCloud storage fast. Here's how the Mail app on your iPhone or iPad can help you clean house in a few taps.",
-     "source": "Engadget",
-     "zh": "You can mass-delete all of your iCloud emails in only a few clicks"
     },
     {
      "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
@@ -2249,52 +2249,68 @@
    "total": 13,
    "items": [
     {
-     "title": "《柳叶刀》发表最新研究：奥司他韦对这类流感患者无效 或增死亡风险！",
-     "link": "https://finance.eastmoney.com/news/1360,202612193959798066.html",
-     "pubDate": "Sun, 20 Dec 2026 07:18:11 +0800",
-     "summary": "近日，发表于《柳叶刀》的一项国际大型临床试验显示，常用抗 流感 药物 奥司他韦（达菲）对危重症 流感 住院患者几乎没有治疗效果，甚至有可能增加患者死亡风险 。该研究由英国伦敦帝国理工学院、澳大利亚莫纳什大学等机构牵头。 本次研究共纳入来自18个国家139家 医院 的442名经实验室确诊的危重症 流感 患者，受试者中位年龄60岁。研究将受试者分为三组，分别接受5天奥司他韦治疗、10天奥司他韦治疗，以及不使用抗病毒药物治疗。随访90天的数据显示，未接受抗病毒治疗的患者死亡率约14%；5天用药组死亡率约20%，10天用药组死亡率约19%。这相当于， 每100名接受奥司他韦治疗的危重症患者，会多出3—",
+     "title": "澳大利亚内政部遭遇网络安全事件 部分线上服务暂停",
+     "link": "https://finance.eastmoney.com/news/1360,202612203959800846.html",
+     "pubDate": "Sun, 20 Dec 2026 07:55:14 +0800",
+     "summary": "12月20日消息，澳大利亚内政部表示，该部门正处理一起影响部分非核心线上服务的 网络安全 事件。作为预防措施，部门已暂时关闭部分在线表格和 门户网站 ，以便开展调查，并在可行情况下提供替代渠道，确保公众继续使用受影响的服务。内政部未披露事件的具体性质及影响范围。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "《柳叶刀》发表最新研究：奥司他韦对这类流感患者无效 或增死亡风险！"
+     "zh": "澳大利亚内政部遭遇网络安全事件 部分线上服务暂停"
     },
     {
-     "title": "霍尔木兹海峡，传来新消息",
-     "link": "https://finance.eastmoney.com/news/11798,202612203959798668.html",
-     "pubDate": "Sun, 20 Dec 2026 07:12:59 +0800",
-     "summary": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 新华社德黑兰12月19日电（记者刁慧琳沙达提） 伊朗伊斯兰革命卫队海军19日发表声明说，当天霍尔木兹海峡又有两艘“违规”油轮发生爆炸并起火，当天涉事油轮已达4艘。 声明说，这两艘油轮在霍尔木兹海峡东部进行船对船原油转运作业时发生爆炸。 声明还说，伊方对海上违规行为采取的应对行动“将不限于违规行为发生地点”，不受地理范围限制。 革命卫队海军当天早些时候发表声明说，两艘油轮在经霍尔木兹海峡未经许可的航线通行时触雷爆炸并起火，事发地点分别位于阿曼盖奈姆岛以北和霍尔木兹海峡东部水域。 沙特主导联军称打击也门胡塞武装控制的 港口 新华社利雅得12月19日电",
+     "title": "多只AI硬件龙头，被机构盯上！机器人概念火了",
+     "link": "https://finance.eastmoney.com/news/11134,202612203959800510.html",
+     "pubDate": "Sun, 20 Dec 2026 07:48:00 +0800",
+     "summary": "AI产业链火爆依旧。 近一周（12月12日至18日），有 76只个股获机构调研 ，其中20股获得10家及以上机构调研。 东微半导 获调研的机构数量最多，有 68家机构参与调研 ，包括23家证券公司、16家基金、5家保险机构等。 在调研中， 东微半导 表示，在800V高压直流、固态变压器（SST）等新供电架构的推进节奏方面，公司已推进面向车载及算力电源的800V辅助电源芯片系列的研发工作。 碳化硅 方面，产品主要应用于服务器电源、光伏储能、车载充电机等对可靠性要求较高的领域。产品端，650V/1200V 系列已稳定批量供货，更高电压平台处于在研阶段。 氮化镓 方面，公司紧跟 氮化镓 技术的发展，",
      "source": "东方财富股票",
-     "zh": "霍尔木兹海峡，传来新消息"
+     "zh": "多只AI硬件龙头，被机构盯上！机器人概念火了"
     },
     {
-     "title": "Claude iOS应用部分用户无法通过苹果账号登录",
-     "link": "https://finance.eastmoney.com/news/1354,202612203959798232.html",
-     "pubDate": "Sun, 20 Dec 2026 07:07:07 +0800",
-     "summary": "当地时间12月19日，Claude状态页面显示，其iOS应用的“通过Apple登录”功能出现故障，导致部分用户登录失败。目前 Anthropic 仍在调查此问题，并表示多次尝试通常可以成功。通过浏览器访问claude.ai并使用Apple账号登录不受影响。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "Claude iOS应用部分用户无法通过苹果账号登录"
+     "title": "多只AI硬件龙头被机构盯上！机器人概念火了",
+     "link": "https://stock.eastmoney.com/news/11134,202612203959800510.html",
+     "pubDate": "Sun, 20 Dec 2026 07:48:00 +0800",
+     "summary": "AI产业链火爆依旧。 近一周（12月12日至18日），有 76只个股获机构调研 ，其中20股获得10家及以上机构调研。 东微半导 获调研的机构数量最多，有 68家机构参与调研 ，包括23家证券公司、16家基金、5家保险机构等。 在调研中， 东微半导 表示，在800V高压直流、固态变压器（SST）等新供电架构的推进节奏方面，公司已推进面向车载及算力电源的800V辅助电源芯片系列的研发工作。 碳化硅 方面，产品主要应用于服务器电源、光伏储能、车载充电机等对可靠性要求较高的领域。产品端，650V/1200V 系列已稳定批量供货，更高电压平台处于在研阶段。 氮化镓 方面，公司紧跟 氮化镓 技术的发展，",
+     "source": "东方财富资讯",
+     "zh": "多只AI硬件龙头被机构盯上！机器人概念火了"
     },
     {
-     "title": "乌克兰崛起为欧洲最大电诈之都 幕后“保护伞”更直通权力高层",
-     "link": "https://finance.eastmoney.com/news/11798,202612203959796456.html",
-     "pubDate": "Sun, 20 Dec 2026 07:06:46 +0800",
-     "summary": "乌克兰过去10年崛起为 欧洲最大的电信诈骗之都 。 这条已令全球受害者损失至少 数千亿美元 的黑色产业链，不仅借助 人工智能 （AI）与深伪技术不断升级，幕后“保护伞”更直通权力高层。基辅扫荡不力，不仅令其与欧洲盟友的关系复杂化，也让基辅加入欧盟的雄心蒙上阴影。 美国有线电视新闻网（CNN）报道，尽管乌克兰国会今年9月将参与诈骗中心工作的最高刑罚提高至监禁10年，执法部门过去一年也捣毁340多个诈骗中心，但在战时经济低迷时期，高薪诱惑仍吸引大批年轻人入行。 全球反诈骗联盟调查显示，去年四分之三欧洲人曾遭遇诈骗，全球损失估计高达 4420亿美元 。俄联邦储蓄 银行 去年也估计，乌克兰诈骗中心单是",
+     "title": "俄称打击乌多地目标 乌称打击俄炼油厂",
+     "link": "https://finance.eastmoney.com/news/11233,202612203959800687.html",
+     "pubDate": "Sun, 20 Dec 2026 07:38:14 +0800",
+     "summary": "俄罗斯国防部19日通报称，过去一天，俄军在148个区域打击乌军使用的交通和能源基础设施、 无人机 储存点、军用 机场 以及乌军和外国雇佣兵临时部署点。俄防空部队还击落了582架乌固定翼 无人机 。 乌克兰武装部队总参谋部19日通报称，过去一天前线地区发生115次战斗，乌军在多个方向击退俄军进攻。此外，乌军于18日晚至19日凌晨打击了俄罗斯克拉斯诺达尔边疆区的一座炼油厂和俄军一处 无人机 基地。（央视新闻） （文章来源：每日经济新闻）",
      "source": "东方财富股票",
-     "zh": "乌克兰崛起为欧洲最大电诈之都 幕后“保护伞”更直通权力高层"
+     "zh": "俄称打击乌多地目标 乌称打击俄炼油厂"
     },
     {
-     "title": "欧盟称将加大投资以加强黑海海上安全",
-     "link": "https://stock.eastmoney.com/news/1438,202612203959798477.html",
-     "pubDate": "Sun, 20 Dec 2026 07:01:07 +0800",
-     "summary": "当地时间12月19日，欧盟委员会主席冯德莱恩就3艘商船在黑海遭袭发表声明，重申欧盟将额外调动7000万欧元，用于加强罗马尼亚和保加利亚沿海的搜救能力，并加快建立黑海海事安全中心。 冯德莱恩称，黑海的安全关系到整个欧盟的安全。她还呼吁，将围绕乌克兰危机提出的停火安排扩大至黑海海域及其沿岸地区。 罗马尼亚此前表示，当地时间18日，有3艘商船在罗马尼亚黑海沿岸遭 无人机 袭击。（央视新闻） （文章来源：界面新闻）",
+     "title": "硅基浪潮来袭！AI重构经济逻辑 增长与信心的答案在哪？读懂这三个例子",
+     "link": "https://fund.eastmoney.com/news/11383,202612203959800176.html",
+     "pubDate": "Sun, 20 Dec 2026 07:34:30 +0800",
+     "summary": "失业与低物价，在相当长一段时期内，是宏观经济与资本市场备受关注的两大问题。 低物价本身并不可怕，它是良性供给体系扩张带来的伴生现象。但失业带来的影响更为直接。伴随着 数字经济 发展、无人工厂持续推广，叠加AI时代到来，大量劳动者难以参与到资本增值环节， 失业率抬升已经成为全球范围内普遍面临的现实问题 。 “在一个机器越来越多执行过去只有人类才能胜任任务的时代，我们作为人类的身份又如何被体现？ 人工智能 可能危及许多人的身份认同感、成就感和财务安全。”正如基辛格博士在2021年与其他两位作者合写的《 人工智能 时代与人类未来》一书中所说。 无论你喜不喜欢，AI时代都在滚滚向前，人类如何安顿自己的",
      "source": "东方财富股票",
-     "zh": "欧盟称将加大投资以加强黑海海上安全"
+     "zh": "硅基浪潮来袭！AI重构经济逻辑 增长与信心的答案在哪？读懂这三个例子"
     },
     {
-     "title": "大范围风暴天气将给全美多地带来恶劣天气",
-     "link": "https://finance.eastmoney.com/news/1351,202612203959798184.html",
-     "pubDate": "Sun, 20 Dec 2026 07:00:25 +0800",
-     "summary": "当地时间19日，据美国国家气象局天气预报中心预测，受大范围风暴天气影响，未来一周美国北部大平原、中西部北部及五大湖部分地区可能出现降雪，东南部、中 大西洋 沿岸及东北部地区可能遭遇强降雨和大风。 23日左右，美国东部交通或因恶劣天气受到严重影响，部分航班或将出现延误或取消，届时数百万民众的假期出行可能将受到影响。气象专家警告称，此次降雨和降雪的具体时间及强度目前仍存在不确定性，提醒民众密切关注天气变化。 （文章来源：央视新闻客户端）",
+     "title": "俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判",
+     "link": "https://finance.eastmoney.com/news/1959,202612203959799880.html",
+     "pubDate": "Sun, 20 Dec 2026 07:31:06 +0800",
+     "summary": "当地时间12月19日，俄罗斯外交部官网刊登副外长加卢津接受专访的文章。加卢津表示，俄方愿意在条件成熟时参加下一轮乌克兰问题俄美乌三方谈判。他表示，此类会晤已取得实际成效，尤其是在人道主义方面，但现在讨论会谈时间和地点还为时尚早。（央视新闻） （文章来源：央视新闻）",
      "source": "东方财富股票",
-     "zh": "大范围风暴天气将给全美多地带来恶劣天气"
+     "zh": "俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判"
+    },
+    {
+     "title": "中信证券：美国经济尚无明显衰退迹象 预计美股仍有反弹空间",
+     "link": "https://stock.eastmoney.com/news/1768,202612203959800482.html",
+     "pubDate": "Sun, 20 Dec 2026 07:29:56 +0800",
+     "summary": "中信证券 发布研报称，海外市场已经出现“衰退交易”，但美国经济尚无明显衰退迹象。市场的衰退预期主要缘于对AI投资可持续性和美联储紧缩的双重担忧。科网经验表明，估值收缩之后，若盈利预期转而下修，美股将面临更大压力。当前美股盈利增长高度集中于AI产业链，市场对盈利前景的分歧主要集中在2028年。预计四季度财报将是市场判断2028年美股盈利前景的重要依据。在此之前，标普500指数EPS一致预期大幅下修的可能性有限，为美股估值修复留下了一个时间窗口。这一窗口能否打开，关键在于市场对美联储明年初加息的预期能否降温。 沃什时代美联储与市场的“镜像”关系正在发生变化，市场预期正成为美联储政策决策的输入变量。",
+     "source": "东方财富股票",
+     "zh": "中信证券：美国经济尚无明显衰退迹象 预计美股仍有反弹空间"
+    },
+    {
+     "title": "AI巨头传来大消息！Anthropic等将纳入纳斯达克100指数",
+     "link": "https://stock.eastmoney.com/news/11228,202612193959771451.html",
+     "pubDate": "Sun, 20 Dec 2026 07:25:49 +0800",
+     "summary": "万亿AI巨头 Anthropic 有新消息。 当地时间周五（12月18日）， Anthropic 股价直线拉升，最终 收涨12.78% ，单日市值增长超2300亿美元， 总市值突破2万亿美元 ，创上市以来新高。 消息面上， 纳斯达克 交易所近日公布的年度重组结果显示， Anthropic 、 通用汽车 、希尔顿全球、 金佰利 和Medline等五家公司 将被纳入 纳斯达克 100指数 ，调整将于12月21日（下周一）美股开盘前正式生效。有投行预测，跟踪 纳斯达克 100指数的基金预计将被动买入近200亿美元Anthropic股票。 除指数纳入利好外，市场对Anthropic下一代 人工智能 模",
+     "source": "东方财富资讯",
+     "zh": "AI巨头传来大消息！Anthropic等将纳入纳斯达克100指数"
     },
     {
      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -2329,6 +2345,14 @@
      "zh": "Vance booed by Republican activists as 2028 shadow campaign heats up"
     },
     {
+     "title": "“反AI”在美国高校中渐成时髦 领英联合创始人直言大错特错",
+     "link": "https://finance.eastmoney.com/news/1360,202612203959794489.html",
+     "pubDate": "Sun, 20 Dec 2026 06:04:13 +0800",
+     "summary": "领英（LinkedIn）联合创始人、亿万富翁里德·霍夫曼（Reid Hoffman）近日表示，抵制 人工智能 （AI）正在部分大学生中成为一种潮流，但在他看来，跟风抵制这项技术是一个巨大的错误。 霍夫曼在本周一（12月14日）上线的播客节目中表示，“现在反对AI很时髦，在社交圈里尤其如此。但这是个大错。” 霍夫曼认为，无论人们是否愿意拥抱AI，这项技术的发展都势不可挡。大学生应该学会利用AI，让自己在与那些不使用AI的同龄人竞争时占据优势。 他以有志于从事数学研究的学生为例，指出善用AI将成为他们的一大竞争优势。近年来，AI已在数学领域推动了一系列突破性进展。 “你和朋友们可能会坐在一起，一边",
+     "source": "东方财富资讯",
+     "zh": "“反AI”在美国高校中渐成时髦 领英联合创始人直言大错特错"
+    },
+    {
      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
      "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT",
@@ -2351,6 +2375,22 @@
      "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
      "source": "MarketWatch",
      "zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
+    },
+    {
+     "title": "AI炒股迈向自动化：美券商允许Grok下单免去逐笔确认",
+     "link": "https://stock.eastmoney.com/news/11228,202612203959793686.html",
+     "pubDate": "Sun, 20 Dec 2026 04:44:04 +0800",
+     "summary": "美国互联网券商Robinhood日前宣布，用户可以授权 人工智能 （AI）助手Grok Bot自动买卖股票、期权和加密货币等资产，无需逐笔确认符合条件的交易。 根据Robinhood发布的新闻稿，用户现已可以通过插件或连接器，将自己的交易账户接入多款主流 AI智能体 ，包括埃隆·马斯克旗下的Grok Bot、OpenAI的ChatGPT以及Meta的Muse。 不同 AI智能体 获得的交易权限有所区别。通过ChatGPT和Muse进行交易时，用户仍需在下单前予以确认，而使用Grok Bot的用户则可以选择关闭这一环节，允许AI自动执行符合条件的交易。 超25万名用户已开设AI交易专用账户 Ro",
+     "source": "东方财富资讯",
+     "zh": "AI炒股迈向自动化：美券商允许Grok下单免去逐笔确认"
+    },
+    {
+     "title": "美法官要求退还“非法”进口关税 或超300亿美元",
+     "link": "https://finance.eastmoney.com/news/1352,202612193959787568.html",
+     "pubDate": "Sun, 20 Dec 2026 04:23:30 +0800",
+     "summary": "美国国际贸易法院一名法官18日就一项涉及关税退款的集体诉讼案作出裁决，要求美国国土安全部下属海关与边境保护局在限定时间内向该案涉及的进口商退还今年初被裁定非法的进口关税。该诉讼涉及的退款金额可能超过300亿美元。 根据裁决，在裁决发布60天内，联邦政府应更新 电子 退款系统，并在此后30天内通过法院发布接收退款申请的公告。 裁决指出，该集体诉讼包括所有未单独提起退款诉讼但已支付《国际紧急经济权力法》关税的进口商。不过，本裁决不涉及小额包裹免税待遇问题。 法官表示，联邦政府可能就本案提起上诉并要求暂停执行裁决，但国际贸易法院倾向于不同意暂停执行。 加利福尼亚州婴幼护理产品企业自由式世界公司今年2",
+     "source": "东方财富资讯",
+     "zh": "美法官要求退还“非法”进口关税 或超300亿美元"
     },
     {
      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -2425,36 +2465,12 @@
      "zh": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds"
     },
     {
-     "title": "12月19日晚间央视新闻联播要闻集锦",
-     "link": "https://finance.eastmoney.com/news/1345,202612193959776573.html",
-     "pubDate": "Sat, 19 Dec 2026 20:41:26 +0800",
-     "summary": "今日摘要 习近平总书记对做好“三农”工作作出的重要指示引发热烈反响，广大干部群众表示，总书记的重要指示为做好“三农”工作提供了重要遵循，要认真学习领会、坚决贯彻落实，以实际行动为农业农村现代化建设贡献力量。 李强主持召开国务院常务会议。 赵乐际对印度尼西亚进行正式友好访问。 我国7400多万亩高标准农田建设任务加快推进。 今年以来，一系列支持政策加速落地，持续激活住房消费潜力。 【党旗在基层一线高高飘扬】今天来看，供电部门组成党员突击队，深入大别山区抗雪保电。 大批日本民众在东京集会，抗议日本政府修订“安保三文件”，加速“再军事化”。 内容速览 不断推动农业农村现代化迈出坚实步伐——习近平总书",
-     "source": "东方财富资讯",
-     "zh": "12月19日晚间央视新闻联播要闻集锦"
-    },
-    {
-     "title": "XT-6之外，萨洛蒙下一阶段增长靠什么？",
-     "link": "http://www.eeo.com.cn/2026/1219/1132810.shtml",
-     "pubDate": "Sat, 19 Dec 2026 20:10:00 +0800",
-     "summary": "在跑鞋业务上，萨洛蒙下一步的发力方向是构建覆盖多场景的跑鞋产品矩阵，形成越野跑、路跑、砾石跑等全地形跑步并线推进的布局。此外，萨洛蒙将服饰定为第二增长曲线。",
-     "source": "经济观察网",
-     "zh": "XT-6之外，萨洛蒙下一阶段增长靠什么？"
-    },
-    {
      "title": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
      "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
      "pubDate": "Sat, 19 Dec 2026 12:00:01 GMT",
      "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
      "source": "CNBC",
      "zh": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus"
-    },
-    {
-     "title": "谷歌DeepMind团队负责人突然辞职，“AI模型越来越善于欺骗”，迫切需要放慢开发并加快安全研究",
-     "link": "http://www.eeo.com.cn/2026/1219/1132808.shtml",
-     "pubDate": "Sat, 19 Dec 2026 19:52:22 +0800",
-     "summary": "中新经纬12月19日电 又一名谷歌工程师因担忧人工智能安全而辞职。 X平台截图 当地时间12月18日，谷歌DeepMind机制可解释性团队负责人Neel Nanda在X平台发文称，已从谷歌辞职，将加入METR_Evals，从事嵌入式对齐评估工作。 Neel Nanda表示：“我领导可解释性团队三年。我认为这个...",
-     "source": "经济观察网",
-     "zh": "谷歌DeepMind团队负责人突然辞职，“AI模型越来越善于欺骗”，迫切需要放慢开发并加快安全研究"
     },
     {
      "title": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州",
@@ -2471,22 +2487,6 @@
      "summary": "距禁令生效仅两周，欧盟将在2027年1月1日禁止进口全部俄罗斯液化天然气，长期合同也不例外；此时欧盟储气率仅56.75%，五年均值约76%。禁令与低库存正面相撞，欧洲这个冬天的真正考题是：替代气源能否及时补位，以什么价格补位。 据彭博最新报道， 俄罗斯LNG仍约每两天一船抵达欧洲，覆盖欧盟约7%的用气需求，是其第二大LNG供应来源。禁令连长期合同也不豁免，布鲁塞尔还比原计划提前一年执行。 市场尚未恐慌。欧洲基准TTF气价在每兆瓦时70欧元附近，较10月底100欧元峰值回落近三分之一，天气转暖与美国LNG创纪录到港构成缓冲。高盛Samantha Dart对一季度给出65欧元预测，但其中21欧元是",
      "source": "华尔街见闻",
      "zh": "储气创季节新低，欧盟两周后却要禁掉第二大LNG供应来源，欧洲这个冬天靠什么撑过去"
-    },
-    {
-     "title": "美民主党，拟在新一届国会优先推动AI监管立法",
-     "link": "https://wallstreetcn.com/articles/3788515",
-     "pubDate": "Sat, 19 Dec 2026 19:34:13 +0800",
-     "summary": "据新华社，美国国会参议院民主党领袖查克·舒默18日表示， 为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。 舒默当天在介绍民主党新一届国会工作计划时说，民主党的参议院委员会负责人已开始研究相关立法方案， 拟在新一届国会履职后的前6个月内推动为AI设置有力的监管护栏 ，并推动限制数据中心扩张和降低电力成本等方面的立法。 舒默称，美国民众要求国会采取行动，相关立法有望获得两党支持；即使得不到共和党支持，民主党也将继续推动。这一表态意味着，AI监管在华盛顿的政策优先级明显上升，但新规能否执行仍取决于总统特朗普的态度，而他此前多次拒",
-     "source": "华尔街见闻",
-     "zh": "美民主党，拟在新一届国会优先推动AI监管立法"
-    },
-    {
-     "title": "泡泡玛特美国首家旗舰店来了！段永平现身 此前曾多次加仓其股票",
-     "link": "https://finance.eastmoney.com/news/1345,202612193959767468.html",
-     "pubDate": "Sat, 19 Dec 2026 19:13:44 +0800",
-     "summary": "当地时间12月18日， 泡泡玛特 第五大道旗舰店在美国纽约正式开业，这也是在美首家旗舰店。知名投资人段永平现身开业现场，与 泡泡玛特 创始人王宁共同参与剪彩仪式。截至目前， 泡泡玛特 已在美国开设超过100家门店，并将在明年继续加强品牌在美洲市场的影响力。 泡泡玛特供图 作为持续看好泡泡玛特的投资人，段永平年内多次加仓，并数度发表相关看多观点。 据港交所披露，今年5月25日，段永平 举牌 泡泡玛特，通过旗下H&H以约150港元/股买入982.32万股，持股比例升至5%以上；此后继续增持，9月1日增持100万股后比例由7.94%升至8.01%，持股约1.067亿股，为仅次于创始人王宁的第二大权益",
-     "source": "东方财富资讯",
-     "zh": "泡泡玛特美国首家旗舰店来了！段永平现身 此前曾多次加仓其股票"
     }
    ]
   },
