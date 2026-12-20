@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/21 03:34:43",
+ "generated_at": "2026/12/21 04:11:05",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "The Places Where Silicon Valley Was Born: Then and Now",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/377630-the-places-where-silicon-valley-was-born-then-and-now-2/",
+     "pubDate": "Sun, 20 Dec 2026 20:00:14 +0000",
+     "summary": "Part 2: The Birth of Intel and Silicon Valley’s Entrepreneurial Culture This is the second installment of a two-part series that serves as a companion to my earlier SemiWiki article, The Pivotal Moments That Gave Rise to Silicon Valley . In Part 1 of this photographic journey through the places wher",
+     "source": "SemiWiki",
+     "zh": "The Places Where Silicon Valley Was Born: Then and Now"
+    },
+    {
      "title": "CEO Interview with Dr. Gordon Keeler of Beacon Photonics",
      "link": "https://semiwiki.com/ceo-interviews/377460-ceo-interview-with-dr-gordon-keeler-of-beacon-photonics/",
      "pubDate": "Sun, 20 Dec 2026 18:00:04 +0000",
@@ -426,14 +434,6 @@ window.INDUSTRY_DATA = {
      "zh": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026"
     },
     {
-     "title": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/",
-     "pubDate": "Fri, 18 Dec 2026 14:00:32 +0000",
-     "summary": "TSMC’s late-news paper at IEDM 2026 detailed A14, its 1.4 nm-class CMOS platform for high-performance computing, AI accelerators, and mobile systems-on-chip. In paper 3.2, Shien-Yang Wu and Chih-Hao Chang described how second-generation nanosheet transistors, the NanoFlex Pro standard-cell architect",
-     "source": "SemiWiki",
-     "zh": "TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration"
-    },
-    {
      "title": "IVWorks’ selective regrowth technology enables GaN RF transistor with minimum NF below 0.2dB in Ka-band",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/ivworks-181226.shtml",
      "pubDate": "Fri, 18 Dec 2026 10:35:46 GMT",
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Solar Generator for Home Backup: How US Households Are Building Their Own Resilience",
+     "link": "https://roboticsandautomationnews.com/2026/12/20/solar-generator-for-home-backup/109157/",
+     "pubDate": "Sun, 20 Dec 2026 19:37:48 +0000",
+     "summary": "A solar generator for home backup allows a home to power essential appliances during a power outage. It doesn’t use any fuel and can be recharged using either sunlight or wall outlets. For most families, this is one of the easiest and most cost-effective ways to gain some energy independence from th",
+     "source": "Robotics & Automation",
+     "zh": "Solar Generator for Home Backup: How US Households Are Building Their Own Resilience"
+    },
+    {
      "title": "How Automation is Changing Billing Work Inside Epic",
      "link": "https://roboticsandautomationnews.com/2026/12/20/how-automation-is-changing-billing-work-inside-epic/109154/",
      "pubDate": "Sun, 20 Dec 2026 19:24:41 +0000",
@@ -544,14 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Greater transparency about training data, smaller robot models and new ways of measuring the performance of autonomous vehicles could characterize the development of physical AI in 2027, according to Zach Greenberger, CEO of Empiric Earth. Greenberger, whose company develops infrastructure for physi",
      "source": "Robotics & Automation",
      "zh": "Five predictions for physical AI and autonomous driving in 2027"
-    },
-    {
-     "title": "Punky Tiger Labs demonstrates humanoid robot with persistent memory",
-     "link": "https://roboticsandautomationnews.com/2026/12/20/punky-tiger-labs-demonstrates-humanoid-robot-with-persistent-memory/109123/",
-     "pubDate": "Sun, 20 Dec 2026 16:07:58 +0000",
-     "summary": "Punky Tiger Labs, an artificial intelligence software developer based in Burbank, California, has demonstrated a humanoid robot running its ELIOT software with the ability to retain information from earlier interactions. The demonstration took place on December 5 at the NEX-T AI Summit at the Stanfo",
-     "source": "Robotics & Automation",
-     "zh": "Punky Tiger Labs demonstrates humanoid robot with persistent memory"
     },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -1098,6 +1098,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+     "link": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
+     "pubDate": "Sun, 20 Dec 2026 19:56:40 +0000",
+     "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
+     "source": "STAT News",
+     "zh": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees"
+    },
+    {
      "title": "Opinion: What do students gain from the first two years of medical school?",
      "link": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
      "pubDate": "Sat, 19 Dec 2026 12:00:00 +0000",
@@ -1192,14 +1200,6 @@ window.INDUSTRY_DATA = {
      "summary": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
      "source": "STAT News",
      "zh": "CDC director announces some laid-off employees are returning to agency"
-    },
-    {
-     "title": "STAT+: Up and down the ladder: The latest comings and goings",
-     "link": "https://www.statnews.com/pharmalot/2026/12/18/pharma-biotech-jobs-up-down-ladder/?utm_campaign=rss",
-     "pubDate": "Fri, 18 Dec 2026 15:14:15 +0000",
-     "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
-     "source": "STAT News",
-     "zh": "STAT+：上下阶梯：最新动态"
     },
     {
      "title": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Analysis: China&apos;s Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)",
+     "link": "https://www.techmeme.com/261220/p17#a261220p17",
+     "pubDate": "Sun, 20 Dec 2026 15:05:01 -0500",
+     "summary": "SemiAnalysis : Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts &nbsp; &mdash;&nbsp; Everlyn Tan, Xiaopeng Laoban, Jeremie Eliahou Ontiveros, and Dylan Patel&nbsp; &mdash;&nbsp; In our last ",
+     "source": "Techmeme",
+     "zh": "Analysis: China&apos;s Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)"
+    },
+    {
      "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code&apos;s memory and CPU use by 40% each (Paul Sawers/The New Stack)",
      "link": "https://www.techmeme.com/261220/p16#a261220p16",
      "pubDate": "Sun, 20 Dec 2026 13:55:01 -0500",
@@ -1781,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "3FS: High Performance Distributed Filesystem",
      "link": "https://github.com/deepseek-ai/3fs",
      "pubDate": "Sun, 20 Dec 2026 18:22:56 +0000",
-     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 78 # Comments: 19",
+     "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 122 # Comments: 31",
      "source": "Hacker News",
      "zh": "3FS: High Performance Distributed Filesystem"
     },
@@ -1789,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "A 17 year old macOS bug",
      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
      "pubDate": "Sun, 20 Dec 2026 18:11:16 +0000",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 30 # Comments: 1",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 57 # Comments: 4",
      "source": "Hacker News",
      "zh": "A 17 year old macOS bug"
     },
@@ -1797,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
      "link": "https://luxir.org/",
      "pubDate": "Sun, 20 Dec 2026 17:54:24 +0000",
-     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 16 # Comments: 0",
+     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 32 # Comments: 3",
      "source": "Hacker News",
      "zh": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine"
     },
@@ -1813,17 +1821,9 @@ window.INDUSTRY_DATA = {
      "title": "Lode Runner 2099 (now with online vs/coop play)",
      "link": "https://loderunner2099.techpique.com",
      "pubDate": "Sun, 20 Dec 2026 17:41:43 +0000",
-     "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 9 # Comments: 1",
+     "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 17 # Comments: 6",
      "source": "Hacker News",
      "zh": "Lode Runner 2099 (now with online vs/coop play)"
-    },
-    {
-     "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-     "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-     "pubDate": "Sun, 20 Dec 2026 17:35:58 +0000",
-     "summary": "Article URL: https://twitter.com/IndieGameJoe/status/2134655237818294442 Comments URL: https://news.ycombinator.com/item?id=50979301 Points: 66 # Comments: 41",
-     "source": "Hacker News",
-     "zh": "Rozz Games quits the game industry after someone used ChatGPT to clone his game"
     },
     {
      "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
@@ -1845,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
      "pubDate": "Sun, 20 Dec 2026 16:57:50 +0000",
-     "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 79 # Comments: 36",
+     "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 101 # Comments: 46",
      "source": "Hacker News",
      "zh": "Eating blueberries increases blood flow to brain regions linked to cognition"
     },
@@ -1856,6 +1856,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： Mulan看世界 ，作者：Mulan往里走 当越来越多的人开始向豆包、DeepSeek、ChatGPT提问，品牌自然希望自己的名字能出现在AI的答案和推荐里。 不久前，一家企业进行GEO（生成式引擎优化）项目招标，竟然吸引了100多家企业参与竞标。今年的媒体和广告行业会议上，GEO更是一个绕不开的热词。 新技术催生新需求，越来越多的企业和品牌扎堆采购GEO，这并不奇怪。问题在于，这场由AI坐庄的新营销战役，很快就把媒体卷了进去。 01 GEO正以十年前SEO的方式疯长 2026年，GEO赛道从抢滩期迅速进入“贴身肉搏”。搞技术的、玩流量的，甚至连机构媒体都蜂拥入场。 从最",
      "source": "虎嗅",
      "zh": "机构媒体沦为GEO的铺量垃圾场"
+    },
+    {
+     "title": "It's already too late",
+     "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+     "pubDate": "Sun, 20 Dec 2026 16:41:00 +0000",
+     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 567 # Comments: 534",
+     "source": "Hacker News",
+     "zh": "It's already too late"
     },
     {
      "title": "Quest Diagnostics says a breach found in October exposed ~2.45M people&apos;s data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)",
@@ -1938,14 +1946,6 @@ window.INDUSTRY_DATA = {
      "zh": "新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW"
     },
     {
-     "title": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
-     "link": "https://www.techmeme.com/261220/p11#a261220p11",
-     "pubDate": "Sun, 20 Dec 2026 10:01:06 -0500",
-     "summary": "Financial Times : Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated &nbsp; &mdash;&nbsp; Governments must &lsquo;urgently&rsquo; game-plan how they would replace income from labour if more ",
-     "source": "Techmeme",
-     "zh": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)"
-    },
-    {
      "title": "PS5 独占惊悚游戏《直到黎明 2》开发完成进厂压盘，2027 年 1 月 28 日发售",
      "link": "https://www.ithome.com/1/044/837.htm",
      "pubDate": "Sun, 20 Dec 2026 14:57:34 GMT",
@@ -2002,6 +2002,30 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "5 signs you need to replace your home security camera",
+     "link": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
+     "pubDate": "Sun, 20 Dec 2026 20:00:00 +0000",
+     "summary": "Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.",
+     "source": "Engadget",
+     "zh": "5 signs you need to replace your home security camera"
+    },
+    {
+     "title": "5 underrated Xbox Series X features you'll want to use",
+     "link": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
+     "pubDate": "Sun, 20 Dec 2026 19:45:00 +0000",
+     "summary": "The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.",
+     "source": "Engadget",
+     "zh": "5 underrated Xbox Series X features you'll want to use"
+    },
+    {
+     "title": "3 cool AI features you can try on your Apple Watch",
+     "link": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+     "pubDate": "Sun, 20 Dec 2026 19:30:00 +0000",
+     "summary": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
+     "source": "Engadget",
+     "zh": "3 cool AI features you can try on your Apple Watch"
+    },
+    {
      "title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
      "link": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
      "pubDate": "Sun, 20 Dec 2026 20:21:02 +0100",
@@ -2032,30 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "Clear up some space by checking a storage category you might've overlooked.",
      "source": "Engadget",
      "zh": "This common mistake could be eating gigabytes of your MacBook's storage"
-    },
-    {
-     "title": "3 ways to reduce cord clutter in your car",
-     "link": "https://www.engadget.com/2337875/car-cord-clutter-management-tips/",
-     "pubDate": "Sun, 20 Dec 2026 18:30:00 +0000",
-     "summary": "You can tell a lot about a person by how organized the inside of their car is. Here are some ways to make a more put-together first impression.",
-     "source": "Engadget",
-     "zh": "3 ways to reduce cord clutter in your car"
-    },
-    {
-     "title": "What are those white squares on top of traffic lights actually for?",
-     "link": "https://www.engadget.com/2345408/traffic-light-white-squares-purpose/",
-     "pubDate": "Sun, 20 Dec 2026 18:15:00 +0000",
-     "summary": "You might assume the mysterious white squares on top of traffic lights are watching us. And in a way, they are, but not for the reasons you think.",
-     "source": "Engadget",
-     "zh": "What are those white squares on top of traffic lights actually for?"
-    },
-    {
-     "title": "Those black boxes mounted near traffic lights serve a little-known purpose",
-     "link": "https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/",
-     "pubDate": "Sun, 20 Dec 2026 18:00:00 +0000",
-     "summary": "Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart.",
-     "source": "Engadget",
-     "zh": "Those black boxes mounted near traffic lights serve a little-known purpose"
     },
     {
      "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
@@ -2250,6 +2250,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+     "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+     "pubDate": "Sun, 20 Dec 2026 20:06:14 GMT",
+     "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+     "source": "CNBC",
+     "zh": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House"
+    },
+    {
+     "title": "科技投资逻辑演变 公募细算AI产业“经济账”",
+     "link": "https://stock.eastmoney.com/news/11215,202612213959937153.html",
+     "pubDate": "Mon, 21 Dec 2026 03:58:07 +0800",
+     "summary": "近期，全球科技资产的定价逻辑正在发生变化。随着 人工智能 产业进入新一轮发展阶段，市场对产业链资本开支的关注逐渐延伸至订单兑现、商业化进展及现金流质量。 从近期公募资金的动向来看，硬科技仍是机构资金布局的重要方向，但不同市场及细分赛道之间的资金流向已出现明显分化。部分业内人士认为，随着海外利率环境变化，科技企业将产业发展机遇转化为实际盈利的能力，并成为影响投资决策的重要因素。 资金持续布局硬科技 12月以来，股票型ETF持续获得资金净流入，科创板宽基及 半导体 相关产品成为资金布局的重点。Wind数据显示，截至12月20日，12月以来股票型ETF合计 净流入超过1200亿元 ，其中宽基ETF净",
+     "source": "东方财富股票",
+     "zh": "科技投资逻辑演变 公募细算AI产业“经济账”"
+    },
+    {
+     "title": "中央农村工作会议定调强农主线 农业上市公司迎发展新机遇",
+     "link": "https://stock.eastmoney.com/news/11219,202612213959936449.html",
+     "pubDate": "Mon, 21 Dec 2026 03:52:23 +0800",
+     "summary": "12月17日至18日，中央农村工作会议在北京召开。会议对2027年“三农”工作作出部署，提出要 着力保障粮食等重要 农产品 稳定供给 ，统筹保数量、保多样、保质量，做好农资保供稳价，切实抓好农业防灾减灾。会议还提出， 强化科技赋能，抓好种业振兴 ，加快先进适用 农机 研发应用。 多位受访专家表示，这次中央农村工作会议释放明确政策导向，对 种业、 农机 、规模化种植 等领域的农业企业形成积极引导。会议凸显对农业科技型主体的扶持导向，有利于畅通“产业创新—资本支持”的良性循环，引导各类资源向切实服务粮食安全的优质涉农主体集聚。 农产品 保供再加码 粮食生产是“三农”工作的重中之重，每年中央农村工作",
+     "source": "东方财富股票",
+     "zh": "中央农村工作会议定调强农主线 农业上市公司迎发展新机遇"
+    },
+    {
+     "title": "'Doomsday' powers record $462M box office weekend as 'Dune' dominates IMAX",
+     "link": "https://seekingalpha.com/news/4684874-doomsday-powers-record-462m-box-office-weekend-as-dune-dominates-imax?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 20 Dec 2026 14:48:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "'Doomsday' powers record $462M box office weekend as 'Dune' dominates IMAX"
+    },
+    {
+     "title": "Brazil’s Raizen taps Moelis, Citi for potential $9B fuel business sale: Reuters",
+     "link": "https://seekingalpha.com/news/4684873-brazil-s-raizen-taps-moelis-citi-for-potential-9b-fuel-business-sale-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 20 Dec 2026 14:34:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Brazil’s Raizen taps Moelis, Citi for potential $9B fuel business sale: Reuters"
+    },
+    {
+     "title": "创新、扩能、强基 现代化产业体系建设“纲举目张”",
+     "link": "https://fund.eastmoney.com/news/11383,202612213959936893.html",
+     "pubDate": "Mon, 21 Dec 2026 03:32:23 +0800",
+     "summary": "中央经济工作会议把“因地制宜发展新质生产力，加快建设现代化产业体系”作为推动经济转型发展的重要任务加以部署。近日，工业和信息化部、科技部、中国人民 银行 等多部门分别召开会议，围绕 创新育新、扩能提质、强基增效 推出配套举措。 受访专家表示，产业政策重心正 从“补短板、防断链”，转向推动传统产业、新兴产业梯次接续，比拼产业 综合 竞争力 。 创新育新推进产业结构优化升级 科技创新是现代化产业体系的核心动力，新旧产业梯次迭代、协同升级，是培育长期增长动能的关键抓手。 在部署明年工作时，工业和信息化部明确，要推进产业结构优化升级，实施传统产业焕新行动，实施发展壮大工业新兴产业打造新动能、国家高新区",
+     "source": "东方财富股票",
+     "zh": "创新、扩能、强基 现代化产业体系建设“纲举目张”"
+    },
+    {
      "title": "Anthropic to block Claude from being used to pretrain new AI models",
      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
      "pubDate": "Sun, 20 Dec 2026 19:30:58 GMT",
@@ -2258,20 +2306,28 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic to block Claude from being used to pretrain new AI models"
     },
     {
-     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-     "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-     "pubDate": "Sun, 20 Dec 2026 19:06:43 GMT",
-     "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-     "source": "CNBC",
-     "zh": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House"
+     "title": "中国地震台网正式测定：12月21日03时00分在新疆和田地区和田县（北纬36.60度，东经80.00度）发生3.2级地震",
+     "link": "https://finance.eastmoney.com/news/1351,202612213959938139.html",
+     "pubDate": "Mon, 21 Dec 2026 03:12:34 +0800",
+     "summary": "中国地震台网正式测定：12月21日03时00分在新疆和田地区和田县（北纬36.60度，东经80.00度）发生3.2级地震，震源深度30千米。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "中国地震台网正式测定：12月21日03时00分在新疆和田地区和田县（北纬36.60度，东经80.00度）发生3.2级地震"
     },
     {
-     "title": "英伟达据称将与以色列舍巴医疗中心合作开发研究中心",
-     "link": "https://finance.eastmoney.com/news/1354,202612213959937590.html",
-     "pubDate": "Mon, 21 Dec 2026 02:34:00 +0800",
-     "summary": "英伟达 据称将与以色列舍巴医疗中心合作开发研究中心。 （文章来源：财联社）",
+     "title": "伊朗政府机构将暂停办公一天以节约能源",
+     "link": "https://finance.eastmoney.com/news/1356,202612213959937745.html",
+     "pubDate": "Mon, 21 Dec 2026 03:08:15 +0800",
+     "summary": "据伊朗伊斯兰共和国通讯社20日报道，伊朗政府发言人穆哈杰拉尼当天表示，为节约能源，伊朗全国政府机构将于22日暂停办公一天。穆哈杰拉尼说，这一决定已获伊朗内阁批准。届时， 银行 值班网点、公共服务机构和警务机构将维持运转，教学活动将转为线上并推迟两小时开始。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "英伟达据称将与以色列舍巴医疗中心合作开发研究中心"
+     "zh": "伊朗政府机构将暂停办公一天以节约能源"
+    },
+    {
+     "title": "2027年能源领域重点任务“圈定” 适度超前扩大有效投资 一大批能源项目蓄势待发",
+     "link": "https://finance.eastmoney.com/news/1352,202612213959936793.html",
+     "pubDate": "Mon, 21 Dec 2026 03:00:16 +0800",
+     "summary": "适度超前扩大有效投资 ，2027年一大批能源项目建设将“提速”。上海证券报记者从国家能源局获悉，近日召开的2027年全国能源工作会议已经“圈定”明年能源领域重点任务，包括把 新型电网打造为“六张网”建设排头兵 。这意味着新型电网建设将更快一步。 国家能源局相关负责人表示，能源项目投资规模大、带动效应强，在全社会固定资产投资中占据重要位置。随着中国式现代化深入推进，特别是“六张网”融合、“ 人工智能 +”等飞速发展，能源消费还将刚性增长， 2030年全国能源 综合 生产能力要达到58亿吨标准煤 ，新型电网、电源、 煤炭 、油气仍有很大投资空间，新型储能、深远海海上风电、绿色燃料等领域更是增长潜力",
+     "source": "东方财富股票",
+     "zh": "2027年能源领域重点任务“圈定” 适度超前扩大有效投资 一大批能源项目蓄势待发"
     },
     {
      "title": "US intelligence points to Russia in deadly Serbian blast",
@@ -2280,46 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27",
      "source": "Financial Times",
      "zh": "US intelligence points to Russia in deadly Serbian blast"
-    },
-    {
-     "title": "十年年化超11%、最大回撤40% 拆解易方达平稳增长为何“涨多跌少”",
-     "link": "https://fund.eastmoney.com/news/11246,202612213959934166.html",
-     "pubDate": "Mon, 21 Dec 2026 02:24:01 +0800",
-     "summary": "临近年末，公募基金年度业绩盘点成为市场热议话题。经历下半年市场剧烈调整之后，多数投资者认识到，主动权益投资中“守住收益”远比“博取收益”更难。 据证券时报记者统计，拉长时间维度来看，在现任基金经理任职超十年的主动权益基金中，易方达平稳增长、交银优势行业、平安睿享文娱A等3只产品表现出较强的稳定性：一是在上半年、年内、近2年、3年、5年、10年六个短中长全周期考核中， 业绩始终稳居同类前30% ；二是任期以来年化波动率均低于30%且最大回撤低于45%；三是2016年以来有7个以上年份均跑赢业绩比较基准，取得超额收益。 跨周期的稳定出彩，是基金管理人具备扎实主动管理能力的重要标志。三只基金中，陈皓",
-     "source": "东方财富股票",
-     "zh": "十年年化超11%、最大回撤40% 拆解易方达平稳增长为何“涨多跌少”"
-    },
-    {
-     "title": "智能驾驶2026：从“智驾平权”驶向“敢用好用”",
-     "link": "https://finance.eastmoney.com/news/11219,202612213959936662.html",
-     "pubDate": "Mon, 21 Dec 2026 02:19:35 +0800",
-     "summary": "◎记者邱思雨俞立严 2026年，国产智驾硬件总成本被压进 5000元以内 ，借着“智驾平权”，技术红利从高端车型下放到普通家用车；无人 商用车 在矿山、 物流 等封闭场景率先跑通商业闭环，部分无人 物流 车裸车价进入 2万元区间 ；L2级辅助驾驶新车渗透率首次 突破七成 ，无人矿卡迎来“万台元年”。 渗透率与量产规模再上台阶，只是 智能驾驶 这张考卷的开篇，接下来要答的，是体验是否过硬、付费是否情愿、成本账能否算平。 乘用车 ： 新车渗透率破七成，“智驾平权”变成现实 “以前开的是油车，路上天天堵车，踩得腿累。今年换了电车，堵车时确实省力，不急的时候就能让它慢慢开。”车主小沛的这番话，说出了不",
-     "source": "东方财富股票",
-     "zh": "智能驾驶2026：从“智驾平权”驶向“敢用好用”"
-    },
-    {
-     "title": "创新、扩能、强基 现代化产业体系建设“纲举目张”",
-     "link": "https://finance.eastmoney.com/news/11383,202612213959936893.html",
-     "pubDate": "Mon, 21 Dec 2026 02:19:23 +0800",
-     "summary": "◎记者李雁争 中央经济工作会议把“因地制宜发展新质生产力，加快建设现代化产业体系”作为推动经济转型发展的重要任务加以部署。近日，工业和信息化部、科技部、中国人民 银行 等多部门分别召开会议，围绕 创新育新、扩能提质、强基增效 推出配套举措。 受访专家表示，产业政策重心正 从“补短板、防断链”，转向推动传统产业、新兴产业梯次接续，比拼产业 综合 竞争力 。 创新育新推进产业结构优化升级 科技创新是现代化产业体系的核心动力，新旧产业梯次迭代、协同升级，是培育长期增长动能的关键抓手。 在部署明年工作时，工业和信息化部明确，要推进产业结构优化升级，实施传统产业焕新行动，实施发展壮大工业新兴产业打造新动",
-     "source": "东方财富股票",
-     "zh": "创新、扩能、强基 现代化产业体系建设“纲举目张”"
-    },
-    {
-     "title": "中央农村工作会议定调强农主线 农业上市公司迎发展新机遇",
-     "link": "https://finance.eastmoney.com/news/11219,202612213959936449.html",
-     "pubDate": "Mon, 21 Dec 2026 02:19:23 +0800",
-     "summary": "◎记者刘立王乔琪 12月17日至18日，中央农村工作会议在北京召开。会议对2027年“三农”工作作出部署，提出要 着力保障粮食等重要 农产品 稳定供给 ，统筹保数量、保多样、保质量，做好农资保供稳价，切实抓好农业防灾减灾。会议还提出， 强化科技赋能，抓好种业振兴 ，加快先进适用 农机 研发应用。 多位受访专家表示，这次中央农村工作会议释放明确政策导向，对 种业、 农机 、规模化种植 等领域的农业企业形成积极引导。会议凸显对农业科技型主体的扶持导向，有利于畅通“产业创新—资本支持”的良性循环，引导各类资源向切实服务粮食安全的优质涉农主体集聚。 农产品 保供再加码 粮食生产是“三农”工作的重中之重",
-     "source": "东方财富股票",
-     "zh": "中央农村工作会议定调强农主线 农业上市公司迎发展新机遇"
-    },
-    {
-     "title": "2027年能源领域重点任务“圈定” 适度超前扩大有效投资 一大批能源项目蓄势待发",
-     "link": "https://finance.eastmoney.com/news/1352,202612213959936793.html",
-     "pubDate": "Mon, 21 Dec 2026 02:19:16 +0800",
-     "summary": "◎记者于祥明 适度超前扩大有效投资 ，2027年一大批能源项目建设将“提速”。上海证券报记者从国家能源局获悉，近日召开的2027年全国能源工作会议已经“圈定”明年能源领域重点任务，包括把 新型电网打造为“六张网”建设排头兵 。这意味着新型电网建设将更快一步。 国家能源局相关负责人表示，能源项目投资规模大、带动效应强，在全社会固定资产投资中占据重要位置。随着中国式现代化深入推进，特别是“六张网”融合、“ 人工智能 +”等飞速发展，能源消费还将刚性增长， 2030年全国能源 综合 生产能力要达到58亿吨标准煤 ，新型电网、电源、 煤炭 、油气仍有很大投资空间，新型储能、深远海海上风电、绿色燃料等领",
-     "source": "东方财富股票",
-     "zh": "2027年能源领域重点任务“圈定” 适度超前扩大有效投资 一大批能源项目蓄势待发"
     },
     {
      "title": "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations",
@@ -2426,22 +2442,6 @@ window.INDUSTRY_DATA = {
      "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
     },
     {
-     "title": "Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending",
-     "link": "https://seekingalpha.com/news/4684868-senate-stalls-1_15t-defense-policy-bill-clouding-outlook-for-pentagon-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 20 Dec 2026 11:20:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending"
-    },
-    {
-     "title": "Record household stock exposure raises questions about buying power in 2027: Citadel Securities",
-     "link": "https://seekingalpha.com/news/4684867-record-household-stock-exposure-raises-questions-about-buying-power-in-2027-citadel?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 20 Dec 2026 10:38:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Record household stock exposure raises questions about buying power in 2027: Citadel Securities"
-    },
-    {
      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
      "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
      "pubDate": "Sun, 20 Dec 2026 15:01:00 GMT",
@@ -2522,20 +2522,20 @@ window.INDUSTRY_DATA = {
      "zh": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth"
     },
     {
-     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
-     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
-     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
-     "source": "Live Science",
-     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
-    },
-    {
      "title": "What do animals do before going to 'war'?",
      "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
      "summary": "Much like humans, animals' battle preparations are just as complex as the fighting itself.",
      "source": "Live Science",
      "zh": "What do animals do before going to 'war'?"
+    },
+    {
+     "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
+     "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
+     "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+     "summary": "In this excerpt from \"The Brain at Twilight: The Neuroscience of Our Last Words and Moments,\" neuroscientist Tarvez Tucker recounts the story of a woman who hovered near death — and what it shows about the deep-seated nature of maternal love.",
+     "source": "Live Science",
+     "zh": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region."
     },
     {
      "title": "'Farting' comet does something never seen before",
