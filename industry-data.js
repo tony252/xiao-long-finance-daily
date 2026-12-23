@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/24 05:08:33",
+ "generated_at": "2026/12/24 05:31:50",
  "recent_days": 7,
  "industries": [
   {
@@ -322,6 +322,14 @@ window.INDUSTRY_DATA = {
      "zh": "Coal Use Rising"
     },
     {
+     "title": "Congress Is Sleepwalking Into War With China",
+     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
+     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+     "source": "SemiAnalysis",
+     "zh": "Congress Is Sleepwalking Into War With China"
+    },
+    {
      "title": "Building a SystemVerilog Simulator within an IDE",
      "link": "https://semiwiki.com/eda/amiq-eda/377762-building-a-systemverilog-simulator-within-an-ide/",
      "pubDate": "Wed, 23 Dec 2026 14:00:06 +0000",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Dr. Farimah Farahmandi is the Co-Founder of Caspia Technologies, a company with the mission to ensure the security and trustworthiness of the chips that power our increasingly connected world. She is the Wally Rhines Endowed Professor in Hardware Security and Associate Professor at the University of",
      "source": "SemiWiki",
      "zh": "CTO Interview with Dr. Farimah Farahmandi of Caspia Technologies"
-    },
-    {
-     "title": "Solving Supply Chain Challenges",
-     "link": "https://www.eetimes.com/solving-supply-chain-challenges/",
-     "pubDate": "Tue, 22 Dec 2026 19:52:24 +0000",
-     "summary": "Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity. The post Solving Supply Chain Challenges appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Solving Supply Chain Challenges"
     }
    ]
   },
@@ -922,14 +922,6 @@ window.INDUSTRY_DATA = {
      "zh": "California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up"
     },
     {
-     "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
-     "link": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
-     "pubDate": "Wed, 23 Dec 2026 10:34:13 -0500",
-     "summary": "The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
-     "source": "Utility Dive",
-     "zh": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania"
-    },
-    {
      "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
      "link": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
      "pubDate": "Wed, 23 Dec 2026 15:05:00 +0000",
@@ -1048,6 +1040,14 @@ window.INDUSTRY_DATA = {
      "summary": "PV Tech spoke to LevelTen's Plácido Ostos about the company's work in 2026 and financial trends to look out for in 2027.",
      "source": "PV Tech",
      "zh": "Hybrid dealmaking and robust economics: LevelTen looks ahead to solar finance trends in 2027"
+    },
+    {
+     "title": "Capturing silver from end-of-life solar cells with tin–bismuth alloys",
+     "link": "https://www.pv-magazine.com/2026/12/23/capturing-silver-from-end-of-life-solar-cells-with-tin-bismuth-alloys/",
+     "pubDate": "Wed, 23 Dec 2026 09:45:00 +0000",
+     "summary": "Researchers developed an acid-leaching-free method to extract silver from discarded crystalline silicon solar cells using molten tin–bismuth alloys. Under optimized conditions, the process removed 95.49% of the silver from the solar cell powder. The post Capturing silver from end-of-life solar cells",
+     "source": "pv magazine",
+     "zh": "Capturing silver from end-of-life solar cells with tin–bismuth alloys"
     }
    ]
   },
@@ -1290,20 +1290,20 @@ window.INDUSTRY_DATA = {
      "zh": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission"
     },
     {
-     "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-     "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
-     "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-     "source": "Space.com",
-     "zh": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
-    },
-    {
      "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
      "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
      "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
      "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
      "source": "Space.com",
      "zh": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes"
+    },
+    {
+     "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+     "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+     "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
+     "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+     "source": "Space.com",
+     "zh": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
     },
     {
      "title": "Christmas in Low Earth Orbit",
@@ -1352,14 +1352,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
-    },
-    {
-     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
-     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
@@ -1418,14 +1410,6 @@ window.INDUSTRY_DATA = {
      "zh": "2026 Wrapped: Launch Crunch"
     },
     {
-     "title": "International Space Station down to one coolant loop after failure",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
-     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
-     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "International Space Station down to one coolant loop after failure"
-    },
-    {
      "title": "2026 Wrapped: Orbital Data Centers",
      "link": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
      "pubDate": "Mon, 21 Dec 2026 13:30:00 +0000",
@@ -1448,22 +1432,6 @@ window.INDUSTRY_DATA = {
      "summary": "The mission follows a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch on Dec. 21 occurred at 3:13 p.m. CST (4:13 p.m. EST / 2113 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16"
-    },
-    {
-     "title": "Starship Flight 16 conducts first double catch mission",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
-     "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 conducts first double catch mission"
-    },
-    {
-     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A"
     },
     {
      "title": "SpaceX launches Amazon Leo satellites from Florida",
@@ -1496,6 +1464,30 @@ window.INDUSTRY_DATA = {
      "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is delayed to an undetermined date and time.",
      "source": "Spaceflight Now",
      "zh": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite"
+    },
+    {
+     "title": "Using space to fix the weather forecast with Rei Goffer",
+     "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+     "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
+     "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared ",
+     "source": "SpaceNews",
+     "zh": "Using space to fix the weather forecast with Rei Goffer"
+    },
+    {
+     "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+     "link": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+     "pubDate": "Thu, 17 Dec 2026 16:00:00 +0000",
+     "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […] The post Spirit Electronics Aligns with ForwardEdge ASIC to Strength",
+     "source": "SpaceNews",
+     "zh": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem"
+    },
+    {
+     "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
+     "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+     "pubDate": "Thu, 17 Dec 2026 15:52:56 +0000",
+     "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission"
     }
    ]
   },
@@ -1730,52 +1722,12 @@ window.INDUSTRY_DATA = {
      "zh": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine"
     },
     {
-     "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
-     "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-     "pubDate": "Wed, 23 Dec 2026 20:02:11 +0000",
-     "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 36 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes"
-    },
-    {
-     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-     "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-     "pubDate": "Wed, 23 Dec 2026 19:56:25 +0000",
-     "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 32 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "Firecracker vs. GVisor for AI Agent Sandboxes"
-    },
-    {
-     "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-     "link": "https://gpumart.com/listings",
-     "pubDate": "Wed, 23 Dec 2026 19:34:22 +0000",
-     "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 48 # Comments: 65",
-     "source": "Hacker News",
-     "zh": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?"
-    },
-    {
-     "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-     "link": "https://news.ycombinator.com/item?id=51027707",
-     "pubDate": "Wed, 23 Dec 2026 19:26:21 +0000",
-     "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in c",
-     "source": "Hacker News",
-     "zh": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"
-    },
-    {
      "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
      "link": "https://www.techmeme.com/261223/p29#a261223p29",
      "pubDate": "Wed, 23 Dec 2026 14:25:01 -0500",
      "summary": "Meir Orbach / CTech : Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M &nbsp; &mdash;&nbsp; The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents ",
      "source": "Techmeme",
      "zh": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)"
-    },
-    {
-     "title": "The Technobenedictine Way",
-     "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-     "pubDate": "Wed, 23 Dec 2026 19:21:30 +0000",
-     "summary": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 16 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "The Technobenedictine Way"
     },
     {
      "title": "One of the most intricate planetary missions ever stung by its own complexity",
@@ -1808,14 +1760,6 @@ window.INDUSTRY_DATA = {
      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
      "source": "TechCrunch",
      "zh": "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
-    },
-    {
-     "title": "What happened to SkyMall's IP addresses?",
-     "link": "https://quin.fyi/posts/skymall.html",
-     "pubDate": "Wed, 23 Dec 2026 17:58:39 +0000",
-     "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 74 # Comments: 19",
-     "source": "Hacker News",
-     "zh": "What happened to SkyMall's IP addresses?"
     },
     {
      "title": "Hundreds of papers include randomly generated data",
@@ -1952,6 +1896,54 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 23 日消息，索尼 PS5 主机越狱迎来最新进展。据 Videocardz 今日报道，开发者 BreadJS、Ascend 和 GK1899 发布了一款名为 ElNino 的 WebKit 漏洞利用工具，支持 PS5 固件 14.00、14.10、14.22 和 14.23。 演示视频显示，其越狱过程最快约 20 秒即可完成，并能开启系统调试功能、运行 ELF 格式的自制程序。 值得一提的是，虽然 ElNino 支持较新的固件，但目前这套方案尚未实现完整的 Kstuff 和 FPKG 支持。开发者已将项目代码公开在 GitHub 仓库 。 ElNino 基于 PS5 内置浏",
      "source": "IT之家",
      "zh": "索尼 PS5 越狱攻至 14.23 固件：最快 20 秒完成破解，lNino 已开源"
+    },
+    {
+     "title": "微信鸿蒙版 App 获 8.0.25.32 邀测升级，观看竖屏视频阔直板设备支持沉浸显示",
+     "link": "https://www.ithome.com/1/046/603.htm",
+     "pubDate": "Wed, 23 Dec 2026 15:52:44 GMT",
+     "summary": "IT之家 12 月 23 日消息，微信鸿蒙版 App 在华为应用市场（App Gallery）发布了 8.0.25.32 (8395040) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/23-2027/1/22。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶、MeoW 整理，8.0.25 版本的微信新增了如下特性： 1.设置＞朋友权限新增「仅聊天」入口，可管理仅聊天的朋友； 2.聊天支持爱心互碰、炸便便等表情互动（需两人分开发送完成互动）； 3.转发内容选择聊天后新增支持点击聊天头像查看好友资料或群聊成员，支持点击聊天名称查看聊",
+     "source": "IT之家",
+     "zh": "微信鸿蒙版 App 获 8.0.25.32 邀测升级，观看竖屏视频阔直板设备支持沉浸显示"
+    },
+    {
+     "title": "Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽",
+     "link": "https://www.ithome.com/1/046/602.htm",
+     "pubDate": "Wed, 23 Dec 2026 15:45:09 GMT",
+     "summary": "IT之家 12 月 23 日消息，据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型。但数学家们开始集体吐槽新模型安全防护过严，以至于无法胜任日常科研工作。 Anthropic 担心，AI 可能发现人类数十年找不到的数学捷径，从而破解现代加密技术。因此这家公司对 Claude 模型在密码学、数论、计算复杂性理论、量子算法等领域的能力施加限制，部分代数几何和组合数学研究也受到波及。 IT之家从原报道获悉，多伦多大学数学教授丹尼尔・利特表示，他给 Opus 5.6 出了一道算术几何题目，然后系统立刻路",
+     "source": "IT之家",
+     "zh": "Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽"
+    },
+    {
+     "title": "磷化铟扩产潮起：云南锗业36亿定增亮相，海外衬底龙头集体重挫",
+     "link": "https://www.tmtpost.com/8251093.html",
+     "pubDate": "Wed, 23 Dec 2026 23:43:37 +0800",
+     "summary": "上市16年来最接近“乌鸡变凤凰”的一次机会？",
+     "source": "钛媒体",
+     "zh": "磷化铟扩产潮起：云南锗业36亿定增亮相，海外衬底龙头集体重挫"
+    },
+    {
+     "title": "循环神经网络又要回来了",
+     "link": "https://www.solidot.org/story?sid=86241",
+     "pubDate": "Wed, 23 Dec 2026 23:16:11 +0800",
+     "summary": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身内部状态，利用该状态指导后续响应；在生成答案的过程中，它会持续更新这一状态。这种循序渐进的处理方式，实际上是在不断修正其记忆。Transformer 的工作方式则截然不同：它能并行处理问题中的每一个词",
+     "source": "Solidot",
+     "zh": "循环神经网络又要回来了"
+    },
+    {
+     "title": "子宫内并非漆黑一片",
+     "link": "https://www.solidot.org/story?sid=86240",
+     "pubDate": "Wed, 23 Dec 2026 22:26:26 +0800",
+     "summary": "根据发表在《Journal of the Royal Society Interface》期刊上的一项研究，子宫内并非我们想象的完全漆黑一片。在不影响胎儿的前提下获得子宫内部的第一手数据几乎不可能，但研究人员已展示胎儿能对透过母体腹部的光线做出行为反应。动物研究也表明光线在眼睛发育中发挥重要作用。在最新研究中，新西兰 Waikato 大学团队运用蒙特卡洛模拟进行建模，调查了七种可见光波长，测试了不同的光照方式，甚至还考虑了妊娠早期和晚期不同的身体形态。研究人员称，子宫内的光学环境在夜间与受到外部直接光照时会存在显著差异。胎儿的光线环境基本上是红色的，因为蓝光波长在抵达胎儿所处的深度时基本已完全",
+     "source": "Solidot",
+     "zh": "子宫内并非漆黑一片"
+    },
+    {
+     "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
+     "link": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
+     "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
+     "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
+     "source": "WIRED",
+     "zh": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy"
     }
    ]
   },
@@ -1962,12 +1954,36 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
+     "link": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026/",
+     "pubDate": "Wed, 23 Dec 2026 21:18:04 +0000",
+     "summary": "Apple TV had a stellar 2026, with its series and movies winning nearly 300 awards. That included the Broadway adaptation of Schmigadoon! winning a Tony in June, finally landing Apple TV an EGOT status. Here’s every Emmy, Grammy, Oscar, and Tony the platform took home this year. more…",
+     "source": "9to5Mac",
+     "zh": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026"
+    },
+    {
+     "title": "Apple details age assurance requirements for California, Alabama rollout paused",
+     "link": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/",
+     "pubDate": "Wed, 23 Dec 2026 21:11:01 +0000",
+     "summary": "Apple has shared an update on compliance with new age assurance laws taking effect in 2027. The company is introducing changes for Apple Accounts in California on January 1, while noting a pause on planned changes in Alabama. more…",
+     "source": "9to5Mac",
+     "zh": "Apple details age assurance requirements for California, Alabama rollout paused"
+    },
+    {
      "title": "Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion",
      "link": "https://www.androidauthority.com/roku-home-screen-promoting-fox-3749859/",
      "pubDate": "Wed, 23 Dec 2026 21:06:02 +0000",
      "summary": "It hasn’t taken long for Roku’s new owner to make its presence felt.",
      "source": "Android Authority",
      "zh": "Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion"
+    },
+    {
+     "title": "Ways you can improve your Google search results",
+     "link": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/",
+     "pubDate": "Wed, 23 Dec 2026 21:00:00 +0000",
+     "summary": "Finding what you're looking for on Google doesn't have to be a pain. Just implement a few of these tricks, and you'll get a more refined pull of search results.",
+     "source": "Engadget",
+     "zh": "Ways you can improve your Google search results"
     },
     {
      "title": "Galaxy S27 series may support Ocean Mode video recording in Expert RAW",
@@ -2092,18 +2108,10 @@ window.INDUSTRY_DATA = {
     {
      "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
      "link": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
-     "pubDate": "Wed, 23 Dec 2026 18:09:26 +0000",
+     "pubDate": "Wed, 23 Dec 2026 18:08:15 +0000",
      "summary": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning. more…",
-     "source": "9to5Mac",
+     "source": "9to5Google",
      "zh": "YouTube Music rolling out fullscreen cover art, Library pinning"
-    },
-    {
-     "title": "Apple Home has two new products launching next year, here’s what’s coming",
-     "link": "https://9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming/",
-     "pubDate": "Wed, 23 Dec 2026 18:02:27 +0000",
-     "summary": "Apple has 22+ products rumored to launch next year, including two new Apple Home devices. Here’s what’s coming. more…",
-     "source": "9to5Mac",
-     "zh": "Apple Home has two new products launching next year, here’s what’s coming"
     },
     {
      "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
@@ -2178,28 +2186,12 @@ window.INDUSTRY_DATA = {
      "zh": "This $99 'phone' comes with six apps and lets you vibe code the rest"
     },
     {
-     "title": "Handy tech tips that will get you through TSA faster this holiday season",
-     "link": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season/",
-     "pubDate": "Wed, 23 Dec 2026 15:45:00 +0000",
-     "summary": "Millions of travelers will line up for screening over the holidays. A little prep on your phone and in your carry-on can keep you moving past the crowds.",
-     "source": "Engadget",
-     "zh": "Handy tech tips that will get you through TSA faster this holiday season"
-    },
-    {
      "title": "Samsung is reportedly pulling back from Chinese OLED panels",
      "link": "https://www.gsmarena.com/samsung_is_reportedly_pulling_back_from_chinese_oled_panels-news-76035.php",
      "pubDate": "Wed, 23 Dec 2026 16:39:02 +0100",
      "summary": "Samsung's experiment with cheaper Chinese OLED panels is reportedly being scaled back in a big way. According to a new report, TCL CSOT will supply only 2 to 3 million smartphone OLED panels to Samsung next year, destined for the Galaxy A57 and its successor, the Galaxy A58. That is a steep drop fro",
      "source": "GSMArena",
      "zh": "Samsung is reportedly pulling back from Chinese OLED panels"
-    },
-    {
-     "title": "Mathew’s 2026 Photo of the Year: Ice cream with grandma",
-     "link": "https://www.dpreview.com/articles/mathews-2026-photo-of-the-year-ice-cream-with-grandma/",
-     "pubDate": "Wed, 23 Dec 2026 15:18:56 +0000",
-     "summary": "At the end of 2026, each of our editors picked one of their most memorable photos from the year to share. Mathew Anderson tells us more about an image he captured while visiting his grandmother.",
-     "source": "DPReview",
-     "zh": "Mathew’s 2026 Photo of the Year: Ice cream with grandma"
     }
    ]
   },
@@ -2210,6 +2202,150 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "pubDate": "Wed, 23 Dec 2026 21:27:38 GMT",
+     "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+     "source": "CNBC",
+     "zh": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
+    },
+    {
+     "title": "3 things to look out for on Thursday",
+     "link": "https://seekingalpha.com/news/4686486-3-things-to-look-out-for-on-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:24:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "3 things to look out for on Thursday"
+    },
+    {
+     "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+     "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 21:22:00 GMT",
+     "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
+     "source": "MarketWatch",
+     "zh": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?"
+    },
+    {
+     "title": "Linkhome issues $2.59M equity offering",
+     "link": "https://seekingalpha.com/news/4686484-linkhome-issues-259m-equity-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:21:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Linkhome issues $2.59M equity offering"
+    },
+    {
+     "title": "富时A50期指连续夜盘收涨0.3% 报12770点",
+     "link": "https://finance.eastmoney.com/news/1351,202612243962689142.html",
+     "pubDate": "Thu, 24 Dec 2026 05:21:38 +0800",
+     "summary": "富时A50期指连续夜盘收涨0.3%，报12770点。",
+     "source": "东方财富股票",
+     "zh": "富时A50期指连续夜盘收涨0.3% 报12770点"
+    },
+    {
+     "title": "Sylvamo declares $0.45 dividend",
+     "link": "https://seekingalpha.com/news/4686488-sylvamo-declares-0_45-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:21:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Sylvamo declares $0.45 dividend"
+    },
+    {
+     "title": "Cipher Pharmaceuticals acquires Azelex® from  Almirall for $30M",
+     "link": "https://seekingalpha.com/news/4686483-cipher-pharmaceuticals-acquires-azelex-from-almirall-for-30m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:19:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Cipher Pharmaceuticals acquires Azelex® from  Almirall for $30M"
+    },
+    {
+     "title": "Anthropic finishes higher by 11%, now up 71% over past month",
+     "link": "https://seekingalpha.com/news/4686475-anthropic-finishes-higher-by-11-now-up-71-over-past-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:19:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Anthropic finishes higher by 11%, now up 71% over past month"
+    },
+    {
+     "title": "铁路泡沫、电力泡沫、互联网泡沫……最初的投资人都赔了，谁受益呢？",
+     "link": "https://finance.eastmoney.com/news/1352,202612243962689256.html",
+     "pubDate": "Thu, 24 Dec 2026 05:19:04 +0800",
+     "summary": "铁路、 电力 、互联网，每一次技术革命都留下了改变世界的基础设施。当初是谁出钱修了这些铁路、电网和光纤，他们后来是赚是赔，今天已经少有人记得；留下来的，是更便宜的运输、更高效的工厂和更通畅的信息。历史不会简单重复，但它的韵脚值得细听。 技术革命：从导入到展开 英籍委内瑞拉裔经济学家卡萝塔·佩蕾丝（Carlota Perez）在《技术革命与金融资本》一书中指出，每一次技术革命大致都经历两个阶段。在“导入期”，新技术尚在证明自己，旧产业的利润日渐微薄，大量闲置资本寻找出路，金融资本与新技术一拍即合，投资迅速升温，短短几年里大规模铺开，其间难免过热，最终以泡沫破裂告终。破裂之后，经过一番制度调整，技",
+     "source": "东方财富股票",
+     "zh": "铁路泡沫、电力泡沫、互联网泡沫……最初的投资人都赔了，谁受益呢？"
+    },
+    {
+     "title": "恒指期货夜盘收跌0.27%，报22516点",
+     "link": "https://hk.eastmoney.com/news/11792,202612243962688890.html",
+     "pubDate": "Thu, 24 Dec 2026 05:18:24 +0800",
+     "summary": "恒指 期货 夜盘收跌0.27%，报22516点，低水77点。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "恒指期货夜盘收跌0.27%，报22516点"
+    },
+    {
+     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+     "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+     "pubDate": "Wed, 23 Dec 2026 21:17:19 GMT",
+     "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+     "source": "CNBC",
+     "zh": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’"
+    },
+    {
+     "title": "U.S., China agree to extend trade truce by six months",
+     "link": "https://seekingalpha.com/news/4686476-us-china-agree-to-extend-trade-truce-by-six-months?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 23 Dec 2026 16:16:52 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.S., China agree to extend trade truce by six months"
+    },
+    {
+     "title": "美国证券交易委员会（SEC）文件显示：截至2026年12月18日 美光科技持有Wolfspeed公司9.6%的被动股权",
+     "link": "https://finance.eastmoney.com/news/11228,202612243962688664.html",
+     "pubDate": "Thu, 24 Dec 2026 05:16:26 +0800",
+     "summary": "美国证券交易委员会（SEC）文件显示，截至2026年12月18日， 美光科技 持有Wolfspeed公司9.6%的被动股权。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国证券交易委员会（SEC）文件显示：截至2026年12月18日 美光科技持有Wolfspeed公司9.6%的被动股权"
+    },
+    {
+     "title": "泽连斯基称乌方将采取一切必要措施确保停火",
+     "link": "https://finance.eastmoney.com/news/11790,202612243962689336.html",
+     "pubDate": "Thu, 24 Dec 2026 05:14:52 +0800",
+     "summary": "乌克兰总统泽连斯基当地时间23日表示，乌俄第一阶段停火预计于基辅时间当天23时开始实施。停火计划分为三个阶段，分别安排在岁末年初不同时间，每个阶段持续48小时，总计144小时。 泽连斯基表示，乌克兰准备采取一切必要措施确保停火。如果俄罗斯方面违反停火安排，乌方将采取对等回应。 泽连斯基还表示，乌方希望近期按照此前达成的安排推进新一轮战俘交换，目前相关准备工作正在进行。 （央视新闻） （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "泽连斯基称乌方将采取一切必要措施确保停火"
+    },
+    {
+     "title": "截至12月21日当周，COMEX黄金投机客将净多头头寸削减1867手至106699手",
+     "link": "https://finance.eastmoney.com/news/11233,202612243962689080.html",
+     "pubDate": "Thu, 24 Dec 2026 05:13:02 +0800",
+     "summary": "据美国商品 期货 交易委员会，截至12月21日当周，COMEX 黄金 投机客将净多头头寸削减1867手至106699手；COMEX 白银 投机客将净空头头寸削减125手至4343手。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "截至12月21日当周，COMEX黄金投机客将净多头头寸削减1867手至106699手"
+    },
+    {
+     "title": "美通胀压力扩大、通胀保值资产抢手：五年期TIPS标售需求强劲",
+     "link": "https://wallstreetcn.com/articles/3788787",
+     "pubDate": "Thu, 24 Dec 2026 05:11:10 +0800",
+     "summary": "随着个人消费支出（PCE）数据显示美国通胀压力正在蔓延，市场对通胀保护资产的配置意愿明显升温。 周三美国财政部完成的240亿美元5年期通胀保值国债（TIPS）标售获得强劲需求， 中标收益率创下2008年金融危机以来的最高水平。 此次标售的中标实际收益率为2.712%，仍较此前市场发行前市场预期的2.725%低1.3个基点。同时，投标倍数达到2.62倍，创一年来最强覆盖率，显示出在当前高实际收益率的吸引下，终端买盘入场意愿积极。 从认购结构来看， 海外及机构投资者成为本次标售的主力 。包括外国央行和实际货币基金在内的间接投标人获配比例跃升至72.31%，显著高于前值和近期均值，致使一级交易商最终",
+     "source": "华尔街见闻",
+     "zh": "美通胀压力扩大、通胀保值资产抢手：五年期TIPS标售需求强劲"
+    },
+    {
+     "title": "US and China agree 6-month extension to trade truce",
+     "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+     "pubDate": "Wed, 23 Dec 2026 21:04:43 GMT",
+     "summary": "Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July",
+     "source": "Financial Times",
+     "zh": "US and China agree 6-month extension to trade truce"
+    },
+    {
+     "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+     "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+     "pubDate": "Wed, 23 Dec 2026 21:04:00 GMT",
+     "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
+     "source": "MarketWatch",
+     "zh": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?"
+    },
+    {
      "title": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
      "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
      "pubDate": "Wed, 23 Dec 2026 21:02:02 GMT",
@@ -2218,20 +2354,20 @@ window.INDUSTRY_DATA = {
      "zh": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
     },
     {
+     "title": "美股三大指数集体收涨 纳指涨超1% Anthropic涨超10%、英伟达涨超4%",
+     "link": "https://finance.eastmoney.com/news/1345,202612233962618755.html",
+     "pubDate": "Thu, 24 Dec 2026 05:00:41 +0800",
+     "summary": "美东时间周三，美股三大指数集体收涨，截止收盘，道指涨0.65%，纳指涨1.14%，标普500指数涨0.82%， 大型科技股多数上涨，截至发稿， Anthropic 涨超10%，市值重回2万亿美元； 英伟达 涨超4%， SpaceX 涨超3%，AMD、 博通 、 奈飞 涨超2%。 纳斯达克 中国金龙指数收跌0.02%。热门中概股涨跌不一， 蔚来 、 小鹏集团 跌超4%， 腾讯控股 （ADR）涨超3%。 全球要闻 特朗普称暂无对伊朗动武计划 国际油价回落跌近2% 美国总统特朗普有关暂不对伊朗采取新军事行动的表态，暂时缓解了市场对中东石油供应进一步中断的担忧，国际油价周三承压回落。 美联储最青睐的通",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数集体收涨 纳指涨超1% Anthropic涨超10%、英伟达涨超4%"
+    },
+    {
      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
      "pubDate": "Wed, 23 Dec 2026 21:00:00 GMT",
      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
      "source": "MarketWatch",
      "zh": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?"
-    },
-    {
-     "title": "美股稀土概念股短线跳水 美国稀土公司涨幅收窄至3%",
-     "link": "https://stock.eastmoney.com/news/11228,202612243962687378.html",
-     "pubDate": "Thu, 24 Dec 2026 04:57:35 +0800",
-     "summary": "美股 稀土 概念股短线跳水，美国 稀土 公司涨幅收窄至3%，MP材料跌超4%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美股稀土概念股短线跳水 美国稀土公司涨幅收窄至3%"
     },
     {
      "title": "美国上周商业原油库存意外回升，战略油储连降十周、再创历史新低",
@@ -2250,76 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack"
     },
     {
-     "title": "网络中断警告推高加拿大ATM机小额现金需求",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962687297.html",
-     "pubDate": "Thu, 24 Dec 2026 04:51:14 +0800",
-     "summary": "加拿大联邦政府就网络攻击可能扰乱日常生活发出警告，加之一家存款保险机构在社交媒体上发文警告称，网络欺诈造成的损失不在赔付范围内，这两件事共同推高了ATM机小额现金的提取需求。 与全球其他地区的趋势一致，过去一年加拿大的网络事件有所增加。联邦政府在11月底检测到未经授权的活动后，临时下线了多个面向公众的政府网页。在阿尔伯塔省，省政府本月表示，约35万人的数据可能已遭泄露。 加拿大存款保险公司（CDIC）12月17日在社交媒体上发文警告称，其不承保因欺诈或网络攻击盗窃造成的存款损失，此举加剧了公众焦虑。CDIC负责人随后表示，如果成员机构因网络攻击而倒闭，存款保险将会启动，并就造成的任何困惑表示歉",
-     "source": "东方财富股票",
-     "zh": "网络中断警告推高加拿大ATM机小额现金需求"
-    },
-    {
-     "title": "大空头“迈克尔·伯里旗下基金新买入了博通和巴拉特·雷德罗两只股票",
-     "link": "https://stock.eastmoney.com/news/11228,202612243962687061.html",
-     "pubDate": "Thu, 24 Dec 2026 04:47:57 +0800",
-     "summary": "大空头” 迈克尔·伯里旗下基金新买入了 博通 和巴拉特·雷德罗（Barratt Redrow）两只股票。伯里做多 博通 股票及长期期权（Leaps），押注该公司进入营收超高速增长阶段。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "大空头“迈克尔·伯里旗下基金新买入了博通和巴拉特·雷德罗两只股票"
-    },
-    {
-     "title": "阿尔诺家族将以每股426欧元收购克里斯汀·迪奥剩余股份",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962687174.html",
-     "pubDate": "Thu, 24 Dec 2026 04:44:56 +0800",
-     "summary": "法国亿万富翁伯纳德·阿尔诺（Bernard Arnault）家族计划以每股426欧元的价格，收购其尚未持有的克里斯汀·迪奥（Christian Dior）剩余股份。此举旨在通过吸收合并控股公司Agache，简化其对LVMH集团的控制架构。合并完成后，上市实体将直接持有LVMH 49.76%的股份和65.55%的投票权。此次要约不设强制挤出条款（Squeeze-out），少数股东可自主选择保留股份。要约文件预计于2027年1月提交法国金融市场管理局（AMF），并有望在第一季度正式启动。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "阿尔诺家族将以每股426欧元收购克里斯汀·迪奥剩余股份"
-    },
-    {
-     "title": "厄尔尼诺现象加剧，秘鲁面临严重山体滑坡与电力供应压力",
-     "link": "https://finance.eastmoney.com/news/1351,202612243962686815.html",
-     "pubDate": "Thu, 24 Dec 2026 04:44:42 +0800",
-     "summary": "秘鲁正严阵以待，准备应对异常强烈的厄尔尼诺天气事件带来的最严重冲击。过去一周，两起山体滑坡已造成70多人死亡，而民众为应对极端高温大量使用制冷设备， 电力 需求同比增加14%，电网面临超负荷风险。秘鲁政府宣布自明年1月启动 电力 系统紧急措施，允许 电力 分销商引入额外发电机并采购电力。厄尔尼诺还导致 渔业 受扰、农作物受损，并推动通胀升至2023年以来最高水平，预计2027年第一季度影响将进一步加剧。秘鲁总统藤森已宣布该国部分地区进入紧急状态，并拒绝了下周前往美国出席“美洲之盾”会议的邀请。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "厄尔尼诺现象加剧，秘鲁面临严重山体滑坡与电力供应压力"
-    },
-    {
-     "title": "Chip stocks index SOX posts most 5% days since dot-com bust",
-     "link": "https://seekingalpha.com/news/4686472-chip-stocks-index-sox-posts-most-5-days-since-dot-com-bust?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 15:43:07 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Chip stocks index SOX posts most 5% days since dot-com bust"
-    },
-    {
-     "title": "据美国商品期货交易委员会：截至12月21日当周 石油投机客将WTI原油净多头头寸增加14,900手至54,072手",
-     "link": "https://finance.eastmoney.com/news/11233,202612243962686980.html",
-     "pubDate": "Thu, 24 Dec 2026 04:41:12 +0800",
-     "summary": "据美国商品 期货 交易委员会，截至12月21日当周，石油投机客将WTI原油净多头头寸增加14,900手至54,072手。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "据美国商品期货交易委员会：截至12月21日当周 石油投机客将WTI原油净多头头寸增加14,900手至54,072手"
-    },
-    {
      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
      "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
      "pubDate": "Wed, 23 Dec 2026 20:36:29 GMT",
      "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
      "source": "CNBC",
      "zh": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation"
-    },
-    {
-     "title": "Duos Technologies jumps on $127M data center deal with Axe Compute",
-     "link": "https://seekingalpha.com/news/4686470-duos-technologies-jumps-on-127m-data-center-deal-with-axe-compute?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 15:24:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Duos Technologies jumps on $127M data center deal with Axe Compute"
-    },
-    {
-     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-     "pubDate": "Wed, 23 Dec 2026 20:22:45 GMT",
-     "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-     "source": "CNBC",
-     "zh": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits"
     },
     {
      "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
@@ -2338,28 +2410,12 @@ window.INDUSTRY_DATA = {
      "zh": "特斯拉首次向私人客户交付Cybercab！售价不到3万美元，但每月不交订阅费开不了"
     },
     {
-     "title": "IHOP looks to turn Super Bowl buzz into pancake sales",
-     "link": "https://seekingalpha.com/news/4686471-ihop-looks-to-turn-super-bowl-buzz-into-pancake-sales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 15:14:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "IHOP looks to turn Super Bowl buzz into pancake sales"
-    },
-    {
      "title": "电厂转供数据中心大户，美国最大电网警告：明年6700万人面临断电风险",
      "link": "https://wallstreetcn.com/articles/3788785",
      "pubDate": "Thu, 24 Dec 2026 04:10:37 +0800",
      "summary": "随着人工智能数据中心争夺稀缺电力资源，美国最大电网运营商PJM Interconnection正面临日益严峻的供应短缺与可靠性危机。 12月23日周三，PJM总裁兼首席执行官David Mills发表公开声明，将矛头直指受价格上限扭曲的市场机制。他表示，面对被封顶的拍卖价格， 部分现有发电商正将电力资源撤出PJM市场，转而以更高价格与数据中心签署私人双边协议。 他警告称，供应萎缩叠加需求激增，已对PJM覆盖的6700万人口构成“真正的可靠性威胁”。就在上周， PJM已发出预警，最早在2027年夏季，弗吉尼亚州、马里兰州及华盛顿特区部分地区可能实施控制性停电。 华尔街见闻提及 ，周二公布的202",
      "source": "华尔街见闻",
      "zh": "电厂转供数据中心大户，美国最大电网警告：明年6700万人面临断电风险"
-    },
-    {
-     "title": "美股三大指数集体上涨 Anthropic涨超10% 稀土板块上扬、国际油价回落",
-     "link": "https://finance.eastmoney.com/news/1345,202612233962618755.html",
-     "pubDate": "Thu, 24 Dec 2026 04:00:41 +0800",
-     "summary": "美东时间周三，美股三大指数集体上涨， 截至发稿， 道琼斯指数涨0.47%，标普500指数涨0.57%， 纳斯达克 综合 指数涨0.84%。 大型科技股多数上涨，截至发稿， Anthropic 涨10.70%，市值重回2万亿美元； SpaceX 涨3.40%， 英伟达 涨3.49%， 奈飞 涨2.13%， 苹果 涨0.23%。 美股 稀土 板块上扬，截至发稿，Critical Metals涨36.90%，USA Rare Earth涨20.97%，Energy Fuels涨13.47%，MP Materials涨9.40%，Ramaco Resources涨8.88%，TMC涨5.34%，Nio",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体上涨 Anthropic涨超10% 稀土板块上扬、国际油价回落"
     },
     {
      "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
@@ -2370,30 +2426,6 @@ window.INDUSTRY_DATA = {
      "zh": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks"
     },
     {
-     "title": "Treasury sets rule for state-level stablecoin regulation under the GENIUS Act",
-     "link": "https://seekingalpha.com/news/4686450-treasury-sets-rule-for-state-level-stablecoin-regulation-under-the-genius-act?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 14:49:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Treasury sets rule for state-level stablecoin regulation under the GENIUS Act"
-    },
-    {
-     "title": "The cheapest and priciest cybersecurity stocks of 2026 - Fiscal.ai",
-     "link": "https://seekingalpha.com/news/4686468-the-cheapest-and-priciest-cybersecurity-stocks-of-2026-fiscal-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 14:47:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "The cheapest and priciest cybersecurity stocks of 2026 - Fiscal.ai"
-    },
-    {
-     "title": "SpaceX confirms restricting satellite communications used by Ukrainian military drones",
-     "link": "https://seekingalpha.com/news/4686469-spacex-confirms-restricting-satellite-communications-used-by-ukrainian-military-drones?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 14:41:44 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SpaceX confirms restricting satellite communications used by Ukrainian military drones"
-    },
-    {
      "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
      "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
      "pubDate": "Wed, 23 Dec 2026 19:28:30 GMT",
@@ -2402,52 +2434,12 @@ window.INDUSTRY_DATA = {
      "zh": "Investors backed by powerful UAE royal divest from Trump crypto firm"
     },
     {
-     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 19:16:00 GMT",
-     "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-     "source": "MarketWatch",
-     "zh": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
-    },
-    {
-     "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-     "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 19:00:00 GMT",
-     "summary": "“We’re both married, and over the decades we’ve raised children.”",
-     "source": "MarketWatch",
-     "zh": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?"
-    },
-    {
-     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-     "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-     "pubDate": "Wed, 23 Dec 2026 18:50:01 GMT",
-     "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-     "source": "CNBC",
-     "zh": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’"
-    },
-    {
      "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
      "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
      "pubDate": "Wed, 23 Dec 2026 17:54:37 GMT",
      "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
      "source": "CNBC",
      "zh": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts"
-    },
-    {
-     "title": "最新发票数据显示：全国省际贸易持续向好",
-     "link": "http://www.eeo.com.cn/2026/1224/1137574.shtml",
-     "pubDate": "Thu, 24 Dec 2026 01:26:30 +0800",
-     "summary": "12月23日，国家税务总局最新公布的发票数据显示，今年前11个月，全国统一大市场建设稳步推进，呈现三方面积极特点。 一是全国省际贸易持续向好。前11个月，全国省际贸易销售额占全部销售额的比重为41.4%，同比提高0.3个百分点。全国31个省份中，有17个省份的省际销售额同比正增长，增长面超五成。特别是重点地区的区域外销售额增长较快，前11个月，京津冀、长三角地区的区域外销售额增速分别快于这两个地区销售额总体增速...",
-     "source": "经济观察网",
-     "zh": "最新发票数据显示：全国省际贸易持续向好"
-    },
-    {
-     "title": "中国人民银行：11月末债券市场托管余额213.9万亿元",
-     "link": "http://www.eeo.com.cn/2026/1224/1137573.shtml",
-     "pubDate": "Thu, 24 Dec 2026 01:26:23 +0800",
-     "summary": "12月23日，中国人民银行发布2026年11月份金融市场运行情况。从货币市场运行情况来看，2026年11月份，同业拆借日均成交3152.7亿元，同比减少15.3%；银行间市场债券回购日均成交7.2万亿元，同比减少4.0%。2026年11月末，同业拆借未到期余额1.0万亿元，银行间市场债券回购未到期余额10.5万亿元。 2026年11月份，银行业存款类金融机构间利率债隔夜质押式回购（DR001）月加权平均利率为1.29%，环比上升1个基点；银行间市场隔夜...",
-     "source": "经济观察网",
-     "zh": "中国人民银行：11月末债券市场托管余额213.9万亿元"
     }
    ]
   },
