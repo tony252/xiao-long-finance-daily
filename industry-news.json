@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/24 09:41:59",
+ "generated_at": "2026/12/24 09:47:11",
  "recent_days": 7,
  "industries": [
   {
@@ -246,7 +246,7 @@
      "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
      "source": "OpenAI",
-     "zh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能"
+     "zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能"
     }
    ]
   },
@@ -385,6 +385,14 @@
      "zh": "煤炭使用量上升"
     },
     {
+     "title": "Congress Is Sleepwalking Into War With China",
+     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
+     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+     "source": "SemiAnalysis",
+     "zh": "国会正在梦游般地与中国开战"
+    },
+    {
      "title": "Building a SystemVerilog Simulator within an IDE",
      "link": "https://semiwiki.com/eda/amiq-eda/377762-building-a-systemverilog-simulator-within-an-ide/",
      "pubDate": "Wed, 23 Dec 2026 14:00:06 +0000",
@@ -487,14 +495,6 @@
      "summary": "Explore Vicfuse’s certified circuit protection solutions for reliable, low-power electronics at electronica 2026—partner with us today. The post Vicfuse at electronica 2026: Powering the Future of Circuit Protection appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Vicfuse 参加 2026 年慕尼黑电子展：为电路保护的未来提供动力"
-    },
-    {
-     "title": "CTO Interview with Dr. Farimah Farahmandi of Caspia Technologies",
-     "link": "https://semiwiki.com/ceo-interviews/377482-cto-interview-with-dr-far/",
-     "pubDate": "Tue, 22 Dec 2026 20:00:42 +0000",
-     "summary": "Dr. Farimah Farahmandi is the Co-Founder of Caspia Technologies, a company with the mission to ensure the security and trustworthiness of the chips that power our increasingly connected world. She is the Wally Rhines Endowed Professor in Hardware Security and Associate Professor at the University of",
-     "source": "SemiWiki",
-     "zh": "Caspia Technologies 首席技术官专访 Farimah Farahmandi 博士"
     }
    ]
   },
@@ -809,6 +809,14 @@
    "total": 9,
    "items": [
     {
+     "title": "American Solar Energy Society Opens Call for Participation for SOLAR 2027",
+     "link": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027/",
+     "pubDate": "Thu, 24 Dec 2026 01:36:08 +0000",
+     "summary": "Presenters invited to share research, projects, and ideas at the National Solar Conference, August 3–5, 2027, at Colorado School of Mines. BOULDER, Colorado — The American Solar Energy Society (ASES) has opened the call for participation for SOLAR 2027: Sunshine, Sustainability, & the Next Generatio",
+     "source": "CleanTechnica",
+     "zh": "美国太阳能协会公开征集 SOLAR 2027"
+    },
+    {
      "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
      "link": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
      "pubDate": "Wed, 23 Dec 2026 17:00:00 -0600",
@@ -911,14 +919,6 @@
      "summary": "It&rsquo;s a key &ldquo;speed to power&rdquo; lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
      "source": "Utility Dive",
      "zh": "PPL 与 Camus Energy 合作开发数据中心灵活互连"
-    },
-    {
-     "title": "California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up",
-     "link": "https://cleantechnica.com/2026/12/23/california-745-mw-home-battery-vpp-dispatch/",
-     "pubDate": "Wed, 23 Dec 2026 15:39:46 +0000",
-     "summary": "California’s 745 MW battery dispatch and independent Massachusetts evidence show how virtual power plants become dependable grid services. The post California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up appeared first on CleanTechnica .",
-     "source": "CleanTechnica",
-     "zh": "加州 745 MW 家用电池调度显示 VPP 不断成长"
     },
     {
      "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
@@ -1118,7 +1118,7 @@
      "pubDate": "Wed, 23 Dec 2026 14:43:37 +0000",
      "summary": "AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Israeli biotech called SpliSense.",
      "source": "STAT News",
-     "zh": "STAT+：阿斯利康批准 RNA 疗法治疗呼吸系统疾病"
+     "zh": "STAT+：阿斯利康批准 RNA 疗法用于呼吸系统疾病"
     },
     {
      "title": "How health insurance decides who deserves care and coverage",
@@ -1142,7 +1142,7 @@
      "pubDate": "Wed, 23 Dec 2026 07:42:00 -0500",
      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
      "source": "BioPharma Dive",
-     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克、Moderna 疫苗"
+     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克公司和 Moderna 疫苗"
     },
     {
      "title": "AstraZeneca axes bispecific cancer drug in research setback",
@@ -1273,14 +1273,6 @@
      "zh": "好奇心博客，Sols 5111-5124：火星车在火星上度过了这个假期"
     },
     {
-     "title": "Humanity now has its first Fully Recoverable Rocket",
-     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
-     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
-     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "人类现在拥有第一枚完全可回收火箭"
-    },
-    {
      "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
      "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained",
      "pubDate": "Wed, 23 Dec 2026 19:00:00 +0000",
@@ -1377,14 +1369,6 @@
      "zh": "双重收获：SpaceX 革命性星舰发射器的历史性里程碑"
     },
     {
-     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
-     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "发射预览：Falcon 9、Soyuz 和 Electron 将于 2026 年倒数第二周发射，Starship 重点强调"
-    },
-    {
      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
      "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
      "pubDate": "Tue, 22 Dec 2026 22:28:49 +0000",
@@ -1433,14 +1417,6 @@
      "zh": "2026 年已结束：启动紧缩"
     },
     {
-     "title": "International Space Station down to one coolant loop after failure",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
-     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
-     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "国际空间站发生故障后只剩下一个冷却剂回路"
-    },
-    {
      "title": "2026 Wrapped: Orbital Data Centers",
      "link": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
      "pubDate": "Mon, 21 Dec 2026 13:30:00 +0000",
@@ -1465,22 +1441,6 @@
      "zh": "SpaceX 在 Starship Flight 16 上捕获第一个版本 3 超重型助推器"
     },
     {
-     "title": "Starship Flight 16 conducts first double catch mission",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
-     "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "星舰 16 号航班执行首次双捕获任务"
-    },
-    {
-     "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "pubDate": "Sat, 19 Dec 2026 06:01:22 +0000",
-     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "随着 Booster 24 完成 39A 的首次油箱测试，Starship Flight 16 二人组移至 Pad 2"
-    },
-    {
      "title": "SpaceX launches Amazon Leo satellites from Florida",
      "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
      "pubDate": "Fri, 18 Dec 2026 22:46:37 +0000",
@@ -1494,7 +1454,39 @@
      "pubDate": "Fri, 18 Dec 2026 16:11:42 +0000",
      "summary": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared fi",
      "source": "Payload",
-     "zh": "《生活》摘录：艾萨克曼“不是来烧毁一切的”"
+     "zh": "《生活》摘录：艾萨克曼“不是来这里烧毁一切的”"
+    },
+    {
+     "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+     "link": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+     "pubDate": "Fri, 18 Dec 2026 02:17:01 +0000",
+     "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
+    },
+    {
+     "title": "Using space to fix the weather forecast with Rei Goffer",
+     "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+     "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
+     "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared ",
+     "source": "SpaceNews",
+     "zh": "与 Rei Goffer 一起使用空间来修正天气预报"
+    },
+    {
+     "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+     "link": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+     "pubDate": "Thu, 17 Dec 2026 16:00:00 +0000",
+     "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […] The post Spirit Electronics Aligns with ForwardEdge ASIC to Strength",
+     "source": "SpaceNews",
+     "zh": "Spirit Electronics 与 ForwardEdge ASIC 合作，加强其国内半导体生态系统"
+    },
+    {
+     "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
+     "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+     "pubDate": "Thu, 17 Dec 2026 15:52:56 +0000",
+     "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "穆格将为 NASA 的 SkyFall 火星任务提供巡航级推进器"
     }
    ]
   },
@@ -1713,12 +1705,28 @@
    "total": 18,
    "items": [
     {
+     "title": "美客多墨西哥入驻后物流仓配人手排期怎么安排？",
+     "link": "https://www.baijing.cn/question/639628",
+     "pubDate": "Thu, 24 Dec 2026 01:43:06 +0000",
+     "summary": "刚拿到美客多墨西哥站入驻资质，团队3个人，其中1个兼职做客服，月预算2万比索。用了平台官方物流Full仓，但第一次预约入仓就卡在打包和贴标，备货1200件SKU，从确认入仓到发货只有5天，人手根本排不开。也试过找本地第三方仓代贴标，报价每件加收8比索。现在纠结是继续用Full仓但把SKU砍到300件先跑，还是改自发货用美客多物流配送。想听同行判断，在人力只有3人的情况下，Full仓和自发货怎么取舍？",
+     "source": "白鲸出海",
+     "zh": "美客多墨西哥入驻后物流仓配人手排期怎么安排？"
+    },
+    {
      "title": "高盛：明年消费电子还要涨价",
      "link": "https://www.huxiu.com/article/4916422.html?f=rss",
      "pubDate": "Thu, 24 Dec 2026 09:39:05 +0800",
      "summary": "本文来自微信公众号： 财联社 ，作者：卞纯 过去一年多，消费电子行业正迎来一轮罕见的“涨价潮”。对于那些盼着硬件降价来升级游戏设备的人来说，有个坏消息：2027年消费电子产品价格或将进一步上涨。背后推手是AI。 高盛集团首席美国经济学家David Mericle在最新报告中表示，今年大规模AI基建一直是通胀驱动因素之一，这一涨价压力将持续传导至计算机硬件领域。 “AI数据中心对计算机内存和其他关键投入品的需求激增，涨价效应已蔓延至消费端价格。”他表示。“我们估计，目前AI带来的价格压力对核心PCE（个人消费支出）通胀的贡献为0.5个百分点，其中0.3个百分点属于真实通胀压力，另外0.2个百分点",
      "source": "虎嗅",
      "zh": "高盛：明年消费电子还要涨价"
+    },
+    {
+     "title": "红果亦是果：AI视频借短剧跨越死亡谷",
+     "link": "https://www.tmtpost.com/8250490.html",
+     "pubDate": "Thu, 24 Dec 2026 09:37:31 +0800",
+     "summary": "但大红果不是视频模型厂商追求的大结果。",
+     "source": "钛媒体",
+     "zh": "红果亦是果：AI视频借短剧跨越死亡谷"
     },
     {
      "title": "Airbnb盯上演唱会，想在你订房前就做成生意",
@@ -1743,6 +1751,22 @@
      "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《AI 创业，为什么比过去更需要 resilience》 我以前看硅谷的播客和创始人访谈，一直觉得他们对resilience这个词用得太频繁。夸创始人用它，夸博士生用它，夸一起扛过项目的同事还是用它。听多了甚至有点麻木，以为这不过是“坚韧”或者“能吃苦”的书面说法。 最近重新思考resilience这个词，又把过去两年看过的几批面试资料和头部AI公司的起伏记录对了一遍，我才发现自己以前理解偏了。人能承受多少苦难，未必等于resilience。在结果悬而未决、努力和回报看不出稳定换算关系时，依然能持续行动，这才是它的本意。如果说传统创业是在",
      "source": "虎嗅",
      "zh": "AI 创业，为什么比过去更需要resilience"
+    },
+    {
+     "title": "具身智能，拐点将至",
+     "link": "https://www.tmtpost.com/8250984.html",
+     "pubDate": "Thu, 24 Dec 2026 09:31:11 +0800",
+     "summary": "随着 OpenAI 发布全新推理模型GPT-Ada以及Voyager预览计划，一套能够理解、感知、操控物理世界的 AI 大脑浮出水面。",
+     "source": "钛媒体",
+     "zh": "具身智能，拐点将至"
+    },
+    {
+     "title": "20元租一天LV，年轻人想换个“大结果”",
+     "link": "https://www.tmtpost.com/8251100.html",
+     "pubDate": "Thu, 24 Dec 2026 09:31:06 +0800",
+     "summary": "给毛坯人生镶点金边。",
+     "source": "钛媒体",
+     "zh": "20元租一天LV，年轻人想换个“大结果”"
     },
     {
      "title": "宽基ETF，爆量力度罕见",
@@ -1919,38 +1943,6 @@
      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
      "source": "Ars Technica",
      "zh": "悼念：克林特·伊斯特伍德"
-    },
-    {
-     "title": "I Stand with ASML",
-     "link": "https://lithowar.com/stand-with-asml/",
-     "pubDate": "Wed, 23 Dec 2026 23:10:10 +0000",
-     "summary": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 65 # Comments: 32",
-     "source": "Hacker News",
-     "zh": "我与ASML站在一起"
-    },
-    {
-     "title": "Ono-Sendai Model 7",
-     "link": "https://runbeyondreality.com/",
-     "pubDate": "Wed, 23 Dec 2026 23:06:06 +0000",
-     "summary": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 25 # Comments: 12",
-     "source": "Hacker News",
-     "zh": "小野仙台模型 7"
-    },
-    {
-     "title": "The Ukrainian Embassy says it wasn&apos;t told of Starlink misuse before SpaceX imposed limits, and understands the US contract covers \"low-speed aerial platforms\" (Caleigh Keating/CNBC)",
-     "link": "https://www.techmeme.com/261223/p33#a261223p33",
-     "pubDate": "Wed, 23 Dec 2026 18:00:45 -0500",
-     "summary": "Caleigh Keating / CNBC : The Ukrainian Embassy says it wasn't told of Starlink misuse before SpaceX imposed limits, and understands the US contract covers &ldquo;low-speed aerial platforms&rdquo; &nbsp; &mdash;&nbsp; SpaceX said Wednesday that it throttled Starlink service in Ukraine after it learne",
-     "source": "Techmeme",
-     "zh": "乌克兰大使馆表示，在 SpaceX 实施限制之前，他们并没有被告知星链被滥用，并了解美国合同涵盖“低速空中平台”（Caleigh Keating/CNBC）"
-    },
-    {
-     "title": "The Tragedy of WebRTC",
-     "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-     "pubDate": "Wed, 23 Dec 2026 22:12:22 +0000",
-     "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 45 # Comments: 17",
-     "source": "Hacker News",
-     "zh": "WebRTC的悲剧"
     }
    ]
   },
@@ -2110,7 +2102,7 @@
      "pubDate": "Wed, 23 Dec 2026 19:05:42 +0000",
      "summary": "Why does the software for your mouse need permission to access your photos, messages, and browsing history? Logitech is addressing a new privacy warning that Mac users may encounter when setting up or updating Logi Options+ on macOS 27.3. more…",
      "source": "9to5Mac",
-     "zh": "为什么 macOS 27.3 对罗技鼠标和键盘用户发出可怕的新警告"
+     "zh": "为什么 macOS 27.3 对罗技鼠标和键盘用户有一个可怕的新警告"
     },
     {
      "title": "Gemini users report a strange voice change when setting alarms",
@@ -2182,7 +2174,7 @@
      "pubDate": "Wed, 23 Dec 2026 17:00:00 +0000",
      "summary": "Time is always somewhat kinder to a Google phone than many other devices, but how has the Pixel 11 Pro been getting on? Well, after a few months, there’s good, there’s bad, and there’s room for improvement. more…",
      "source": "9to5Google",
-     "zh": "Pixel 11 Pro 扩展外观：如果您想要相同的 Pixel，耐心会有所回报 [视频]"
+     "zh": "Pixel 11 Pro 扩展外观：如果你想要相同的 Pixel，耐心会有所回报 [视频]"
     },
     {
      "title": "The 2026 photography gear DPReview readers want most",
@@ -2209,52 +2201,76 @@
    "total": 13,
    "items": [
     {
-     "title": "国家统计局：12月中旬生猪（外三元）价格环比上涨1.0%",
-     "link": "https://finance.eastmoney.com/news/1355,202612243963159616.html",
-     "pubDate": "Thu, 24 Dec 2026 09:32:45 +0800",
-     "summary": "国家统计局对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年12月中旬与12月上旬相比，15种产品价格上涨，32种下降，3种持平。其中，生猪（外三元）价格为9.8元/千克，环比上涨1.0%。 （文章来源：财联社）",
+     "title": "“我们的老板是ChatGPT”：当领导用AI管人 打工人快被逼疯了",
+     "link": "https://finance.eastmoney.com/news/1351,202612243963165639.html",
+     "pubDate": "Thu, 24 Dec 2026 09:41:36 +0800",
+     "summary": "法新社昨日（12 月 23 日）报道，越来越多的管理者开始借助 AI 与团队沟通，从撰写普通邮件到打造 AI 虚拟形象，不一而足， 但这种做法正引发员工的不信任与反感。 报道指出随着生成式 AI 加速渗透职场， 企业内部的管理链条正被重塑，上下层之间的矛盾也愈发尖锐。 在不少科技公司和互联网企业中， 以“上传下达”为主要职责的中层管理者，正成为降本增效的首要对象。 企业希望借助 AI 工具完成信息汇总、进度跟踪和周报整理等工作，从而压缩管理层级，让决策者与一线员工更直接地沟通。 IT之家援引博文介绍，法国就业机构 APEC 的一项研究显示， 法国有 55% 的管理者每周至少使用一次生成式 AI",
      "source": "东方财富股票",
-     "zh": "国家统计局：12月中旬生猪（外三元）价格环比上涨1.0%"
+     "zh": "“我们的老板是ChatGPT”：当领导用AI管人 打工人快被逼疯了"
     },
     {
-     "title": "分散染料概念开盘走强 闰土股份涨停",
-     "link": "https://finance.eastmoney.com/news/11440,202612243963158421.html",
-     "pubDate": "Thu, 24 Dec 2026 09:31:53 +0800",
-     "summary": "分散 染料 概念开盘走强， 闰土股份 涨停， 善水科技 、 锦鸡股份 、 浙江龙盛 等涨幅居前。",
+     "title": "精测电子子公司拟增资2.5亿元 引入小米、中电科旗下基金",
+     "link": "https://stock.eastmoney.com/news/11215,202612243963163867.html",
+     "pubDate": "Thu, 24 Dec 2026 09:39:23 +0800",
+     "summary": "12月23日晚， 精测电子 公告称，为加快 半导体 测试设备业务拓展，公司控股子公司武汉精鸿 电子 技术有限公司（简称“武汉精鸿”）拟 增资扩股2.5亿元 ，引入北京小米智造股权投资基金合伙企业（有限合伙）（简称“北京小米智造基金”）、中电科（苏州） 人工智能 产业股权基金（有限合伙）（简称“电科基金”）两家投资者。 根据增资协议， 精测电子 、北京小米智造基金、电科基金分别拟出资1亿元、1亿元、5000万元，合计认购武汉精鸿新增注册资本3750万元。本次增资完成后，武汉精鸿注册资本将由1.5亿元增至1.875亿元， 精测电子 持股比例由60%降至56% ，仍为其控股股东；北京小米智造基金、电",
      "source": "东方财富股票",
-     "zh": "分散染料概念开盘走强 闰土股份涨停"
+     "zh": "精测电子子公司拟增资2.5亿元 引入小米、中电科旗下基金"
     },
     {
-     "title": "安徽国控集团等成立高芯策源股权投资企业",
-     "link": "https://finance.eastmoney.com/news/1416,202612243963158582.html",
-     "pubDate": "Thu, 24 Dec 2026 09:31:44 +0800",
-     "summary": "企查查APP显示，近日，安徽高芯策源股权投资合伙企业（有限合伙）成立，经营范围包含：技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广；以自有资金从事投资活动。企查查股权穿透显示，该企业由安徽省国有资本运营控股集团有限公司全资子公司安徽国控投资有限公司、安徽省高新技术产业投资有限公司、安徽省产业转型升级基金有限公司等共同出资。 （文章来源：人民财讯）",
+     "title": "有色·钨板块震荡走弱 翔鹭钨业触及跌停",
+     "link": "https://finance.eastmoney.com/news/11219,202612243963164131.html",
+     "pubDate": "Thu, 24 Dec 2026 09:37:50 +0800",
+     "summary": "有色· 钨 板块震荡走弱， 翔鹭钨业 触及跌停， 章源钨业 、 厦门钨业 、 中稀有色 、 中钨高新 、 亚盛集团 、 洛阳钼业 等跟跌。",
      "source": "东方财富股票",
-     "zh": "安徽国控集团等成立高芯策源股权投资企业"
+     "zh": "有色·钨板块震荡走弱 翔鹭钨业触及跌停"
     },
     {
-     "title": "华为nova 17系列发布会定档1月5日",
-     "link": "https://finance.eastmoney.com/news/1360,202612243963158686.html",
-     "pubDate": "Thu, 24 Dec 2026 09:29:29 +0800",
-     "summary": "12月24日，华为终端宣布华为nova 17系列及全场景新品发布会定档2027年1月5日14:30，将发布该系列首款阔直板手机。 （文章来源：界面新闻）",
+     "title": "软银集团旗下Softbank Corp.与SpaceX就星链移动V2签署协议",
+     "link": "https://stock.eastmoney.com/news/1611,202612243963165516.html",
+     "pubDate": "Thu, 24 Dec 2026 09:37:09 +0800",
+     "summary": "软银集团旗下Softbank Corp.与 SpaceX 就星链移动V2签署协议。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "华为nova 17系列发布会定档1月5日"
+     "zh": "软银集团旗下Softbank Corp.与SpaceX就星链移动V2签署协议"
     },
     {
-     "title": "港股物理AI股走强，欢创科技(06802.HK)涨4.77%，迅策(03317.HK)涨4.30%",
-     "link": "https://hk.eastmoney.com/news/1535,202612243963156773.html",
-     "pubDate": "Thu, 24 Dec 2026 09:28:26 +0800",
-     "summary": "港股 物理AI 股走强， 欢创科技 (06802.HK)涨4.77%， 迅策 (03317.HK)涨4.30%， 凯乐士科技 (02729.HK)涨3.04%， 极智嘉-W (02590.HK)涨2.91%， 五一视界 (06651.HK)涨2.75%。 （文章来源：金十数据快讯）",
+     "title": "特朗普“金卡”快速移民计划遇冷 共收到88份申请 仅3份获批 此前特朗普称已有数千人表达意向",
+     "link": "https://finance.eastmoney.com/news/1959,202612243963162879.html",
+     "pubDate": "Thu, 24 Dec 2026 09:37:01 +0800",
+     "summary": "最新法庭文件披露的数据显示，特朗普政府2025年推出的“金卡”快速移民计划，原本被宣传为富裕外籍人士获取美国永久居留权的捷径，但该计划申请与获批规模远不及政府此前预期。 《新闻周刊》报道，项目推出时，特朗普称已有数千人表达意向。但联邦政府提交给哥伦比亚特区联邦地区法院的诉讼材料显示，截至8月20日，美国公民及移民服务局 一共收到88份金卡申请，仅3份获批 。另一份国土安全部声明称，按当前审批节奏，预计每个财年只能批准4宗申请。 该计划被形容为“加强版绿卡”，申请人需缴纳 1.5万美元手续费 ，并向美国政府捐赠100万美元，通过背景审查后，可快速取得永久居留资格。政府此前宣传，项目能够筹集数十亿",
      "source": "东方财富股票",
-     "zh": "港股物理AI股走强，欢创科技(06802.HK)涨4.77%，迅策(03317.HK)涨4.30%"
+     "zh": "特朗普“金卡”快速移民计划遇冷 共收到88份申请 仅3份获批 此前特朗普称已有数千人表达意向"
     },
     {
-     "title": "清源股份等在江苏成立储能技术公司",
-     "link": "https://finance.eastmoney.com/news/11219,202612243963156418.html",
-     "pubDate": "Thu, 24 Dec 2026 09:27:44 +0800",
-     "summary": "企查查APP显示，近日，清源致远储能技术（江苏）有限公司成立，经营范围包含：储能技术服务；碳减排、碳转化、碳捕捉、碳封存技术研发；节能管理服务；合同能源管理等。企查查股权穿透显示，该公司由 清源股份 等共同持股。 （文章来源：人民财讯）",
+     "title": "本田汽车股价在合并谈判报道后一度下跌4.4%",
+     "link": "https://finance.eastmoney.com/news/1351,202612243963163197.html",
+     "pubDate": "Thu, 24 Dec 2026 09:36:27 +0800",
+     "summary": "本田汽车 股价在合并谈判报道后一度下跌4.4%。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "清源股份等在江苏成立储能技术公司"
+     "zh": "本田汽车股价在合并谈判报道后一度下跌4.4%"
+    },
+    {
+     "title": "12月24日集合竞价：蒙娜丽莎3连板 德豪润达2连板",
+     "link": "https://stock.eastmoney.com/news/11752,202612243963155051.html",
+     "pubDate": "Thu, 24 Dec 2026 09:26:09 +0800",
+     "summary": "12月24日，三大指数开盘涨跌互现，上证指数低开0.01%，深证成指高开0.41%，创业板指高开0.5%。板块方面，纺织 化学制品 领涨， 闰土股份 涨10.02%， 瓷砖地板 、 视频媒体 等开盘涨幅居前。 个股方面，6股竞价涨停，其中 蒙娜丽莎 3连板、 德豪润达 2连板、 恒宝股份 2连板、 嘉美包装 2连板、 爱丽家居 2连板。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分",
+     "source": "东方财富资讯",
+     "zh": "12月24日集合竞价：蒙娜丽莎3连板 德豪润达2连板"
+    },
+    {
+     "title": "宽基ETF尾盘爆量力度罕见 地量地价之下是何信号？",
+     "link": "https://stock.eastmoney.com/news/11217,202612243963048180.html",
+     "pubDate": "Thu, 24 Dec 2026 09:10:37 +0800",
+     "summary": "A股成交额降至年内次低，稳市资金借道ETF持续入场。 12月23日临近收盘，沪深300ETF易方达放出巨量， 收盘前25分钟成交超100亿元 ，全天成交额较上一日 放大超14倍 。 中证500 ETF华夏全天成交41.17亿元，刷新该基金今年1月28日创下的单日成交纪录。 当天A股缩量调整， 成交额1.32万亿元，为年内次低 ，仅比11月19日的年内地量多出约44亿元；较1月14日的年内高点回落66.92%，较今年以来日均成交额低43.96%。 Wind数据显示，9月28日至12月23日，股票型ETF 累计净流入9850.42亿元 ，多只产品份额创成立以来新高。 沪深300ETF易方达尾盘爆量",
+     "source": "东方财富资讯",
+     "zh": "宽基ETF尾盘爆量力度罕见 地量地价之下是何信号？"
+    },
+    {
+     "title": "两年之后重谈合并！日产同时找上本田、丰田 疑因现金流告急",
+     "link": "https://finance.eastmoney.com/news/11262,202612243963037458.html",
+     "pubDate": "Thu, 24 Dec 2026 09:06:21 +0800",
+     "summary": "据知情人士对媒体爆料，日产 汽车 与 本田汽车 近日重启关于合并的磋商，而此时距离两家车企首次尝试合并宣告失败已近两年。 该知情人士称，日产明年将面临大额债务兑付，现金流压力促使日产同时向本田与丰田 汽车 寻求支持。 尽管目前日产和本田两家企业均未证实相关谈判，但市场已经开始提前做出反应。在美股盘中，日产 汽车 在OTC市场 收盘涨近15%，创近两年最大单日涨幅 。 在此之前，日媒另有报道称， 日产与丰田也在接触 。报道称双方处于早期商谈阶段，议题包括丰田入股日产、混动动力总成供应，同时也提及日产与本田建立资本联系的可能性。 丰田方面否认投资计划，表示“目前不考虑与日产开展资本联盟”，但拒绝确",
+     "source": "东方财富资讯",
+     "zh": "两年之后重谈合并！日产同时找上本田、丰田 疑因现金流告急"
     },
     {
      "title": "Woodside sells Browse gas stake to Abu Dhabi's XRG for up to $400M",
@@ -2279,6 +2295,30 @@
      "summary": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
      "source": "Financial Times",
      "zh": "东京垂死的夜生活"
+    },
+    {
+     "title": "微短剧用户逼近8亿！官方定调“增长最快” 商业化临界点已被跨越？(附股)",
+     "link": "https://finance.eastmoney.com/news/11822,202612243962989345.html",
+     "pubDate": "Thu, 24 Dec 2026 08:56:26 +0800",
+     "summary": "我国微短剧用户规模已达7.7亿人，2026年出海规模预计达60亿至90亿美元。机构认为， AI视频 技术重塑短剧成本结构，行业正步入精品化与出海“双轮驱动”阶段。 用户激增与供给优化共振 12月23日，中国互联网络信息中心（CNNIC）发布 第58次 《中国互联网络发展状况统计报告》。 报告显示，截至今年9月，我国微短剧用户规模达 7.7亿人 ，较2025年12月增长1.06亿人，微短剧成为用户规模增长最快的互联网应用。 与此同时，供给端正经历一轮出清。截至9月中旬，全网下架微短剧 6.8万部 ，监管正推动行业从“野蛮生长”转向精品化。就在本月初，广电总局召开微短剧专项治理推进会，部署八个方面",
+     "source": "东方财富资讯",
+     "zh": "微短剧用户逼近8亿！官方定调“增长最快” 商业化临界点已被跨越？(附股)"
+    },
+    {
+     "title": "大胆押注降息！三菱日联：2年期美债收益率明年底前将降至3.75%",
+     "link": "https://bond.eastmoney.com/news/1326,202612243962965881.html",
+     "pubDate": "Thu, 24 Dec 2026 08:52:26 +0800",
+     "summary": "三菱日联金融 集团最新预测，随着美联储被迫降息， 两年期美国国债收益率将在明年年底前降至3.75% 。 该行策略师在周二的一份报告中写道，金融状况的收紧程度“超出了美联储可能愿意接受的水平”。 他们表示，美联储明年不大可能如市场所定价的那样加息两次，而是可能会选择在第一季度至少加息一次，随后于全年晚些时候转向降息。 该行策略师认为，在美联储转向鸽派政策的背景下，基准10年期国债收益率也将在明年年底前降至4.375%。 三菱日联的这一观点可以说与华尔街的许多同行截然相反。 各大 银行 目前依然预测，在通胀趋缓和经济持续增长的背景下，2027年美国国债收益率将温和上升。掉期市场已完全定价了明年夏季",
+     "source": "东方财富资讯",
+     "zh": "大胆押注降息！三菱日联：2年期美债收益率明年底前将降至3.75%"
+    },
+    {
+     "title": "AI通胀来袭！高盛预警：明年消费电子还要涨价 内存是主要推手",
+     "link": "https://fund.eastmoney.com/news/11383,202612243962971697.html",
+     "pubDate": "Thu, 24 Dec 2026 08:51:59 +0800",
+     "summary": "过去一年多， 消费电子 行业正迎来一轮罕见的“涨价潮”。对于那些盼着硬件降价来升级游戏设备的人来说，有个坏消息：2027年 消费电子 产品价格或将进一步上涨。背后推手是AI。 高盛 集团首席美国经济学家David Mericle在最新报告中表示， 今年大规模AI基建一直是通胀驱动因素之一，这一涨价压力将持续传导至 计算机 硬件领域 。 “AI 数据中心 对 计算机 内存和其他关键投入品的需求激增，涨价效应已蔓延至消费端价格。”他表示。“我们估计，目前AI带来的价格压力对核心PCE（个人消费支出）通胀的贡献为 0.5个百分点 ，其中0.3个百分点属于真实通胀压力，另外 0.2 个百分点来自统计测",
+     "source": "东方财富资讯",
+     "zh": "AI通胀来袭！高盛预警：明年消费电子还要涨价 内存是主要推手"
     },
     {
      "title": "大摩年度对冲基金报告：平均盈利2.2%，存储“极致抱团后又疯狂撤离”，当下极度超配医药",
@@ -2358,7 +2398,7 @@
      "pubDate": "Wed, 23 Dec 2026 19:10:11 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "特朗普排除近期对伊朗发动袭击的可能性后，油价下跌"
+     "zh": "特朗普排除近期对伊朗发动打击后油价下跌"
     },
     {
      "title": "Finextra's year in review",
@@ -2399,54 +2439,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "贝克休斯最新调查显示美国钻井平台数量增加 2 座"
-    },
-    {
-     "title": "华尔街见闻早餐FM-Radio | 2026年12月24日",
-     "link": "https://wallstreetcn.com/articles/3788779",
-     "pubDate": "Thu, 24 Dec 2026 07:16:03 +0800",
-     "summary": "华见早安之声 要闻精选 中国 中国外交部 回应特朗普称仍在考虑是否否决国会通过的“芯片法案” ：中方对美输华芯片立场是一贯的。 中国商务部 ： 两家在华日资企业规避中国出口管制措施，未经许可擅自大量出口管制物项金属镓 ，没收其违法所得并处罚款合计超5亿元。 国内税务部门 多方联系不上潘石屹妻子 潘张欣 ，公告 提醒 ： 申报离岸信托个税 。 海外 特朗普 暗示倾向否决芯片管制法案 ：担心引发“严重贸易战”，警告“芯片市场在崩盘”。 美联储青睐通胀指标 凸显加息压力 ： 美国11月核心PCE 同比加速涨3.4% 、 创三年新高 。期货市场押注1月加息概率超八成。 美国三季度GDP终值 增长4.3",
-     "source": "华尔街见闻",
-     "zh": "华尔街见闻早餐FM-Radio | 2026年12月24日"
-    },
-    {
-     "title": "Soybean futures rise as outlook for South American weather turns adverse for crops",
-     "link": "https://seekingalpha.com/news/4686508-soybean-futures-rise-as-outlook-for-south-american-weather-turns-adverse-for-crops?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 18:15:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "由于南美天气前景对农作物不利，大豆期货上涨"
-    },
-    {
-     "title": "US and China agree 6-month extension to trade truce",
-     "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-     "pubDate": "Wed, 23 Dec 2026 23:07:50 GMT",
-     "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
-     "source": "Financial Times",
-     "zh": "中美同意将贸易休战期延长六个月"
-    },
-    {
-     "title": "Morguard, Morguard North American Residential REIT close $1.1B acquisition of interests in TD Asset Management Residential Portfolio",
-     "link": "https://seekingalpha.com/news/4686510-morguard-morguard-north-american-residential-reit-close-11b-acquisition-of-interests-in-td-asset-management-residential-portfolio?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 23 Dec 2026 18:02:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Morguard、Morguard North American Residential REIT 完成以 1.1B 美元收购道明资产管理住宅投资组合权益"
-    },
-    {
-     "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-     "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-     "pubDate": "Wed, 23 Dec 2026 22:19:53 GMT",
-     "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-     "source": "CNBC",
-     "zh": "特朗普签署农业法案成为法律，巩固农业安全网并推迟 SNAP 削减"
-    },
-    {
-     "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-     "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-     "pubDate": "Wed, 23 Dec 2026 22:13:00 GMT",
-     "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
-     "source": "MarketWatch",
-     "zh": "随着特朗普将农业法案签署为法律，杂货股受到提振"
     }
    ]
   },
