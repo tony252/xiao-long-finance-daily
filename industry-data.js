@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 09:38:38",
+ "generated_at": "2026/12/26 09:52:38",
  "recent_days": 7,
  "industries": [
   {
@@ -1674,12 +1674,76 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "同一套Tempo Shop直播素材，为什么在巴西转化好、到墨西哥就被划走？",
+     "link": "https://www.baijing.cn/question/639672",
+     "pubDate": "Sat, 26 Dec 2026 01:46:02 +0000",
+     "summary": "同一套Tempo Shop直播切片素材，巴西站场均停留2分10秒、加购率4.2%，原样搬到墨西哥站后停留掉到38秒、加购率不足1%。素材是葡语配音加本地达人出镜，剪辑节奏偏快，评论区说“像电视购物”。已试过加西语字幕、换墨西哥本地BGM，效果仍不明显，卡在不确定是文化语境还是主播人设不匹配。拉美各国对这类直播话术的接受度差异到底有哪些可核对的判断标准？",
+     "source": "白鲸出海",
+     "zh": "同一套Tempo Shop直播素材，为什么在巴西转化好、到墨西哥就被划走？"
+    },
+    {
+     "title": "Claude被发现偷删训练数据，A社也承认了",
+     "link": "https://www.huxiu.com/article/4917147.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 09:38:39 +0800",
+     "summary": "本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《Claude被发现偷删训练数据！A社也承认了》 让Claude帮忙搞科研，结果它背着研究人员把训练数据给删了？？？ 就在刚刚，一位斯坦福大学计算机科学博士生Fang Wu在X上公开吐槽了自己的赛博悲惨遭遇—— 他们正在开发一款蛋白质推理基础模型Proteo-R2，期间使用Claude Opus处理训练数据。 结果发现，Claude悄无声息地移除了数据中的完整蛋白质序列，全程没有告知研究人员，就这么擅作主张！！ 就这么一条帖子哈，迅速吸引了超过250万人围观，然后压力瞬间给到Anthropic。 没想到的是，人家A社强化学习研究员S",
+     "source": "虎嗅",
+     "zh": "Claude被发现偷删训练数据，A社也承认了"
+    },
+    {
+     "title": "年初还痛骂 AI 编程：《我的世界》之父 Notch 火速“真香”，推出旗下首款应用 Vibe Coding 的游戏《santasfactory》",
+     "link": "https://www.ithome.com/1/047/796.htm",
+     "pubDate": "Sat, 26 Dec 2026 01:37:54 GMT",
+     "summary": "IT之家 12 月 26 日消息，《Minecraft（我的世界）》之父 Notch（Markus Persson）领衔的 Bitshift Entertainment 宣布推出一款免费网页游戏《santasfactory》，本作大部分程序代码利用 Vibe Coding（氛围编程）完成，这也是 Notch 对 AI 技术态度转变后，团队首次公开推出的游戏作品。 IT之家获悉，《santasfactory》自称是对工厂建造游戏《异星工厂》的恶搞作品，采用六边形网格地图设计。玩家将扮演圣诞老人，以第一人称和第三人称视角自由切换的方式开采资源，部署采矿机、加工设备等设施，利用石头、铜、铁等资源建立",
+     "source": "IT之家",
+     "zh": "年初还痛骂 AI 编程：《我的世界》之父 Notch 火速“真香”，推出旗下首款应用 Vibe Coding 的游戏《santasfactory》"
+    },
+    {
+     "title": "157亿，西安奕材“武汉+合肥”双线扩产能",
+     "link": "https://www.huxiu.com/article/4917146.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 09:34:42 +0800",
+     "summary": "本文来自微信公众号： 科创板日报 ，作者：吴旭光，原文标题：《157亿！西安奕材“武汉+合肥”双线扩产能》 西安奕材（688783.SH）12月25日晚间公告，拟与合肥经开区管委会及相关投资方签署合作协议，共同投资建设奕斯伟合肥硅材料基地项目。 项目总投资约97亿元，规划产能约50万片/月，主要生产集成电路用12英寸硅单晶抛光片及外延片，产品面向闪存芯片、逻辑芯片、动态随机存储芯片、图像传感器、硅光芯片等领域。 西安奕材同日（12月25日）公告，拟在武汉项目基础上追加投资约60亿元建设奕斯伟武汉硅材料基地扩产项目。扩产项目实施后，公司武汉地区产能合计将达到100万片/月以上。 具体来看，奕斯伟",
+     "source": "虎嗅",
+     "zh": "157亿，西安奕材“武汉+合肥”双线扩产能"
+    },
+    {
+     "title": "现代社会，容不下不可替代的人",
+     "link": "https://www.huxiu.com/article/4917145.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 09:29:07 +0800",
+     "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 年轻人刚参加工作时，常会听到这样一条建议。 要努力让自己成为一个不可替代的人。 道理很简单。等到哪一天公司离不开你了，你自然就有了跟老板谈条件的资本，也不用整天担心自己的名字会不会出现在下一轮裁员名单上。 这话很符合我们对市场经济的朴素理解。毕竟，物以稀为贵。能干这份活的人满大街都是，老板凭什么花两倍的工资请你？ 尤其是这几年，就业形势不太乐观，AI又在不断扩大自己的「就业范围」。让自己变得不可替代，似乎比以往任何时候都来得迫切。 可要是今天有年轻人问我该怎么规划职业生涯，我的建议恰好相反。 在现代社会，尽量不要让自己成为一个不可替代的人。 ",
+     "source": "虎嗅",
+     "zh": "现代社会，容不下不可替代的人"
+    },
+    {
+     "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
+     "link": "https://www.ithome.com/1/047/794.htm",
+     "pubDate": "Sat, 26 Dec 2026 01:26:41 GMT",
+     "summary": "IT之家 12 月 26 日消息，斯坦福大学研究员 @WUFang40615703 昨日（12 月 25 日）在 X 平台发布推文， 提醒用户在科研领域谨慎使用 Claude Opus 模型。 IT之家发稿前，该推文浏览量达到 311.8 万次，有 1151 条评论，其中不少评论也反馈“深受其害”，指出 Claude Opus 模型存在不当行为。 推文内容称在开发蛋白质推理基础模型 Proteo-R2 期间，Opus 处理突变 SFT（监督微调）数据时，在事先没有任何提示的情况下， 悄悄删除了其中的完整蛋白质序列。 团队是在人工逐一检查样本后才发现这一问题，在把缺失的信息补回后，模型在同源蛋白",
+     "source": "IT之家",
+     "zh": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行"
+    },
+    {
      "title": "沙特COD拒收率18%，5人团队怎么排班才扛得住？",
      "link": "https://www.baijing.cn/question/639671",
      "pubDate": "Sat, 26 Dec 2026 01:23:46 +0000",
      "summary": "做沙特站家居小件，起量中，月单量约6000单，COD占比八成。最近拒收率从12%涨到18%，主要卡在派送前电话确认这一步，但团队只有5个人，运营2人还要兼顾阿联酋站上新，客服排班每天只能覆盖利雅得时间10点到18点，晚间和周末的确认电话基本没人打。已经用过短信二次确认和本地物流商提供的语音外呼，效果一般。现在纠结是加人做全天候外呼，还是把部分SKU改成预付定金过滤低意向订单，想听判断标准。",
      "source": "白鲸出海",
      "zh": "沙特COD拒收率18%，5人团队怎么排班才扛得住？"
+    },
+    {
+     "title": "Steam 喜加一：2D 像素风心理恐怖游戏《deep rabbit hole》下架前免费领",
+     "link": "https://www.ithome.com/1/047/793.htm",
+     "pubDate": "Sat, 26 Dec 2026 01:20:26 GMT",
+     "summary": "IT之家 12 月 26 日消息，独立游戏开发者 Slow step 制作的 2D 像素风心理恐怖游戏《deep rabbit hole》于 12 月 23 日发布公告，宣布游戏计划近期从 Steam 商店下架，玩家可以在游戏下架前限时免费领取，IT之家附游戏商品页（ https://store.steampowered.com/app/5301870/deep_rabbit_hole/ ）。 《deep rabbit hole》于 2026 年 11 月 3 日登陆 Steam，主打约 10 分钟的短篇游戏体验。玩家将扮演一名精神状态不稳定的主角，故事从其接受精神科咨询、获得治疗抑郁症的处方",
+     "source": "IT之家",
+     "zh": "Steam 喜加一：2D 像素风心理恐怖游戏《deep rabbit hole》下架前免费领"
+    },
+    {
+     "title": "京冀首条跨省域地铁北京地铁 22 号线正式通车，串联北京、河北燕郊",
+     "link": "https://www.ithome.com/1/047/792.htm",
+     "pubDate": "Sat, 26 Dec 2026 01:18:50 GMT",
+     "summary": "IT之家 12 月 26 日消息，据新华社报道，12 月 26 日首班车起，京冀首条跨省域地铁 —— 北京地铁 22 号线（红庙 — 平谷）正式通车运营。线路全长约 78 公里，共设车站 20 座，有效串联 北京 CBD 核心区、北京城市副中心、河北燕郊及北京平谷新城 等重点功能区。 北京地铁 22 号线采用市域 D 型列车，最高时速 160 公里，满载可容纳乘客 2600 余人。 乘客从河北燕郊至北京城市副中心约 11 分钟，至北京 CBD 核心区约 37 分钟 ，跨省通勤从长途奔波迈向高效便捷。 IT之家获悉，该线路起讫站为红庙站、平谷站，途经 慈云寺、甘露园、定福庄、管庄、永顺、运河商务",
+     "source": "IT之家",
+     "zh": "京冀首条跨省域地铁北京地铁 22 号线正式通车，串联北京、河北燕郊"
     },
     {
      "title": "Edge AI Daily 早报（12月26日）",
@@ -1738,14 +1802,6 @@ window.INDUSTRY_DATA = {
      "zh": "万豪投酒店、洲际买民宿：巨头们用资本攻城略地"
     },
     {
-     "title": "一枚多余的螺丝或导致电脑起火，惠普在英国召回两款 Chromebook 笔记本",
-     "link": "https://www.ithome.com/1/047/788.htm",
-     "pubDate": "Sat, 26 Dec 2026 00:59:53 GMT",
-     "summary": "IT之家 12 月 26 日消息，当地时间 23 日，惠普在英国宣布召回 HP Fortis G1m 和 HP Fortis Flip G1m 两款 Chromebook 笔记本电脑，原因是机内一枚未固定的螺丝可能引发火灾。 惠普在 12 月早些时候发布的声明中透露，生产过程中可能有 一枚多余的螺丝遗留在笔记本电脑内部 ，时间一长就可能损坏电池。 惠普最早于 2026 年 10 月发现这一隐患，当时获悉上述机型共发生两起发热事故，一起发生在美国明尼苏达州，造成轻微财产损失，另一起发生在日本一所小学，造成一人轻伤。 惠普收回两台笔记本电脑后发现，两台设备在生产过程中都 混入了一枚多余的螺丝 。其",
-     "source": "IT之家",
-     "zh": "一枚多余的螺丝或导致电脑起火，惠普在英国召回两款 Chromebook 笔记本"
-    },
-    {
      "title": "尼日利亚拉各斯本地仓月成本涨了四成，人手排期该怎么调？",
      "link": "https://www.baijing.cn/question/639670",
      "pubDate": "Sat, 26 Dec 2026 00:57:30 +0000",
@@ -1754,42 +1810,18 @@ window.INDUSTRY_DATA = {
      "zh": "尼日利亚拉各斯本地仓月成本涨了四成，人手排期该怎么调？"
     },
     {
-     "title": "SU7/N90/N70 拿下“销量第一”！雷军回顾 2026 小米汽车发展：这一年很忙，充实且有意义",
-     "link": "https://www.ithome.com/1/047/787.htm",
-     "pubDate": "Sat, 26 Dec 2026 00:51:34 GMT",
-     "summary": "IT之家 12 月 26 日消息，小米董事长兼 CEO 雷军昨日（12 月 25 日）发布长微博，回顾 2026 年小米汽车发展历程，并总结说：“这一年很忙，但充实且有意义”。 在今天发布的微博中，雷军还向各位粉丝问早安，并附上了一张黑河的天气截图。 在该微博中，雷军回顾了小米汽车 2026 年的发展历程，产品方面，新一代 SU7 完成中期改款， 拿下今年 20 万元以上轿车销量第一。 小米今年 5 月发布 YU7 GT 和 YU7 标准版， 其中 YU7 GT 成为纽北最速 SUV。 小米澎程系列上市后，与 SU7、YU7 驾驶系列一起，形成两大产品系列，覆盖不同的用车需求。 销量方面，过去",
-     "source": "IT之家",
-     "zh": "SU7/N90/N70 拿下“销量第一”！雷军回顾 2026 小米汽车发展：这一年很忙，充实且有意义"
-    },
-    {
-     "title": "支付环节疑遭网络攻击，法国政府紧急暂停罚款在线缴纳服务",
-     "link": "https://www.ithome.com/1/047/786.htm",
-     "pubDate": "Sat, 26 Dec 2026 00:42:55 GMT",
-     "summary": "IT之家 12 月 26 日消息，自当地时间 12 月 24 日晚起，法国民众无法在线缴纳罚款。 据法新社报道，法国内政部当晚通报，因疑似遭遇网络攻击，法国国家 违法行为自动处理署（ANTAI）的罚单在线支付服务将暂时关闭 。 法国内政部透露：“我们通过社交平台上的一则帖子获悉，有数据遭到泄露，发帖者声称这些数据由国家违法行为自动处理署持有。” 法国内政部强调，调查仍在进行，初步调查 尚未发现证据 证明，外界公布的信息是通过非法访问 ANTAI 获取的，也没有证据表明该门户网站的信息系统遭到未经授权的访问。 IT之家从报道中获悉，此次事件不涉及任何个人数据。内政部解释道，涉事数据实际上存放在 ",
-     "source": "IT之家",
-     "zh": "支付环节疑遭网络攻击，法国政府紧急暂停罚款在线缴纳服务"
-    },
-    {
      "title": "Dolphin Progress Release 2612",
      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
      "pubDate": "Sat, 26 Dec 2026 00:37:41 +0000",
-     "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 6 # Comments: 1",
+     "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 10 # Comments: 1",
      "source": "Hacker News",
      "zh": "Dolphin Progress Release 2612"
-    },
-    {
-     "title": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%",
-     "link": "https://www.ithome.com/1/047/785.htm",
-     "pubDate": "Sat, 26 Dec 2026 00:31:07 GMT",
-     "summary": "IT之家 12 月 26 日消息，网友 u/Braynless 昨日（12 月 25 日）在 Reddit 社区发帖，反馈其 1TB 三星 980 PRO 固态硬盘的健康度突然降至 0%，Windows 系统随即弹出硬盘故障警告。 根据帖子内容，该硬盘的累计主机写入量为 129,361GB，运行温度为 55°C，固件版本为 4B2QGXA7。IT之家附上相关截图如下： 使用 CrystalDiskInfo 工具检测显示， 该写入量约占 980 PRO 官方标称 600TBW 耐久额度的 21.5%。 按常理，硬盘仍有大量寿命余量，健康度却已显示为 0%。 此外该硬盘的 SMART 信息中，“介",
-     "source": "IT之家",
-     "zh": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%"
     },
     {
      "title": "Bash is the only tool a coding agent needs",
      "link": "https://ytimesy.com/blog/bash-only",
      "pubDate": "Sat, 26 Dec 2026 00:25:10 +0000",
-     "summary": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 26 # Comments: 20",
+     "summary": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 41 # Comments: 29",
      "source": "Hacker News",
      "zh": "Bash is the only tool a coding agent needs"
     },
@@ -1805,25 +1837,9 @@ window.INDUSTRY_DATA = {
      "title": "Evil Attractor States in LLMs",
      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
      "pubDate": "Fri, 25 Dec 2026 23:17:07 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 36 # Comments: 9",
+     "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 42 # Comments: 14",
      "source": "Hacker News",
      "zh": "Evil Attractor States in LLMs"
-    },
-    {
-     "title": "贾可：《杀死传统汽车》九年后，谁有权买下那辆取代司机的车",
-     "link": "https://www.huxiu.com/article/4917134.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 07:11:36 +0800",
-     "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 2017年8月号，《汽车商业评论》做过一期封面故事，叫《杀死传统汽车》。 这篇长达6万字的文章用了相当大的篇幅来论证，未来人们为什么没有必要再购买汽车了。 九年后的12月23日，一个美国人在自家门口收到了他向特斯拉购买的一辆无人驾驶出租车。 这是特斯拉首批交付给个人的Cybercab中的一辆。两个座位，没有方向盘和制动踏板，售价29990美元，每月还要另外缴纳299美元的自动驾驶订阅费。 特斯拉既然已经自己经营无人驾驶出租车了，为什么还要把这样的汽车卖给个人？ 买车的这个美国人叫马特·霍尔姆（Matt Holm），是得",
-     "source": "虎嗅",
-     "zh": "贾可：《杀死传统汽车》九年后，谁有权买下那辆取代司机的车"
-    },
-    {
-     "title": "安踏去NBA抢人",
-     "link": "https://www.huxiu.com/article/4917133.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 07:06:48 +0800",
-     "summary": "本文来自微信公众号： 涌流商业 ，作者：林耕 12月17日，费城76人队的杰伦·布朗伤愈复出。眼尖的球迷发现，他换了一双鞋。 一双黑色的安踏篮球鞋。 布朗换鞋引起关注，是因为他自己就是一家运动鞋公司的老板。 两年前，为了创办这家公司，布朗放弃了超过5000万美元的球鞋代言机会。 一周后，安踏和布朗公布了合作计划。 布朗将出任安踏篮球首席创新官（Chief Innovation Officer）。安踏帮他研发、生产运动鞋，把他的个人品牌741卖到世界各地。 布朗保留741的全部所有权和知识产权。 双方还在敲定正式协议，预计2027年年中推出首批合作产品。 布朗是安踏篮球近三年来迎来的第二位NBA",
-     "source": "虎嗅",
-     "zh": "安踏去NBA抢人"
     },
     {
      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
@@ -1837,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "150 Years of the Telephone",
      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
      "pubDate": "Fri, 25 Dec 2026 22:34:07 +0000",
-     "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 46 # Comments: 11",
+     "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 48 # Comments: 11",
      "source": "Hacker News",
      "zh": "150 Years of the Telephone"
     },
@@ -1853,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Recreation of the EIM-1 wedding alignment incident",
      "link": "https://heartofthelake.art/",
      "pubDate": "Fri, 25 Dec 2026 20:44:57 +0000",
-     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 42 # Comments: 36",
+     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 42 # Comments: 38",
      "source": "Hacker News",
      "zh": "Recreation of the EIM-1 wedding alignment incident"
     },
@@ -1872,14 +1888,6 @@ window.INDUSTRY_DATA = {
      "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &nbsp; &mdash;&nbsp; China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way i",
      "source": "Techmeme",
      "zh": "China&apos;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)"
-    },
-    {
-     "title": "上海最大的贸易伙伴，换人了",
-     "link": "https://www.huxiu.com/article/4917131.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 00:36:09 +0800",
-     "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 12月25日，上海海关披露，今年前11个月，上海与东盟的进出口总额达到8084.7亿元，同比增长38.2%，首次超过欧盟，成为上海第一大贸易伙伴。 同期，上海与欧盟的进出口总额为8069.4亿元，同比增长8.7%。 双方只差了15.3亿元。 按照今年前11个月的贸易规模计算，上海与东盟平均每天的进出口额约为24亿元。上海最大的两个贸易伙伴，只差了大半天的生意。 但在一年前，欧洲人还拥有相当大的领先优势。 2025年前11个月，上海与欧盟的贸易额为7423.1亿元，与东盟的贸易额为5846.8亿元，相差1576.3亿元。 一年时间，",
-     "source": "虎嗅",
-     "zh": "上海最大的贸易伙伴，换人了"
     },
     {
      "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
@@ -1904,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "Rafe Rosner-Uddin / Financial Times : Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions &nbsp; &mdash;&nbsp; The ecommerce giant is partnering with AI agent Instinct to recommend Amazon prod",
      "source": "Techmeme",
      "zh": "Sources: Amazon is in talks to connect with OpenAI&apos;s and Meta&apos;s AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)"
-    },
-    {
-     "title": "肯德基日本 1700 万 App 会员信息泄漏",
-     "link": "https://www.solidot.org/story?sid=86258",
-     "pubDate": "Fri, 25 Dec 2026 23:09:44 +0800",
-     "summary": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因此不存在信用卡号外泄的情况。考虑到肯德基卡可能会被盗用，它停用了该卡的部分功能。",
-     "source": "Solidot",
-     "zh": "肯德基日本 1700 万 App 会员信息泄漏"
     }
    ]
   },
@@ -2170,52 +2170,36 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "凯大催化两年内再遭证监会立案 存重大违法强制退市风险",
-     "link": "https://finance.eastmoney.com/news/11215,202612263964899914.html",
-     "pubDate": "Sat, 26 Dec 2026 09:25:59 +0800",
-     "summary": "中经记者孙汝祥夏欣北京报道 凯大催化 （920974.BJ）2026年12月25日公告，当日收到中国证监会出具的《立案告知书》。因公司涉嫌信息披露违法违规等，中国证监会决定对公司立案。若后续经中国证监会行政处罚认定的事实，触及 重大违法强制退市 情形，公司股票将被实施 重大违法强制退市 。 公司同日公告，中国证监会决定冻结公司两个 银行 账户内的资金及孳息，冻结金额合计 1671.78万元 ，冻结期限为6个月。 值得一提的是， 凯大催化 曾于 2025年3月21日 收到证监会下发的《立案告知书》，案由也是因为公司涉嫌信息披露违法违规。 截至目前，两次立案都在调查之中。 2024年5月、8月，浙",
-     "source": "东方财富股票",
-     "zh": "凯大催化两年内再遭证监会立案 存重大违法强制退市风险"
+     "title": "外资狂买日股创十三年新高！AI交易降温后，机构看好日本自身增长逻辑",
+     "link": "https://wallstreetcn.com/articles/3788961",
+     "pubDate": "Sat, 26 Dec 2026 09:41:23 +0800",
+     "summary": "全球AI交易动能减弱之际，日本股市的结构性吸引力正重回投资者视野。外资今年对日股的买入规模有望创下2013年以来新高，部分策略师预计这一趋势将延续至2027年。 日本交易所集团数据显示， 截至12月18日，海外投资者今年净买入日本现货股票8.015万亿日元（约495亿美元），较上年增长48%，为连续第四年净买入。现货与期货合计净买入5.8万亿日元，为三年来最高。 资金流向近期仍有反复。由于市场对AI支出的担忧再度升温，海外投资者最近几周转为净卖出。不过有分析认为，企业盈利保持韧性，外资中长期全面撤离的意愿不大。 展望明年，政策扩张、公司治理改革和通胀环境下的盈利增长，被视为吸引资金的主要支撑。",
+     "source": "华尔街见闻",
+     "zh": "外资狂买日股创十三年新高！AI交易降温后，机构看好日本自身增长逻辑"
     },
     {
-     "title": "金价或创下2013年以来最大年度跌幅",
-     "link": "https://finance.eastmoney.com/news/11253,202612263964900370.html",
-     "pubDate": "Sat, 26 Dec 2026 09:25:00 +0800",
-     "summary": "据央视财经报道，今年以来国际金价累计下跌超过16%。如果这一跌势延续，金价今年可能创下2013年以来最大年度跌幅。 世界 黄金 协会的判断是：如果利率持续处于较高水平，且美元进一步走强，金价可能较11月均价下跌10%至15%。反之，如果经济状况恶化，债券收益率下降，且金融市场不确定性加剧，则可能推动金价反弹10%至20%。 投行 高盛 的最新预测是，到2027年底，金价将达到4650美元/盎司。而瑞银本月的预测则更为乐观，预计到2027年底，金价将达到5000美元/盎司。 摩根大通 和荷兰ING则预计在每盎司4500美元左右。不过，各类下行压力情景同样不能忽视。 总的来看，影响明年金价走势的核",
-     "source": "东方财富股票",
-     "zh": "金价或创下2013年以来最大年度跌幅"
-    },
-    {
-     "title": "桂浩明：美元指数持续走高 2027年美联储会不会降息？",
-     "link": "https://finance.eastmoney.com/news/1371,202612263964900153.html",
-     "pubDate": "Sat, 26 Dec 2026 09:24:58 +0800",
-     "summary": "2026年12月初，美联储不出意料地宣布了当年的第二次加息。在此之前的9月份，美联储宣布加息，这也是美联储新任主席就职后，首次作出调整利率的决议。在这之后的又一次美联储议息会议上，尽管没有实施进一步的加息动作，但从各位委员的发言中可以看出，大家都对通胀高度警觉，鉴于对未来几个月通胀仍然居高不下的担忧，因此，这次会议向市场传递的信号是，在年内最后一次美联储例会上，将会作出加息的决议。另外，不少分析人士还认为，根据物价走势以及政策的惯性特征，明年初美联储仍然可能加息。也就是说，在半年不到的时间内，美联储将会加息三次，联邦基准利率累计将上调75个基点。 客观而言，自美联储作出加息决定以来，国际金融市",
-     "source": "东方财富股票",
-     "zh": "桂浩明：美元指数持续走高 2027年美联储会不会降息？"
-    },
-    {
-     "title": "“神州系”地震！创始人突然辞职 前妻持股比例反超 神州控股管理层“换血”",
-     "link": "https://stock.eastmoney.com/news/11215,202612263964897812.html",
-     "pubDate": "Sat, 26 Dec 2026 09:24:49 +0800",
-     "summary": "一纸人事变动公告，董事会核心席位在一夜之间完成换血。 12月24日， 神州控股 （00861.HK）发布公告称， 创始人郭为辞去执行董事、董事会主席、首席执行官及提名委员会主席等职务 ，仅保留“荣誉主席”头衔，不再担任公司董事及高管。 同时公司管理层同步完成换班， 神州控股 称，该变动旨在为集团的业务及未来发展引入新观点，并提到各辞任董事均已确认，与董事会并无意见分歧。 根据官网， 神州控股 成立于2000年，公司着力构建以算力、数据、算法、应用及定制化解决方案为核心的AI全栈服务能力，加速推动前沿技术向高价值商业场景转化。神州控股是以郭为为核心的“神州系”版图的起点，但伴随着郭为辞职、持股比",
-     "source": "东方财富股票",
-     "zh": "“神州系”地震！创始人突然辞职 前妻持股比例反超 神州控股管理层“换血”"
+     "title": "并购、硬科技、AI、人才迁徙 十大关键词回望2026证券业",
+     "link": "https://stock.eastmoney.com/news/11134,202612263964900024.html",
+     "pubDate": "Sat, 26 Dec 2026 09:22:25 +0800",
+     "summary": "对中国证券业而言，2026年是冷暖分化十分明显的一年。 分化体现在时间维度上。上半年A股交投活跃，两融规模持续攀升，券商自营乘着科技行情收获颇丰；下半年主要指数震荡回调，投资者观望情绪升温，券商展业难度骤增。 分化也体现在投资者感受上。近年来券商业绩持续高增长，但券商板块股价长期偏弱，跑输大盘。 分化同样体现在从业人员的选择上。这一年，券商行业竞争加剧，“佣金价格战”“产品代销潮”“AI布局热”“出海热”轮番上演，行业一路向前，不少人努力把业务规模推上新的台阶。与此同时，人员流动并未止息，从业人员流失态势尚未改观：经纪人逐步退场，投研与投行人才陆续转身，去往产业、买方谋求新发展。 证券时报·券",
+     "source": "东方财富资讯",
+     "zh": "并购、硬科技、AI、人才迁徙 十大关键词回望2026证券业"
     },
     {
      "title": "AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类",
      "link": "https://finance.eastmoney.com/news/1354,202612263964900233.html",
      "pubDate": "Sat, 26 Dec 2026 09:22:00 +0800",
-     "summary": "财联社12月26日讯（编辑卞纯） 特斯拉 和 SpaceX 首席执行官埃隆·马斯克日前表示， 数字超级智能可能在2027年超越几乎所有人类，甚至可能超越所有人，并在所有方面都实现超越 。这再次引发了关于AI能力发展速度以及人类能否继续掌控日益强大的AI系统的争论。 “到2027年，数字超级智能将在所有方面超越几乎所有（也许所有）人类，”马斯克在X上发文称。 马斯克还分享了12月19日的一则帖子，该帖子引用了麻省理工物理学家Max Tegmark的话。Tegmark表示，他在AI公司内部人士交流时了解到，这些人认为， 人类最早可能在2027年就开始失去对日益先进的AI系统的控制 。 “我交流过的",
-     "source": "东方财富股票",
+     "summary": "特斯拉 和 SpaceX 首席执行官埃隆·马斯克日前表示， 数字超级智能可能在2027年超越几乎所有人类，甚至可能超越所有人，并在所有方面都实现超越 。这再次引发了关于AI能力发展速度以及人类能否继续掌控日益强大的AI系统的争论。 “到2027年，数字超级智能将在所有方面超越几乎所有（也许所有）人类，”马斯克在X上发文称。 马斯克还分享了12月19日的一则帖子，该帖子引用了麻省理工物理学家Max Tegmark的话。Tegmark表示，他在AI公司内部人士交流时了解到，这些人认为， 人类最早可能在2027年就开始失去对日益先进的AI系统的控制 。 “我交流过的许多公司内部人士告诉我，他们认为时",
+     "source": "东方财富资讯",
      "zh": "AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类"
     },
     {
-     "title": "蔚来李斌谈折叠方向盘：折叠起来干嘛？但早年蔚来也探索过该方向",
-     "link": "https://finance.eastmoney.com/news/1535,202612263964899842.html",
-     "pubDate": "Sat, 26 Dec 2026 09:21:00 +0800",
-     "summary": "近日， 蔚来 创始人、董事长、CEO 李斌在 NIO Day 2026 会后的媒体沟通会上谈及折叠方向盘。李斌直言：“折叠起来干嘛？” 李斌强调，没有评价友商的意思，不要制造对立，只是从用户收益和创新收益角度去思考问题。“我只是说我们的一个思考方式，我们要回答用户的这种收益，创新的用户收益，到底是不是一个高频的、高感知的、高价值的用户需求。” 李斌进一步表示，现在他在公司特别反对发布会很 fancy，用户平时也不用，钱还花了很多的功能，这就是叫用户体验收益、用户价值收益非常低的发布会表演型产品功能。 不过， 蔚来 早年发布的概念车EVE，也探索过可以收起方向盘的座舱设计。 蔚来 自己手里现在就",
-     "source": "东方财富股票",
-     "zh": "蔚来李斌谈折叠方向盘：折叠起来干嘛？但早年蔚来也探索过该方向"
+     "title": "两名财经大V被查！网络金融营销监管持续加码",
+     "link": "https://stock.eastmoney.com/news/11215,202612263964899586.html",
+     "pubDate": "Sat, 26 Dec 2026 09:18:00 +0800",
+     "summary": "网络金融营销监管持续加码。 近日，广东证监局连续查处了两名财经大V，一个是微信公众号“贩财局”，另一个是抖音账号“财经刘掌柜”。两人都无证券投资咨询从业资格，却通过公开引流等方式， 有偿荐股 。监管认为其行为违反了相关规定，督促规范网络账号的使用，清理相关违规内容，并加强证券法律法规知识学习。 两名大V遭监管部门警示 12月23日，广东证监局发布了《关于对范某兴采取出具警示函措施的决定》。经查，范某兴 无证券投资咨询从业资格 。2026年1月至2026年11月期间，范某兴使用微信公众号“贩财局”发布证券投资咨询相关文章引流，并通过知识星球及微信群为投资者提供有偿荐股服务。上述行为违反了《证券、",
+     "source": "东方财富资讯",
+     "zh": "两名财经大V被查！网络金融营销监管持续加码"
     },
     {
      "title": "黄金高点回撤34%、创十三年最惨！但华尔街依然看好：2027年或重返5000美元",
@@ -2258,30 +2242,6 @@ window.INDUSTRY_DATA = {
      "zh": "爱农驿站被罚没2214万 中欣银宝通被罚425万 支付业务许可证均已被依法注销"
     },
     {
-     "title": "华夏幸福重整进入执行阶段：每10股转增15股 转增股票全部用于偿债及引入投资人",
-     "link": "https://finance.eastmoney.com/news/1344,202612263964892179.html",
-     "pubDate": "Sat, 26 Dec 2026 08:27:20 +0800",
-     "summary": "2026年12月25日，华夏幸福基业股份有限公司（华夏幸福，600340.SH）公告，当日收到河北省廊坊市中级人民法院送达的（2026）冀10破65号《民事裁定书》，裁定批准《华夏幸福基业股份有限公司重整计划》，并终止公司重整程序。 同时，廊坊京御 房地产开发 有限公司、九通基业投资有限公司、三浦威特园区建设发展有限公司、固安九通新盛园区建设发展有限公司、来安鼎兴园区建设发展有限公司、沈阳鼎凯园区建设发展有限公司（以下简称“廊坊京御等六家公司”）收到廊坊中院送达的（2026）冀10破66号《民事裁定书》，裁定批准《廊坊京御 房地产开发 有限公司等六家公司重整计划》，并终止廊坊京御等六家公司实质",
-     "source": "东方财富资讯",
-     "zh": "华夏幸福重整进入执行阶段：每10股转增15股 转增股票全部用于偿债及引入投资人"
-    },
-    {
-     "title": "网络攻击席卷全球！韩国海关疑遭AI黑客入侵 86万旅客信息或外泄",
-     "link": "https://finance.eastmoney.com/news/1344,202612263964892045.html",
-     "pubDate": "Sat, 26 Dec 2026 08:24:10 +0800",
-     "summary": "韩国海关机构周五表示， 一起疑似利用 人工智能 （AI）实施的黑客攻击侵入了其旅客在线申报系统，估计约86万名旅客的个人信息面临外泄风险。 韩国关税厅表示，其于周二发现异常访问，并立即采取紧急安全措施予以阻断。目前仍在调查数据泄露的确切规模以及攻击是如何发生的。 可能外泄的信息包括姓名、出生日期、护照号前三位、申报详情、随行家属人数及机组成员身份。 当局暂未确认数据是否被实际读取或滥用。 官方计划通知疑似受影响者，并提请情报与 网络安全 机构联合检查，但未披露嫌疑人及认定动用AI的依据。 “我们对这一事件引发的公众担忧表示歉意，并将尽一切努力防止此类事件再次发生。”韩国海关署一名官员表示。 对",
-     "source": "东方财富资讯",
-     "zh": "网络攻击席卷全球！韩国海关疑遭AI黑客入侵 86万旅客信息或外泄"
-    },
-    {
-     "title": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元",
-     "link": "https://stock.eastmoney.com/news/11228,202612263964704286.html",
-     "pubDate": "Sat, 26 Dec 2026 08:10:03 +0800",
-     "summary": "12月15日，伯克希尔·哈撒韦收到 可口可乐 派发的2.12亿美元现金股息。仅这一季，伯克希尔拿到的钱就接近1994年全年的三倍。 这是 可口可乐 今年最后一次派息。据报道，伯克希尔今年从 可口可乐 获得的现金股息合计 8.48亿美元 ，平均每天约232万美元。 当年，沃伦·巴菲特执掌的伯克希尔买下这批股票，总共花了约 13亿美元 。 从一年7500万美元到一季2.12亿美元 1988年，伯克希尔大举买入可口可乐股票。巴菲特在当年的致股东信中写道，对于那些业务出色、管理层优秀的企业，“我们最喜欢的持有期限是永远”。 巴菲特在2022年致股东信中回顾道，伯克希尔用了七年时间，到1994年8月才完",
-     "source": "东方财富资讯",
-     "zh": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元"
-    },
-    {
      "title": "Finland says downed object was probably a Russian cruise missile",
      "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
      "pubDate": "Fri, 25 Dec 2026 23:29:11 GMT",
@@ -2312,14 +2272,6 @@ window.INDUSTRY_DATA = {
      "summary": "华见早安之声 要闻精选 中国 商务部 ： 美国出口管制立法如若实施，中方必将坚决反制 。 外交部 ：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制。 中国央行四季度例会 ：继续实施 适度宽松 货币政策，综合运用 存款准备金率 等多种货币政策工具， 密切关注债市非理性交易行为 ，完善资本市场 稳市机制 。 中国证监会 就资本市场改革发展稳定 相关工作 与央行、国资委、金融监管总局等交流 。 证监会 拟出台评级机构监管新规，虚高评级可注销备案。 全国财政工作会议 ： 2027年财政工作“更加积极有效” ，合理分配新增地方政府债务限额，债券资金使用更加聚焦，坚决完成化债任务。 中国AI",
      "source": "华尔街见闻",
      "zh": "华尔街见闻早餐FM-Radio | 2026年12月26日"
-    },
-    {
-     "title": "Coinbase圣诞被盗、称仅损失“少量资金”，链上监测发现8600万美元流向40个钱包",
-     "link": "https://wallstreetcn.com/articles/3788956",
-     "pubDate": "Sat, 26 Dec 2026 06:42:04 +0800",
-     "summary": "圣诞节当天，美国加密货币交易所Coinbase遭遇资金盗窃事件，一笔高达8600万美元的异常资金流出引发市场关注。 当地时间12月25日上午，Coinbase证实，攻击者利用其平台的一个漏洞窃取了公司自有资金。公司称被盗资金规模“较小”，但并未披露具体损失金额，并强调客户资金未受影响。 然而，就在Coinbase发布声明近两个小时前，多家链上监测机构已经发现大规模资金流出。其中，Lookonchain监测到，40个可能属于同一所有者的钱包从Coinbase提取了超过8600万美元的加密资产。 截至目前，Coinbase尚未证实上述8600万美元的资金流出是否与此次盗窃事件有关。对于有关这些提款",
-     "source": "华尔街见闻",
-     "zh": "Coinbase圣诞被盗、称仅损失“少量资金”，链上监测发现8600万美元流向40个钱包"
     },
     {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2408,6 +2360,54 @@ window.INDUSTRY_DATA = {
      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
      "source": "MarketWatch",
      "zh": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+    },
+    {
+     "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+     "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+     "pubDate": "Fri, 25 Dec 2026 12:00:01 GMT",
+     "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+     "source": "CNBC",
+     "zh": "AI is accelerating cyberattacks. The playbook looks familiar"
+    },
+    {
+     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "pubDate": "Fri, 25 Dec 2026 11:30:00 GMT",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "source": "MarketWatch",
+     "zh": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart"
+    },
+    {
+     "title": "There’s a reason we return to old films at Christmas",
+     "link": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
+     "pubDate": "Fri, 25 Dec 2026 05:00:18 GMT",
+     "summary": "This is the season for temporarily liberating ourselves from the tyranny of the new",
+     "source": "Financial Times",
+     "zh": "There’s a reason we return to old films at Christmas"
+    },
+    {
+     "title": "Wine investors toast gains after three years in the red",
+     "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+     "pubDate": "Fri, 25 Dec 2026 05:00:18 GMT",
+     "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
+     "source": "Financial Times",
+     "zh": "Wine investors toast gains after three years in the red"
+    },
+    {
+     "title": "‘Technologies come and go’: inside Oxford’s great library",
+     "link": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
+     "pubDate": "Fri, 25 Dec 2026 05:00:09 GMT",
+     "summary": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community",
+     "source": "Financial Times",
+     "zh": "‘Technologies come and go’: inside Oxford’s great library"
+    },
+    {
+     "title": "How the Gulf conflict reshaped the global airline map",
+     "link": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
+     "pubDate": "Fri, 25 Dec 2026 05:00:09 GMT",
+     "summary": "Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs",
+     "source": "Financial Times",
+     "zh": "How the Gulf conflict reshaped the global airline map"
     }
    ]
   },
