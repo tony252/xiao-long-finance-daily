@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/26 22:43:14",
+ "generated_at": "2026/12/26 22:50:39",
  "recent_days": 7,
  "industries": [
   {
@@ -1254,7 +1254,7 @@
      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
      "source": "Space.com",
-     "zh": "在太空的这一天！ 2004 年 12 月 25 日：土星上的卡西尼号宇宙飞船部署惠更斯探测器登陆土卫六"
+     "zh": "在太空的这一天！ 2004 年 12 月 25 日：卡西尼号宇宙飞船在土星部署惠更斯探测器登陆土卫六"
     },
     {
      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
@@ -1270,7 +1270,7 @@
      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
      "source": "Space.com",
-     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外地过圣诞节，但从未离开过地球”（视频）"
+     "zh": "宇航员向地球上的人们发出圣诞欢呼：“我以前经常在外面度过圣诞节，但从未离开过地球”（视频）"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1534,7 +1534,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:33:46 +0000",
      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
      "source": "SecurityWeek",
-     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 缺陷"
+     "zh": "其他新闻：RSA 量子研究、波兰能源公司遭到黑客攻击、未修补的 Windows SMB 漏洞"
     },
     {
      "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -1673,6 +1673,38 @@
    "total": 18,
    "items": [
     {
+     "title": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力",
+     "link": "https://www.ithome.com/1/047/986.htm",
+     "pubDate": "Sat, 26 Dec 2026 14:35:06 GMT",
+     "summary": "IT之家 12 月 26 日消息，去中心化网络项目 Freenet 于当地时间 12 月 25 日正式发布 1.0 版本。 这个最初于 1999 年在爱丁堡大学启动的项目，在经历约 25 年的演进后，终于将一套无需服务器、应用运行在用户电脑上的去中心化网络推到了“正式版”阶段。不过，Freenet 虽然是去中心化网络，但是它并不能让你匿名上网。 该项目由创始人伊恩・克拉克（Ian Clarke）于 1999 年发起，旨在打造一套万维网的去中心化替代方案，让开发者无需依赖传统服务器即可创建实时应用。 根据 Freenet 创始人伊恩・克拉克发布的官方公告，Freenet 采用 P2P 网络架构，",
+     "source": "IT之家",
+     "zh": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力"
+    },
+    {
+     "title": "奇瑞全新艾瑞泽 7 部分规格公布，12 月 28 日全球上市",
+     "link": "https://www.ithome.com/1/047/985.htm",
+     "pubDate": "Sat, 26 Dec 2026 14:31:36 GMT",
+     "summary": "IT之家 12 月 26 日消息，奇瑞全新艾瑞泽 7 将于 12 月 28 日在山城重庆正式上市，官方现已公布这款新车的部分规格。 据介绍，全新艾瑞泽 7 采用自然力量美学设计，从水的动静变化中汲取灵感，采用 80% 高强度钢车身结构，并全系标配 6 安全气囊。此外，全新艾瑞泽 7 拥有 2770mm 轴距 和 88.4% 的超高得房率。 全新艾瑞泽 7 全系搭载全新 1.5T 鲲鹏动力，最大功率 115kW、最大扭矩 235N·m，在保障动力输出的同时兼顾燃油经济性，官方实测百公里综合油耗仅为 5.33L/100km。 座舱方面，全新艾瑞泽 7 搭载高通骁龙 8155 车规级芯片与 15.6",
+     "source": "IT之家",
+     "zh": "奇瑞全新艾瑞泽 7 部分规格公布，12 月 28 日全球上市"
+    },
+    {
+     "title": "用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付",
+     "link": "https://www.ithome.com/1/047/984.htm",
+     "pubDate": "Sat, 26 Dec 2026 14:23:46 GMT",
+     "summary": "IT之家 12 月 26 日消息，蔚来 firefly 萤火虫今日宣布，今日在上海迎来 第 11 万台交付 。 据IT之家了解，2025 年 4 月 29 日，蔚来 firefly 萤火虫开启首批交付，距今约 20 个月。今年 11 月 27 日，firefly 萤火虫在 2026 广州车展宣布达成 10 万台交付里程碑。 12 月 1 日，蔚来集团发布公告，2026 年 11 月交付 34,323 辆汽车， 其中萤火虫品牌 10,430 辆 。 萤火虫于 12 月 11 日推出 3 台「glow rod」收藏版，全球限量 3 台，整车售价 18.18 万元，选择 BaaS 电池租用服务 14",
+     "source": "IT之家",
+     "zh": "用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付"
+    },
+    {
+     "title": "索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持",
+     "link": "https://www.ithome.com/1/047/983.htm",
+     "pubDate": "Sat, 26 Dec 2026 14:23:07 GMT",
+     "summary": "IT之家 12 月 26 日消息，索尼 PS5 游戏主机最新系统固件 14.42 已被破解，浏览器越狱工具 ElNino 现已支持最新的 14.42 版本固件。 值得注意的是，这次更新距离索尼发布 14.42 固件仅过去约一周，开发者还透露，DeepSeek AI 在此次越狱工具的部分开发过程中提供了帮助。 ElNino 由 BreadJS、Ascend、GK1899 参与开发，利用 PS5 内置浏览器中的 WebKit 漏洞实现越狱。 BreadJS 于 12 月 25 日宣布将 14.42 固件纳入支持范围，目前官方项目页面列出的支持范围已覆盖 14.00、14.10、14.20、14.2",
+     "source": "IT之家",
+     "zh": "索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持"
+    },
+    {
      "title": "从Alpine 到Gucci Racing：一场在F1重启的品牌叙事",
      "link": "https://www.huxiu.com/article/4917283.html?f=rss",
      "pubDate": "Sat, 26 Dec 2026 22:17:15 +0800",
@@ -1692,7 +1724,7 @@
      "title": "One Flipped Bit Sent Russian Missile into Finland",
      "link": "https://100toolkit.com/blog/kh101-finland/",
      "pubDate": "Sat, 26 Dec 2026 14:11:10 +0000",
-     "summary": "Article URL: https://100toolkit.com/blog/kh101-finland/ Comments URL: https://news.ycombinator.com/item?id=51061201 Points: 6 # Comments: 1",
+     "summary": "Article URL: https://100toolkit.com/blog/kh101-finland/ Comments URL: https://news.ycombinator.com/item?id=51061201 Points: 18 # Comments: 4",
      "source": "Hacker News",
      "zh": "一枚翻转的比特将俄罗斯导弹射入芬兰"
     },
@@ -1708,7 +1740,7 @@
      "title": "Ask HN: Why are phone networks not compromised yet?",
      "link": "https://news.ycombinator.com/item?id=51061126",
      "pubDate": "Sat, 26 Dec 2026 14:04:54 +0000",
-     "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 6 # Comments: 7",
+     "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 18 # Comments: 13",
      "source": "Hacker News",
      "zh": "问 HN：为什么电话网络还没有受到损害？"
     },
@@ -1732,7 +1764,7 @@
      "title": "How lab-made lightning is creating cleaner fertiliser",
      "link": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels",
      "pubDate": "Sat, 26 Dec 2026 13:49:38 +0000",
-     "summary": "Article URL: https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels Comments URL: https://news.ycombinator.com/item?id=51060984 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels Comments URL: https://news.ycombinator.com/item?id=51060984 Points: 10 # Comments: 0",
      "source": "Hacker News",
      "zh": "实验室制造的闪电如何创造更清洁的肥料"
     },
@@ -1740,7 +1772,7 @@
      "title": "Sale of Meta smart glasses banned in Netherlands",
      "link": "https://www.bbc.com/news/articles/cqdrrd642v36o",
      "pubDate": "Sat, 26 Dec 2026 13:49:14 +0000",
-     "summary": "Article URL: https://www.bbc.com/news/articles/cqdrrd642v36o Comments URL: https://news.ycombinator.com/item?id=51060980 Points: 12 # Comments: 0",
+     "summary": "Article URL: https://www.bbc.com/news/articles/cqdrrd642v36o Comments URL: https://news.ycombinator.com/item?id=51060980 Points: 19 # Comments: 1",
      "source": "Hacker News",
      "zh": "荷兰禁止​​销售 Meta 智能眼镜"
     },
@@ -1748,7 +1780,7 @@
      "title": "German voice actors who fear being dubbed out of existence by AI",
      "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
      "pubDate": "Sat, 26 Dec 2026 13:48:56 +0000",
-     "summary": "Article URL: https://www.bbc.com/news/articles/c3rrr5gdreveo Comments URL: https://news.ycombinator.com/item?id=51060978 Points: 15 # Comments: 7",
+     "summary": "Article URL: https://www.bbc.com/news/articles/c3rrr5gdreveo Comments URL: https://news.ycombinator.com/item?id=51060978 Points: 21 # Comments: 19",
      "source": "Hacker News",
      "zh": "德国配音演员担心被人工智能称为不复存在"
     },
@@ -1764,17 +1796,9 @@
      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
      "link": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
      "pubDate": "Sat, 26 Dec 2026 13:43:39 +0000",
-     "summary": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305 Comments URL: https://news.ycombinator.com/item?id=51060935 Points: 22 # Comments: 3",
+     "summary": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305 Comments URL: https://news.ycombinator.com/item?id=51060935 Points: 34 # Comments: 9",
      "source": "Hacker News",
-     "zh": "星际争霸 2 WannaCry 恶意软件：地图发布已禁用"
-    },
-    {
-     "title": "特努斯：一些好的创意都来自骑行时的思考，妻子一句“你热爱苹果”说服他接任 CEO",
-     "link": "https://www.ithome.com/1/047/980.htm",
-     "pubDate": "Sat, 26 Dec 2026 13:43:15 GMT",
-     "summary": "IT之家 12 月 26 日消息，据《商业内幕》今日报道，苹果 CEO 约翰・特努斯（John Ternus）在 OMR Podcast 播客节目中透露，骑自行车是他整理思路、寻找工作灵感的重要方式。 他表示，自己经常在独自骑行时思考苹果面临的问题，以及公司未来的产品发展方向。 特努斯表示，自己每周会有几天去健身房锻炼，其余时间则尽量安排骑自行车。他称自己非常喜欢骑行，有时会和朋友一起，但大多数时候选择独自出行。 “独处、整理自己的思绪真的很有帮助，我能在这个过程中思考很多事情。”特努斯表示，骑行时往往是自己获得灵感的时刻，因为他会自然地思考工作，以及需要解决的问题。 在接受 OMR 创始人兼",
-     "source": "IT之家",
-     "zh": "特努斯：一些好的创意都来自骑行时的思考，妻子一句“你热爱苹果”说服他接任 CEO"
+     "zh": "星际争霸 2 WannaCry 恶意软件：地图发布被禁用"
     },
     {
      "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
@@ -1801,22 +1825,6 @@
      "zh": "中国体育营销最值得关注的4个趋势"
     },
     {
-     "title": "任天堂 Switch 2《漫威争锋》主题配件曝光，网易仍未公布 NS2 版游戏发售日期",
-     "link": "https://www.ithome.com/1/047/979.htm",
-     "pubDate": "Sat, 26 Dec 2026 13:30:10 GMT",
-     "summary": "IT之家 12 月 26 日消息，一款《漫威争锋》的任天堂 Switch 2 配件套装现身零售渠道。网易已经确认这款游戏的 Switch 2 版本正在开发中，但未公布具体发售日期。 X 平台用户 Bizarnage 于 12 月 18 日分享了这款配件套装的实拍照片。根据包装信息，该套装属于《漫威争锋》Switch 2 绿巨人主题礼盒，由 CultureFly 旗下品牌 Flytech 出品。 该套装包含便携收纳包、屏幕保护膜、定制 Joy-Con 贴皮，以及两个采用绿巨人标志性紫绿色配色的造型摇杆帽。 在 2026 年 3 月举行的游戏开发者大会（GDC）期间，Marvel Games 执行",
-     "source": "IT之家",
-     "zh": "任天堂 Switch 2《漫威争锋》主题配件曝光，网易仍未公布 NS2 版游戏发售日期"
-    },
-    {
-     "title": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%",
-     "link": "https://www.ithome.com/1/047/978.htm",
-     "pubDate": "Sat, 26 Dec 2026 13:13:53 GMT",
-     "summary": "IT之家 12 月 26 日消息，咨询公司贝恩 12 月 21 日发布报告《You Can Trust Us: Established Media's Edge in the AI Age》，对美国、英国消费者的媒体消费态度展开调查。在每周至少游玩一次 PC 与主机游戏的消费者中， 25% 的受访者称不会接触完全或部分由 AI 生成的游戏 ，2025 年这一比例为 18%。 手游玩家的抵触比例同样上升，由 2025 年的 18% 升至 2026 年的 23%。报告同时给出其他媒介品类拒绝接触 AI 生成内容的比例： 纸质书与电子书：43% 升至 51%； 音乐：31% 升至 43%； 新闻、杂",
-     "source": "IT之家",
-     "zh": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%"
-    },
-    {
      "title": "火箭运力？撑不起商业航天的万亿资本故事",
      "link": "https://www.tmtpost.com/8253391.html",
      "pubDate": "Sat, 26 Dec 2026 21:08:18 +0800",
@@ -1831,14 +1839,6 @@
      "summary": "胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。发表在《科学转化医学》（Science Translational Medicine）杂志上的两项研究揭示了人体免疫系统天然抵御幽门螺杆菌的一种新机制：血清中自然产生的特定抗体能阻止细菌附着在胃黏膜上。基于这一发现，研究团队还开发出一种疫苗，在小鼠实验模型中成功预防了胃癌。感染幽门螺杆菌后，",
      "source": "Solidot",
      "zh": "科学家发现幽门螺杆菌天然抗体"
-    },
-    {
-     "title": "Steam 为开发者引入 Sumsub 身份验证，等待时间从 3 个月缩至 5 分钟",
-     "link": "https://www.ithome.com/1/047/977.htm",
-     "pubDate": "Sat, 26 Dec 2026 12:58:09 GMT",
-     "summary": "IT之家 12 月 26 日消息，Valve 已在 Steamworks 平台引入一套新的开发者身份验证流程。多名开发者反馈，此前需要等待数周甚至数月的验证，现在只需不到 5 分钟即可完成。 根据 Steamworks 发布的通知，新流程会将开发者引导至 Sumsub 的网站，由开发者回答相关问题、提交身份证明文件，部分情况下还需通过摄像头完成核验。 X 用户 @futuretrev 反馈称，此前已等待超过 45 天的开发者，现在 5 分钟内即可完成验证；开发者 Biskey 则表示，自己之前等待了 3 个月，切换新流程后不到 5 分钟便通过审核。 Sumsub（一家提供身份验证、KYC 与反",
-     "source": "IT之家",
-     "zh": "Steam 为开发者引入 Sumsub 身份验证，等待时间从 3 个月缩至 5 分钟"
     },
     {
      "title": "从矿山到反应釜，高纯石英砂的第二条路线值得重看吗？",
@@ -1921,6 +1921,14 @@
    "total": 7,
    "items": [
     {
+     "title": "What do your phone's service bars actually mean?",
+     "link": "https://www.engadget.com/2352529/what-phone-service-bars-actually-mean/",
+     "pubDate": "Sat, 26 Dec 2026 14:45:00 +0000",
+     "summary": "Two phones on the same carrier can report very different readings, and a fancy new badge doesn't always deliver what it promises. Here's how to sort it out.",
+     "source": "Engadget",
+     "zh": "您手机上的服务栏实际上意味着什么？"
+    },
+    {
      "title": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
      "link": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/",
      "pubDate": "Sat, 26 Dec 2026 14:26:00 +0000",
@@ -1966,7 +1974,7 @@
      "pubDate": "Sat, 26 Dec 2026 13:30:00 +0000",
      "summary": "Congress keeps passing robocall laws, yet spam calls keep climbing. Here's where enforcement falls short and what you can do to block them yourself.",
      "source": "Engadget",
-     "zh": "新法律本应阻止垃圾电话，但为什么你会收到越来越多的垃圾电话呢？"
+     "zh": "新法律本应阻止垃圾电话，但为什么你会收到更多垃圾电话呢？"
     },
     {
      "title": "Which smart glasses have the best battery life?",
@@ -1975,14 +1983,6 @@
      "summary": "Smart glasses battery life varies by category, not just brand. We sort audio-only, camera and display frames so their ratings can be compared fairly.",
      "source": "Engadget",
      "zh": "哪种智能眼镜的电池续航时间最长？"
-    },
-    {
-     "title": "6 surprising things you can do with your Ring camera",
-     "link": "https://www.engadget.com/2352426/ring-camera-surprising-uses/",
-     "pubDate": "Sat, 26 Dec 2026 13:15:00 +0000",
-     "summary": "How to use a Ring doorbell camera beyond motion alerts: Alexa routines, Quick Replies, Search Party, Snapshot Capture and Familiar Faces, explained.",
-     "source": "Engadget",
-     "zh": "使用环形相机可以做 6 件令人惊奇的事情"
     },
     {
      "title": "The camera stories that defined 2026, from a “Cinema” Instax to the OM System PEN",
@@ -2014,7 +2014,7 @@
      "pubDate": "Sat, 26 Dec 2026 09:01:02 +0100",
      "summary": "Samsung’s latest foldable smartphone, the Galaxy Z Fold8 Ultra, is currently available at a heavily discounted price on Amazon UK. If you’re not interested in the widescreen Galaxy Z Fold8 and prefer the traditional foldable aspect ratio, the Ultra is a great option. The 12GB/512GB variant of the Ga",
      "source": "GSMArena",
-     "zh": "促销：三星 Galaxy Z Fold8 Ultra 现价 470 英镑"
+     "zh": "特惠：三星 Galaxy Z Fold8 Ultra 现在立减 470 英镑"
     },
     {
      "title": "The Honor Tablet X10 Note is going on sale before the year ends",
@@ -2022,7 +2022,7 @@
      "pubDate": "Sat, 26 Dec 2026 06:02:01 +0100",
      "summary": "Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale. Pricing starts at CNY1,899 (about $284) for the 6GB of RAM and 128GB of storage version, rising to CNY2,099 ($314) for 6/256GB, CNY2,399 ($359) for 8/256",
      "source": "GSMArena",
-     "zh": "荣耀平板X10 Note年底开售"
+     "zh": "荣耀平板X10 Note年底前开卖"
     },
     {
      "title": "99 元，给新的一年留一点惊喜",
@@ -2214,7 +2214,7 @@
      "pubDate": "Sat, 26 Dec 2026 08:33:32 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "据说亚马逊正在关注 Meta 和 OpenAI 的人工智能购物助手"
+     "zh": "据称亚马逊正在关注 Meta 和 OpenAI 等人工智能购物助手"
     },
     {
      "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
@@ -2358,7 +2358,7 @@
      "pubDate": "Fri, 25 Dec 2026 19:15:00 GMT",
      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
      "source": "MarketWatch",
-     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我应该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
+     "zh": "我是一位不受欢迎的同事的秘密圣诞老人。我该给他买一本 25 美元的《如何赢得朋友并影响他人》吗？"
     },
     {
      "title": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend",
@@ -2374,7 +2374,7 @@
      "pubDate": "Fri, 25 Dec 2026 12:45:57 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Corgi 1-5 年投资级公司债券 ETF 宣布股息 0.1303 美元"
+     "zh": "Corgi 1-5 年期投资级公司债券 ETF 宣布股息 0.1303 美元"
     },
     {
      "title": "Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend",
