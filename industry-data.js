@@ -1354,6 +1354,14 @@ window.INDUSTRY_DATA = {
      "zh": "NASA’s MoonFall Lunar Drones Taking Shape at JPL"
     },
     {
+     "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+     "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+     "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
+     "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of ",
+     "source": "NASA",
+     "zh": "NASA’s MoonFall Lunar Drones Taking Shape at JPL"
+    },
+    {
      "title": "2026 Wrapped: Funding Boom",
      "link": "https://payloadspace.com/2026-wrapped-funding-boom/",
      "pubDate": "Wed, 23 Dec 2026 13:30:00 +0000",
@@ -1802,28 +1810,12 @@ window.INDUSTRY_DATA = {
      "zh": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成"
     },
     {
-     "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
-     "link": "https://www.ithome.com/1/047/988.htm",
-     "pubDate": "Sat, 26 Dec 2026 15:03:12 GMT",
-     "summary": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏> 点击录屏实况胶囊，进入实况卡片 > 点击画笔图标) 优化系统稳定性，让您的手机运行更稳定 关怀和无障碍 新增随选朗读功能，开启后点击工具栏的手指图标，轻触内容即可朗读；点击工具栏播放图标还可自动朗读全文，为您带来更便捷、更贴心的使用体验 (设",
-     "source": "IT之家",
-     "zh": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能"
-    },
-    {
      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
      "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
      "source": "TechCrunch",
      "zh": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
-    },
-    {
-     "title": "科学家通过碳十四测年破解敦煌藏经洞百年谜题，封闭年代锁定公元 1002 年至 1022 年",
-     "link": "https://www.ithome.com/1/047/987.htm",
-     "pubDate": "Sat, 26 Dec 2026 14:55:49 GMT",
-     "summary": "IT之家 12 月 26 日消息，1900 年，敦煌藏经洞被意外发现，出土 7.3 万余件文物。藏经洞究竟何时封闭，是全球敦煌学界百余年来持续关注的学术问题。 据新华社今日报道，敦煌研究院与西北大学、英国牛津大学等机构联合开展的最新研究，通过碳十四测年等方法，将藏经洞最终封闭时间确定在公元 1002 年至 1022 年。 1900 年，看守洞窟的王圆箓道士在清理积沙时，偶然发现一条裂缝，由此打开了藏经洞窟门。这间面积不足 8 平方米的窟室内，出土了涉及汉文、藏文、于阗文等多种文字的文物，内容涵盖佛经、官府文书、契约、账簿等，为研究古代敦煌的政治、经济、宗教与社会生活提供了丰富的一手材料。不过，",
-     "source": "IT之家",
-     "zh": "科学家通过碳十四测年破解敦煌藏经洞百年谜题，封闭年代锁定公元 1002 年至 1022 年"
     },
     {
      "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
