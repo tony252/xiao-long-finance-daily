@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 03:47:41",
+ "generated_at": "2026/12/27 04:40:33",
  "recent_days": 7,
  "industries": [
   {
@@ -16,6 +16,14 @@ window.INDUSTRY_DATA = {
      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
      "source": "TechCrunch AI",
      "zh": "Study finds AI chatbots abandon safe medical advice when users push back"
+    },
+    {
+     "title": "12 New Python Libraries You Need to Try in 2027",
+     "link": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
+     "pubDate": "Sat, 26 Dec 2026 13:00:00 +0000",
+     "summary": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
+     "source": "KDnuggets",
+     "zh": "12 New Python Libraries You Need to Try in 2027"
     },
     {
      "title": "中国智能硬件出海迎下一轮机会，谷歌掏独家经验教你避坑",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "0.5B模型实现60Hz实时推理",
      "source": "机器之心",
      "zh": "从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时世界动作模型CoLa-WAM"
-    },
-    {
-     "title": "机器人如何跟上产线变化？走进三星RX Lab China",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083111&idx=2&sn=c08571b3da38acfb24ab523207070179",
-     "pubDate": "Fri, 25 Dec 2026 12:04:00 +0800",
-     "summary": "目标工业智能。",
-     "source": "机器之心",
-     "zh": "机器人如何跟上产线变化？走进三星RX Lab China"
     }
    ]
   },
@@ -434,6 +434,14 @@ window.INDUSTRY_DATA = {
      "zh": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal"
     },
     {
+     "title": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/1au-231226.shtml",
+     "pubDate": "Wed, 23 Dec 2026 20:42:18 GMT",
+     "summary": "1AU Technologies of Austin, TX, USA — a directed energy company building semiconductor-based high-energy laser (HEL) and high-power microwave (HPM) systems — has secured multiple direct prime contracts with the US government designed to “advance national missile defense priorities and US Space Force",
+     "source": "Semiconductor Today",
+     "zh": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense"
+    },
+    {
      "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
      "link": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
      "pubDate": "Wed, 23 Dec 2026 16:04:32 +0000",
@@ -450,6 +458,22 @@ window.INDUSTRY_DATA = {
      "zh": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios"
     },
     {
+     "title": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/epc-231226.shtml",
+     "pubDate": "Wed, 23 Dec 2026 14:46:13 GMT",
+     "summary": "Efficient Power Conversion Corp (EPC) of El Segundo, CA, USA — which makes enhancement-mode gallium nitride on silicon (eGaN) power field-effect transistors (FETs) and integrated circuits for power management applications — has started mass production of the EPC2375, a 100V eGaN FET that delivers wh",
+     "source": "Semiconductor Today",
+     "zh": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems"
+    },
+    {
+     "title": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/innoscience-infineon-231226.shtml",
+     "pubDate": "Wed, 23 Dec 2026 14:34:56 GMT",
+     "summary": "China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers) has reported what it describes as two favorable developments in its German dispute over the gallium nitride (GaN) patent DE 10 2017 103 054 B4 of Infineon Technologies AG o",
+     "source": "Semiconductor Today",
+     "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
+    },
+    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -458,44 +482,20 @@ window.INDUSTRY_DATA = {
      "zh": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production"
     },
     {
+     "title": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-wolfspeed-231226.shtml",
+     "pubDate": "Wed, 23 Dec 2026 09:48:27 GMT",
+     "summary": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — says that the United States District Court for the District of Delaware stayed litigation between i",
+     "source": "Semiconductor Today",
+     "zh": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations"
+    },
+    {
      "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
      "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
      "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
-     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
-     "source": "Semiconductor Engineering",
-     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
-    },
-    {
-     "title": "Blog Review: Dec. 23",
-     "link": "https://semiengineering.com/blog-review-dec-23-2/",
-     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
-     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Blog Review: Dec. 23"
-    },
-    {
-     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
-     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
-     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
-     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
-    },
-    {
-     "title": "2026 In Review: Faster Design, Harder To Trust",
-     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
-     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
-     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "2026 In Review: Faster Design, Harder To Trust"
     }
    ]
   },
@@ -802,6 +802,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "The Hidden Cost of the World’s Nuclear Revival",
+     "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+     "pubDate": "Sat, 26 Dec 2026 14:00:00 -0600",
+     "summary": "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security. Nuclear energy can provide abundant clean power for several decades, with greater reliability than renewable energy. However, decommissio",
+     "source": "OilPrice",
+     "zh": "The Hidden Cost of the World’s Nuclear Revival"
+    },
+    {
      "title": "Don’t Count The US Wind Industry Out Yet",
      "link": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
      "pubDate": "Sat, 26 Dec 2026 19:20:01 +0000",
@@ -896,14 +904,6 @@ window.INDUSTRY_DATA = {
      "summary": "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria’s oil, gas, and power infrastructure following the removal of Bashar al-Assad in December 2025 that was catalysed by the West",
      "source": "OilPrice",
      "zh": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions"
-    },
-    {
-     "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
-     "link": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
-     "pubDate": "Thu, 24 Dec 2026 09:08:00 -0600",
-     "summary": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back out after President Donald Trump said the U.S. had no immediate plan for new mil",
-     "source": "OilPrice",
-     "zh": "Oil Gives Back War Premium After Tanker Attacks Spark Rally"
     },
     {
      "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
@@ -1229,7 +1229,7 @@ window.INDUSTRY_DATA = {
      "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
      "link": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
      "pubDate": "Sat, 26 Dec 2026 16:07:23 +0000",
-     "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 1:14 p.m. PST (4:14 p.m. EST / 2114 UTC).",
+     "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 2:13 p.m. PST (5:13 p.m. EST / 2213 UTC).",
      "source": "Spaceflight Now",
      "zh": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays"
     },
@@ -1248,14 +1248,6 @@ window.INDUSTRY_DATA = {
      "summary": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
      "source": "Space.com",
      "zh": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight"
-    },
-    {
-     "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-     "pubDate": "Sat, 26 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 26 – Starry Night by Jean-François Millet"
     },
     {
      "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
@@ -1290,14 +1282,6 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Lunar"
     },
     {
-     "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-     "pubDate": "Fri, 25 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
-    },
-    {
      "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
      "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
      "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
@@ -1322,22 +1306,6 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: National Security"
     },
     {
-     "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-     "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-     "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
-     "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-     "source": "NASA",
-     "zh": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere"
-    },
-    {
-     "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-     "pubDate": "Thu, 24 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays"
-    },
-    {
      "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
      "link": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
      "pubDate": "Thu, 24 Dec 2026 01:34:58 +0000",
@@ -1346,28 +1314,12 @@ window.INDUSTRY_DATA = {
      "zh": "NASA orders emergency spacewalks to replace space station cooling system pump"
     },
     {
-     "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-     "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-     "pubDate": "Wed, 23 Dec 2026 22:42:08 +0000",
-     "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and ",
-     "source": "NASA",
-     "zh": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
-    },
-    {
      "title": "Humanity now has its first Fully Recoverable Rocket",
      "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Humanity now has its first Fully Recoverable Rocket"
-    },
-    {
-     "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-     "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-     "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
-     "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of ",
-     "source": "NASA",
-     "zh": "NASA’s MoonFall Lunar Drones Taking Shape at JPL"
     },
     {
      "title": "2026 Wrapped: Funding Boom",
@@ -1456,6 +1408,14 @@ window.INDUSTRY_DATA = {
      "summary": "The mission follows a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch on Dec. 21 occurred at 3:13 p.m. CST (4:13 p.m. EST / 2113 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16"
+    },
+    {
+     "title": "Starship Flight 16 conducts first double catch mission",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+     "pubDate": "Sun, 20 Dec 2026 04:17:49 +0000",
+     "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship Flight 16 conducts first double catch mission"
     }
    ]
   },
@@ -1674,6 +1634,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source&apos;s dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+     "link": "https://www.techmeme.com/261226/p9#a261226p9",
+     "pubDate": "Sat, 26 Dec 2026 15:10:03 -0500",
+     "summary": "Steven Troughton-Smith / High Caffeine Content : AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry &nbsp; &mdash;&nbsp; Traditionally over the holiday season I tend to take some time out an",
+     "source": "Techmeme",
+     "zh": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source&apos;s dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)"
+    },
+    {
+     "title": "设计端卷到原子级，制造端还是一片蛮荒",
+     "link": "https://www.huxiu.com/article/4917296.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 03:50:38 +0800",
+     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 2026年，AI在生命科学上交出了一份漂亮得不像话的成绩单。 分子之心披露，跨5类靶点的19个分子设计项目，18个拿到了经实验确认的结合分子，成功率94.7%，每个项目实际测试的候选分子不超过50个。六大GPCR靶点全部命中，其中NK3R靶点设计了30个，全部成功。上海交大洪亮团队的“启明星”（VenusPod）蛋白质数据集，已经堆到150亿条序列、65亿条带功能标签，是美国ESM-C训练数据的7倍，把过去2到5年的研发周期，压到2到6个月。 量子这条线更猛。IBM联合日本理化学研究所和克利夫兰诊所，用量子-经典混合方案，模拟的蛋白-配体复",
+     "source": "虎嗅",
+     "zh": "设计端卷到原子级，制造端还是一片蛮荒"
+    },
+    {
      "title": "非洲的铜，究竟应该运往大西洋还是印度洋？",
      "link": "https://www.huxiu.com/article/4917295.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 02:21:20 +0800",
@@ -1701,31 +1677,23 @@ window.INDUSTRY_DATA = {
      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
      "pubDate": "Sat, 26 Dec 2026 17:35:31 +0000",
-     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 67 # Comments: 19",
+     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 84 # Comments: 20",
      "source": "Hacker News",
      "zh": "Proxmox VE flaw lets container console users run commands as root on the host"
     },
     {
-     "title": "Ask HN: How are you hoping build a business in the AI era?",
+     "title": "Ask HN: How are you hoping to build a business in the AI era?",
      "link": "https://news.ycombinator.com/item?id=51063812",
      "pubDate": "Sat, 26 Dec 2026 17:23:59 +0000",
-     "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 43 # Comments: 39",
+     "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 79 # Comments: 66",
      "source": "Hacker News",
-     "zh": "Ask HN: How are you hoping build a business in the AI era?"
-    },
-    {
-     "title": "Why doesn't the compiler do that?",
-     "link": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
-     "pubDate": "Sat, 26 Dec 2026 17:00:32 +0000",
-     "summary": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/ Comments URL: https://news.ycombinator.com/item?id=51063507 Points: 16 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "Why doesn't the compiler do that?"
+     "zh": "Ask HN: How are you hoping to build a business in the AI era?"
     },
     {
      "title": "My blog does not have DNSSEC any more",
      "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
      "pubDate": "Sat, 26 Dec 2026 16:48:44 +0000",
-     "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 34 # Comments: 11",
+     "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 40 # Comments: 14",
      "source": "Hacker News",
      "zh": "My blog does not have DNSSEC any more"
     },
@@ -1741,7 +1709,7 @@ window.INDUSTRY_DATA = {
      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
      "pubDate": "Sat, 26 Dec 2026 16:19:19 +0000",
-     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 416 # Comments: 157",
+     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 487 # Comments: 193",
      "source": "Hacker News",
      "zh": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
     },
@@ -1760,6 +1728,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 南瞻 ，作者：南瞻，原文标题：《肯尼亚一家银行被接管，储户的钱要等多久 | 长颈鹿笔记》 全篇阅读时间约2-3分钟 南瞻： “ 按过去的经验，小储户大多能拿回钱，大额储户和企业可能要等好几年，而且有可能最后只能拿回一部分 ” 如果只说一句：选择大一些的银行，终究还是稳健一些 本周初12月14日，肯尼亚央行宣布把ABC银行（非洲银行有限公司）交给肯尼亚存款保险公司（KDIC）接管，期限先定12个月。于是网络中出现了非常多的10~20秒的短视频，惊呼肯尼亚有银行破产了。但几乎所有视频也仅限于“惊呼”，之后就没有下文了。所以我们琢磨着是不是应该做一些研究，看看是怎么回事 这一篇",
      "source": "虎嗅",
      "zh": "肯尼亚一家银行被接管，储户的钱要等多久 | 长颈鹿笔记"
+    },
+    {
+     "title": "Global Blackboard service outage due to security incident",
+     "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+     "pubDate": "Sat, 26 Dec 2026 16:09:16 +0000",
+     "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 96 # Comments: 32",
+     "source": "Hacker News",
+     "zh": "Global Blackboard service outage due to security incident"
     },
     {
      "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
@@ -1896,22 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
      "source": "WIRED",
      "zh": "Uuna Tek iAuto Real-Pen Handwriting Machine Review"
-    },
-    {
-     "title": "Social Media Is Experiencing Its Big Tobacco Moment",
-     "link": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
-     "pubDate": "Sat, 26 Dec 2026 11:00:00 +0000",
-     "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
-     "source": "WIRED",
-     "zh": "Social Media Is Experiencing Its Big Tobacco Moment"
-    },
-    {
-     "title": "Prediction Markets Are Ruining Reality TV",
-     "link": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
-     "pubDate": "Sat, 26 Dec 2026 11:00:00 +0000",
-     "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
-     "source": "WIRED",
-     "zh": "Prediction Markets Are Ruining Reality TV"
     }
    ]
   },
@@ -1921,6 +1881,38 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The 5 coolest new iOS 27 features that came out in 2026",
+     "link": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
+     "pubDate": "Sat, 26 Dec 2026 20:30:00 +0000",
+     "summary": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
+     "source": "Engadget",
+     "zh": "The 5 coolest new iOS 27 features that came out in 2026"
+    },
+    {
+     "title": "These older iPad models are less likely to update in 2027",
+     "link": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
+     "pubDate": "Sat, 26 Dec 2026 20:15:00 +0000",
+     "summary": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose.",
+     "source": "Engadget",
+     "zh": "These older iPad models are less likely to update in 2027"
+    },
+    {
+     "title": "2026 Winners and Losers: Google",
+     "link": "https://www.gsmarena.com/2026_winners_and_losers_google-news-75904.php",
+     "pubDate": "Sat, 26 Dec 2026 21:02:02 +0100",
+     "summary": "Damn, 2026 went by fast - is it really December? Yes, alright, we've got some yearly grades to give out, so let's take a look at Google during the last 12 months. We gave the big G an overall positive review last year around this time, though looking at its 2026, some things haven't changed much. In",
+     "source": "GSMArena",
+     "zh": "2026 Winners and Losers: Google"
+    },
+    {
+     "title": "Microsoft Edge has a built-in feature that can read your articles out loud",
+     "link": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
+     "pubDate": "Sat, 26 Dec 2026 20:00:00 +0000",
+     "summary": "The Read Aloud feature in Microsoft's Edge browser can make it easier to take in information, both on your computer and on your phone.",
+     "source": "Engadget",
+     "zh": "Microsoft Edge has a built-in feature that can read your articles out loud"
+    },
     {
      "title": "The risks of using old lithium-ion batteries you should know about",
      "link": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks/",
@@ -1946,36 +1938,12 @@ window.INDUSTRY_DATA = {
      "zh": "5 Safari alternatives for those looking to ditch Apple's web browser"
     },
     {
-     "title": "How Brick is supposed to help stop you from doomscrolling",
-     "link": "https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling/",
-     "pubDate": "Sat, 26 Dec 2026 19:15:00 +0000",
-     "summary": "For when those screen time apps just aren't cutting it.",
-     "source": "Engadget",
-     "zh": "How Brick is supposed to help stop you from doomscrolling"
-    },
-    {
-     "title": "What is Samsung's One UI Home app and do you need it?",
-     "link": "https://www.engadget.com/2352656/samsung-one-ui-home-app-explained/",
-     "pubDate": "Sat, 26 Dec 2026 19:00:00 +0000",
-     "summary": "You may have noticed this app popping up in your battery usage report.",
-     "source": "Engadget",
-     "zh": "What is Samsung's One UI Home app and do you need it?"
-    },
-    {
      "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
      "link": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
      "pubDate": "Sat, 26 Dec 2026 18:53:27 +0000",
      "summary": "Nearly four years ago at this point, there were plentiful rumors that Apple would be ditching the physical volume and power buttons on the iPhone 15 Pro, in favor of solid state haptic buttons. This project ultimately ended up being canned because of the complexity. However, quite some time has pass",
      "source": "9to5Mac",
      "zh": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?"
-    },
-    {
-     "title": "The One UI 9 security settings you may want to have on",
-     "link": "https://www.engadget.com/2352653/one-ui-9-security-settings-have-on/",
-     "pubDate": "Sat, 26 Dec 2026 18:45:00 +0000",
-     "summary": "Samsung includes a good number of features that'll help make your phone more secure.",
-     "source": "Engadget",
-     "zh": "The One UI 9 security settings you may want to have on"
     },
     {
      "title": "Samsung Galaxy A58 bags one more certification",
@@ -2074,14 +2042,6 @@ window.INDUSTRY_DATA = {
      "zh": "What the App Store reveals about how people spent Christmas Day"
     },
     {
-     "title": "iQOO 16R shows up in a carrier listing with a huge battery",
-     "link": "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php",
-     "pubDate": "Sat, 26 Dec 2026 03:03:02 +0100",
-     "summary": "According to a tipster on X, the iQOO 16R has surfaced in a China Telecom listing, along with the official images you can see below, with a January 13 launch date attached. That date is obviously for the Chinese market, and it would make this a separate device from the 16s, which is already official",
-     "source": "GSMArena",
-     "zh": "iQOO 16R shows up in a carrier listing with a huge battery"
-    },
-    {
      "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
      "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
      "pubDate": "Fri, 25 Dec 2026 22:28:40 +0000",
@@ -2170,6 +2130,38 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "以军称打击黎真主党一名高级指挥官",
+     "link": "https://finance.eastmoney.com/news/1351,202612273965145482.html",
+     "pubDate": "Sun, 27 Dec 2026 04:20:22 +0800",
+     "summary": "当地时间12月26日晚，以色列国防军表示，稍早前对黎巴嫩山地区的一名真主党高级指挥官实施了打击。以军称，此次打击旨在“消除迫在眉睫的威胁”，更多细节将随后公布。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "以军称打击黎真主党一名高级指挥官"
+    },
+    {
+     "title": "哈马斯证实一名领导层成员在以军袭击中死亡",
+     "link": "https://finance.eastmoney.com/news/1351,202612273965145398.html",
+     "pubDate": "Sun, 27 Dec 2026 04:00:49 +0800",
+     "summary": "巴勒斯坦伊斯兰抵抗运动（哈马斯）当地时间12月26日晚发表声明，证实该组织在约旦河西岸的领导层成员沙基卜·巴希尔·阿维维在以军对加沙城里马勒社区的空袭中死亡。 声明称，阿维维来自约旦河西岸希伯伦，曾被以色列监禁，获释后被驱逐至加沙地带，此后承担多项领导和组织工作。 哈马斯谴责此次袭击，称针对其领导人的打击不会削弱巴勒斯坦人的意志，该组织将继续开展抵抗。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "哈马斯证实一名领导层成员在以军袭击中死亡"
+    },
+    {
+     "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+     "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 19:58:00 GMT",
+     "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+     "source": "MarketWatch",
+     "zh": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement"
+    },
+    {
+     "title": "汤加首相：期待两国在多领域取得务实成果",
+     "link": "https://finance.eastmoney.com/news/1351,202612273965145213.html",
+     "pubDate": "Sun, 27 Dec 2026 03:40:04 +0800",
+     "summary": "受厄尔尼诺现象影响，南 太平洋 岛国汤加目前正经历严重旱情。汤加首相法卡法努阿日前在接受总台记者专访时赞赏中方支持汤加应对气候变化，期待中方继续予以支持，同时期待两国在经贸往来、多边合作等领域取得更多务实成果。 干旱致使汤加部分地区出现供水短缺，大片野外植被枯死，当地生态与农牧业受到严重影响。针对旱情较为严重的地区，中国驻汤加使馆第一时间向汤加提供援助，目前正积极考虑提供海水淡化设备，为缺水的岛屿供水。 汤加首相法卡法努阿： 为应对气候变化，我们制定了宏大的可再生能源发展规划。中国给予了大力支持，帮助我们建设 太阳能 电站，近期又在主岛建成了 风力发电 场。我们期待中国继续支持我们的关键基础设",
+     "source": "东方财富股票",
+     "zh": "汤加首相：期待两国在多领域取得务实成果"
+    },
+    {
      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
      "pubDate": "Sat, 26 Dec 2026 19:30:00 GMT",
@@ -2186,12 +2178,28 @@ window.INDUSTRY_DATA = {
      "zh": "Gold to bounce back in 2027 after record selloff: FT survey"
     },
     {
+     "title": "以军称在加沙地带打击一名哈马斯高级指挥官",
+     "link": "https://finance.eastmoney.com/news/1351,202612273965145117.html",
+     "pubDate": "Sun, 27 Dec 2026 03:20:32 +0800",
+     "summary": "据巴勒斯坦方面消息，以军于26日晚对加沙城里马勒社区发动袭击，造成巴勒斯坦伊斯兰抵抗运动（哈马斯）高级指挥官沙基卜·阿维维死亡。消息称，阿维维原籍约旦河西岸希伯伦，曾被以色列监禁，后被以方驱逐至加沙。 以色列国防军与国家安全总局（辛贝特）当晚发表联合声明称，稍早前以军在加沙地带打击了一名哈马斯高级成员，更多细节将随后公布。 一名以军消息人士称，此次打击目标是哈马斯所谓“约旦河西岸总部”的负责人。该机构负责招募武装人员，并策划从约旦河西岸发动或在当地实施针对以色列的袭击。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "以军称在加沙地带打击一名哈马斯高级指挥官"
+    },
+    {
      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
      "pubDate": "Sat, 26 Dec 2026 19:15:00 GMT",
      "summary": "“I cannot get my head around spending.”",
      "source": "MarketWatch",
      "zh": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+    },
+    {
+     "title": "俄称一客车遭袭致3死2伤",
+     "link": "https://finance.eastmoney.com/news/1351,202612273965145065.html",
+     "pubDate": "Sun, 27 Dec 2026 03:00:44 +0800",
+     "summary": "俄罗斯任命的扎波罗热地区行政长官巴利茨基12月26日晚间通报称，“新俄罗斯”公路上一辆客车遭乌军 无人机 袭击，3人死亡、2人受伤。袭击发生时车内共有37名乘客。 乌方对此暂无回应。 “新俄罗斯”公路是连接俄本土与克里米亚地区的主要陆路通道。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "俄称一客车遭袭致3死2伤"
     },
     {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2226,30 +2234,6 @@ window.INDUSTRY_DATA = {
      "zh": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?"
     },
     {
-     "title": "苹果携手伯克希尔 成为今年AI交易的意外对冲标的",
-     "link": "https://stock.eastmoney.com/news/11228,202612273965144839.html",
-     "pubDate": "Sun, 27 Dec 2026 02:20:57 +0800",
-     "summary": "今年以来，当芯片股频频遭遇重挫时，科技巨头 苹果 和投资巨头伯克希尔·哈撒韦却屡屡逆势上涨，成为华尔街对冲 人工智能 （AI）交易风险的意外之选。 根据公开行情数据测算，截至12月24日，费城 半导体 指数今年共有60个交易日跌幅达到或超过2%。在这些交易日中， 苹果 有34天上涨，伯克希尔B类股则有40天上涨，逆势上涨比例分别达到 56.7%和66.7% 。 据相关统计，在1997年以来的典型年份，费城 半导体 指数单日下跌至少2%时， 苹果 逆势上涨的比例通常仅为七分之一左右，伯克希尔则不足三分之一。这意味着，苹果今年的逆势上涨比例达到历史通常水平的约四倍。 在上述60个交易日中，有49天",
-     "source": "东方财富股票",
-     "zh": "苹果携手伯克希尔 成为今年AI交易的意外对冲标的"
-    },
-    {
-     "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-     "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-     "pubDate": "Sat, 26 Dec 2026 18:15:00 GMT",
-     "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-     "source": "MarketWatch",
-     "zh": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?"
-    },
-    {
-     "title": "从货车司机到AI创业者 初中毕业的他为何能逆袭？",
-     "link": "https://stock.eastmoney.com/news/11219,202612263965134964.html",
-     "pubDate": "Sun, 27 Dec 2026 02:00:05 +0800",
-     "summary": "初中毕业的货车司机，能不能开发一款软件？ 没有接受过专业影视训练的普通人，能不能制作一部播放量超过百亿次的短剧？ 产业一线的普通员工，能不能成为推动企业技术创新的人？ 过去，这些问题的答案往往取决于一个人的专业背景、技术积累，以及能够调动的资源。今天， 人工智能 正在提供新的答案。 在山东威海，47岁的货车司机胡宏基跑完一单，常会打开那台2019年款的旧电脑。他看不懂英文报错，也不熟悉技术术语。 程序跑不通，就把报错发给豆包，请它“翻译成人话”，再照着改。就这样，他做出了一个面向货车司机的“AI健康工具”。 故事背后，是一场正在发生的变化。中国互联网络信息中心发布的《生成式 人工智能 应用发展",
-     "source": "东方财富股票",
-     "zh": "从货车司机到AI创业者 初中毕业的他为何能逆袭？"
-    },
-    {
      "title": "Renault says no driving of certain Alpine A390s due to fire risk",
      "link": "https://seekingalpha.com/news/4686748-renault-grounds-certain-alpine-a390s-over-fire-risk?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 26 Dec 2026 12:46:31 -0500",
@@ -2266,36 +2250,12 @@ window.INDUSTRY_DATA = {
      "zh": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
     },
     {
-     "title": "以军在加沙多地发动军事行动打死8人",
-     "link": "https://finance.eastmoney.com/news/11790,202612273965144796.html",
-     "pubDate": "Sun, 27 Dec 2026 00:59:47 +0800",
-     "summary": "据巴勒斯坦方面26日消息，以色列在加沙多地发动军事行动，共打死8人，其中包括1名儿童。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "以军在加沙多地发动军事行动打死8人"
-    },
-    {
-     "title": "胖东来郑州店公开招聘条件：涉及五个方面，价值观考核采用开卷形式；预设学历门槛为近三年本科生，重点院校优先",
-     "link": "https://finance.eastmoney.com/news/1416,202612273965144083.html",
-     "pubDate": "Sun, 27 Dec 2026 00:42:47 +0800",
-     "summary": "据大象新闻，12月26日，在河南许昌胖东来天使城，许昌文旅推荐官魏小胖接受记者采访时透露，胖东来郑州新店开业前将面向社会公开招聘。招聘条件涉及五个方面， 价值观考核 正是其中之一，也是最特别的一项。 魏小胖介绍，价值观考核采用 开卷形式 ——胖东来会把企业文化材料提供给应聘者，请对方写出自己的理解。只有真正认同胖东来企业文化的人，才有可能获得入职机会。用他的话来说：“胖东来是以文化理念著称的，所以更注重打造好的企业文化，让员工认同企业文化。” 事实上，胖东来此前发布的招聘公告中，“文化认同”已被列为第一道关卡：简历投递阶段就设置文化理念评估，对企业文化认知欠缺或未充分理解者，不可进入后续招聘环",
-     "source": "东方财富股票",
-     "zh": "胖东来郑州店公开招聘条件：涉及五个方面，价值观考核采用开卷形式；预设学历门槛为近三年本科生，重点院校优先"
-    },
-    {
      "title": "Bayer faces appeals challenging $7.25B Roundup settlement",
      "link": "https://seekingalpha.com/news/4686747-bayer-faces-appeals-challenging-7_25b-roundup-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 26 Dec 2026 11:41:57 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bayer faces appeals challenging $7.25B Roundup settlement"
-    },
-    {
-     "title": "老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
-     "link": "https://finance.eastmoney.com/news/1350,202612273965143210.html",
-     "pubDate": "Sun, 27 Dec 2026 00:40:03 +0800",
-     "summary": "老人行动不便，子女分身乏术，看病多靠亲友邻居，难免欠下人情。陪诊，正成为补上家庭照护缺口的新选择。2025年末，全国60岁及以上人口达到3.2338亿，占总人口的23%。与此同时，持证陪诊师却等不到稳定的订单。 “巨大需求”与“订单不足”为何同时存在？从老人实实在在的难处，到陪诊师真正接到订单，中间还隔着什么？《新闻调查》走进 医院 、社区、考场和陪诊平台，寻找两端之间的断点。 年轻人当陪诊师给患者做临时家人 门槛在哪？ “看病难、看病贵”是长期以来老年人就医的社会痛点，但是随着医改的深入，一个新的难题出现了——“去看病难”。老人行动不便，子女不在身边，独立就医有困难，陪诊正从家庭私事变为备受",
-     "source": "东方财富股票",
-     "zh": "老人“去看病难” 陪诊行业需求大、订单少该如何破局？"
     },
     {
      "title": "焚书销毁、双标操作，Anthropic遭遇多方抵制潮！学者批驳：“科技铁幕”，应制定国际规范，促进AI良性合作｜宅男财经",
