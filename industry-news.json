@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/27 07:01:56",
+ "generated_at": "2026/12/27 07:08:55",
  "recent_days": 7,
  "industries": [
   {
@@ -473,14 +473,6 @@
      "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
     },
     {
-     "title": "Congress Is Sleepwalking Into War With China",
-     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
-     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
-     "source": "SemiAnalysis",
-     "zh": "Congress Is Sleepwalking Into War With China"
-    },
-    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -495,6 +487,14 @@
      "summary": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — says that the United States District Court for the District of Delaware stayed litigation between i",
      "source": "Semiconductor Today",
      "zh": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations"
+    },
+    {
+     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
+     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
     }
    ]
   },
@@ -1297,6 +1297,14 @@
      "zh": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
     },
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+    },
+    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1345,12 +1353,12 @@
      "zh": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
     },
     {
-     "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-     "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-     "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
-     "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of ",
-     "source": "NASA",
-     "zh": "NASA’s MoonFall Lunar Drones Taking Shape at JPL"
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Humanity now has its first Fully Recoverable Rocket"
     },
     {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
@@ -1375,6 +1383,14 @@
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1415,6 +1431,14 @@
      "summary": "When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be facing a launch crunch. The post 2026 Wrapped: Launch Crunch appeared first on Payload .",
      "source": "Payload",
      "zh": "2026 Wrapped: Launch Crunch"
+    },
+    {
+     "title": "International Space Station down to one coolant loop after failure",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
+     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "International Space Station down to one coolant loop after failure"
     },
     {
      "title": "Arianespace launch of Metop-SGB1 delayed to January",
@@ -1649,10 +1673,26 @@
    "total": 18,
    "items": [
     {
+     "title": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资",
+     "link": "https://www.ithome.com/1/047/994.htm",
+     "pubDate": "Sat, 26 Dec 2026 22:51:42 GMT",
+     "summary": "IT之家 12 月 27 日消息，梅赛德斯-奔驰 CEO 康林松（Ola Källenius）近日接受德国媒体《世界报》（Welt）采访时表示，面对中国汽车产业带来的竞争压力，以及美国贸易政策频繁变化带来的不确定性， 梅赛德斯-奔驰必须调整传统出口模式，进一步加强区域化经营，在中国市场采取更多行动，同时增加对美国市场的投资 。 康林松指出，汽车产业始终处于持续变革之中。从奔驰创始人卡尔・本茨和戈特利布・戴姆勒发明汽车，到如今电动化、人工智能和自动驾驶技术的发展，行业正在经历百余年来规模最大的转型。尤其是数字技术和人工智能领域，技术进步的速度令人惊叹。 谈及全球市场竞争，康林松表示，欧洲拥有创新",
+     "source": "IT之家",
+     "zh": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资"
+    },
+    {
+     "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+     "link": "https://www.ithome.com/1/047/993.htm",
+     "pubDate": "Sat, 26 Dec 2026 22:44:39 GMT",
+     "summary": "IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度，同时为桌面端、网页端和移动端带来更好的使用体验。 事实上，微软早已承认如今 Windows 系统开发工作已大量融入 AI，这与微软 CEO 萨提亚・纳德拉此前的表态相呼应。他在 2025 年 4 月参加 LlamaCon 活动时曾与 Meta CEO 马克・扎克伯格交流， 并透露微软部分项目代码仓库中，可能已有 20%～30% 的代码由软件自",
+     "source": "IT之家",
+     "zh": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成"
+    },
+    {
      "title": "Reflections on Gandhi (1949)",
      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
      "pubDate": "Sat, 26 Dec 2026 21:38:21 +0000",
-     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 13 # Comments: 1",
      "source": "Hacker News",
      "zh": "Reflections on Gandhi (1949)"
     },
@@ -1660,7 +1700,7 @@
      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
      "pubDate": "Sat, 26 Dec 2026 21:18:28 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 60 # Comments: 13",
+     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 75 # Comments: 13",
      "source": "Hacker News",
      "zh": "Just 56 neurons drive buffer overflow detection in Qwen3-32B"
     },
@@ -1668,7 +1708,7 @@
      "title": "Embrace the suck",
      "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
      "pubDate": "Sat, 26 Dec 2026 21:16:53 +0000",
-     "summary": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780 Points: 35 # Comments: 19",
+     "summary": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780 Points: 45 # Comments: 37",
      "source": "Hacker News",
      "zh": "Embrace the suck"
     },
@@ -1676,7 +1716,7 @@
      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
      "link": "https://github.com/RavenscarAI/WholeChip",
      "pubDate": "Sat, 26 Dec 2026 21:03:07 +0000",
-     "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 7 # Comments: 1",
+     "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 10 # Comments: 2",
      "source": "Hacker News",
      "zh": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes"
     },
@@ -1692,7 +1732,7 @@
      "title": "UK Pirate Radio – Archive of British pirate radio stations",
      "link": "https://ukpirateradio.co.uk/",
      "pubDate": "Sat, 26 Dec 2026 20:44:20 +0000",
-     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 85 # Comments: 16",
+     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 94 # Comments: 19",
      "source": "Hacker News",
      "zh": "UK Pirate Radio – Archive of British pirate radio stations"
     },
@@ -1700,7 +1740,7 @@
      "title": "C/C++: Faster Than Light Compiler",
      "link": "https://rysana.com/ftlc",
      "pubDate": "Sat, 26 Dec 2026 20:23:20 +0000",
-     "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 53 # Comments: 36",
+     "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 55 # Comments: 42",
      "source": "Hacker News",
      "zh": "C/C++: Faster Than Light Compiler"
     },
@@ -2129,54 +2169,6 @@
    "total": 13,
    "items": [
     {
-     "title": "以军称打死哈马斯“约旦河西岸办公室”负责人",
-     "link": "https://finance.eastmoney.com/news/1351,202612273965152912.html",
-     "pubDate": "Sun, 27 Dec 2026 06:47:44 +0800",
-     "summary": "以色列国防军与国家安全总局（辛贝特）当地时间12月26日发表联合声明称，以军当天对加沙城地区实施空袭，打死巴勒斯坦伊斯兰抵抗运动（哈马斯）“约旦河西岸办公室”负责人沙基卜·阿维维。 以方称，阿维维曾担任该办公室安全机构负责人等职务，自2024年5月起担任设在加沙地带的“约旦河西岸办公室”负责人。 声明指称，阿维维参与实施和策划针对以色列平民及以军的袭击，负责哈马斯加沙军事部门与约旦河西岸之间的联络。 以方还称，阿维维近期持续策划袭击，并试图恢复哈马斯在加沙的军事能力，“系统性违反停火协议”，此次空袭旨在消除其构成的威胁。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "以军称打死哈马斯“约旦河西岸办公室”负责人"
-    },
-    {
-     "title": "以军称打死黎真主党武装总参谋长",
-     "link": "https://finance.eastmoney.com/news/1351,202612273965152539.html",
-     "pubDate": "Sun, 27 Dec 2026 06:45:07 +0800",
-     "summary": "以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "以军称打死黎真主党武装总参谋长"
-    },
-    {
-     "title": "从“搬得动”到“运得精” 我国快递年业务量首次突破2000亿件",
-     "link": "https://finance.eastmoney.com/news/1348,202612273965152249.html",
-     "pubDate": "Sun, 27 Dec 2026 06:32:22 +0800",
-     "summary": "今年，我国 快递 年业务量 首次突破2000亿件 ，这第2000亿件快件是一台从浙江杭州发往内蒙古乌兰察布的算力服务器。近日，记者前往杭州和乌兰察布，实地探访一件 快递 如何跨越近1700公里，一次签收如何连接起东部制造与西部算力。 12月23日上午9时许，内蒙古乌兰察布云智算中心一号基地， 快递 车门缓缓打开，叉车把一台算力服务器从快递车上叉出，这是今年我国 第2000亿件快递 。 这件快件12月21日从浙江杭州萧山区的一个工厂启程。算力服务器体积大、精度高、货值高，承运这票快件的快递公司为它量身定制包装，安排专车直送。这家快递公司对接浙北区高科技行业的负责人张功臣表示，这类货物运输的过程中",
-     "source": "东方财富股票",
-     "zh": "从“搬得动”到“运得精” 我国快递年业务量首次突破2000亿件"
-    },
-    {
-     "title": "丹麦国防部：将组建新巡逻部队加强格陵兰岛防务",
-     "link": "https://finance.eastmoney.com/news/1351,202612273965151771.html",
-     "pubDate": "Sun, 27 Dec 2026 06:29:25 +0800",
-     "summary": "丹麦国防部12月26日说，丹麦与其自治领地格陵兰岛达成协议，将组建一支新的巡逻部队，以加强格陵兰岛的防务和应急保障能力。 据丹麦国防部网站消息，这支巡逻部队将首先在格陵兰岛东部塔西拉克地区开展试点，主要承担侦查、报告、巡逻、搜救、维护主权以及基础设施维护和应急物资储备等任务。进行后续评估后，这支部队可能转为常设部队，其部署范围或将扩大至格陵兰岛其他地区。 丹麦国防大臣耶珀·布鲁斯表示，这支新部队将充分发挥当地人员熟悉地理环境和自然条件的优势，担当“耳目”，增强偏远地区的防务和应急保障能力。 美国总统特朗普2025年重返白宫以来，多次扬言要得到格陵兰岛。这导致美国与丹麦等欧洲国家关系进一步紧张。",
-     "source": "东方财富股票",
-     "zh": "丹麦国防部：将组建新巡逻部队加强格陵兰岛防务"
-    },
-    {
-     "title": "新法案推出后，分析称美国对华人工智能领先优势由约 6 个月扩大至 8 个月以上",
-     "link": "https://finance.eastmoney.com/news/1959,202612273965151662.html",
-     "pubDate": "Sun, 27 Dec 2026 06:24:44 +0800",
-     "summary": "在美国国会以压倒性优势通过据称是史上最严格的 人工智能 工具出口管制法案后，《 纽约时报 》采访的专家和分析人士指出，这项新措施预计将使美国在 人工智能 领域对中国的领先优势再扩大两个月以上。 此前，西方评估认为， Anthropic 、OpenAI、谷歌等美国最先进 人工智能 企业在尖端技术能力方面，目前领先中国人工智能模型约 6 个月。 《 纽约时报 》 综合 前国家安全官员及外部专家的分析认为，随着新出口管制措施出台，加之特朗普政府近期打击芯片流入中国，并封堵通过后门渠道获取高端芯片的途径，美国的领先优势预计至少还能延长2.5个月，即有望扩大至 8 个月以上。 美国参众两院本周早些时候先",
-     "source": "东方财富股票",
-     "zh": "新法案推出后，分析称美国对华人工智能领先优势由约 6 个月扩大至 8 个月以上"
-    },
-    {
-     "title": "价格直降1000元！工厂正满产赶单→",
-     "link": "https://finance.eastmoney.com/news/1348,202612273965150918.html",
-     "pubDate": "Sun, 27 Dec 2026 06:18:11 +0800",
-     "summary": "市场研究机构统计显示，全球每两副 AI眼镜 ，就有一副产自广东东莞。深圳门店自从11月的APEC会议之后外国客人进店比例超过50%， AI眼镜 销售环比增长约50%。显示类产品价格已下探到2000元以内，传统眼镜行业也在被AI改变，AI配镜仓一次检测可采集17项屈光数据。 机器人 会根据算法从几百幅镜框中挑出最适合配镜者脸型的产品。 AI眼镜 年底密集上新 海外客人扎堆门店体验 近期，AI眼镜赛道迎来密集上新，多家厂商接连发布新品。在广东深圳，不少数码产品门店的海外客人明显增多，AI眼镜正成为外国游客来华体验的热门品类。 在深圳市南山区的一家数码门店，一位外国游客戴上AI眼镜，听到的中文古诗瞬",
-     "source": "东方财富股票",
-     "zh": "价格直降1000元！工厂正满产赶单→"
-    },
-    {
      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
      "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
      "pubDate": "Sat, 26 Dec 2026 21:04:40 GMT",
@@ -2367,6 +2359,54 @@
      "summary": "12月25日，位于湖南郴州永兴县的“天下银楼”及景区相关资产在阿里资产平台第三次拍卖中以 2095.21万元底价成交 ，较二拍挂牌价下调约524万元，相当于整体评估价3273.76万元的约64%，折价约1178.55万元。 六折底价成交 这宗由湖南鑫达银业股份有限公司破产清算引出的文旅资产包，在经历两次流拍、 白银 价格较年初高位显著回落后，最终以“1人报名、1次出价”的方式完成处置。 本次成交价对应整体评估价约为0.64倍。资产包内含永兴县便江街道永兴大道256号一宗工业用地（约21860平方米，剩余使用年限约28.96年）、地上仿古建筑群、苗木、银楼 白银 、银楼佛像及雕塑，二拍时新增的1",
      "source": "东方财富资讯",
      "zh": "“天下银楼” 2095万卖了！五万两白银打造 六折底价成交"
+    },
+    {
+     "title": "茅台公布渠道新政，非标产品代售佣金最高档升至8%",
+     "link": "https://wallstreetcn.com/articles/3788976",
+     "pubDate": "Sat, 26 Dec 2026 18:50:00 +0800",
+     "summary": "贵州茅台正在完善非标产品代售模式的渠道激励机制。 12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。会上披露的代售方案显示，2027年茅台将实行超额累进佣金制度，基础销售额仍按5%计提佣金，“激励包”则分别按照6.5%、8%两档计提佣金。 代售产品范围也有所调整，包括陈年贵州茅台酒（15、30、50）、精品茅台酒及羊年生肖酒经典款。其中，陈年茅台30年、50年并未出现在今年3月公布的代售产品名单中。 此前，茅台已在12月中旬召开的六省区渠道商座谈会上明确，2027年将进一步优化代售激励机制，引入“赛马”机制，并配套实行超额累进佣金制度。 今年3月，茅台开始推动精品、生肖、陈年等多款非标",
+     "source": "华尔街见闻",
+     "zh": "茅台公布渠道新政，非标产品代售佣金最高档升至8%"
+    },
+    {
+     "title": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
+     "link": "https://wallstreetcn.com/articles/3788975",
+     "pubDate": "Sat, 26 Dec 2026 18:09:36 +0800",
+     "summary": "存储周期的裂痕正在扩大，NAND率先转弱，DRAM的韧性面临考验，硬盘（HDD）则有望走出不同行情。 据追风交易台消息，法国巴黎银行（BNP Paribas，下称“法巴”）在12月14日的报告中称，NAND疲软正蔓延至美国云客户。 其调研中最悲观的反馈显示，自2027年第一季度起的4至6个季度内，NAND平均售价（ASP）可能下跌60%至70%。 供应端已经出现反应。法巴指出，三星正以DRAM价格折扣换取客户采购NAND。这令其他供应商更难出货，可能使长期协议以外的NAND价格跌得更快、更深。 对投资者而言，美光和闪迪虽已较高点大幅回落，风险仍未解除。法巴对两者均给予“中性”评级，并更看好硬盘",
+     "source": "华尔街见闻",
+     "zh": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险"
+    },
+    {
+     "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
+     "link": "https://wallstreetcn.com/articles/3788972",
+     "pubDate": "Sat, 26 Dec 2026 17:18:29 +0800",
+     "summary": "AI投资热潮是美国经济韧性的关键支柱，也正成为最突出的下行风险。德意志银行认为，一旦AI资本开支显著降温，美国经济增速将逼近失速，美联储的政策路径可能由加息转向降息。 据追风交易台，德银首席美国经济学家Matthew Luzzetti团队在12月21日发布的报告中推演了一个“温和下行”情景： 2027年美国实际GDP增速向1%放缓，失业率较基准预测上升约0.5个百分点，核心PCE通胀回落至2%-2.25%。 利率影响尤为直接。德银测算，若上述情景成真，政策规则指向的利率水平将比基准情景低约100至150个基点。基准情景则是美联储在2027年初再加息两次后按兵不动。 市场已开始重新评估AI相关风",
+     "source": "华尔街见闻",
+     "zh": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！"
+    },
+    {
+     "title": "谁会先砍AI预算？美银调查：56%的基金经理押注半年内有巨头出手",
+     "link": "https://wallstreetcn.com/articles/3788970",
+     "pubDate": "Sat, 26 Dec 2026 15:49:29 +0800",
+     "summary": "华尔街对AI交易的态度正在出现分化：一边继续买入股票，一边押注支撑行情的巨额开支即将收缩，市场对风险的关注也从估值转向债务。 美国银行12月全球基金经理调查显示 ，56%的受访者预计，未来六个月内将有一家头部AI投资方宣布削减资本开支。仅14%希望企业增加开支，为2020年4月以来最低。与此同时，这些基金经理对股票更加乐观，现金水平降至3.5%以下。 科技巨头目前尚未放慢脚步。亚马逊、Alphabet、微软、Meta和甲骨文最新财季资本开支合计2396亿美元，同比增长91%。 对投资者而言，焦点正转向谁在为这轮建设融资。 在美银调查中，42%的受访者认为AI债务最有可能引发系统性信用事件，高于",
+     "source": "华尔街见闻",
+     "zh": "谁会先砍AI预算？美银调查：56%的基金经理押注半年内有巨头出手"
+    },
+    {
+     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Sat, 26 Dec 2026 14:37:34 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
+    },
+    {
+     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+     "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+     "pubDate": "Sat, 26 Dec 2026 06:00:01 GMT",
+     "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+     "source": "CNBC",
+     "zh": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027"
     }
    ]
   },
