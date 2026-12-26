@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 03:24:51",
+ "generated_at": "2026/12/27 03:47:41",
  "recent_days": 7,
  "industries": [
   {
@@ -434,14 +434,6 @@ window.INDUSTRY_DATA = {
      "zh": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal"
     },
     {
-     "title": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/1au-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 20:42:18 GMT",
-     "summary": "1AU Technologies of Austin, TX, USA — a directed energy company building semiconductor-based high-energy laser (HEL) and high-power microwave (HPM) systems — has secured multiple direct prime contracts with the US government designed to “advance national missile defense priorities and US Space Force",
-     "source": "Semiconductor Today",
-     "zh": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense"
-    },
-    {
      "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
      "link": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
      "pubDate": "Wed, 23 Dec 2026 16:04:32 +0000",
@@ -458,30 +450,6 @@ window.INDUSTRY_DATA = {
      "zh": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios"
     },
     {
-     "title": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/epc-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 14:46:13 GMT",
-     "summary": "Efficient Power Conversion Corp (EPC) of El Segundo, CA, USA — which makes enhancement-mode gallium nitride on silicon (eGaN) power field-effect transistors (FETs) and integrated circuits for power management applications — has started mass production of the EPC2375, a 100V eGaN FET that delivers wh",
-     "source": "Semiconductor Today",
-     "zh": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems"
-    },
-    {
-     "title": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/innoscience-infineon-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 14:34:56 GMT",
-     "summary": "China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers) has reported what it describes as two favorable developments in its German dispute over the gallium nitride (GaN) patent DE 10 2017 103 054 B4 of Infineon Technologies AG o",
-     "source": "Semiconductor Today",
-     "zh": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience"
-    },
-    {
-     "title": "Congress Is Sleepwalking Into War With China",
-     "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-     "pubDate": "Wed, 23 Dec 2026 14:03:11 GMT",
-     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
-     "source": "SemiAnalysis",
-     "zh": "Congress Is Sleepwalking Into War With China"
-    },
-    {
      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
@@ -490,12 +458,44 @@ window.INDUSTRY_DATA = {
      "zh": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production"
     },
     {
-     "title": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-wolfspeed-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 09:48:27 GMT",
-     "summary": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — says that the United States District Court for the District of Delaware stayed litigation between i",
-     "source": "Semiconductor Today",
-     "zh": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations"
+     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+     "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:51 +0000",
+     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning For Semiconductor Mask Synthesis"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
+     "source": "Semiconductor Engineering",
+     "zh": "Chip Industry Technical Paper Roundup: Dec. 23"
+    },
+    {
+     "title": "Blog Review: Dec. 23",
+     "link": "https://semiengineering.com/blog-review-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
+     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Blog Review: Dec. 23"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 In Review: Faster Design, Harder To Trust"
     }
    ]
   },
@@ -802,6 +802,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Don’t Count The US Wind Industry Out Yet",
+     "link": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
+     "pubDate": "Sat, 26 Dec 2026 19:20:01 +0000",
+     "summary": "Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in California have replaced 161 older turbines to generate far more wind power from far less land The post Don’t Count The US Wind Industry Out Yet appeared first on CleanTechnica .",
+     "source": "CleanTechnica",
+     "zh": "Don’t Count The US Wind Industry Out Yet"
+    },
+    {
      "title": "Super El Niño Could End “Climate Hushing” In The US",
      "link": "https://cleantechnica.com/2026/12/26/super-el-nino-could-end-climate-hushing-in-the-us/",
      "pubDate": "Sat, 26 Dec 2026 17:32:28 +0000",
@@ -880,14 +888,6 @@ window.INDUSTRY_DATA = {
      "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government’s plans for broader decarbonisation. However, several challenges could prevent Japan from reaching its green transition targets unless it doubl",
      "source": "OilPrice",
      "zh": "Japan’s Nuclear Comeback Is Running Out of Time"
-    },
-    {
-     "title": "Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells",
-     "link": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/",
-     "pubDate": "Thu, 24 Dec 2026 18:20:19 +0000",
-     "summary": "A new report from the Sabine Center at Columbia University underscores crucial gaps in \"orphan well\" regulation across the US. The post Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells appeared first on CleanTechnica .",
-     "source": "CleanTechnica",
-     "zh": "Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells"
     },
     {
      "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
@@ -1298,6 +1298,14 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
     },
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+    },
+    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1346,6 +1354,14 @@ window.INDUSTRY_DATA = {
      "zh": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
     },
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Humanity now has its first Fully Recoverable Rocket"
+    },
+    {
      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
      "pubDate": "Wed, 23 Dec 2026 17:00:09 +0000",
@@ -1368,6 +1384,14 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1408,6 +1432,14 @@ window.INDUSTRY_DATA = {
      "summary": "When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be facing a launch crunch. The post 2026 Wrapped: Launch Crunch appeared first on Payload .",
      "source": "Payload",
      "zh": "2026 Wrapped: Launch Crunch"
+    },
+    {
+     "title": "International Space Station down to one coolant loop after failure",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+     "pubDate": "Tue, 22 Dec 2026 05:26:53 +0000",
+     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.… The post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "International Space Station down to one coolant loop after failure"
     },
     {
      "title": "Arianespace launch of Metop-SGB1 delayed to January",
@@ -1669,23 +1701,15 @@ window.INDUSTRY_DATA = {
      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
      "pubDate": "Sat, 26 Dec 2026 17:35:31 +0000",
-     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 47 # Comments: 5",
+     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 67 # Comments: 19",
      "source": "Hacker News",
      "zh": "Proxmox VE flaw lets container console users run commands as root on the host"
-    },
-    {
-     "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
-     "link": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
-     "pubDate": "Sat, 26 Dec 2026 17:32:50 +0000",
-     "summary": "Article URL: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks Comments URL: https://news.ycombinator.com/item?id=51063915 Points: 33 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27"
     },
     {
      "title": "Ask HN: How are you hoping build a business in the AI era?",
      "link": "https://news.ycombinator.com/item?id=51063812",
      "pubDate": "Sat, 26 Dec 2026 17:23:59 +0000",
-     "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 28 # Comments: 22",
+     "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 43 # Comments: 39",
      "source": "Hacker News",
      "zh": "Ask HN: How are you hoping build a business in the AI era?"
     },
@@ -1693,7 +1717,7 @@ window.INDUSTRY_DATA = {
      "title": "Why doesn't the compiler do that?",
      "link": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
      "pubDate": "Sat, 26 Dec 2026 17:00:32 +0000",
-     "summary": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/ Comments URL: https://news.ycombinator.com/item?id=51063507 Points: 13 # Comments: 8",
+     "summary": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/ Comments URL: https://news.ycombinator.com/item?id=51063507 Points: 16 # Comments: 9",
      "source": "Hacker News",
      "zh": "Why doesn't the compiler do that?"
     },
@@ -1701,7 +1725,7 @@ window.INDUSTRY_DATA = {
      "title": "My blog does not have DNSSEC any more",
      "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
      "pubDate": "Sat, 26 Dec 2026 16:48:44 +0000",
-     "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 27 # Comments: 9",
+     "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 34 # Comments: 11",
      "source": "Hacker News",
      "zh": "My blog does not have DNSSEC any more"
     },
@@ -1712,6 +1736,14 @@ window.INDUSTRY_DATA = {
      "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just p",
      "source": "Hacker News",
      "zh": "Ask HN: What is with the whole stop reading code posts?"
+    },
+    {
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "pubDate": "Sat, 26 Dec 2026 16:19:19 +0000",
+     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 416 # Comments: 157",
+     "source": "Hacker News",
+     "zh": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
     },
     {
      "title": "慢慢地，强烈地",
@@ -1890,12 +1922,20 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
-     "title": "How Brick is supposed to help stop you from doomscrolling",
-     "link": "https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling/",
-     "pubDate": "Sat, 26 Dec 2026 19:15:00 +0000",
-     "summary": "For when those screen time apps just aren't cutting it.",
+     "title": "The risks of using old lithium-ion batteries you should know about",
+     "link": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks/",
+     "pubDate": "Sat, 26 Dec 2026 19:45:00 +0000",
+     "summary": "Batteries don't last forever.",
      "source": "Engadget",
-     "zh": "How Brick is supposed to help stop you from doomscrolling"
+     "zh": "The risks of using old lithium-ion batteries you should know about"
+    },
+    {
+     "title": "Your Roku got some nifty new features in October 2026",
+     "link": "https://www.engadget.com/2352662/roku-new-features-october-2026/",
+     "pubDate": "Sat, 26 Dec 2026 19:30:00 +0000",
+     "summary": "The update started rolling out widely this fall.",
+     "source": "Engadget",
+     "zh": "Your Roku got some nifty new features in October 2026"
     },
     {
      "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
@@ -1904,6 +1944,14 @@ window.INDUSTRY_DATA = {
      "summary": "Safari is a solid browser, but alternatives offer better extension support, more AI features and other advantages.",
      "source": "Engadget",
      "zh": "5 Safari alternatives for those looking to ditch Apple's web browser"
+    },
+    {
+     "title": "How Brick is supposed to help stop you from doomscrolling",
+     "link": "https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling/",
+     "pubDate": "Sat, 26 Dec 2026 19:15:00 +0000",
+     "summary": "For when those screen time apps just aren't cutting it.",
+     "source": "Engadget",
+     "zh": "How Brick is supposed to help stop you from doomscrolling"
     },
     {
      "title": "What is Samsung's One UI Home app and do you need it?",
@@ -1928,22 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Samsung includes a good number of features that'll help make your phone more secure.",
      "source": "Engadget",
      "zh": "The One UI 9 security settings you may want to have on"
-    },
-    {
-     "title": "Why doesn't SpaceX's Starship rocket have landing legs?",
-     "link": "https://www.engadget.com/2352646/why-spacex-starship-no-landing-legs/",
-     "pubDate": "Sat, 26 Dec 2026 18:30:00 +0000",
-     "summary": "How do you 'catch' a spaceship? And how do you do it consistently?",
-     "source": "Engadget",
-     "zh": "Why doesn't SpaceX's Starship rocket have landing legs?"
-    },
-    {
-     "title": "6 apps we wish we could use with Android Auto",
-     "link": "https://www.engadget.com/2354311/apps-we-want-on-android-auto/",
-     "pubDate": "Sat, 26 Dec 2026 18:15:00 +0000",
-     "summary": "Many app categories work on Android Auto, but we'd love to see support for other apps to make their important information easily accessible.",
-     "source": "Engadget",
-     "zh": "6 apps we wish we could use with Android Auto"
     },
     {
      "title": "Samsung Galaxy A58 bags one more certification",
@@ -2138,6 +2170,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 19:30:00 GMT",
+     "summary": "“Her employer does not offer any retirement plan.”",
+     "source": "MarketWatch",
+     "zh": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
+    },
+    {
+     "title": "Gold to bounce back in 2027 after record selloff: FT survey",
+     "link": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 26 Dec 2026 14:25:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Gold to bounce back in 2027 after record selloff: FT survey"
+    },
+    {
      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
      "pubDate": "Sat, 26 Dec 2026 19:15:00 GMT",
@@ -2192,14 +2240,6 @@ window.INDUSTRY_DATA = {
      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
      "source": "MarketWatch",
      "zh": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?"
-    },
-    {
-     "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-     "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-     "pubDate": "Sat, 26 Dec 2026 18:12:00 GMT",
-     "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-     "source": "MarketWatch",
-     "zh": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?"
     },
     {
      "title": "从货车司机到AI创业者 初中毕业的他为何能逆袭？",
@@ -2306,14 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "Notable healthcare headlines for the week: UnitedHealth, Amgen and Novartis in focus"
     },
     {
-     "title": "Trump: Ukraine will soon receive U.S. air defense interceptors",
-     "link": "https://seekingalpha.com/news/4686744-trump-ukraine-will-soon-get-us-air-defense-interceptors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 26 Dec 2026 09:03:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump: Ukraine will soon receive U.S. air defense interceptors"
-    },
-    {
      "title": "Global real house prices suffer longest losing streak since 2008",
      "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
      "pubDate": "Sat, 26 Dec 2026 14:00:09 GMT",
@@ -2410,20 +2442,20 @@ window.INDUSTRY_DATA = {
      "zh": "What does 'coelacanth' mean?"
     },
     {
-     "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
-     "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
-     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-     "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
-     "source": "Live Science",
-     "zh": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart"
-    },
-    {
      "title": "5 things you need to know before buying a smart telescope",
      "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
      "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
      "source": "Live Science",
      "zh": "5 things you need to know before buying a smart telescope"
+    },
+    {
+     "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
+     "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
+     "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+     "summary": "2026 was one of the best years for space in human history, from Artemis II to the launch of the Nancy Grace Roman telescope. Relive the biggest discoveries with our top 10 space photos of the year.",
+     "source": "Live Science",
+     "zh": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart"
     },
     {
      "title": "'The research positions I would have sought were not even on the table': How being locked out of the most prestigious science jobs led one woman to the top of a US spy agency",
