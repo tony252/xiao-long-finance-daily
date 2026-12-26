@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 09:32:45",
+ "generated_at": "2026/12/26 09:38:38",
  "recent_days": 7,
  "industries": [
   {
@@ -1690,6 +1690,14 @@ window.INDUSTRY_DATA = {
      "zh": "Edge AI Daily 早报（12月26日）"
     },
     {
+     "title": "Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄",
+     "link": "https://www.ithome.com/1/047/791.htm",
+     "pubDate": "Sat, 26 Dec 2026 01:15:53 GMT",
+     "summary": "IT之家 12 月 26 日消息，VTuber 女团 Hololive 母公司 COVER 于 12 月 23 日发布公告，披露公司业务使用的云服务 Notion 所提供的 AI 功能“Notion AI”发生数据安全事件。由于其外包服务商遭到第三方未经授权访问，部分通过 Notion AI 处理的业务数据可能已经泄露。 根据 COVER 公告，公司调查了 2026 年 10 月 5 日至 10 月 24 日期间处理的相关业务数据，确认此次事件涉及 784 条个人信息记录， 其中包括 772 条公司关联人员及交易对象的信息，以及 12 条客户信息。受影响的信息因对象不同而有所区别，可能包含姓名",
+     "source": "IT之家",
+     "zh": "Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄"
+    },
+    {
      "title": "郑南雁强推去前台，开元名都先翻车",
      "link": "https://www.huxiu.com/article/4917143.html?f=rss",
      "pubDate": "Sat, 26 Dec 2026 09:15:12 +0800",
@@ -1704,6 +1712,14 @@ window.INDUSTRY_DATA = {
      "summary": "Angelina Chapin / The Cut : Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates &nbsp; &mdash;&nbsp; Not so long ago, anyone with an iPhone and a personality could rack up a decent social-medi",
      "source": "Techmeme",
      "zh": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)"
+    },
+    {
+     "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
+     "link": "https://www.ithome.com/1/047/790.htm",
+     "pubDate": "Sat, 26 Dec 2026 01:14:31 GMT",
+     "summary": "IT之家 12 月 26 日消息，日本智库日本损保综研（SOMPO Institute Plus）昨日（12 月 25 日）发布报告，指出人形机器人正依托各国既有产业基础加速形成产业，数据飞轮能否转得更快更大，将成为各方共同的竞争焦点。 报告指出中国凭借制造业集群和政策推动已抢占先机。据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。 在供应链方面，报告称在“造机器人身体”环节，中国已形成强大的资源优势，电机、传感器、电池、电子元器件和减速器相关的企业众多。 用途上，研究教育、演出展示和公营数据采集设施的占比，从 ",
+     "source": "IT之家",
+     "zh": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品"
     },
     {
      "title": "A股三大指数“集体低开”，资本市场正面临AI考验",
@@ -1754,6 +1770,14 @@ window.INDUSTRY_DATA = {
      "zh": "支付环节疑遭网络攻击，法国政府紧急暂停罚款在线缴纳服务"
     },
     {
+     "title": "Dolphin Progress Release 2612",
+     "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+     "pubDate": "Sat, 26 Dec 2026 00:37:41 +0000",
+     "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 6 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Dolphin Progress Release 2612"
+    },
+    {
      "title": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%",
      "link": "https://www.ithome.com/1/047/785.htm",
      "pubDate": "Sat, 26 Dec 2026 00:31:07 GMT",
@@ -1762,28 +1786,12 @@ window.INDUSTRY_DATA = {
      "zh": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%"
     },
     {
-     "title": "VGN 周听 Turbo 头戴式耳机发售：53mm 动圈、2000mAh 电池，配三合一 RGB 底座，399 元",
-     "link": "https://www.ithome.com/1/047/784.htm",
-     "pubDate": "Sat, 26 Dec 2026 00:27:10 GMT",
-     "summary": "IT之家 12 月 26 日消息，VGN 旗下周听 Turbo 头戴式耳机现已在京东发售，该机采用 53mm 动圈单元，配备 2000mAh 电池， 定价为 399 元 。 京东 VGN 周听 Turbo 头戴式耳机 399 元 直达链接 该耳机提供黑金、粉色、白色三种配色可选，机身表面采用激光点阵纹工艺，整体重量约为 320g。耳机配备激光点阵纹 U 型减震头梁与加刻度减重支臂，耳罩部分选用高弹亲肤材料。 该耳机提供集充电、接口拓展与支架功能于一体的三合一 RGB 底座，底座具备 1 个 USB-A 输入接口、2 个 USB-A 输出接口及 1 个 USB-C 输出接口。 该耳机内置 53m",
-     "source": "IT之家",
-     "zh": "VGN 周听 Turbo 头戴式耳机发售：53mm 动圈、2000mAh 电池，配三合一 RGB 底座，399 元"
-    },
-    {
      "title": "Bash is the only tool a coding agent needs",
      "link": "https://ytimesy.com/blog/bash-only",
      "pubDate": "Sat, 26 Dec 2026 00:25:10 +0000",
-     "summary": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 10 # Comments: 9",
+     "summary": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 26 # Comments: 20",
      "source": "Hacker News",
      "zh": "Bash is the only tool a coding agent needs"
-    },
-    {
-     "title": "瓦尔基里 VK M7 PRO 鼠标发售：机械微动-TMR 传感器双触发、PAW3955 传感器，389 元",
-     "link": "https://www.ithome.com/1/047/783.htm",
-     "pubDate": "Sat, 26 Dec 2026 00:23:47 GMT",
-     "summary": "IT之家 12 月 26 日消息，瓦尔基里 (Valkyrie) 旗下 VK M7 PRO 鼠标将于今天 20 点正式发售，可选洛基 / 梅林 / 迷雾 / 德古拉 / 赵芸 5 款外观，首发到手价均为 389 元。 京东 瓦尔基里（VALKYRIE）VK M7 PRO 鼠标 389 元 直达链接 这一款式的主按键支持环诺单刀双掷 (SPDT) 机械微动、隧道磁阻 (TMR) 传感器两种触发方式，其中后者支持 10 档行程可调。 VK M7 PRO 采用复合碳纤维材质，模具两侧收腰，中部平缓饱满，面向抓握与趴握姿势；三维 125×64.5×42 (mm)，质量 60±3g。 其基于 Nordi",
-     "source": "IT之家",
-     "zh": "瓦尔基里 VK M7 PRO 鼠标发售：机械微动-TMR 传感器双触发、PAW3955 传感器，389 元"
     },
     {
      "title": "A look back at the European unicorns of 2026",
@@ -1797,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Evil Attractor States in LLMs",
      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
      "pubDate": "Fri, 25 Dec 2026 23:17:07 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 25 # Comments: 4",
+     "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 36 # Comments: 9",
      "source": "Hacker News",
      "zh": "Evil Attractor States in LLMs"
     },
@@ -1829,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "150 Years of the Telephone",
      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
      "pubDate": "Fri, 25 Dec 2026 22:34:07 +0000",
-     "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 44 # Comments: 11",
+     "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 46 # Comments: 11",
      "source": "Hacker News",
      "zh": "150 Years of the Telephone"
     },
@@ -1845,17 +1853,9 @@ window.INDUSTRY_DATA = {
      "title": "Recreation of the EIM-1 wedding alignment incident",
      "link": "https://heartofthelake.art/",
      "pubDate": "Fri, 25 Dec 2026 20:44:57 +0000",
-     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 39 # Comments: 34",
+     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 42 # Comments: 36",
      "source": "Hacker News",
      "zh": "Recreation of the EIM-1 wedding alignment incident"
-    },
-    {
-     "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-     "link": "https://github.com/daedlock/hyperbox",
-     "pubDate": "Fri, 25 Dec 2026 20:26:59 +0000",
-     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 108 # Comments: 49",
-     "source": "Hacker News",
-     "zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
     },
     {
      "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
@@ -2170,44 +2170,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "凯大催化两年内再遭证监会立案 存重大违法强制退市风险",
+     "link": "https://finance.eastmoney.com/news/11215,202612263964899914.html",
+     "pubDate": "Sat, 26 Dec 2026 09:25:59 +0800",
+     "summary": "中经记者孙汝祥夏欣北京报道 凯大催化 （920974.BJ）2026年12月25日公告，当日收到中国证监会出具的《立案告知书》。因公司涉嫌信息披露违法违规等，中国证监会决定对公司立案。若后续经中国证监会行政处罚认定的事实，触及 重大违法强制退市 情形，公司股票将被实施 重大违法强制退市 。 公司同日公告，中国证监会决定冻结公司两个 银行 账户内的资金及孳息，冻结金额合计 1671.78万元 ，冻结期限为6个月。 值得一提的是， 凯大催化 曾于 2025年3月21日 收到证监会下发的《立案告知书》，案由也是因为公司涉嫌信息披露违法违规。 截至目前，两次立案都在调查之中。 2024年5月、8月，浙",
+     "source": "东方财富股票",
+     "zh": "凯大催化两年内再遭证监会立案 存重大违法强制退市风险"
+    },
+    {
+     "title": "金价或创下2013年以来最大年度跌幅",
+     "link": "https://finance.eastmoney.com/news/11253,202612263964900370.html",
+     "pubDate": "Sat, 26 Dec 2026 09:25:00 +0800",
+     "summary": "据央视财经报道，今年以来国际金价累计下跌超过16%。如果这一跌势延续，金价今年可能创下2013年以来最大年度跌幅。 世界 黄金 协会的判断是：如果利率持续处于较高水平，且美元进一步走强，金价可能较11月均价下跌10%至15%。反之，如果经济状况恶化，债券收益率下降，且金融市场不确定性加剧，则可能推动金价反弹10%至20%。 投行 高盛 的最新预测是，到2027年底，金价将达到4650美元/盎司。而瑞银本月的预测则更为乐观，预计到2027年底，金价将达到5000美元/盎司。 摩根大通 和荷兰ING则预计在每盎司4500美元左右。不过，各类下行压力情景同样不能忽视。 总的来看，影响明年金价走势的核",
+     "source": "东方财富股票",
+     "zh": "金价或创下2013年以来最大年度跌幅"
+    },
+    {
+     "title": "桂浩明：美元指数持续走高 2027年美联储会不会降息？",
+     "link": "https://finance.eastmoney.com/news/1371,202612263964900153.html",
+     "pubDate": "Sat, 26 Dec 2026 09:24:58 +0800",
+     "summary": "2026年12月初，美联储不出意料地宣布了当年的第二次加息。在此之前的9月份，美联储宣布加息，这也是美联储新任主席就职后，首次作出调整利率的决议。在这之后的又一次美联储议息会议上，尽管没有实施进一步的加息动作，但从各位委员的发言中可以看出，大家都对通胀高度警觉，鉴于对未来几个月通胀仍然居高不下的担忧，因此，这次会议向市场传递的信号是，在年内最后一次美联储例会上，将会作出加息的决议。另外，不少分析人士还认为，根据物价走势以及政策的惯性特征，明年初美联储仍然可能加息。也就是说，在半年不到的时间内，美联储将会加息三次，联邦基准利率累计将上调75个基点。 客观而言，自美联储作出加息决定以来，国际金融市",
+     "source": "东方财富股票",
+     "zh": "桂浩明：美元指数持续走高 2027年美联储会不会降息？"
+    },
+    {
      "title": "“神州系”地震！创始人突然辞职 前妻持股比例反超 神州控股管理层“换血”",
      "link": "https://stock.eastmoney.com/news/11215,202612263964897812.html",
      "pubDate": "Sat, 26 Dec 2026 09:24:49 +0800",
-     "summary": "本文来源 ：时代财经作者：周立 一纸人事变动公告，董事会核心席位在一夜之间完成换血。 12月24日， 神州控股 （00861.HK）发布公告称， 创始人郭为辞去执行董事、董事会主席、首席执行官及提名委员会主席等职务 ，仅保留“荣誉主席”头衔，不再担任公司董事及高管。 同时公司管理层同步完成换班， 神州控股 称，该变动旨在为集团的业务及未来发展引入新观点，并提到各辞任董事均已确认，与董事会并无意见分歧。 根据官网， 神州控股 成立于2000年，公司着力构建以算力、数据、算法、应用及定制化解决方案为核心的AI全栈服务能力，加速推动前沿技术向高价值商业场景转化。神州控股是以郭为为核心的“神州系”版图",
+     "summary": "一纸人事变动公告，董事会核心席位在一夜之间完成换血。 12月24日， 神州控股 （00861.HK）发布公告称， 创始人郭为辞去执行董事、董事会主席、首席执行官及提名委员会主席等职务 ，仅保留“荣誉主席”头衔，不再担任公司董事及高管。 同时公司管理层同步完成换班， 神州控股 称，该变动旨在为集团的业务及未来发展引入新观点，并提到各辞任董事均已确认，与董事会并无意见分歧。 根据官网， 神州控股 成立于2000年，公司着力构建以算力、数据、算法、应用及定制化解决方案为核心的AI全栈服务能力，加速推动前沿技术向高价值商业场景转化。神州控股是以郭为为核心的“神州系”版图的起点，但伴随着郭为辞职、持股比",
      "source": "东方财富股票",
      "zh": "“神州系”地震！创始人突然辞职 前妻持股比例反超 神州控股管理层“换血”"
     },
     {
-     "title": "股价两日跌去12% 英矽智能为何停用大模型Claude？",
-     "link": "https://stock.eastmoney.com/news/11215,202612263964899168.html",
-     "pubDate": "Sat, 26 Dec 2026 09:20:46 +0800",
-     "summary": "一纸停用声明，撕开了大模型科技巨头与垂直AI（ 人工智能 ）制药企业之间的竞合裂隙。 日前，港股AI制药企业 英矽智能 （HK03696，股价：27.4港元）创始人兼联合首席执行官亚历克斯·扎沃洛科夫（Alex Zhavoronkov）在社交媒体发文称，按照公司政策， 英矽智能 正在 彻底停用 Anthropic 旗下的大模型Claude 。他同时透露，就在不久前， Anthropic 还曾探讨过收购或入股 英矽智能 的可能性，如今双方却已成为竞争对手。 二级市场上，12月23日、24日两个交易日，英矽智能股价 累计下跌12.07% 。 近年来，以DeepMind、OpenAI、 Anthro",
+     "title": "AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类",
+     "link": "https://finance.eastmoney.com/news/1354,202612263964900233.html",
+     "pubDate": "Sat, 26 Dec 2026 09:22:00 +0800",
+     "summary": "财联社12月26日讯（编辑卞纯） 特斯拉 和 SpaceX 首席执行官埃隆·马斯克日前表示， 数字超级智能可能在2027年超越几乎所有人类，甚至可能超越所有人，并在所有方面都实现超越 。这再次引发了关于AI能力发展速度以及人类能否继续掌控日益强大的AI系统的争论。 “到2027年，数字超级智能将在所有方面超越几乎所有（也许所有）人类，”马斯克在X上发文称。 马斯克还分享了12月19日的一则帖子，该帖子引用了麻省理工物理学家Max Tegmark的话。Tegmark表示，他在AI公司内部人士交流时了解到，这些人认为， 人类最早可能在2027年就开始失去对日益先进的AI系统的控制 。 “我交流过的",
      "source": "东方财富股票",
-     "zh": "股价两日跌去12% 英矽智能为何停用大模型Claude？"
+     "zh": "AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类"
     },
     {
-     "title": "北京：支持科创板“1+6”、创业板改革、再融资改革等政策在京落地见效",
-     "link": "https://stock.eastmoney.com/news/11134,202612263964898933.html",
-     "pubDate": "Sat, 26 Dec 2026 09:14:00 +0800",
-     "summary": "中共北京市委金融委员会近日印发《北京市“十五五”时期金融业发展规划》，其中提出，支持科创板“1+6”、创业板改革、再融资改革等政策在京落地见效。优化企业上市服务工作机制，深入实施“钻石工程”“育英计划”“千帆百舸”等企业挂牌上市专项培育行动。搭建资源对接平台，支持上市公司通过再融资、并购重组向新质生产力方向转型升级，引导鼓励链主企业与股权投资机构设立并购基金,推动并购基金对政府投资基金被投企业接续支持，用好并购重组与发展服务平台。推动上市公司优化分红回购、 股权激励 和员工持股等制度安排。 （文章来源：人民财讯）",
+     "title": "蔚来李斌谈折叠方向盘：折叠起来干嘛？但早年蔚来也探索过该方向",
+     "link": "https://finance.eastmoney.com/news/1535,202612263964899842.html",
+     "pubDate": "Sat, 26 Dec 2026 09:21:00 +0800",
+     "summary": "近日， 蔚来 创始人、董事长、CEO 李斌在 NIO Day 2026 会后的媒体沟通会上谈及折叠方向盘。李斌直言：“折叠起来干嘛？” 李斌强调，没有评价友商的意思，不要制造对立，只是从用户收益和创新收益角度去思考问题。“我只是说我们的一个思考方式，我们要回答用户的这种收益，创新的用户收益，到底是不是一个高频的、高感知的、高价值的用户需求。” 李斌进一步表示，现在他在公司特别反对发布会很 fancy，用户平时也不用，钱还花了很多的功能，这就是叫用户体验收益、用户价值收益非常低的发布会表演型产品功能。 不过， 蔚来 早年发布的概念车EVE，也探索过可以收起方向盘的座舱设计。 蔚来 自己手里现在就",
      "source": "东方财富股票",
-     "zh": "北京：支持科创板“1+6”、创业板改革、再融资改革等政策在京落地见效"
-    },
-    {
-     "title": "经济日报：网约车合规改革贵在多方平衡",
-     "link": "https://finance.eastmoney.com/news/1355,202612263964899236.html",
-     "pubDate": "Sat, 26 Dec 2026 09:13:14 +0800",
-     "summary": "最近，在上海能不能顺利打到车，成为热议话题。 起因是新实施的《上海市出租 汽车 条例》，将巡游出租车、 网约车 、聚合平台纳入同一法规框架，包括对巡游出租车和 网约车 实行 统一总量调控 ，并明确 网约车 司机和车辆必须分别取得从业资格证和运输证，平台也须核验人车资质。 从媒体报道来看，这项新规落地之后，上海的司机师傅们反馈生意变好了、收入增加了；乘客则普遍反映打车难度大了很多，部分地区出现了排长队打车的情况，甚至还要临时加价，打车所付出的时间和费用成本明显上升。 出租 汽车 向来是一个受到较为严格监管的行业，涉及公共交通秩序、乘客人身安全、从业者权益等诸多问题。随着网约车在城市交通体系中扮演",
-     "source": "东方财富股票",
-     "zh": "经济日报：网约车合规改革贵在多方平衡"
-    },
-    {
-     "title": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术",
-     "link": "https://finance.eastmoney.com/news/1352,202612263964898765.html",
-     "pubDate": "Sat, 26 Dec 2026 09:12:00 +0800",
-     "summary": "中共北京市委金融委员会近日印发《北京市“十五五”时期金融业发展规划》，其中提出，系统推进金融机构数智化转型，鼓励在金融领域稳妥安全应用 人工智能 、 区块链 等数字技术，探索量子技术在金融领域的适用场景，支持全栈式 信创 解决方案在金融领域开放应用场景。稳步推进 数字人 民币应用。开展数字金融创新和项目孵化，助力 数字经济 核心产业发展和产业数字化转型。深化金融科技创新监管工具运用，推进资本市场金融科技创新试点和“ 数据要素 ×资本市场”专项试点。做优做强国家级金融科技示范区。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术"
+     "zh": "蔚来李斌谈折叠方向盘：折叠起来干嘛？但早年蔚来也探索过该方向"
     },
     {
      "title": "黄金高点回撤34%、创十三年最惨！但华尔街依然看好：2027年或重返5000美元",
@@ -2218,12 +2226,12 @@ window.INDUSTRY_DATA = {
      "zh": "黄金高点回撤34%、创十三年最惨！但华尔街依然看好：2027年或重返5000美元"
     },
     {
-     "title": "北京：推动北交所、新三板一体化改革发展，建强服务创新型中小企业主阵地",
-     "link": "https://stock.eastmoney.com/news/11376,202612263964897755.html",
-     "pubDate": "Sat, 26 Dec 2026 09:11:00 +0800",
-     "summary": "中共北京市委金融委员会近日印发《北京市“十五五”时期金融业发展规划》，其中提出，加强北京股权交易中心与新三板、新三板与北京证券交易所的衔接。推动北京证券交易所、新三板一体化改革发展，建强服务创新型中小企业主阵地。支持北京股权交易中心深化认股权 综合 服务试点平台、权益登记平台、“ 专精特新 ”专板建设，打造具有影响力基金份额转让平台。健全投融资相协调的资本市场功能，吸引中长期资金入市，促进创业投资高质量发展。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "北京：推动北交所、新三板一体化改革发展，建强服务创新型中小企业主阵地"
+     "title": "上百万人信息或泄露！多国接连遭遇网络攻击 日韩政府网站被入侵",
+     "link": "https://finance.eastmoney.com/news/11158,202612263964897633.html",
+     "pubDate": "Sat, 26 Dec 2026 09:08:09 +0800",
+     "summary": "多国政府部门、金融机构及大型企业接连遭遇网络攻击，部分公共服务和企业正常经营受到影响。 12月25日，日韩两国同日披露政务系统遭非法访问的初步调查结果，涉及上百万人的个人信息安全。 日本数字厅披露，两套政务系统遭非法访问， 约30万人的个人信息可能外泄 ，其中涉及约1.1万人的 银行 账号。另据外媒报道，韩国关税厅称，旅客携带物品海关申报网站遭入侵， 约86万人的个人信息可能泄露 。 此前，韩国多个出入境服务网站也接连遭到攻击，已有签证申请人收到个人信息泄露通知。 签证申请人收到信息泄露通知，涉及护照资料页、紧急联系人等 网友胡先生告诉澎湃新闻记者，其收到一封落款为韩国法务部首尔出入境管理局的",
+     "source": "东方财富资讯",
+     "zh": "上百万人信息或泄露！多国接连遭遇网络攻击 日韩政府网站被入侵"
     },
     {
      "title": "北京印发“十五五”金融业发展规划 部署8方面30项任务",
@@ -2272,14 +2280,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月15日，伯克希尔·哈撒韦收到 可口可乐 派发的2.12亿美元现金股息。仅这一季，伯克希尔拿到的钱就接近1994年全年的三倍。 这是 可口可乐 今年最后一次派息。据报道，伯克希尔今年从 可口可乐 获得的现金股息合计 8.48亿美元 ，平均每天约232万美元。 当年，沃伦·巴菲特执掌的伯克希尔买下这批股票，总共花了约 13亿美元 。 从一年7500万美元到一季2.12亿美元 1988年，伯克希尔大举买入可口可乐股票。巴菲特在当年的致股东信中写道，对于那些业务出色、管理层优秀的企业，“我们最喜欢的持有期限是永远”。 巴菲特在2022年致股东信中回顾道，伯克希尔用了七年时间，到1994年8月才完",
      "source": "东方财富资讯",
      "zh": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元"
-    },
-    {
-     "title": "直播忘关送礼功能 网友集体“许愿”！雷军：十年内不造摩托车 暂无造火箭计划",
-     "link": "https://finance.eastmoney.com/news/11262,202612263964795080.html",
-     "pubDate": "Sat, 26 Dec 2026 07:42:00 +0800",
-     "summary": "雷军的哈尔滨之行引发网友关注。 12月25日，小米集团创始人、董事长兼CEO雷军在哈尔滨开启直播，乘坐小米澎程N70 Max前往黑河小米冬测基地，挑战极寒环境下的高速长途续航。 @雷军 微博 值得注意的是，直播显示，雷军这次是带病上阵，他在直播过程中称自己已经感冒十多天了。期间，他一直拿纸巾擤鼻涕，引发了网友的集体“怜爱”。 直播中，雷军介绍，测试全程预计超过600公里，车辆以燃油优先模式行驶， 空调 设定26℃并开启座椅加热，预计平均时速在100公里以上。车内外接近50℃的温差，也成为直播间网友讨论的焦点。 @雷军 微博 不过，相比续航数据，这次直播的娱乐气息似乎更为浓烈，直播间的弹幕化身“",
-     "source": "东方财富资讯",
-     "zh": "直播忘关送礼功能 网友集体“许愿”！雷军：十年内不造摩托车 暂无造火箭计划"
     },
     {
      "title": "Finland says downed object was probably a Russian cruise missile",
