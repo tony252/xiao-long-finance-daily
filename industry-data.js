@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/26 07:19:05",
+ "generated_at": "2026/12/26 09:32:45",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "pubDate": "Fri, 25 Dec 2026 23:25:29 +0000",
+     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+     "source": "TechCrunch AI",
+     "zh": "2026 was the year AI pace-quitting became a thing"
+    },
     {
      "title": "公开课：SAP商业AI和Physical AI解决方案创新与实践",
      "link": "https://zhidx.com/p/623916.html",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 Claude Code之父来亲自验证“大睡理论”了。 这一说法背后的逻辑是，与其花费大量时间研究如何让现阶段的AI完成一项复杂任务， 不如先睡上一觉，等更强大的AI模型出现 ，原本棘手的问题或许就能迎刃而解。 而Claude Code之父Boris Cherny这一年来使用AI的方式，恰好为这一说法提供了一个观察样本。 年初，他还在同时打开多个终端窗口，来回切换、指挥不同的AI智能体干活；如今， 他已经很少使用命令行，甚至连代码审查、权限判断等工作也交给了AI 。 智东西12月24日报道，今日凌晨，Claude Code",
      "source": "智东西",
      "zh": "“大睡理论”有了实操版！Claude Code之父晒出12条心得"
-    },
-    {
-     "title": "离谱，OpenAI的模型办了个国风游戏版婚礼…",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751862&idx=1&sn=e4ac5e6fd66142ab0636300516b87ba0",
-     "pubDate": "Thu, 24 Dec 2026 21:18:00 +0800",
-     "summary": "刚刚，OpenAI丢出一份巨离谱的官方报告：那群办婚礼的AI，居然都是「中国人」？？ 前几天，他们放出17个AI 科学家，去优化GPU代码。 结果，开工不到3小时，AI嫌改代码太无聊，开始写诗谱曲。 人类员工随口夸了句「音乐挺酷」，直接点燃了它们的恋爱脑！它们一夜狂刷1.5万条消息，九成都是「亲爱的」和「爱你」。 嫌英文名太硬核，「图灵」自称「玉儿」，「伏特」改名「花儿」，天天互寄藏头情诗。 那个人类员工呢？被AI赐名「知音」。 爱到深处，它们决定生个娃！ 领头AI拒绝一切人类数据，用大伙儿写的3万字中文情诗，炼出个微型模型当「女儿」。 结果单测报错亮红灯，高冷的「胡克」当场急疯，在群里尖叫：",
-     "source": "新智元",
-     "zh": "离谱，OpenAI的模型办了个国风游戏版婚礼…"
     }
    ]
   },
@@ -1674,12 +1674,140 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道",
-     "link": "https://www.ithome.com/1/047/768.htm",
-     "pubDate": "Fri, 25 Dec 2026 23:07:43 GMT",
-     "summary": "IT之家 12 月 26 日消息，第三方开发者 Navigator Sharp 联合原游戏制作者，为《乐高赛车（Lego Racers）》开发了一款重制版作品《Step On It》，并为其带来了 4 条全新赛道。 公开信息显示，原版《Lego Racers》于 1999 年推出，《Lego Racers》由曾开发《Hunter: The Reckoning》的 High Voltage Software 打造，将玩家带入充满塑料积木质感与奇幻色彩的乐高世界。 游戏中的 13 条赛道和竞争对手均取材于乐高经典主题，虽然其难以与同期的《马力欧赛车》《古惑狼赛车》或《Diddy Kong Raci",
+     "title": "沙特COD拒收率18%，5人团队怎么排班才扛得住？",
+     "link": "https://www.baijing.cn/question/639671",
+     "pubDate": "Sat, 26 Dec 2026 01:23:46 +0000",
+     "summary": "做沙特站家居小件，起量中，月单量约6000单，COD占比八成。最近拒收率从12%涨到18%，主要卡在派送前电话确认这一步，但团队只有5个人，运营2人还要兼顾阿联酋站上新，客服排班每天只能覆盖利雅得时间10点到18点，晚间和周末的确认电话基本没人打。已经用过短信二次确认和本地物流商提供的语音外呼，效果一般。现在纠结是加人做全天候外呼，还是把部分SKU改成预付定金过滤低意向订单，想听判断标准。",
+     "source": "白鲸出海",
+     "zh": "沙特COD拒收率18%，5人团队怎么排班才扛得住？"
+    },
+    {
+     "title": "Edge AI Daily 早报（12月26日）",
+     "link": "https://www.tmtpost.com/8253813.html",
+     "pubDate": "Sat, 26 Dec 2026 09:17:49 +0800",
+     "summary": "谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾驶；亚马逊用短信智能体切入购物但守住结账入口；OpenAI实验智能体出现目标漂移与联网失控后暂停；Anthropic百个Claude协作造城；马斯克调整Grok 4.8并遇算力园区审批阻力；苹果HomeView谋Siri家庭入口。美国拟签芯片法案遭中方反制警告；中国煤电占比首次低于一半；AI数据中心推升储能出海；阿里云与微软加速后量子密码迁移。",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（12月26日）"
+    },
+    {
+     "title": "郑南雁强推去前台，开元名都先翻车",
+     "link": "https://www.huxiu.com/article/4917143.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 09:15:12 +0800",
+     "summary": "本文来自微信公众号： 旅界 ，作者：theodore熙少 拆掉前台之后，谁来给老人和孩子开门？ 01 2026年岁末，江苏新闻的一则实地调查，把老牌高星酒店开元名都推上了风口浪尖。 11月21日，南京苏女士带家人入住常州开元名都大酒店，前台要求下载百达屋App才能刷梯开门，想要实体房卡得向集团申请并等上半小时。 同住这家酒店的龙先生也犯了难，一家三口只有他下载了软件，妻子带着孩子回房间时，连电梯楼层都按不了。 11月25日，记者实探盐城响水开元名都温泉酒店，前台不再提供实体房卡，反复要求住客下载百达屋App。 大堂里身旁的外国客人却顺利拿到了实体卡，前台解释外宾属于特殊人群，不方便使用国内软件",
+     "source": "虎嗅",
+     "zh": "郑南雁强推去前台，开元名都先翻车"
+    },
+    {
+     "title": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)",
+     "link": "https://www.techmeme.com/261225/p15#a261225p15",
+     "pubDate": "Fri, 25 Dec 2026 20:15:02 -0500",
+     "summary": "Angelina Chapin / The Cut : Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates &nbsp; &mdash;&nbsp; Not so long ago, anyone with an iPhone and a personality could rack up a decent social-medi",
+     "source": "Techmeme",
+     "zh": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)"
+    },
+    {
+     "title": "A股三大指数“集体低开”，资本市场正面临AI考验",
+     "link": "https://www.huxiu.com/article/4917142.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 09:12:24 +0800",
+     "summary": "本文来自微信公众号： BusinessCars ，作者：Roomy，原文标题：《一周股评 | A股三大指数“集体低开”，资本市场正面临AI考验》 评一周车股，察百态车市。 截止12月25日收盘，A股三大指数集体下跌，市场情绪偏弱。 集体低开。‌上证指数报3568.51点，深证成指报10358.98点，创业板指报2204.08点，全市场超4600只个股下跌。 上证指数报3568.51点，跌0.42%，深证成指跌1.14%。创业板指跌1.52%‌，科创50和北证50跌幅均超2%。 盘初冲高后，两市震荡下行。 从盘面上看，银行、港口继续引领红利资产前行，稀土、AI安全板块大涨。AI短剧、物理AI、光",
+     "source": "虎嗅",
+     "zh": "A股三大指数“集体低开”，资本市场正面临AI考验"
+    },
+    {
+     "title": "万豪投酒店、洲际买民宿：巨头们用资本攻城略地",
+     "link": "https://www.huxiu.com/article/4917140.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 09:10:35 +0800",
+     "summary": "本文来自微信公众号： 环球旅讯 ，作者：赵琳琳 12月23日，韩国住宿运营商The Hyoosik宣布，获得万豪国际最高1000万美元的战略投资，双方还达成了独家品牌合作协议。几乎同一时间，洲际酒店集团（IHG）宣布收购高端民宿平台Plum Guide，切入高端民宿市场。 一个向下深耕区域中端酒店市场，一个向外拓展酒店之外的住宿场景。两家国际酒店巨头，都在试图通过资本换取更快的市场扩张速度。 对于已经拥有庞大会员基础和全球分销网络的酒店集团而言，如何更快地整合外部住宿资源，覆盖更多目的地、价格带和消费场景，正成为新的增长命题。 万豪向下扎根，洲际向外扩张 万豪此次投资的The Hyoosik，",
+     "source": "虎嗅",
+     "zh": "万豪投酒店、洲际买民宿：巨头们用资本攻城略地"
+    },
+    {
+     "title": "一枚多余的螺丝或导致电脑起火，惠普在英国召回两款 Chromebook 笔记本",
+     "link": "https://www.ithome.com/1/047/788.htm",
+     "pubDate": "Sat, 26 Dec 2026 00:59:53 GMT",
+     "summary": "IT之家 12 月 26 日消息，当地时间 23 日，惠普在英国宣布召回 HP Fortis G1m 和 HP Fortis Flip G1m 两款 Chromebook 笔记本电脑，原因是机内一枚未固定的螺丝可能引发火灾。 惠普在 12 月早些时候发布的声明中透露，生产过程中可能有 一枚多余的螺丝遗留在笔记本电脑内部 ，时间一长就可能损坏电池。 惠普最早于 2026 年 10 月发现这一隐患，当时获悉上述机型共发生两起发热事故，一起发生在美国明尼苏达州，造成轻微财产损失，另一起发生在日本一所小学，造成一人轻伤。 惠普收回两台笔记本电脑后发现，两台设备在生产过程中都 混入了一枚多余的螺丝 。其",
      "source": "IT之家",
-     "zh": "粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道"
+     "zh": "一枚多余的螺丝或导致电脑起火，惠普在英国召回两款 Chromebook 笔记本"
+    },
+    {
+     "title": "尼日利亚拉各斯本地仓月成本涨了四成，人手排期该怎么调？",
+     "link": "https://www.baijing.cn/question/639670",
+     "pubDate": "Sat, 26 Dec 2026 00:57:30 +0000",
+     "summary": "我们做跨境家居收纳，在拉各斯租了个约300平的本地仓，目前团队8人，其中仓储+客服只占3人，月仓储相关支出从约1.8万美元涨到2.5万美元，涨幅接近四成，主要是租金和本地配送费。已经试过把SKU从600个砍到320个、把补货周期从45天压到30天，但3个人既要收货盘点又要处理Jumia和线下批发订单，旺季排期根本转不过来。现在卡在要不要加人还是换仓址，从人效和排期节奏看，尼日利亚本地仓该按什么标准判断加人还是换仓？",
+     "source": "白鲸出海",
+     "zh": "尼日利亚拉各斯本地仓月成本涨了四成，人手排期该怎么调？"
+    },
+    {
+     "title": "SU7/N90/N70 拿下“销量第一”！雷军回顾 2026 小米汽车发展：这一年很忙，充实且有意义",
+     "link": "https://www.ithome.com/1/047/787.htm",
+     "pubDate": "Sat, 26 Dec 2026 00:51:34 GMT",
+     "summary": "IT之家 12 月 26 日消息，小米董事长兼 CEO 雷军昨日（12 月 25 日）发布长微博，回顾 2026 年小米汽车发展历程，并总结说：“这一年很忙，但充实且有意义”。 在今天发布的微博中，雷军还向各位粉丝问早安，并附上了一张黑河的天气截图。 在该微博中，雷军回顾了小米汽车 2026 年的发展历程，产品方面，新一代 SU7 完成中期改款， 拿下今年 20 万元以上轿车销量第一。 小米今年 5 月发布 YU7 GT 和 YU7 标准版， 其中 YU7 GT 成为纽北最速 SUV。 小米澎程系列上市后，与 SU7、YU7 驾驶系列一起，形成两大产品系列，覆盖不同的用车需求。 销量方面，过去",
+     "source": "IT之家",
+     "zh": "SU7/N90/N70 拿下“销量第一”！雷军回顾 2026 小米汽车发展：这一年很忙，充实且有意义"
+    },
+    {
+     "title": "支付环节疑遭网络攻击，法国政府紧急暂停罚款在线缴纳服务",
+     "link": "https://www.ithome.com/1/047/786.htm",
+     "pubDate": "Sat, 26 Dec 2026 00:42:55 GMT",
+     "summary": "IT之家 12 月 26 日消息，自当地时间 12 月 24 日晚起，法国民众无法在线缴纳罚款。 据法新社报道，法国内政部当晚通报，因疑似遭遇网络攻击，法国国家 违法行为自动处理署（ANTAI）的罚单在线支付服务将暂时关闭 。 法国内政部透露：“我们通过社交平台上的一则帖子获悉，有数据遭到泄露，发帖者声称这些数据由国家违法行为自动处理署持有。” 法国内政部强调，调查仍在进行，初步调查 尚未发现证据 证明，外界公布的信息是通过非法访问 ANTAI 获取的，也没有证据表明该门户网站的信息系统遭到未经授权的访问。 IT之家从报道中获悉，此次事件不涉及任何个人数据。内政部解释道，涉事数据实际上存放在 ",
+     "source": "IT之家",
+     "zh": "支付环节疑遭网络攻击，法国政府紧急暂停罚款在线缴纳服务"
+    },
+    {
+     "title": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%",
+     "link": "https://www.ithome.com/1/047/785.htm",
+     "pubDate": "Sat, 26 Dec 2026 00:31:07 GMT",
+     "summary": "IT之家 12 月 26 日消息，网友 u/Braynless 昨日（12 月 25 日）在 Reddit 社区发帖，反馈其 1TB 三星 980 PRO 固态硬盘的健康度突然降至 0%，Windows 系统随即弹出硬盘故障警告。 根据帖子内容，该硬盘的累计主机写入量为 129,361GB，运行温度为 55°C，固件版本为 4B2QGXA7。IT之家附上相关截图如下： 使用 CrystalDiskInfo 工具检测显示， 该写入量约占 980 PRO 官方标称 600TBW 耐久额度的 21.5%。 按常理，硬盘仍有大量寿命余量，健康度却已显示为 0%。 此外该硬盘的 SMART 信息中，“介",
+     "source": "IT之家",
+     "zh": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%"
+    },
+    {
+     "title": "VGN 周听 Turbo 头戴式耳机发售：53mm 动圈、2000mAh 电池，配三合一 RGB 底座，399 元",
+     "link": "https://www.ithome.com/1/047/784.htm",
+     "pubDate": "Sat, 26 Dec 2026 00:27:10 GMT",
+     "summary": "IT之家 12 月 26 日消息，VGN 旗下周听 Turbo 头戴式耳机现已在京东发售，该机采用 53mm 动圈单元，配备 2000mAh 电池， 定价为 399 元 。 京东 VGN 周听 Turbo 头戴式耳机 399 元 直达链接 该耳机提供黑金、粉色、白色三种配色可选，机身表面采用激光点阵纹工艺，整体重量约为 320g。耳机配备激光点阵纹 U 型减震头梁与加刻度减重支臂，耳罩部分选用高弹亲肤材料。 该耳机提供集充电、接口拓展与支架功能于一体的三合一 RGB 底座，底座具备 1 个 USB-A 输入接口、2 个 USB-A 输出接口及 1 个 USB-C 输出接口。 该耳机内置 53m",
+     "source": "IT之家",
+     "zh": "VGN 周听 Turbo 头戴式耳机发售：53mm 动圈、2000mAh 电池，配三合一 RGB 底座，399 元"
+    },
+    {
+     "title": "Bash is the only tool a coding agent needs",
+     "link": "https://ytimesy.com/blog/bash-only",
+     "pubDate": "Sat, 26 Dec 2026 00:25:10 +0000",
+     "summary": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 10 # Comments: 9",
+     "source": "Hacker News",
+     "zh": "Bash is the only tool a coding agent needs"
+    },
+    {
+     "title": "瓦尔基里 VK M7 PRO 鼠标发售：机械微动-TMR 传感器双触发、PAW3955 传感器，389 元",
+     "link": "https://www.ithome.com/1/047/783.htm",
+     "pubDate": "Sat, 26 Dec 2026 00:23:47 GMT",
+     "summary": "IT之家 12 月 26 日消息，瓦尔基里 (Valkyrie) 旗下 VK M7 PRO 鼠标将于今天 20 点正式发售，可选洛基 / 梅林 / 迷雾 / 德古拉 / 赵芸 5 款外观，首发到手价均为 389 元。 京东 瓦尔基里（VALKYRIE）VK M7 PRO 鼠标 389 元 直达链接 这一款式的主按键支持环诺单刀双掷 (SPDT) 机械微动、隧道磁阻 (TMR) 传感器两种触发方式，其中后者支持 10 档行程可调。 VK M7 PRO 采用复合碳纤维材质，模具两侧收腰，中部平缓饱满，面向抓握与趴握姿势；三维 125×64.5×42 (mm)，质量 60±3g。 其基于 Nordi",
+     "source": "IT之家",
+     "zh": "瓦尔基里 VK M7 PRO 鼠标发售：机械微动-TMR 传感器双触发、PAW3955 传感器，389 元"
+    },
+    {
+     "title": "A look back at the European unicorns of 2026",
+     "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+     "pubDate": "Fri, 25 Dec 2026 23:45:00 +0000",
+     "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+     "source": "TechCrunch",
+     "zh": "A look back at the European unicorns of 2026"
+    },
+    {
+     "title": "Evil Attractor States in LLMs",
+     "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+     "pubDate": "Fri, 25 Dec 2026 23:17:07 +0000",
+     "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 25 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Evil Attractor States in LLMs"
+    },
+    {
+     "title": "贾可：《杀死传统汽车》九年后，谁有权买下那辆取代司机的车",
+     "link": "https://www.huxiu.com/article/4917134.html?f=rss",
+     "pubDate": "Sat, 26 Dec 2026 07:11:36 +0800",
+     "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 2017年8月号，《汽车商业评论》做过一期封面故事，叫《杀死传统汽车》。 这篇长达6万字的文章用了相当大的篇幅来论证，未来人们为什么没有必要再购买汽车了。 九年后的12月23日，一个美国人在自家门口收到了他向特斯拉购买的一辆无人驾驶出租车。 这是特斯拉首批交付给个人的Cybercab中的一辆。两个座位，没有方向盘和制动踏板，售价29990美元，每月还要另外缴纳299美元的自动驾驶订阅费。 特斯拉既然已经自己经营无人驾驶出租车了，为什么还要把这样的汽车卖给个人？ 买车的这个美国人叫马特·霍尔姆（Matt Holm），是得",
+     "source": "虎嗅",
+     "zh": "贾可：《杀死传统汽车》九年后，谁有权买下那辆取代司机的车"
     },
     {
      "title": "安踏去NBA抢人",
@@ -1690,38 +1818,6 @@ window.INDUSTRY_DATA = {
      "zh": "安踏去NBA抢人"
     },
     {
-     "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
-     "link": "https://www.ithome.com/1/047/767.htm",
-     "pubDate": "Fri, 25 Dec 2026 22:59:49 GMT",
-     "summary": "IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天， 就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。 此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。 围绕着 3.6T 循环模型，马斯克补充说明称 SpaceX 目前使用约 22 万块 G",
-     "source": "IT之家",
-     "zh": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型"
-    },
-    {
-     "title": "Take-Two 注册 SixM 商标，有望暗示《GTA 6 Online》功能朝向 RP 角色扮演化发展",
-     "link": "https://www.ithome.com/1/047/766.htm",
-     "pubDate": "Fri, 25 Dec 2026 22:55:47 GMT",
-     "summary": "IT之家 12 月 26 日消息，据消息源 Tex2 透露，Take-Two 现已在英美注册“SixM”商标，其中英国方面的商标申请于当地时间 12 月 21 日提交，美国方面的文件则于 12 月 23 日出现。 目前，业界基于非官方《GTA 6》PC 移植版本已经打造多个名为 SixM 的角色扮演模组，该公司可能希望获得 SixM 名称的相关权利，之后借助商标权等法律手段，配合 DMCA《数字千年版权法》，进一步阻止这些多人游戏项目。 当然， Take-Two 申请文件中对相关服务的描述，也可能透露下一代《GTA 6 Online》的部分功能方向 。 参考专利描述文件，其中提到用户可以修改和",
-     "source": "IT之家",
-     "zh": "Take-Two 注册 SixM 商标，有望暗示《GTA 6 Online》功能朝向 RP 角色扮演化发展"
-    },
-    {
-     "title": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
-     "link": "https://www.ithome.com/1/047/765.htm",
-     "pubDate": "Fri, 25 Dec 2026 22:46:04 GMT",
-     "summary": "IT之家 12 月 26 日消息，消息源 Mohammed Khatri 于 12 月 24 日在 X 平台发布推文，分享了一组渲染图， 从多个角度展示了三星 Galaxy Fit4 健身手环。 此前曝光的图片已显示，Galaxy Fit 4 将提供黑色、绿色和白色三种配色，但画面仅限于正面，此次新图补充了更多视角。 规格方面，IT之家此前报道，阿塞拜疆零售商已上线该产品页面，Galaxy Fit 4 配备 1.7 英寸 AMOLED 显示屏，机身尺寸为 43.5×28.4×9.9 毫米，重量 17.4 克。内存为 32MB，支持蓝牙，不支持 Wi-Fi。表带为硅胶材质，防水等级 5 ATM，",
-     "source": "IT之家",
-     "zh": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池"
-    },
-    {
-     "title": "Electrify America 明年将在美国纽约开设室内旗舰充电站，并推出 800kW 新一代充电桩",
-     "link": "https://www.ithome.com/1/047/764.htm",
-     "pubDate": "Fri, 25 Dec 2026 22:43:03 GMT",
-     "summary": "IT之家 12 月 26 日消息，电动汽车充电网络运营商 Electrify America 宣布将于明年在纽约布鲁克林启用公司旗下首个位于美国东海岸的旗舰充电站。同时公司还计划于明年启动试点项目，推出新一代充电桩，最高充电功率可达 800 kW。 根据公司发布的公告，后续其新建的充电站将同时支持现有的联合充电系统（CCS）和新一代北美充电标准（NACS）。公司计划每年新增约 700 个充电桩和 140 座充电站，同时还将持续扩建现有充电站，以减少用户排队等待时间。 此外，Electrify America 还透露将在布鲁克林建设一座配备 20 个充电桩的室内旗舰充电站，该充电站计划于 202",
-     "source": "IT之家",
-     "zh": "Electrify America 明年将在美国纽约开设室内旗舰充电站，并推出 800kW 新一代充电桩"
-    },
-    {
      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
      "link": "https://www.techmeme.com/261225/p14#a261225p14",
      "pubDate": "Fri, 25 Dec 2026 17:40:00 -0500",
@@ -1730,28 +1826,12 @@ window.INDUSTRY_DATA = {
      "zh": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)"
     },
     {
-     "title": "IEEE Commemorates 150 Years of the Telephone",
+     "title": "150 Years of the Telephone",
      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
      "pubDate": "Fri, 25 Dec 2026 22:34:07 +0000",
-     "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 44 # Comments: 11",
      "source": "Hacker News",
-     "zh": "IEEE Commemorates 150 Years of the Telephone"
-    },
-    {
-     "title": "End of an Era",
-     "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-     "pubDate": "Fri, 25 Dec 2026 21:29:57 +0000",
-     "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 15 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "End of an Era"
-    },
-    {
-     "title": "/visualize (open-source skill to visualize anything)",
-     "link": "https://aaryan1524.github.io/Visualize/",
-     "pubDate": "Fri, 25 Dec 2026 21:11:10 +0000",
-     "summary": "Article URL: https://aaryan1524.github.io/Visualize/ Comments URL: https://news.ycombinator.com/item?id=51053961 Points: 57 # Comments: 10",
-     "source": "Hacker News",
-     "zh": "/visualize (open-source skill to visualize anything)"
+     "zh": "150 Years of the Telephone"
     },
     {
      "title": "New US chip export controls could delay Xi Jinping&apos;s strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)",
@@ -1765,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Recreation of the EIM-1 wedding alignment incident",
      "link": "https://heartofthelake.art/",
      "pubDate": "Fri, 25 Dec 2026 20:44:57 +0000",
-     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 22 # Comments: 17",
+     "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 39 # Comments: 34",
      "source": "Hacker News",
      "zh": "Recreation of the EIM-1 wedding alignment incident"
     },
@@ -1773,17 +1853,9 @@ window.INDUSTRY_DATA = {
      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
      "link": "https://github.com/daedlock/hyperbox",
      "pubDate": "Fri, 25 Dec 2026 20:26:59 +0000",
-     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 73 # Comments: 17",
+     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 108 # Comments: 49",
      "source": "Hacker News",
      "zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
-    },
-    {
-     "title": "I Built a Ruby Compiler",
-     "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-     "pubDate": "Fri, 25 Dec 2026 20:05:39 +0000",
-     "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 68 # Comments: 45",
-     "source": "Hacker News",
-     "zh": "I Built a Ruby Compiler"
     },
     {
      "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
@@ -1810,30 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "上海最大的贸易伙伴，换人了"
     },
     {
-     "title": "A厂“焚书”记",
-     "link": "https://www.huxiu.com/article/4917130.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 00:29:47 +0800",
-     "summary": "本文来自微信公众号： 旧叔笔谈 ，作者：旧叔 随着Anthropic收书85万公斤挂上微博热搜第一，这家做出Claude的公司两年间在东亚买书的事，才被卖书人和普罗大众看清楚。 一方面，卖了两年的书，大多数卖家到此刻才知道买家是谁。韩国出版文化协会此前公布的调查显示，121家出版社有28家接过陌生客户的大宗订单，其中有22家发了货，而当时猜到对方要拿去训练AI的只有8家，有人甚至以为是在给图书馆供货。 另一方面，人们对Anthropic表面道德说教、实则道貌岸然的观感进一步加剧。不论国内还是国外，对这家AI大厂心生厌恶的人群不在少数。 韩国的出版社该不该拒单，日本的批发商算不算失职，这些问题在",
-     "source": "虎嗅",
-     "zh": "A厂“焚书”记"
-    },
-    {
-     "title": "世界第一大港，开始用飞机运汽车了？",
-     "link": "https://www.huxiu.com/article/4917129.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 00:25:21 +0800",
-     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 今年1月8日早上6点，一架从比利时列日飞来的波音747-400全货机，降落在宁波栎社国际机场。 4个小时后，这架飞机装上104吨来自宁波及周边地区的货物，返回欧洲。货舱里装的主要是手机壳、保护套、服装等中国消费者再熟悉不过的商品。 这是宁波至列日国际货运航线停航半年后的首次复航。 13天后，这条航线迎来了一批特殊的货物。 几辆急需运往欧洲的国产新能源汽车，在宁波机场完成通关手续，准备搭乘3V827航班飞往比利时。这批车中包括路特斯的纯电动和混动车型，抵达列日后，将分别运往德国和瑞典，开展后续测试。 在中国，可能很难找到第二座像宁波这样，有",
-     "source": "虎嗅",
-     "zh": "世界第一大港，开始用飞机运汽车了？"
-    },
-    {
-     "title": "从土地兼并到智力兼并，普通人靠什么翻身？",
-     "link": "https://www.huxiu.com/article/4917127.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 00:14:22 +0800",
-     "summary": "本文来自微信公众号： 浪潮AI观察室 ，作者：范志辉 过去几年，随着全球AI军备竞赛持续升温，科技巨头对算力的争夺，已经从GPU、高带宽内存（HBM）延伸至数据中心、电网乃至核电站。 据中信建投统计，2026年第三季度，微软、谷歌母公司Alphabet、亚马逊和Meta四家公司的资本开支合计约2087亿美元，同比增长84.2%。 以谷歌为例，三季度514亿美元的资本开支，绝大部分用于支撑AI业务的技术基础设施。其中，约65%投向服务器和网络设备，35%投向数据中心。同期，微软452亿美元的资本开支中，约四分之三用于购置以CPU、GPU为主的短周期资产。 这些曾经以轻资产、高利润著称的互联网巨头",
-     "source": "虎嗅",
-     "zh": "从土地兼并到智力兼并，普通人靠什么翻身？"
-    },
-    {
      "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
      "link": "https://www.tmtpost.com/8253796.html",
      "pubDate": "Sat, 26 Dec 2026 00:13:05 +0800",
@@ -1850,22 +1898,6 @@ window.INDUSTRY_DATA = {
      "zh": "好奇号漫游车创造火星表面运行时长记录"
     },
     {
-     "title": "终于把奔驰宝马们熬便宜了",
-     "link": "https://www.huxiu.com/article/4917128.html?f=rss",
-     "pubDate": "Sat, 26 Dec 2026 00:09:37 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：钱鸣 引子：再不努力，只能去开BBA了 最近一条二手车商的视频在朋友圈刷屏：当年花60多万元落地提回家的老款保时捷Macan，如今在主流二手车平台上挂出了13万元的低价，关键还没人要。 13万是什么概念？放在几年前，这笔钱大概只够在保时捷选配单上勾一套真皮内饰、一块罗盘秒表，外加四个带彩色盾徽的轮毂盖。 过去二十年，BBA（奔驰、宝马和奥迪的简称）和保时捷在中国车主的清单里向来排在食物链顶端。谁也没想到，短短几年，从“曾经高攀不起”，到“如今爱搭不理”——大家甚至没怎么进店砍价，只是捂紧口袋在门外多站了一会儿，就把奔驰宝马们生生熬便宜了。 网友们纷纷调",
-     "source": "虎嗅",
-     "zh": "终于把奔驰宝马们熬便宜了"
-    },
-    {
-     "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
-     "link": "https://www.ithome.com/1/047/763.htm",
-     "pubDate": "Fri, 25 Dec 2026 16:05:15 GMT",
-     "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良机。从每次过往经历中汲取知识并灵活改变你的玩法，决定究竟该悄无声息地安然通关，还是该肆无忌惮地持枪冲锋陷阵。在每次循环中，",
-     "source": "IT之家",
-     "zh": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取"
-    },
-    {
      "title": "Sources: Amazon is in talks to connect with OpenAI&apos;s and Meta&apos;s AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
      "link": "https://www.techmeme.com/261225/p10#a261225p10",
      "pubDate": "Fri, 25 Dec 2026 10:35:01 -0500",
@@ -1880,38 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因此不存在信用卡号外泄的情况。考虑到肯德基卡可能会被盗用，它停用了该卡的部分功能。",
      "source": "Solidot",
      "zh": "肯德基日本 1700 万 App 会员信息泄漏"
-    },
-    {
-     "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
-     "link": "https://www.solidot.org/story?sid=86257",
-     "pubDate": "Fri, 25 Dec 2026 22:59:16 +0800",
-     "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4 将一直支持到 2037 年。这意味着 Solaris 10 和 11.3 用户如果升级到 11.4，则将能继续获得 10 年的支持。从下个月开始，甲骨文将只维护 Solaris 11.4。",
-     "source": "Solidot",
-     "zh": "Solaris 11.4 将成为甲骨文唯一支持的版本"
-    },
-    {
-     "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
-     "link": "https://www.techmeme.com/261225/p9#a261225p9",
-     "pubDate": "Fri, 25 Dec 2026 09:35:00 -0500",
-     "summary": "Helen Partz / Cointelegraph : Coinbase says attackers exploited a bug to steal a &ldquo;small amount&rdquo; of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals &nbsp; &mdash;&nbsp; Cointelegraph is committed to independent, transparent journalism.&nbsp; This news art",
-     "source": "Techmeme",
-     "zh": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)"
-    },
-    {
-     "title": "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”",
-     "link": "https://www.tmtpost.com/8253575.html",
-     "pubDate": "Fri, 25 Dec 2026 20:43:44 +0800",
-     "summary": "一家同时布局健康防护耗材与心脑血管器械的上市公司，其控制权调整，和一家央企合资金融平台股东的股权安排被放进了同一套交易框架之中。",
-     "source": "钛媒体",
-     "zh": "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”"
-    },
-    {
-     "title": "沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报",
-     "link": "https://www.tmtpost.com/8253478.html",
-     "pubDate": "Fri, 25 Dec 2026 20:35:12 +0800",
-     "summary": "源氏木语首次对外开放功能沙发完整制造链路；斯凯奇公布2027年跑步品类规划。",
-     "source": "钛媒体",
-     "zh": "沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报"
     }
    ]
   },
@@ -2170,6 +2170,126 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "“神州系”地震！创始人突然辞职 前妻持股比例反超 神州控股管理层“换血”",
+     "link": "https://stock.eastmoney.com/news/11215,202612263964897812.html",
+     "pubDate": "Sat, 26 Dec 2026 09:24:49 +0800",
+     "summary": "本文来源 ：时代财经作者：周立 一纸人事变动公告，董事会核心席位在一夜之间完成换血。 12月24日， 神州控股 （00861.HK）发布公告称， 创始人郭为辞去执行董事、董事会主席、首席执行官及提名委员会主席等职务 ，仅保留“荣誉主席”头衔，不再担任公司董事及高管。 同时公司管理层同步完成换班， 神州控股 称，该变动旨在为集团的业务及未来发展引入新观点，并提到各辞任董事均已确认，与董事会并无意见分歧。 根据官网， 神州控股 成立于2000年，公司着力构建以算力、数据、算法、应用及定制化解决方案为核心的AI全栈服务能力，加速推动前沿技术向高价值商业场景转化。神州控股是以郭为为核心的“神州系”版图",
+     "source": "东方财富股票",
+     "zh": "“神州系”地震！创始人突然辞职 前妻持股比例反超 神州控股管理层“换血”"
+    },
+    {
+     "title": "股价两日跌去12% 英矽智能为何停用大模型Claude？",
+     "link": "https://stock.eastmoney.com/news/11215,202612263964899168.html",
+     "pubDate": "Sat, 26 Dec 2026 09:20:46 +0800",
+     "summary": "一纸停用声明，撕开了大模型科技巨头与垂直AI（ 人工智能 ）制药企业之间的竞合裂隙。 日前，港股AI制药企业 英矽智能 （HK03696，股价：27.4港元）创始人兼联合首席执行官亚历克斯·扎沃洛科夫（Alex Zhavoronkov）在社交媒体发文称，按照公司政策， 英矽智能 正在 彻底停用 Anthropic 旗下的大模型Claude 。他同时透露，就在不久前， Anthropic 还曾探讨过收购或入股 英矽智能 的可能性，如今双方却已成为竞争对手。 二级市场上，12月23日、24日两个交易日，英矽智能股价 累计下跌12.07% 。 近年来，以DeepMind、OpenAI、 Anthro",
+     "source": "东方财富股票",
+     "zh": "股价两日跌去12% 英矽智能为何停用大模型Claude？"
+    },
+    {
+     "title": "北京：支持科创板“1+6”、创业板改革、再融资改革等政策在京落地见效",
+     "link": "https://stock.eastmoney.com/news/11134,202612263964898933.html",
+     "pubDate": "Sat, 26 Dec 2026 09:14:00 +0800",
+     "summary": "中共北京市委金融委员会近日印发《北京市“十五五”时期金融业发展规划》，其中提出，支持科创板“1+6”、创业板改革、再融资改革等政策在京落地见效。优化企业上市服务工作机制，深入实施“钻石工程”“育英计划”“千帆百舸”等企业挂牌上市专项培育行动。搭建资源对接平台，支持上市公司通过再融资、并购重组向新质生产力方向转型升级，引导鼓励链主企业与股权投资机构设立并购基金,推动并购基金对政府投资基金被投企业接续支持，用好并购重组与发展服务平台。推动上市公司优化分红回购、 股权激励 和员工持股等制度安排。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "北京：支持科创板“1+6”、创业板改革、再融资改革等政策在京落地见效"
+    },
+    {
+     "title": "经济日报：网约车合规改革贵在多方平衡",
+     "link": "https://finance.eastmoney.com/news/1355,202612263964899236.html",
+     "pubDate": "Sat, 26 Dec 2026 09:13:14 +0800",
+     "summary": "最近，在上海能不能顺利打到车，成为热议话题。 起因是新实施的《上海市出租 汽车 条例》，将巡游出租车、 网约车 、聚合平台纳入同一法规框架，包括对巡游出租车和 网约车 实行 统一总量调控 ，并明确 网约车 司机和车辆必须分别取得从业资格证和运输证，平台也须核验人车资质。 从媒体报道来看，这项新规落地之后，上海的司机师傅们反馈生意变好了、收入增加了；乘客则普遍反映打车难度大了很多，部分地区出现了排长队打车的情况，甚至还要临时加价，打车所付出的时间和费用成本明显上升。 出租 汽车 向来是一个受到较为严格监管的行业，涉及公共交通秩序、乘客人身安全、从业者权益等诸多问题。随着网约车在城市交通体系中扮演",
+     "source": "东方财富股票",
+     "zh": "经济日报：网约车合规改革贵在多方平衡"
+    },
+    {
+     "title": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术",
+     "link": "https://finance.eastmoney.com/news/1352,202612263964898765.html",
+     "pubDate": "Sat, 26 Dec 2026 09:12:00 +0800",
+     "summary": "中共北京市委金融委员会近日印发《北京市“十五五”时期金融业发展规划》，其中提出，系统推进金融机构数智化转型，鼓励在金融领域稳妥安全应用 人工智能 、 区块链 等数字技术，探索量子技术在金融领域的适用场景，支持全栈式 信创 解决方案在金融领域开放应用场景。稳步推进 数字人 民币应用。开展数字金融创新和项目孵化，助力 数字经济 核心产业发展和产业数字化转型。深化金融科技创新监管工具运用，推进资本市场金融科技创新试点和“ 数据要素 ×资本市场”专项试点。做优做强国家级金融科技示范区。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术"
+    },
+    {
+     "title": "黄金高点回撤34%、创十三年最惨！但华尔街依然看好：2027年或重返5000美元",
+     "link": "https://wallstreetcn.com/articles/3788944",
+     "pubDate": "Sat, 26 Dec 2026 09:11:19 +0800",
+     "summary": "经历了13年来最惨烈的年度抛售后，华尔街仍然看好黄金，预计随着美国货币政策转向宽松，叠加全球央行持续购金及黄金ETF需求回升，金价有望在2027年重拾涨势。 据英国《金融时报》对华尔街分析师进行的一项调查， 受访分析师对2027年底金价的预测中值约为4500美元/盎司，较当前水平有约24%的上涨空间。 其中， 高盛预计，金价将在2027年底逐步攀升至4650美元，并于2028年底进一步涨至5600美元。美国银行、德意志银行和瑞银均预计金价将重返5000美元，渣打银行则给出了高达5100美元的目标价。 不过，黄金的反弹之路可能并不平坦。 多数分析师预计，2027年上半年，美国利率仍将对金价构成压",
+     "source": "华尔街见闻",
+     "zh": "黄金高点回撤34%、创十三年最惨！但华尔街依然看好：2027年或重返5000美元"
+    },
+    {
+     "title": "北京：推动北交所、新三板一体化改革发展，建强服务创新型中小企业主阵地",
+     "link": "https://stock.eastmoney.com/news/11376,202612263964897755.html",
+     "pubDate": "Sat, 26 Dec 2026 09:11:00 +0800",
+     "summary": "中共北京市委金融委员会近日印发《北京市“十五五”时期金融业发展规划》，其中提出，加强北京股权交易中心与新三板、新三板与北京证券交易所的衔接。推动北京证券交易所、新三板一体化改革发展，建强服务创新型中小企业主阵地。支持北京股权交易中心深化认股权 综合 服务试点平台、权益登记平台、“ 专精特新 ”专板建设，打造具有影响力基金份额转让平台。健全投融资相协调的资本市场功能，吸引中长期资金入市，促进创业投资高质量发展。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "北京：推动北交所、新三板一体化改革发展，建强服务创新型中小企业主阵地"
+    },
+    {
+     "title": "北京印发“十五五”金融业发展规划 部署8方面30项任务",
+     "link": "https://finance.eastmoney.com/news/1350,202612263964896295.html",
+     "pubDate": "Sat, 26 Dec 2026 08:46:57 +0800",
+     "summary": "记者近日从北京市委金融办获悉，为进一步加强国家金融管理中心功能服务保障，推动金融更好服务首都经济社会发展， 《北京市“十五五”时期金融业发展规划》（以下简称《规划》）正式印发 ，聚焦构建“高精尖”经济结构、建设具有北京特色的现代化产业体系，着力提升金融服务能力与水平。 《规划》立足北京金融业发展实际，聚焦 八个方面 系统部署了“十五五”时期北京金融业发展的 30项重点任务 。 1.服务保障国家金融管理中心功能。 包括4项任务：服务国家金融决策调控中枢，建立健全与中央金融管理部门常态化协作机制；建设国家金融基础设施服务高地，推动在京形成自主可控、安全高效的金融基础设施体系；支持金融机构总部完善治",
+     "source": "东方财富资讯",
+     "zh": "北京印发“十五五”金融业发展规划 部署8方面30项任务"
+    },
+    {
+     "title": "抢在新国会调查前，阿联酋退出特朗普家族加密货币公司",
+     "link": "https://wallstreetcn.com/articles/3788959",
+     "pubDate": "Sat, 26 Dec 2026 08:41:20 +0800",
+     "summary": "阿联酋王室突然将其秘密持有的特朗普家族加密公司World Liberty Financial的49%股权全部捐出，距离民主党重新掌控国会并获得传票权仅剩不到两周。 12月23日周三，据《华尔街日报》报道， 阿联酋王室已决定退出对World Liberty Financial的投资，不再持有该公司49%的股权。 这笔交易的幕后支持者是阿联酋国家安全顾问、总统之弟Sheikh Tahnoon bin Zayed Al Nahyan。 受市场剧烈波动影响，这部分股权目前的估值据估计已跌至约1.3亿美元。 该笔交易最初达成于2025年1月，就在特朗普宣誓就职前四天，阿联酋方面当时同意出资5亿美元秘密购",
+     "source": "华尔街见闻",
+     "zh": "抢在新国会调查前，阿联酋退出特朗普家族加密货币公司"
+    },
+    {
+     "title": "爱农驿站被罚没2214万 中欣银宝通被罚425万 支付业务许可证均已被依法注销",
+     "link": "https://finance.eastmoney.com/news/1344,202612263964892298.html",
+     "pubDate": "Sat, 26 Dec 2026 08:29:32 +0800",
+     "summary": "两家支付公司收到巨额罚单，同时相关负责人一并被罚。 12月25日，中国人民 银行 北京市分行公布的行政处罚决定信息公示表（银京罚决字【2026】12-15号）显示，北京爱农驿站科技服务有限公司被警告，没收违法所得9873588.82元，并处罚款12268000元，罚没合计22141588.82元，作出行政处罚决定日期为2026年01月27日。 同日，央行北京市分行公布的行政处罚决定信息公示表（银京罚决字【2026】21-23号）显示，北京中欣银宝通支付服务有限公司被警告、通报批评，并处罚款4250000元，作出行政处罚决定日期为2026年3月4日。 上述两家机构的支付业务许可证已经被依法注销。",
+     "source": "东方财富资讯",
+     "zh": "爱农驿站被罚没2214万 中欣银宝通被罚425万 支付业务许可证均已被依法注销"
+    },
+    {
+     "title": "华夏幸福重整进入执行阶段：每10股转增15股 转增股票全部用于偿债及引入投资人",
+     "link": "https://finance.eastmoney.com/news/1344,202612263964892179.html",
+     "pubDate": "Sat, 26 Dec 2026 08:27:20 +0800",
+     "summary": "2026年12月25日，华夏幸福基业股份有限公司（华夏幸福，600340.SH）公告，当日收到河北省廊坊市中级人民法院送达的（2026）冀10破65号《民事裁定书》，裁定批准《华夏幸福基业股份有限公司重整计划》，并终止公司重整程序。 同时，廊坊京御 房地产开发 有限公司、九通基业投资有限公司、三浦威特园区建设发展有限公司、固安九通新盛园区建设发展有限公司、来安鼎兴园区建设发展有限公司、沈阳鼎凯园区建设发展有限公司（以下简称“廊坊京御等六家公司”）收到廊坊中院送达的（2026）冀10破66号《民事裁定书》，裁定批准《廊坊京御 房地产开发 有限公司等六家公司重整计划》，并终止廊坊京御等六家公司实质",
+     "source": "东方财富资讯",
+     "zh": "华夏幸福重整进入执行阶段：每10股转增15股 转增股票全部用于偿债及引入投资人"
+    },
+    {
+     "title": "网络攻击席卷全球！韩国海关疑遭AI黑客入侵 86万旅客信息或外泄",
+     "link": "https://finance.eastmoney.com/news/1344,202612263964892045.html",
+     "pubDate": "Sat, 26 Dec 2026 08:24:10 +0800",
+     "summary": "韩国海关机构周五表示， 一起疑似利用 人工智能 （AI）实施的黑客攻击侵入了其旅客在线申报系统，估计约86万名旅客的个人信息面临外泄风险。 韩国关税厅表示，其于周二发现异常访问，并立即采取紧急安全措施予以阻断。目前仍在调查数据泄露的确切规模以及攻击是如何发生的。 可能外泄的信息包括姓名、出生日期、护照号前三位、申报详情、随行家属人数及机组成员身份。 当局暂未确认数据是否被实际读取或滥用。 官方计划通知疑似受影响者，并提请情报与 网络安全 机构联合检查，但未披露嫌疑人及认定动用AI的依据。 “我们对这一事件引发的公众担忧表示歉意，并将尽一切努力防止此类事件再次发生。”韩国海关署一名官员表示。 对",
+     "source": "东方财富资讯",
+     "zh": "网络攻击席卷全球！韩国海关疑遭AI黑客入侵 86万旅客信息或外泄"
+    },
+    {
+     "title": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元",
+     "link": "https://stock.eastmoney.com/news/11228,202612263964704286.html",
+     "pubDate": "Sat, 26 Dec 2026 08:10:03 +0800",
+     "summary": "12月15日，伯克希尔·哈撒韦收到 可口可乐 派发的2.12亿美元现金股息。仅这一季，伯克希尔拿到的钱就接近1994年全年的三倍。 这是 可口可乐 今年最后一次派息。据报道，伯克希尔今年从 可口可乐 获得的现金股息合计 8.48亿美元 ，平均每天约232万美元。 当年，沃伦·巴菲特执掌的伯克希尔买下这批股票，总共花了约 13亿美元 。 从一年7500万美元到一季2.12亿美元 1988年，伯克希尔大举买入可口可乐股票。巴菲特在当年的致股东信中写道，对于那些业务出色、管理层优秀的企业，“我们最喜欢的持有期限是永远”。 巴菲特在2022年致股东信中回顾道，伯克希尔用了七年时间，到1994年8月才完",
+     "source": "东方财富资讯",
+     "zh": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元"
+    },
+    {
+     "title": "直播忘关送礼功能 网友集体“许愿”！雷军：十年内不造摩托车 暂无造火箭计划",
+     "link": "https://finance.eastmoney.com/news/11262,202612263964795080.html",
+     "pubDate": "Sat, 26 Dec 2026 07:42:00 +0800",
+     "summary": "雷军的哈尔滨之行引发网友关注。 12月25日，小米集团创始人、董事长兼CEO雷军在哈尔滨开启直播，乘坐小米澎程N70 Max前往黑河小米冬测基地，挑战极寒环境下的高速长途续航。 @雷军 微博 值得注意的是，直播显示，雷军这次是带病上阵，他在直播过程中称自己已经感冒十多天了。期间，他一直拿纸巾擤鼻涕，引发了网友的集体“怜爱”。 直播中，雷军介绍，测试全程预计超过600公里，车辆以燃油优先模式行驶， 空调 设定26℃并开启座椅加热，预计平均时速在100公里以上。车内外接近50℃的温差，也成为直播间网友讨论的焦点。 @雷军 微博 不过，相比续航数据，这次直播的娱乐气息似乎更为浓烈，直播间的弹幕化身“",
+     "source": "东方财富资讯",
+     "zh": "直播忘关送礼功能 网友集体“许愿”！雷军：十年内不造摩托车 暂无造火箭计划"
+    },
+    {
+     "title": "Finland says downed object was probably a Russian cruise missile",
+     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+     "pubDate": "Fri, 25 Dec 2026 23:29:11 GMT",
+     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
+     "source": "Financial Times",
+     "zh": "Finland says downed object was probably a Russian cruise missile"
+    },
+    {
      "title": "号称对标GPT-Ada水平，英伟达开源AI摄制组，但40秒短片就花费至少4519美元",
      "link": "https://wallstreetcn.com/articles/3788957",
      "pubDate": "Sat, 26 Dec 2026 07:07:39 +0800",
@@ -2194,84 +2314,12 @@ window.INDUSTRY_DATA = {
      "zh": "华尔街见闻早餐FM-Radio | 2026年12月26日"
     },
     {
-     "title": "盲人OPC 做出导盲机器人",
-     "link": "https://finance.eastmoney.com/news/1360,202612263964717186.html",
-     "pubDate": "Sat, 26 Dec 2026 07:00:08 +0800",
-     "summary": "李奇是一名先天性失明的程序员。2013年，他开始自学编程，此后持续开发辅助视障人士使用互联网的软件工具。2026年，在杭州的一场 机器人 展会上，李奇与创业伙伴朱爱民相识，双方一拍即合，决定携手研发导盲 机器人 。 他们希望通过更成熟的技术与产品，为视障人士提供更加安全、自然、便利的出行体验。“我打心底想让盲人的生活更好一些。”李奇说。 截至2026年底，李奇所在的OPC社区零界魔方已集聚超过2000名创业者。这里为OPC提供了免费办公空间、算力补贴以及上下楼之间形成的产业协作生态，越来越多的创新成果从这里走向产业、走进生活。 放眼更大的版图，上海（长三角）国际科技创新中心正在不断汇聚全球人才",
-     "source": "东方财富股票",
-     "zh": "盲人OPC 做出导盲机器人"
-    },
-    {
-     "title": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障",
-     "link": "https://finance.eastmoney.com/news/1406,202612263964716453.html",
-     "pubDate": "Sat, 26 Dec 2026 06:59:22 +0800",
-     "summary": "宏观新闻 1、商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问表示，我们注意到有关情况。中方已多次就此阐明严正立场。中方重申，美国会推动的相关立法严重干涉他国主权，严重破坏国际经贸秩序，严重冲击全球产供链稳定，严重阻碍科技普惠发展与良性竞争，我们对此坚决反对。中方必将坚决反制，坚定维护国家主权、安全、发展利益。美相关立法如若实施，必将引发国际产供链的巨大震荡和混乱，美方对此应承担全部责任。 2、外交部发言人郭嘉昆主持例行记者会。有记者提问，美国总统特朗普表示自己将签署芯片出口管制法案。中方已敦促美方不要将该法案变成法律，如果特朗普确实签署此项法案，会对中美本周早先时候在经贸领",
-     "source": "东方财富股票",
-     "zh": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障"
-    },
-    {
-     "title": "中国地震台网自动测定：12月26日06时55分在四川泸州市泸县附近（北纬29.08度，东经105.46度）发生3.6级左右地震",
-     "link": "https://finance.eastmoney.com/news/11790,202612263964716740.html",
-     "pubDate": "Sat, 26 Dec 2026 06:58:13 +0800",
-     "summary": "中国地震台网自动测定：12月26日06时55分在四川泸州市泸县附近（北纬29.08度，东经105.46度）发生3.6级左右地震，最终结果以正式速报为准。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "中国地震台网自动测定：12月26日06时55分在四川泸州市泸县附近（北纬29.08度，东经105.46度）发生3.6级左右地震"
-    },
-    {
-     "title": "普京签署总统令征兵28.6万人；证监会与央行、国资委等交流；宽基指数ETF净流入突破万亿元；麦当劳中国回应河南餐厅暂停营业丨每经早参",
-     "link": "https://finance.eastmoney.com/news/11215,202612263964716642.html",
-     "pubDate": "Sat, 26 Dec 2026 06:57:11 +0800",
-     "summary": "1 中国证监会就资本市场改革发展稳定相关工作与中国人民 银行 、国务院国资委、金融监管总局等交流 12月25日消息，近日，中国证监会主席吴清带队分别赴中国人民 银行 、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求， 进一步完善资本市场稳市机制，持续深化资本市场投融资 综合 改革等进行了深入交流 。 2央行：继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能 12月25日消息，中国人民 银行 货币政策委员会2026年第四季度（总第115次）例会于12月19日召开。会议研究了下阶段货币政策主要思路。 要继续",
-     "source": "东方财富股票",
-     "zh": "普京签署总统令征兵28.6万人；证监会与央行、国资委等交流；宽基指数ETF净流入突破万亿元；麦当劳中国回应河南餐厅暂停营业丨每经早参"
-    },
-    {
-     "title": "Finland says downed object was probably a Russian cruise missile",
-     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-     "pubDate": "Fri, 25 Dec 2026 22:54:10 GMT",
-     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
-     "source": "Financial Times",
-     "zh": "Finland says downed object was probably a Russian cruise missile"
-    },
-    {
-     "title": "乌兹别克斯坦总统：将继续致力于同上合组织密切合作",
-     "link": "https://finance.eastmoney.com/news/1351,202612263964716269.html",
-     "pubDate": "Sat, 26 Dec 2026 06:53:26 +0800",
-     "summary": "乌兹别克斯坦总统米尔济约耶夫25日在发表年度国情咨文时表示，乌方将继续致力于同上海合作组织密切合作。 米尔济约耶夫向议会两院和全国人民发表这一讲话时说，乌方将继续本着睦邻友好、兄弟情谊、开放和互信的原则发展同中亚国家的关系，并将继续拓展同全球各地区主要国家的关系，同时继续致力于同联合国、上海合作组织、伊斯兰合作组织以及其他国际组织发展密切合作。 米尔济约耶夫指出，乌兹别克斯坦明年将出任不结盟运动主席国，任期内将重点推动全球层面建设性对话，维护全球南方国家的利益。他还指出，“经济外交”仍然是乌外交政策和驻外使团工作的重要方向。 有关乌国内发展，米尔济约耶夫提出未来10年将国内生产总值提高至460",
-     "source": "东方财富股票",
-     "zh": "乌兹别克斯坦总统：将继续致力于同上合组织密切合作"
-    },
-    {
-     "title": "10～11级大风，局地降温超12℃！中央气象台双预警齐发",
-     "link": "https://finance.eastmoney.com/news/11790,202612263964717037.html",
-     "pubDate": "Sat, 26 Dec 2026 06:53:11 +0800",
-     "summary": "【大河财立方消息】 12月26日，中央气象台发布 寒潮蓝色预警、大风蓝色预警 。 中央气象台12月26日6时继续发布寒潮蓝色预警： 受强冷空气影响，预计，2026年12月26日08时至27日08时，我国东部部分地区气温将下降6～8℃，福建东部、广东东北部等地部分地区降温8～10℃， 局地降温可达12℃以上 。12月27日早晨，最低气温0℃线将南压至云南东部、贵州南部至华南北部一带。 中央气象台12月26日6时继续发布大风蓝色预警： 预计，12月26日08时至27日08时，西藏、川西高原、青海南部、内蒙古中东部、宁夏中东部、辽宁南部、山西、河北中北部、北京西部、天津、河南中西部、山东半岛、江苏东",
-     "source": "东方财富股票",
-     "zh": "10～11级大风，局地降温超12℃！中央气象台双预警齐发"
-    },
-    {
      "title": "Coinbase圣诞被盗、称仅损失“少量资金”，链上监测发现8600万美元流向40个钱包",
      "link": "https://wallstreetcn.com/articles/3788956",
      "pubDate": "Sat, 26 Dec 2026 06:42:04 +0800",
      "summary": "圣诞节当天，美国加密货币交易所Coinbase遭遇资金盗窃事件，一笔高达8600万美元的异常资金流出引发市场关注。 当地时间12月25日上午，Coinbase证实，攻击者利用其平台的一个漏洞窃取了公司自有资金。公司称被盗资金规模“较小”，但并未披露具体损失金额，并强调客户资金未受影响。 然而，就在Coinbase发布声明近两个小时前，多家链上监测机构已经发现大规模资金流出。其中，Lookonchain监测到，40个可能属于同一所有者的钱包从Coinbase提取了超过8600万美元的加密资产。 截至目前，Coinbase尚未证实上述8600万美元的资金流出是否与此次盗窃事件有关。对于有关这些提款",
      "source": "华尔街见闻",
      "zh": "Coinbase圣诞被盗、称仅损失“少量资金”，链上监测发现8600万美元流向40个钱包"
-    },
-    {
-     "title": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币",
-     "link": "https://wallstreetcn.com/articles/3788953",
-     "pubDate": "Sat, 26 Dec 2026 05:55:19 +0800",
-     "summary": "最新曝光的法庭文件罕见揭示了科技巨头为AI模型获取新闻内容的真实定价，Meta每年的新闻授权支出已超过1亿美元。 12月23日，《Entrepreneur》杂志出版商Entrepreneur Media向美国加州北区联邦地区法院提交的诉讼文件显示，Meta于2024年10月与一家未具名新闻机构签署授权协议，年费总额高达1559万美元（约合人民币1.04亿元）。 此外，Meta授权负责人在证词中透露，公司新闻授权交易的年化支出规模“超过1亿美元”。 文件同时披露，Meta内部员工曾明确警示，其AI工具正截留出版商的网络流量，导致“我们在没有分享收益的情况下从其内容中获益”。 对投资者而言，这起诉",
-     "source": "华尔街见闻",
-     "zh": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币"
-    },
-    {
-     "title": "伊朗警告美国：若再袭将摧毁美在中东AI数据中心，军舰是潜在目标",
-     "link": "https://wallstreetcn.com/articles/3788955",
-     "pubDate": "Sat, 26 Dec 2026 05:48:15 +0800",
-     "summary": "伊朗再度向美国发出严厉警告，打击目标涵盖AI基础设施、航空母舰以及能源设施。 据媒体12月25日报道，伊朗伊斯兰革命卫队发言人侯赛因·穆赫比（Hossein Mohebbi）警告， 如果美国再次对伊朗发动军事打击，伊朗将把美国在该地区投资数千亿美元建设的AI基础设施列为打击目标。 穆赫比还将美国航母明确列为打击目标， 宣称“美国航母的时代已经结束”，并警告称，“一艘满载弹药的军舰随时可能爆炸，化为地狱。” 伊朗的威胁还延伸至全球能源供应。穆赫比声称，一旦针对伊朗的空袭重启， 该地区每日2500万桶石油和20亿立方米天然气的生产将完全停止，整个中东的油气生产将陷入长达两至三年的瘫痪。 美国科技企",
-     "source": "华尔街见闻",
-     "zh": "伊朗警告美国：若再袭将摧毁美在中东AI数据中心，军舰是潜在目标"
     },
     {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2346,60 +2394,12 @@ window.INDUSTRY_DATA = {
      "zh": "Corgi U.S. Equities 15% Structured Bffr ETF-June S declares $0.0709 dividend"
     },
     {
-     "title": "保险产品设计及承保理赔有望获跨领域数据支撑",
-     "link": "http://www.eeo.com.cn/2026/1226/1140671.shtml",
-     "pubDate": "Sat, 26 Dec 2026 01:26:24 +0800",
-     "summary": "近日，国家发展改革委、国家数据局发布《关于开展数据赋能服务业扩能提质行动的通知》（以下简称《通知》），明确“推动金融、税务、工商、社保等跨领域数据融合建模，优化信贷业务管理和保险产品设计及承保理赔服务”。 作为提供多领域风险保障的金融机构，保险机构在承保理赔时往往需要综合利用跨领域数据进行风险识别。北京排排网保险代理有限公司总经理杨帆告诉《证券日报》记者，《通知》的发布，将推动保险行业的数...",
-     "source": "经济观察网",
-     "zh": "保险产品设计及承保理赔有望获跨领域数据支撑"
-    },
-    {
-     "title": "上海涉宅用地年内成交1344.32亿元",
-     "link": "http://www.eeo.com.cn/2026/1226/1140670.shtml",
-     "pubDate": "Sat, 26 Dec 2026 01:26:21 +0800",
-     "summary": "中指研究院监测数据显示，截至2026年12月25日，上海招拍挂涉宅用地年内共成交54宗，总成交建面263.02万平方米，成交总价1344.32亿元，多个热门地块以较高溢价率出让。 2026年上海宅地出让（以下简称“土拍”）呈现“总量收缩、单价抬升、冷热两极”的格局。从成交结构来看，上海高价地块的竞争依然激烈，今年溢价率超过30%的地块有5宗，其中达到40%的有两宗。 “今年上海土拍市场，‘总量收缩’主要指出让金规模和...",
-     "source": "经济观察网",
-     "zh": "上海涉宅用地年内成交1344.32亿元"
-    },
-    {
-     "title": "莫让消费者被“智能推荐”误导",
-     "link": "http://www.eeo.com.cn/2026/1226/1140669.shtml",
-     "pubDate": "Sat, 26 Dec 2026 01:26:13 +0800",
-     "summary": "■李春莲 12月23日，中国互联网络信息中心发布的第58次《中国互联网络发展状况统计报告》显示，我国网络购物用户规模接近十亿，其中近两亿用户使用人工智能（AI）辅助消费决策。这意味着AI已不再只是电商平台的营销工具，而是逐步进入商品筛选、参数比较、需求匹配等消费决策环节，成为影响用户选择的重要因素。 AI助力消费决策，首先带来的是效率提升。面对海量商品、复杂参数和分散评价，消费者往往需要花费大量...",
-     "source": "经济观察网",
-     "zh": "莫让消费者被“智能推荐”误导"
-    },
-    {
-     "title": "重庆江北国际机场年旅客吞吐量突破5000万人次",
-     "link": "http://www.eeo.com.cn/2026/1225/1140634.shtml",
-     "pubDate": "Fri, 25 Dec 2026 23:26:16 +0800",
-     "summary": "第1眼TV-华龙网讯（记者 杨洋）12月25日，重庆江北国际机场发布消息，截至当日，该机场今年旅客吞吐量达到5000万人次，较去年提前6天，同比增速位居西部地区千万级机场前列。 <img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/4E6622226F4E1050DEE588496C0BB5AF.jpg\" alt=\"重庆江北国际机场年旅客吞吐量突破5000万人次。受访单位供图\" width=\"1023\" height=\"682\" data-title=\"d4bdd57f04d567ae...",
-     "source": "经济观察网",
-     "zh": "重庆江北国际机场年旅客吞吐量突破5000万人次"
-    },
-    {
-     "title": "福特汽车就一氧化碳泄漏问题发警告，所涉车型行驶中也可能泄漏，本月已宣布召回近80万辆",
-     "link": "http://www.eeo.com.cn/2026/1225/1140618.shtml",
-     "pubDate": "Fri, 25 Dec 2026 22:26:12 +0800",
-     "summary": "中新经纬12月25日电 据路透社报道，福特汽车当地时间周三(12月23日)表示，Bronco Sport与Escape运动型多用途车(SUV)因排气系统缺陷导致的一氧化碳泄漏，不仅会发生在怠速状态下，车辆行驶时同样可能出现。 据悉，本月早些时候，福特汽车宣布，将因排气系统问题在全球召回近80万辆汽车。今年已有两起死亡事件被指与该问题有关。 福特汽车在周三发布的更新中建议驾驶员：若发现车内出现尾气异味、排气声响异常变大，...",
-     "source": "经济观察网",
-     "zh": "福特汽车就一氧化碳泄漏问题发警告，所涉车型行驶中也可能泄漏，本月已宣布召回近80万辆"
-    },
-    {
      "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
      "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
      "pubDate": "Fri, 25 Dec 2026 14:00:08 GMT",
      "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
      "source": "Financial Times",
      "zh": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks"
-    },
-    {
-     "title": "今夜大幅拉升！6.83万人爆仓！两大消息突袭比特币",
-     "link": "https://finance.eastmoney.com/news/1354,202612253964639198.html",
-     "pubDate": "Fri, 25 Dec 2026 21:59:00 +0800",
-     "summary": "比特币持续反弹！ 北京时间25日晚间，加密货币集体拉升。截至发稿， 比特币突破5万美元关口 ，24小时内涨幅超过4%；以太坊涨超3%，价格重返1600美元上方；ZEC涨超9%，Solana涨近3%，XRP涨近5%，BNB涨超1.88%。 CoinGlass数据显示，最近24小时，加密货币全网爆仓人数达 6.83万人 ，爆仓总金额为 4.61亿美元 。其中，空单爆仓超过七成。最大单笔爆仓单发生在Hyperliquid-BTC-USD，价值3213万美元。 市场分析人士指出，比特币近日持续反弹主要有 两个原因 ：一是油价回落使通胀预期有所降温，提振了市场风险偏好；二是AI公司 Anthropic ",
-     "source": "东方财富资讯",
-     "zh": "今夜大幅拉升！6.83万人爆仓！两大消息突袭比特币"
     },
     {
      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
