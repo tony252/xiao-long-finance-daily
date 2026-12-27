@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/28 00:34:30",
+ "generated_at": "2026/12/28 00:42:42",
  "recent_days": 7,
  "industries": [
   {
@@ -610,6 +610,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+     "link": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+     "pubDate": "Sun, 27 Dec 2026 16:36:40 +0000",
+     "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
+     "source": "Electrek",
+     "zh": "BYD is bringing 1,500 kW flash charging to China’s coldest highways"
+    },
+    {
      "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
      "link": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
      "pubDate": "Sun, 27 Dec 2026 15:11:22 +0000",
@@ -712,14 +720,6 @@ window.INDUSTRY_DATA = {
      "summary": "If your parents have ever called to tell you the power’s out and then promptly gotten off the phone to save their battery, then they gave you a pretty good clue about what to give them for Christmas. more…",
      "source": "Electrek",
      "zh": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind"
-    },
-    {
-     "title": "One of the US’s largest solar farms just added 2 million panels",
-     "link": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
-     "pubDate": "Thu, 24 Dec 2026 22:31:06 +0000",
-     "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…",
-     "source": "Electrek",
-     "zh": "One of the US’s largest solar farms just added 2 million panels"
     },
     {
      "title": "The Rivian R2PD Is The First R2 Police Car",
@@ -1218,6 +1218,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+     "pubDate": "Sun, 27 Dec 2026 16:30:24 +0000",
+     "summary": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
+     "source": "Space.com",
+     "zh": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica"
+    },
+    {
      "title": "Our 6 favorite astrophotos of 2026, captured by you",
      "link": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
      "pubDate": "Sun, 27 Dec 2026 13:00:00 +0000",
@@ -1280,14 +1288,6 @@ window.INDUSTRY_DATA = {
      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
      "source": "NASA",
      "zh": "APOD: 2026 December 26 – Starry Night by Jean-François Millet"
-    },
-    {
-     "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
-     "link": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
-     "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000",
-     "summary": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
-     "source": "Space.com",
-     "zh": "Scientists make Dune sandworms a reality for underground and undersea exploration"
     },
     {
      "title": "Top 5 of 2026: Lunar",
@@ -1733,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "Model_Citizens: 40th Chaos Communication Congress",
      "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
      "pubDate": "Sun, 27 Dec 2026 15:05:27 +0000",
-     "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 28 # Comments: 1",
+     "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 38 # Comments: 1",
      "source": "Hacker News",
      "zh": "Model_Citizens: 40th Chaos Communication Congress"
     },
@@ -1749,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
      "pubDate": "Sun, 27 Dec 2026 15:01:07 +0000",
-     "summary": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 74 # Comments: 83",
+     "summary": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 82 # Comments: 90",
      "source": "Hacker News",
      "zh": "Dedicated Cryptanalysis Safeguards for Gemini"
     },
@@ -1773,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "Rust's LLM policy doesn't work",
      "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
      "pubDate": "Sun, 27 Dec 2026 14:29:52 +0000",
-     "summary": "Article URL: https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/ Comments URL: https://news.ycombinator.com/item?id=51074176 Points: 16 # Comments: 10",
+     "summary": "Article URL: https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/ Comments URL: https://news.ycombinator.com/item?id=51074176 Points: 23 # Comments: 30",
      "source": "Hacker News",
      "zh": "Rust's LLM policy doesn't work"
     },
@@ -1781,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
      "link": "https://tinyapps.org/",
      "pubDate": "Sun, 27 Dec 2026 13:45:12 +0000",
-     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 91 # Comments: 14",
+     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 104 # Comments: 15",
      "source": "Hacker News",
      "zh": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac"
     },
@@ -1789,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
      "pubDate": "Sun, 27 Dec 2026 13:29:24 +0000",
-     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 83 # Comments: 42",
+     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 109 # Comments: 52",
      "source": "Hacker News",
      "zh": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
     },
@@ -1914,6 +1914,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "What is NAS used for and is it worth having in your home?",
+     "link": "https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/",
+     "pubDate": "Sun, 27 Dec 2026 16:30:00 +0000",
+     "summary": "A home NAS has multiple potential uses, but you have to consider the different types of network attached storage before you make a purchase.",
+     "source": "Engadget",
+     "zh": "What is NAS used for and is it worth having in your home?"
+    },
+    {
      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
      "link": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
      "pubDate": "Sun, 27 Dec 2026 16:15:00 +0000",
@@ -1960,14 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "Thinking about roof panels? Before you count on checks from the utility, look at what it costs to plug in and how the evening price of electricity works.",
      "source": "Engadget",
      "zh": "What you need to know about selling solar power back to the grid"
-    },
-    {
-     "title": "5 iPhone Calendar pro tips to truly organize your life",
-     "link": "https://www.engadget.com/2352441/iphone-calendar-pro-tips-organize-life/",
-     "pubDate": "Sun, 27 Dec 2026 15:15:00 +0000",
-     "summary": "Apple Calendar is great out of the box, but it really shines when you start utilizing Siri and adding more information to events.",
-     "source": "Engadget",
-     "zh": "5 iPhone Calendar pro tips to truly organize your life"
     },
     {
      "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
