@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/27 17:14:35",
+ "generated_at": "2026/12/27 17:20:36",
  "recent_days": 7,
  "industries": [
   {
@@ -353,14 +353,6 @@
      "zh": "代理人工智能正在使内存和打包成为计算问题的一部分"
     },
     {
-     "title": "Fable: Lincolnshire Logic",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 14:05:45 +0000",
-     "summary": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "寓言：林肯郡逻辑"
-    },
-    {
      "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
      "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/",
      "pubDate": "Thu, 24 Dec 2026 14:00:10 +0000",
@@ -377,52 +369,12 @@
      "zh": "西班牙科技投资主管概述了光子学战略"
     },
     {
-     "title": "Merry Christmas! But the Web never sleeps…",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 12:00:00 +0000",
-     "summary": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "圣诞快乐！但网络永不眠……"
-    },
-    {
      "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
      "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
      "source": "EE Times",
      "zh": "Microchip PIC32CM PL10 MCU 在 2026 年 EE Awards Asia 荣获两项荣誉"
-    },
-    {
-     "title": "Renesas and Atom hook up for humanoid robot ICs",
-     "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 08:56:55 +0000",
-     "summary": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
-     "source": "Electronics Weekly",
-     "zh": "瑞萨电子与 Atom 合作开发人形机器人 IC"
-    },
-    {
-     "title": "USA confronting electricity shortages",
-     "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:16:21 +0000",
-     "summary": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "美国面临电力短缺"
-    },
-    {
-     "title": "The role of MRSS in 6G",
-     "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:10:06 +0000",
-     "summary": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "MRSS在6G中的作用"
-    },
-    {
-     "title": "Qubits running on photons",
-     "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
-     "pubDate": "Thu, 24 Dec 2026 06:09:18 +0000",
-     "summary": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "在光子上运行的量子位"
     },
     {
      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -495,6 +447,54 @@
      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "用于半导体掩模合成的单调机器学习"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:46 +0000",
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup",
+     "source": "Semiconductor Engineering",
+     "zh": "芯片行业技术论文综述：12 月 23 日"
+    },
+    {
+     "title": "Blog Review: Dec. 23",
+     "link": "https://semiengineering.com/blog-review-dec-23-2/",
+     "pubDate": "Wed, 23 Dec 2026 08:01:00 +0000",
+     "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "博客评论：12 月 23 日"
+    },
+    {
+     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 21:06:39 GMT",
+     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US ",
+     "source": "Semiconductor Today",
+     "zh": "BluGlass 向 SEC 提交美国 IPO 和纳斯达克上市计划的文件"
+    },
+    {
+     "title": "Infineon/Nichia co-developed µPLS adopted as light source for Koito’s ADB headlamps",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nichia-infineon-221226.shtml",
+     "pubDate": "Tue, 22 Dec 2026 15:50:52 GMT",
+     "summary": "Nichia Corp of Tokushima, Japan and Infineon Technologies AG of Munich, Germany say that their jointly developed micro-LED pixel light source (µPLS) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co Ltd. These headlamps",
+     "source": "Semiconductor Today",
+     "zh": "英飞凌/日亚化学共同开发的 µPLS 被用作 Koito 的 ADB 头灯的光源"
+    },
+    {
+     "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+     "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+     "pubDate": "Tue, 22 Dec 2026 08:08:11 +0000",
+     "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "单调机器学习改进全芯片逆光刻"
+    },
+    {
+     "title": "2026 In Review: Faster Design, Harder To Trust",
+     "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+     "pubDate": "Tue, 22 Dec 2026 08:05:24 +0000",
+     "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "2026 年回顾：更快的设计，更难信任"
     }
    ]
   },
@@ -1844,7 +1844,7 @@
      "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
      "link": "https://www.techmeme.com/261227/p5#a261227p5",
      "pubDate": "Sun, 27 Dec 2026 01:30:45 -0500",
-     "summary": "Bloomberg : Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan &nbsp; &mdash;&nbsp; Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institution",
+     "summary": "Bloomberg : Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan &nbsp; &mdash;&nbsp; From China's payment systems to Japanese government data, hackers attacked new targets over the holiday we",
      "source": "Techmeme",
      "zh": "财新：黑客利用人工智能工具攻击中国50多家第三方支付机构的结算账户，1家公司损失数百万元（彭博社）"
     },
@@ -2169,54 +2169,6 @@
    "total": 13,
    "items": [
     {
-     "title": "一周内逾60家沪主板公司发布利好公告",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965237646.html",
-     "pubDate": "Sun, 27 Dec 2026 17:08:58 +0800",
-     "summary": "数据显示，一周内（12月21日晚间至25日晚间），沪市主板 超60家上市公司发布利好公告 ，涵盖新增回购 增持计划 、回购增持实施进展、经营信息及“提质增效重回报”2.0行动方案等。不完全统计，一周内新增回购 增持计划 拟投入上限超36亿元 。同时， 兆易创新 、 东阳光 、 盛屯矿业 等多家公司的股东增持或公司回购积极推进，对应披露的 已实施金额超过30亿元 。值得一提的是，本周近30家公司提交2027年“提质增效重回报”2.0方案，成为利好公告的“重头戏”。 具体来看，新增回购方面， 衢州发展 控股股东提议回购2亿元至4亿元， 山东钢铁 、 永泰能源 计划回购上限对应为1.5亿元、1亿元。",
-     "source": "东方财富股票",
-     "zh": "一周内逾60家沪主板公司发布利好公告"
-    },
-    {
-     "title": "【调研快报】汇中股份接待珠海景瑞私募基金管理有限公司等32家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612273965236188.html",
-     "pubDate": "Sun, 27 Dec 2026 17:06:16 +0800",
-     "summary": "汇中股份 12月28日公告称， 12月25日 接待珠海景瑞私募基金管理有限公司 等32家机构 调研。 接待人员包括董事会秘书 李俊杰,董事会办公室工作人员。 公司就以下问题进行了回复： 首先,公司董事会秘书李俊杰先生对公司基本情况和发展历程进行了介绍,并就投资者提出的问题进行了回复,具体如下: 1、关注到本年度海外市场营业收入下滑明显,请问是什么原因造成的?请问公司后续对于海外市场的规划是什么样?未来公司海外市场的经营情况是否会得到改善? 海外市场是公司中长期增量赛道,且现阶段... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发",
-     "source": "东方财富股票",
-     "zh": "【调研快报】汇中股份接待珠海景瑞私募基金管理有限公司等32家机构调研"
-    },
-    {
-     "title": "永泰能源：拟斥资5000万至1亿元回购股份",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965236480.html",
-     "pubDate": "Sun, 27 Dec 2026 17:03:40 +0800",
-     "summary": "上证报中国证券网讯（记者骆民）永泰能源公告，公司拟回购已发行的部分人民币普通股（A股）股票，用于注销以减少公司注册资本。本次回购股份金额不低于5000万元，不超过1亿元，回购价格不超过1.9元/股。 （文章来源：上海证券报·中国证券网）",
-     "source": "东方财富股票",
-     "zh": "永泰能源：拟斥资5000万至1亿元回购股份"
-    },
-    {
-     "title": "海南省发布海上大风四级预警、寒冷四级预警",
-     "link": "https://finance.eastmoney.com/news/1352,202612273965236558.html",
-     "pubDate": "Sun, 27 Dec 2026 17:03:02 +0800",
-     "summary": "海南省气象局2026年12月27日16时50分继续发布海上大风四级预警：受强冷空气影响，27日夜间，中沙、南沙群岛附近海面，风力6-7级，阵风8-9级。海南岛东部、南部海面，西沙群岛附近海面，风力5-6级，阵风7-8级。琼州海峡，北部湾海面，海南岛西部海面，风力5级，阵风6-7级。请出行船舶注意防范。 海南省气象局2026年12月27日16时30分继续发布寒冷四级预警：受强冷空气影响，预计27日夜间，海口、澄迈、临高、定安、儋州、白沙、昌江、东方、屯昌、琼中、保亭和五指山12个市县的大部分乡镇最低气温将降至10℃及以下，请有关单位和人员做好防范工作。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "海南省发布海上大风四级预警、寒冷四级预警"
-    },
-    {
-     "title": "益方生物：签订诺美昔替尼（D-2570）商业权益合作协议及许可协议",
-     "link": "https://finance.eastmoney.com/news/11134,202612273965236274.html",
-     "pubDate": "Sun, 27 Dec 2026 17:01:21 +0800",
-     "summary": "人民财讯12月27日电，益方生物(688382)12月27日公告，近日，公司与江苏先声药业有限公司（简称“江苏先声”）及先声药业有限公司（简称“先声药业”）分别签订了商业权益合作协议、许可协议。根据商业权益合作协议，公司拟授予江苏先声在中国大陆地区商业化诺美昔替尼（D-2570）的独家权益，协议生效后，公司将获得2.5亿元首付款，以及潜在的研发里程碑及技术转移里程碑款项、销售里程碑款项合计不超过12.45亿元人民币。根据许可协议，公司将独家许可先声药业在香港特别行政区、澳门特别行政区及台湾地区范围内开发、制造、商业化诺美昔替尼（D-2570），协议生效后，公司将获得5000万元首付款，以及有权",
-     "source": "东方财富股票",
-     "zh": "益方生物：签订诺美昔替尼（D-2570）商业权益合作协议及许可协议"
-    },
-    {
-     "title": "沪市主板一周超60家公司披露利好",
-     "link": "https://finance.eastmoney.com/news/11215,202612273965235963.html",
-     "pubDate": "Sun, 27 Dec 2026 17:01:14 +0800",
-     "summary": "中新网上海12月27日电 (高志苗)记者27日从上海证券交易所获悉，本周以来(12月21日晚间至25日晚间)，沪市主板 超60家上市公司提交利好公告 ，涵盖新增回购 增持计划 、回购增持实施进展、经营信息及“提质增效重回报”2.0行动方案等。 据不完全统计显示，一周内 新增回购 增持计划 拟投入上限超36亿元 ，同时， 兆易创新 、 东阳光 、 盛屯矿业 等多家公司的股东增持或公司回购积极推进，对应披露的已实施金额超过30亿元。值得一提的是，本周 近30家公司提交2027年度提质增效2.0方案 ，成为利好公告“重头戏”。 临近年底，新增披露的增持或 回购计划 并未停止。本周新增回购方面， 衢州",
-     "source": "东方财富股票",
-     "zh": "沪市主板一周超60家公司披露利好"
-    },
-    {
      "title": "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问",
      "link": "https://finance.eastmoney.com/news/1345,202612273965236060.html",
      "pubDate": "Sun, 27 Dec 2026 17:00:07 +0800",
@@ -2407,6 +2359,54 @@
      "summary": "SK海力士正加快下一代AI内存布局，以应对客户需求变化，并巩固其在高带宽内存（HBM）市场的领先地位。 12月27日， SK海力士宣布，已完成HBM4E开发并启动量产，首发产品为基于32Gb DRAM的8层堆叠版本。公司表示，客户对HBM容量和堆叠层数的需求正转向8层32GB产品，因而提前推进相关产品量产。 据路透报道，作为英伟达供应商，SK海力士此举也意在应对三星电子在AI数据中心关键零部件供应领域日益激烈的竞争。公司称，提前量产使其能够向多家全球客户提供量产级产品用于认证，但尚未公布实际供货时间。 不过，提前量产并不意味着大规模出货即将启动。 Omdia高级首席分析师M.S. Song认为",
      "source": "华尔街见闻",
      "zh": "SK海力士抢跑HBM4E！三星加速追赶，英伟达下一代AI芯片成关键变量"
+    },
+    {
+     "title": "Japan’s infrastructure ‘time bombs’",
+     "link": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
+     "pubDate": "Sun, 27 Dec 2026 02:00:10 GMT",
+     "summary": "A spending squeeze and labour shortages are making it harder to maintain ageing networks",
+     "source": "Financial Times",
+     "zh": "日本基础设施“定时炸弹”"
+    },
+    {
+     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+     "pubDate": "Sat, 26 Dec 2026 21:04:40 GMT",
+     "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+     "source": "CNBC",
+     "zh": "随着对袭击的担忧加剧，美国海军军舰在古巴附近被发现"
+    },
+    {
+     "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+     "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 19:58:00 GMT",
+     "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+     "source": "MarketWatch",
+     "zh": "“随着年龄的增长，房子变得充满敌意”：我们花了 35,000 美元为我们的退休生活打造“永远”的安全之家"
+    },
+    {
+     "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 19:30:00 GMT",
+     "summary": "“Her employer does not offer any retirement plan.”",
+     "source": "MarketWatch",
+     "zh": "我的女儿 39 岁，收入 115,000 美元，免租居住，并有 30,000 美元用于退休。追赶还来得及吗？"
+    },
+    {
+     "title": "Gold to bounce back in 2027 after record selloff: FT survey",
+     "link": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 26 Dec 2026 14:25:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "英国《金融时报》调查显示，黄金在创纪录抛售后将于 2027 年反弹"
+    },
+    {
+     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+     "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+     "pubDate": "Sat, 26 Dec 2026 19:15:00 GMT",
+     "summary": "“I cannot get my head around spending.”",
+     "source": "MarketWatch",
+     "zh": "我 45 岁退休，拥有 500 万美元，没有任何债务。为什么我只能证明花钱购买商务舱旅行是合理的？"
     }
    ]
   },
