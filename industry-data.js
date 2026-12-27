@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/27 10:28:18",
+ "generated_at": "2026/12/27 10:41:37",
  "recent_days": 7,
  "industries": [
   {
@@ -1642,6 +1642,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
+     "link": "https://www.ithome.com/1/048/031.htm",
+     "pubDate": "Sun, 27 Dec 2026 02:28:07 GMT",
+     "summary": "IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。这是自今年 9 月以来， 黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例 。 据报道，此次攻击路径指向企业内部系统。支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等 ERP 系统； 攻击者利用漏洞进入企业侧 ERP（企业资源计划） 、 OA （IT之家注：办公自动化）系统 ，修改系统代码并向银行下发划款指令。 两位人士证实，一家出现资金损失的",
+     "source": "IT之家",
+     "zh": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元"
+    },
+    {
+     "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+     "link": "https://www.tmtpost.com/8252991.html",
+     "pubDate": "Sun, 27 Dec 2026 10:24:07 +0800",
+     "summary": "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。",
+     "source": "钛媒体",
+     "zh": "驻场Anthropic三个月，METR发现85%攻击穿透监控"
+    },
+    {
+     "title": "只会调用API的公司必死无疑",
+     "link": "https://www.huxiu.com/article/4917319.html?f=rss",
+     "pubDate": "Sun, 27 Dec 2026 10:22:35 +0800",
+     "summary": "本文来自微信公众号： InfoQ ，作者：蔡芳芳，原文标题：《只会调用API的公司必死无疑｜对话知名投资人 Steve Hoffman》 如果你创办了一家AI公司，产品体验惊艳，用户正在飞速增长，甚至已经开始赚钱，但既没有沉淀下自己的专有数据，也没有建立起足够深的护城河——硅谷资深投资人Steve Hoffman仍然不会往里面投一分钱。 这位在硅谷被称为“Captain Hoff”的创业导师，对当下狂热的AI创业生态有着一套近乎冷酷的清醒判断：头部大模型公司正在从底层模型向Harness（智能体运行框架）、工具链、Agent基础设施乃至高价值垂直行业全线扩张。随着大模型之间的切换成本降至一分钟",
+     "source": "虎嗅",
+     "zh": "只会调用API的公司必死无疑"
+    },
+    {
+     "title": "技嘉“G25F30T”24.5 英寸显示器发售：1080P 300Hz，699 元",
+     "link": "https://www.ithome.com/1/048/030.htm",
+     "pubDate": "Sun, 27 Dec 2026 02:20:58 GMT",
+     "summary": "IT之家 12 月 27 日消息，技嘉旗下“G25F30T”24.5 英寸显示器现已在京东发售，该机为 1080P 300Hz 规格，定价为 699 元。 京东 技嘉 G25F30T 显示器 699 元 直达链接 该机配备一块 1920x1080 分辨率 300Hz SuperSpeed IPS，GtG 响应速度 1ms，显示器亮度 300 尼特，静态对比度 1000:1，显示器支持 8-Bit 色彩，覆盖 120% sRGB 色域容积。 该机支架支持俯仰，显示器本体支持 VESA 100x100mm 壁挂，提供 2 个 HDMI 2.1、1 个 DP1.4、1 个 3.5mm 音频接口。 I",
+     "source": "IT之家",
+     "zh": "技嘉“G25F30T”24.5 英寸显示器发售：1080P 300Hz，699 元"
+    },
+    {
+     "title": "华为途灵平台官宣入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例",
+     "link": "https://www.ithome.com/1/048/029.htm",
+     "pubDate": "Sun, 27 Dec 2026 02:18:30 GMT",
+     "summary": "IT之家 12 月 27 日消息，鸿蒙智行官方宣布， 华为途灵平台入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例 。 据IT之家此前报道，2023 年 11 月 28 日， 智界 S7 首发华为途灵智能底盘 ，搭载多模态融合感知系统、HUAWEI DATS 动态自适应扭矩系统、HUAWEI xMotion 智能车身协同控制系统，官方称将智能控制与机械调校完美结合，兼备操控性与舒适性。 今年 6 月，在鸿蒙智行 TECH DAY —— 华为途灵平台技术专场上，鸿蒙智行披露，自 2023 年 11 月推出至今， 华为途灵平台已经完成三轮结构性技术升级，技术成果全面应用到鸿蒙智行五",
+     "source": "IT之家",
+     "zh": "华为途灵平台官宣入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例"
+    },
+    {
      "title": "用AI做小游戏的年轻人，站在新风口上还是新工厂的螺丝钉？",
      "link": "https://www.huxiu.com/article/4917317.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 10:16:50 +0800",
@@ -1653,7 +1693,7 @@ window.INDUSTRY_DATA = {
      "title": "慢慢地，强烈地",
      "link": "https://www.huxiu.com/article/4917292.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 10:16:33 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 2026年，只剩下最后几天了。站在年底往回看，总觉得有点恍惚。 就在今年6月，我们身边的群里还满是关于韩国街头繁华盛景的段子：“有个韩国女孩发信息给我，说这是她成年以来最好的夏天。这一年她找到了工作，把所有的工资都扔进了股市赚了5年的薪水，机票到处打折，随便飞个海岛游泳只要攒一周的薪水就够。前天在首尔走路，大街上突然所有人停下手头的事拥抱在一起欢呼，她说很开心，有种人类黄金时代的错觉。” 随后到了7月份，段子就变成：“今天有个韩国男孩发信息给我说，刚刚韩股又熔断，三星电子、SK海力士跌了10%……这是他成年以来最糟糕的夏天，这一年他眼红身边同事都",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐，题图来自：视觉中国 1 2026年，只剩下最后几天了。站在年底往回看，总觉得有点恍惚。 就在今年6月，我们身边的群里还满是关于韩国街头繁华盛景的段子：&ldquo;有个韩国女孩发信息给我，说这是她成年以来最好的夏天。这一年她找到了工作，把所有的工资都扔进了股市赚了5年的薪水，机票到处打折，随便飞个海岛游泳只要攒一周的薪水就够。前天在首尔走路，大街上突然所有人停下手头的事拥抱在一起欢呼，她说很开心，有种人类黄金时代的错觉。&rdquo; 随后到了7月份，段子就变成：&ldquo;今天有个韩国男孩发信息给我说，刚刚韩股又熔断，三星电子、SK海力士跌了",
      "source": "虎嗅",
      "zh": "慢慢地，强烈地"
     },
@@ -1674,6 +1714,22 @@ window.INDUSTRY_DATA = {
      "zh": "生命能否用更精简的方式编码？AI用19种氨基酸重设计大肠杆菌核糖体蛋白"
     },
     {
+     "title": "开发者成功为破解版任天堂 Switch 2 带来 Steam 客户端，可通过 Wine 运行 Windows 版游戏",
+     "link": "https://www.ithome.com/1/048/028.htm",
+     "pubDate": "Sun, 27 Dec 2026 02:11:08 GMT",
+     "summary": "IT之家 12 月 27 日消息，开发者 Marcus André 现已在 GitHub 平台发布 Steamgrator 项目，成功将 Steam 客户端带到破解后的任天堂 Switch 2 游戏机上，支持二维码登录、游戏库浏览、游戏下载运行、成就同步及云存档等功能。 据介绍，Steamgrator 项目主要由两部分组成：运行在 Switch 2 上的客户端负责处理 Steam 相关功能，另一部分则是 Valve 的 Wine 兼容层移植版本，负责在主机上运行 Windows 游戏。如果没有安装 Wine 组件，用户仍然可以登录 Steam、浏览游戏库和下载游戏，但无法直接启动游戏。 此外，",
+     "source": "IT之家",
+     "zh": "开发者成功为破解版任天堂 Switch 2 带来 Steam 客户端，可通过 Wine 运行 Windows 版游戏"
+    },
+    {
+     "title": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉",
+     "link": "https://www.ithome.com/1/048/027.htm",
+     "pubDate": "Sun, 27 Dec 2026 02:09:05 GMT",
+     "summary": "IT之家 12 月 27 日消息，据央视新闻今日报道，广州互联网法院近期发布一起涉 AI 生成内容的网络侵权责任纠纷案。 IT之家从原报道获悉，曹某运营一家财经类微信公众号，账号标注其拥有注册会计师、资产评估师等多项专业资质，自称有三十年行业从业经历。2025 年，曹某将一份 1700 字、无法核实来源的文档输入生成式 AI，指令 AI 以此为基础，扩写生成一篇不少于 1 万字的深度长文。 AI 经过 7 次深度思考、联网搜索不同信息来源后，产出一篇大约 1.5 万字的文章，标题为《某集团公司某高管的 3.2 亿犯罪细节曝光》。该文主要介绍该高管职务犯罪的细节，但同时也介绍了原告公司存在数据异",
+     "source": "IT之家",
+     "zh": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉"
+    },
+    {
      "title": "微软把换锁工期砍了两年，AI 还没破一把锁",
      "link": "https://www.huxiu.com/article/4917314.html?f=rss",
      "pubDate": "Sun, 27 Dec 2026 10:09:00 +0800",
@@ -1690,6 +1746,14 @@ window.INDUSTRY_DATA = {
      "zh": "一毛一样，这届AI 个人助手怎么集体长毛"
     },
     {
+     "title": "Is by humans, for humans and about humans – statement of purpose",
+     "link": "https://sic.pm/about/purpose/",
+     "pubDate": "Sun, 27 Dec 2026 01:59:18 +0000",
+     "summary": "Article URL: https://sic.pm/about/purpose/ Comments URL: https://news.ycombinator.com/item?id=51069310 Points: 11 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Is by humans, for humans and about humans – statement of purpose"
+    },
+    {
      "title": "华为 nova 17 View 阔直板手机全版本现身官网，最高 12GB+1TB 规格",
      "link": "https://www.ithome.com/1/048/025.htm",
      "pubDate": "Sun, 27 Dec 2026 01:49:38 GMT",
@@ -1704,54 +1768,6 @@ window.INDUSTRY_DATA = {
      "summary": "独立站主打沙特和阿联酋，阿语站上线后，COD订单占比约六成，但签收率只有68%，尾程平均5天；线上支付走Mada和信用卡，回款周期要7到10天，现金流很紧。试过切换本地物流商、加阿语客服催收，效果不明显。现在纠结的是：先补支付方式提升预付比例，还是先换尾程服务商压时效？判断优先级该看哪些指标？",
      "source": "白鲸出海",
      "zh": "沙特独立站阿语本地化后，支付与尾程时效卡在哪？"
-    },
-    {
-     "title": "仓颉输入法发明人朱邦复逝世，享年 89 岁",
-     "link": "https://www.ithome.com/1/048/024.htm",
-     "pubDate": "Sun, 27 Dec 2026 01:47:51 GMT",
-     "summary": "IT之家 12 月 27 日消息，据朱邦复工作室官网本周（12 月 25 日）更新，仓颉输入法发明人朱邦复于 2026 年 12 月 25 日凌晨 3:55 安然辞世， 享年 89 岁 。 结合中央社、联合新闻网等台媒报道，朱邦复于 1937 年 10 月 12 日出生于湖北省黄冈县，早年移居台湾地区，毕业于台湾省立农学院（现为中兴大学），曾赴巴西专攻理论作曲。在巴西工作期间，他观察到英文书籍排版印刷快捷方便，而中文活字排版程序繁复，遂萌生改良中文检索的想法。 1973 年返台后，朱邦复在台湾大学中文系毕业生沈红莲协助下拆解汉字结构， 并于 1976 年发表“形意检字法” ，后被时任台“三军大",
-     "source": "IT之家",
-     "zh": "仓颉输入法发明人朱邦复逝世，享年 89 岁"
-    },
-    {
-     "title": "日流水涨到1100元的上海网约车司机，“不奢求能一直维持下去”",
-     "link": "https://www.huxiu.com/article/4917308.html?f=rss",
-     "pubDate": "Sun, 27 Dec 2026 09:47:26 +0800",
-     "summary": "12月20日，新修订的《上海市出租汽车条例》正式实施。新规落地一周，行业处于合规清退与运力磨合的&ldquo;阵痛期&rdquo;，出现了&ldquo;打车难&rdquo;&ldquo;打车贵&rdquo;的现象。 清退潮之下，我们采访了三名正在从业或已经退出的网约车司机。有人日流水过千；有人退车回了老家；有人认为推进网约车合规化，仍需要解决不少问题。 本文来自微信公众号： 新周刊 ，作者：黄诗韵，编辑：桃子酱，题图来自：视觉中国 12月20日，&ldquo;打不到车&rdquo;成了上海通勤族的普遍感受。 （图/社交媒体截图） 当天，新修订的《上海市出租汽车条例》正式实施。新规将网约车和巡游",
-     "source": "虎嗅",
-     "zh": "日流水涨到1100元的上海网约车司机，“不奢求能一直维持下去”"
-    },
-    {
-     "title": "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势",
-     "link": "https://www.ithome.com/1/048/023.htm",
-     "pubDate": "Sun, 27 Dec 2026 01:38:37 GMT",
-     "summary": "IT之家 12 月 27 日消息，随着 AI 辅助网络攻击威胁日益加剧，部分企业开始重新审视如何在重大数字系统中断期间保护重要业务信息。《华尔街日报》此前声称一些企业高管已要求员工提前打印重要文件，以应对可能发生的网络中断事件。 然而《华尔街日报》相应报道竟意外引发市场对传统打印业务的关注。在 12 月 21 日当天，施乐（Xerox）股价突然大涨 42.7%，投资者开始押注企业可能重新增加对打印服务的需求。 不过，此次上涨发生在该公司股价长期大幅下跌之际。 过去近 20 年间，施乐股价累计下跌约 97.6% ，从 2006 年 12 月的约 44.66 美元 （IT之家注：现汇率约合 298",
-     "source": "IT之家",
-     "zh": "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势"
-    },
-    {
-     "title": "任天堂 PlayStation 原型机失传文件被找到，含完整 SDK、BIOS 镜像等",
-     "link": "https://www.ithome.com/1/048/022.htm",
-     "pubDate": "Sun, 27 Dec 2026 01:26:17 GMT",
-     "summary": "IT之家 12 月 27 日消息，Limited Run Games 创始人乔什 · 费尔赫斯特（Josh Fairhurst）本周二在 X 平台透露，游戏工作室 Screaming Villains 创始人泰勒 · 霍格尔（Tyler Hogle）发现了一批与“任天堂 PlayStation”原型机有关的失传文件。 据介绍，霍格尔在一块存有开发商 Digital Pictures 备份数据的硬盘中， 发现了任天堂 PlayStation 原型机的完整软件开发工具包（SDK）、BIOS 镜像、一份 Demo 项目，以及两款未发行游戏的源代码 。 费尔赫斯特随后表示，这两款未发行游戏分别是《夜间",
-     "source": "IT之家",
-     "zh": "任天堂 PlayStation 原型机失传文件被找到，含完整 SDK、BIOS 镜像等"
-    },
-    {
-     "title": "全新 Linux 桌面环境 Sinty Desktop 开放测试：基于 Wayland 构建、提供 52 款自带应用",
-     "link": "https://www.ithome.com/1/048/021.htm",
-     "pubDate": "Sun, 27 Dec 2026 01:25:44 GMT",
-     "summary": "IT之家 12 月 27 日消息，据外媒 Linuxiac 报道，由 Vanilla OS 和 Bottles 项目创作者 Mirko Brombin 开发的新款 Linux 桌面环境 Sinty Desktop 现已开放测试，相应项目基于 Wayland 构建，使用 Foundation 编程语言编写，支持 Arch Linux、Fedora 等 9 个 Linux 发行版，IT之家附项目地址（ https://sinty.dev/get-started/ ）。 从界面设计来看，该桌面环境明显借鉴了 macOS 的设计风格，提供顶部面板、底部 Dock 栏以及类似 Spotlight 的搜索",
-     "source": "IT之家",
-     "zh": "全新 Linux 桌面环境 Sinty Desktop 开放测试：基于 Wayland 构建、提供 52 款自带应用"
-    },
-    {
-     "title": "一箭 12 星：我国成功发射吉利星座 07 组卫星",
-     "link": "https://www.ithome.com/1/048/020.htm",
-     "pubDate": "Sun, 27 Dec 2026 01:24:09 GMT",
-     "summary": "IT之家 12 月 27 日消息，据央视新闻报道，北京时间 2026 年 12 月 27 日 8 时 51 分， 吉利星座 07 组卫星发射成功 。 IT之家查询获悉，今天上午，由烟台海阳东方航天港总装出厂的捷龙三号遥十四运载火箭，搭乘“东方航天港”号发射船，在山东海阳近海海域点火升空， 采用一箭十二星海上发射方式 ，将吉利星座 07 组 12 颗卫星送入预定轨道。 此次任务是捷龙三号运载火箭第 13 次发射。对海阳东方航天港而言，这也是 2026 年最后一次海上发射， 标志着全年高密度海上发射任务圆满收官 。",
-     "source": "IT之家",
-     "zh": "一箭 12 星：我国成功发射吉利星座 07 组卫星"
     },
     {
      "title": "印度站备货退货两头压，GST合规怎么算清？",
@@ -1810,14 +1826,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发"
     },
     {
-     "title": "银行抢着当兜底“债主”，债市包销乱象要收场了？",
-     "link": "https://www.tmtpost.com/8253883.html",
-     "pubDate": "Sun, 27 Dec 2026 09:07:28 +0800",
-     "summary": "交易商协会出手整治。",
-     "source": "钛媒体",
-     "zh": "银行抢着当兜底“债主”，债市包销乱象要收场了？"
-    },
-    {
      "title": "中东COD签收率卡在68%，只有2个运营能不能靠排期救回来？",
      "link": "https://www.baijing.cn/question/639692",
      "pubDate": "Sun, 27 Dec 2026 00:57:24 +0000",
@@ -1829,39 +1837,23 @@ window.INDUSTRY_DATA = {
      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
      "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
      "pubDate": "Sun, 27 Dec 2026 00:26:40 +0000",
-     "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 24 # Comments: 3",
+     "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 31 # Comments: 5",
      "source": "Hacker News",
      "zh": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028"
-    },
-    {
-     "title": "US bill would require identity checks to download certain AI models",
-     "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-     "pubDate": "Sat, 26 Dec 2026 23:38:35 +0000",
-     "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 87 # Comments: 30",
-     "source": "Hacker News",
-     "zh": "US bill would require identity checks to download certain AI models"
     },
     {
      "title": "The Art of the Holzhausen",
      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
      "pubDate": "Sat, 26 Dec 2026 23:19:56 +0000",
-     "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 30 # Comments: 6",
+     "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 32 # Comments: 6",
      "source": "Hacker News",
      "zh": "The Art of the Holzhausen"
-    },
-    {
-     "title": "State of Obsidian 2026",
-     "link": "https://obsidian.md/2026/",
-     "pubDate": "Sat, 26 Dec 2026 21:54:54 +0000",
-     "summary": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 85 # Comments: 55",
-     "source": "Hacker News",
-     "zh": "State of Obsidian 2026"
     },
     {
      "title": "Reflections on Gandhi (1949)",
      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
      "pubDate": "Sat, 26 Dec 2026 21:38:21 +0000",
-     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 35 # Comments: 14",
+     "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 36 # Comments: 15",
      "source": "Hacker News",
      "zh": "Reflections on Gandhi (1949)"
     },
@@ -1869,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
      "pubDate": "Sat, 26 Dec 2026 21:18:28 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 120 # Comments: 24",
+     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 122 # Comments: 25",
      "source": "Hacker News",
      "zh": "Is buffer overflow detection already clean in Qwen3-32B?"
     },
@@ -1880,6 +1872,14 @@ window.INDUSTRY_DATA = {
      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
      "source": "TechCrunch",
      "zh": "It’s a tough time for influencers"
+    },
+    {
+     "title": "UK Pirate Radio – Archive of British pirate radio stations",
+     "link": "https://ukpirateradio.co.uk/",
+     "pubDate": "Sat, 26 Dec 2026 20:44:20 +0000",
+     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 133 # Comments: 41",
+     "source": "Hacker News",
+     "zh": "UK Pirate Radio – Archive of British pirate radio stations"
     }
    ]
   },
@@ -2138,6 +2138,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "云南玉溪市峨山县发生3.3级地震 震源深度10千米",
+     "link": "https://finance.eastmoney.com/news/11790,202612273965175067.html",
+     "pubDate": "Sun, 27 Dec 2026 10:33:25 +0800",
+     "summary": "中国地震台网正式测定：12月27日10时26分在云南玉溪市峨山县（北纬24.19度，东经102.39度）发生3.3级地震，震源深度10千米。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "云南玉溪市峨山县发生3.3级地震 震源深度10千米"
+    },
+    {
+     "title": "湖北足协就伪造赛事公文报案",
+     "link": "https://finance.eastmoney.com/news/11790,202612273965174937.html",
+     "pubDate": "Sun, 27 Dec 2026 10:33:25 +0800",
+     "summary": "湖北省足球协会12月26日发布声明：近日，我协会发现网传一份标注为《第四届中国青少年足球联赛男子甲组（湖北赛区）预赛暨湖北省足球协会青少年男子足球联赛男子甲组比赛补充通知》的文件。该文件称上述赛事将于2027年1月24日至31日在宜昌市体育中心举行，并载明报到安排、食宿费用、接站标准及赛前联席会等事项，落款处加盖有仿冒我协会及湖北省体育局足球运动管理中心印章。 为维护正常足球赛事秩序，保护广大运动员、教练员、家长及各参赛单位合法权益，我协会已就冒用单位名义、伪造赛事公文一事向公安机关报案，相关情况正在依法调查处理中。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "湖北足协就伪造赛事公文报案"
+    },
+    {
+     "title": "云南玉溪市峨山县附近发生3.5级左右地震",
+     "link": "https://finance.eastmoney.com/news/11790,202612273965174873.html",
+     "pubDate": "Sun, 27 Dec 2026 10:31:25 +0800",
+     "summary": "中国地震台网自动测定：12月27日10时26分在云南玉溪市峨山县附近（北纬24.18度，东经102.39度）发生3.5级左右地震，最终结果以正式速报为准。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "云南玉溪市峨山县附近发生3.5级左右地震"
+    },
+    {
+     "title": "特斯拉-SpaceX合并谈判重启有望？分析师预期新年前后或有消息",
+     "link": "https://stock.eastmoney.com/news/11228,202612273965174264.html",
+     "pubDate": "Sun, 27 Dec 2026 10:29:17 +0800",
+     "summary": "特斯拉 股票本周上涨9%，引燃了市场对该公司与 SpaceX 重启合并谈判的希望。 未来基金管理合伙人Gary Black表示，目前 特斯拉 与 SpaceX 的转换比率约为2.5倍，而他认为 3倍将会是两家公司达成交易的合理水平 ，代表着 SpaceX 以20%的溢价换股 特斯拉 股票。Black因此乐观预期市场可能在新年前后看到交易谈判重启。 转换比率就像是股票并购交易中的汇率，收购方用自身股票换购被收购方股票，这个比率决定了各股东群体在合并后公司中所占的股份比例。 本月7号，特斯拉与SpaceX终止了合并谈判，原因是双方未能就估值和条款达成一致。但分析师们一直认为这并非最终结果。York",
+     "source": "东方财富股票",
+     "zh": "特斯拉-SpaceX合并谈判重启有望？分析师预期新年前后或有消息"
+    },
+    {
+     "title": "大手笔分红、明天发放！老牌白酒企业每10股派发10元",
+     "link": "https://finance.eastmoney.com/news/1416,202612273965174728.html",
+     "pubDate": "Sun, 27 Dec 2026 10:28:15 +0800",
+     "summary": "12月28日， 古井贡酒 将向全体股东每10股发放现金红利10元（含税），共计分配现金股利超5亿元。 下周还有 汉朔科技 、 国城矿业 等进行分红。 汉朔科技 将向全体股东每10股派发现金红利3元（含税），合计派发现金约1.25亿元； 国城矿业 将向全体股东每10股派发现金红利5.2元（含税），共计派发现金股利约6.10亿元。 （文章来源：财闻）",
+     "source": "东方财富股票",
+     "zh": "大手笔分红、明天发放！老牌白酒企业每10股派发10元"
+    },
+    {
+     "title": "抢先找到“癌王”|我和我的AI搭子",
+     "link": "http://www.eeo.com.cn/2026/1227/1141912.shtml",
+     "pubDate": "Sun, 27 Dec 2026 10:24:01 +0800",
+     "summary": "朱柯磊是一名“80后”，他在肝胆胰外科做了二十多年医生，见过太多这样的患者：第一次走进诊室，就已错过最佳手术窗口，外科医生能做的很有限。近两年，他想做点什么来改变这种局面。",
+     "source": "经济观察网",
+     "zh": "抢先找到“癌王”|我和我的AI搭子"
+    },
+    {
+     "title": "2027年，当美国新数据中心受阻，谁将受益？",
+     "link": "https://wallstreetcn.com/articles/3788980",
+     "pubDate": "Sun, 27 Dec 2026 10:23:54 +0800",
+     "summary": "美国地方层面对AI数据中心的抵制，正在改变AI基础设施产业链的受益格局。 道明银行旗下研究机构TD Cowen在其564页的《2027年最佳投资构想》报告中指出， 随着新项目审批趋严、电力供应紧张，现有电力资源、数据中心容量和网络设备的稀缺价值进一步凸显，相关企业有望获得更强的议价能力。 该机构重点看好电力供应商Vistra、数据中心运营商Equinix和网络设备商Arista Networks。不过，随着监管风险从数据中心选址延伸至AI模型本身，这一投资逻辑也面临新的不确定性。 美国电力供应紧张的信号本周进一步显现。美国电网运营商PJM周二举行的2029至2030年度容量拍卖出现创纪录的16",
+     "source": "华尔街见闻",
+     "zh": "2027年，当美国新数据中心受阻，谁将受益？"
+    },
+    {
+     "title": "马斯克与任宇翔回忆往事：两人开车横越美国，从电动车、太空旅行，聊到储能、纳米制造，世界各国语言",
+     "link": "https://finance.eastmoney.com/news/1354,202612273965174672.html",
+     "pubDate": "Sun, 27 Dec 2026 10:23:17 +0800",
+     "summary": "特斯拉 首席执行官马斯克(Elon Musk)25日揭露他与前 特斯拉 高层任宇翔(Robin Ren)的一段往事，回忆两人在宾夕法尼亚大学是朋友，也是物理课同学。两人1995年都选择进入斯坦福研究所，所以一起驱车前往就读；然而后来两人选择不同的人生道路，任宇翔继续念书，马斯克则辍学去创办网络公司。 马斯克写道：“我和任宇翔是朋友，也是物理课同学。我们都选了同一所研究所，一起从宾夕法尼亚大学开车去斯坦福。他继续念书，我则辍学去创办一家网络公司，就像很多人一样。” 马斯克是引用中文节目《天真一代》对任宇翔的一段采访。片中任宇翔谈到马斯克时说：“他的逻辑很清楚。他一开始就知道他最终要什么。他最终要",
+     "source": "东方财富股票",
+     "zh": "马斯克与任宇翔回忆往事：两人开车横越美国，从电动车、太空旅行，聊到储能、纳米制造，世界各国语言"
+    },
+    {
      "title": "中国1—11月规模以上工业企业利润增长14.8%，电子行业利润同比增长1.0倍",
      "link": "https://wallstreetcn.com/articles/3788981",
      "pubDate": "Sun, 27 Dec 2026 10:02:16 +0800",
@@ -2154,60 +2218,12 @@ window.INDUSTRY_DATA = {
      "zh": "Japan’s infrastructure ‘time bombs’"
     },
     {
-     "title": "刚刚，海上发射成功！",
-     "link": "https://finance.eastmoney.com/news/1360,202612273965169385.html",
-     "pubDate": "Sun, 27 Dec 2026 09:50:03 +0800",
-     "summary": "◎ 科技日报记者付毅飞张强 12月27日8时51分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭，成功将吉利星座07组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。 此次任务是捷龙三号运载火箭的第13次飞行。 （文章来源：科技日报）",
-     "source": "东方财富股票",
-     "zh": "刚刚，海上发射成功！"
-    },
-    {
-     "title": "国家统计局：1—11月份规模以上工业企业营业收入利润率为5.68% 同比提高0.41个百分点",
-     "link": "https://finance.eastmoney.com/news/1352,202612273965167975.html",
-     "pubDate": "Sun, 27 Dec 2026 09:44:44 +0800",
-     "summary": "国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据。国家统计局表示，工业企业单位成本持续下降。1—11月份，规模以上工业企业每百元营业收入中的成本为85.08元，同比下降0.36元，工业企业累计单位成本今年以来保持同比下降态势。1—11月份，规模以上工业企业营业收入利润率为5.68%，同比提高0.41个百分点。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "国家统计局：1—11月份规模以上工业企业营业收入利润率为5.68% 同比提高0.41个百分点"
-    },
-    {
-     "title": "Coinbase圣诞日遭攻击，加密盗窃破百亿美元再度推升网络安全支出",
-     "link": "https://hk.eastmoney.com/news/11617,202612273965167613.html",
-     "pubDate": "Sun, 27 Dec 2026 09:44:04 +0800",
-     "summary": "加密货币交易所 $Coinbase (COIN.US)$ 遭黑客攻击，攻击者利用一处存款处理漏洞窃取公司现金。该公司首席安全官Jeff Lunglhofer证实，12月25日报告的事件中仅\"少量\"公司现金被盗，相关漏洞已修复。这起事件并非孤例：在加密盗窃全年规模突破百亿美元、AI加速漏洞挖掘的背景下，安全投入正从可选项变为平台生存的前提。 Jeff Lunglhofer在社交媒体发帖披露了上述情况，并表示：\"我们正在追查相关人员，并设法追回资金。\" Coinbase的客服支持账号当天早些时候首次确认这起攻击，当时是在回应一则估算约8000万美元USDC稳定币被提走的帖子。该账号称，事件未影响C",
-     "source": "东方财富股票",
-     "zh": "Coinbase圣诞日遭攻击，加密盗窃破百亿美元再度推升网络安全支出"
-    },
-    {
-     "title": "国家统计局：1—11月份，新能源和人工智能等新兴产业刚性需求增长较快，带动有色金属矿、有色行业利润同比分别增长55.6%、62.4%",
-     "link": "https://finance.eastmoney.com/news/1352,202612273965169082.html",
-     "pubDate": "Sun, 27 Dec 2026 09:43:36 +0800",
-     "summary": "国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据。其中提到，有色、石化产业链行业利润增长较快。1—11月份，新能源和人工智能等新兴产业刚性需求增长较快，带动有色金属矿、有色行业利润同比分别增长 55.6%、62.4% ，合计拉动规模以上工业企业利润增长4.1个百分点。 1—11月份，石油加工行业同比扭亏为盈，实现利润总额1173.4亿元；油气开采、化工、化纤行业利润分别增长 24.3%、47.2%、69.0% ，四个行业合计拉动规模以上工业企业利润增长5.9个百分点。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "国家统计局：1—11月份，新能源和人工智能等新兴产业刚性需求增长较快，带动有色金属矿、有色行业利润同比分别增长55.6%、62.4%"
-    },
-    {
-     "title": "国家统计局：工业企业单位成本持续下降",
-     "link": "https://finance.eastmoney.com/news/1352,202612273965168394.html",
-     "pubDate": "Sun, 27 Dec 2026 09:43:00 +0800",
-     "summary": "人民财讯12月27日电，国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据。工业企业单位成本持续下降。1—11月份，规模以上工业企业每百元营业收入中的成本为85.08元，同比下降0.36元，工业企业累计单位成本今年以来保持同比下降态势。1—11月份，规模以上工业企业营业收入利润率为5.68%，同比提高0.41个百分点。 （文章来源：证券时报网）",
-     "source": "东方财富股票",
-     "zh": "国家统计局：工业企业单位成本持续下降"
-    },
-    {
      "title": "“超额”神话褪色 量化私募“逆风局”怎么打？",
      "link": "https://simujigou.eastmoney.com/news/11065,202612273965167135.html",
      "pubDate": "Sun, 27 Dec 2026 09:42:45 +0800",
      "summary": "【导读】量化私募超额收益阶段性承压，行业转向“拼深度” 回顾2026年，量化私募走过一条陡峭的“分水岭”。上半年，在市场行情推动下，指增产品一度享受规模与收益的双重扩张；下半年，两轮调整接连来袭，超额收益明显回吐。 量化私募管理人业绩分化也进一步拉大。根据好买基金研究中心数据，截至12月18日， 中证500 指增管理人累计超额表现较好的在7%—8%之间，部分管理人则出现5%—7%的负超额 ；中证1000指增的分化更加明显，头部管理人累计超额达到12%—15%，部分管理人则仍处于负超额状态。 接受中国基金报记者采访的量化私募与第三方研究机构普遍认为，简单以“超额被抹平”概括这一年并不准确，超额获",
      "source": "东方财富资讯",
      "zh": "“超额”神话褪色 量化私募“逆风局”怎么打？"
-    },
-    {
-     "title": "国家统计局：1—11月份光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍",
-     "link": "https://finance.eastmoney.com/news/1352,202612273965168447.html",
-     "pubDate": "Sun, 27 Dec 2026 09:42:00 +0800",
-     "summary": "人民财讯12月27日电，国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据。1—11月份，工业新动能持续成长壮大，规模以上高技术制造业、装备制造业利润同比分别增长51.3%、18.8%，拉动规模以上工业企业利润增长10.1个、7.4个百分点。 从行业看，航天、海洋产业链条持续发展向好，带动相关行业利润增长较快，其中，金属船舶制造、海洋工程装备制造行业利润分别增长36.4%、21.3%； 航天器及运载火箭制造、航空航天器修理、其他航空航天器制造行业利润分别增长34.7%、24.5%、19.2%。 算力驱动推高光纤光缆行业景气度，带动光纤制造、光缆制造行业利润分别增长6.6",
-     "source": "东方财富股票",
-     "zh": "国家统计局：1—11月份光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍"
     },
     {
      "title": "国家统计局：2026年1—11月份全国规模以上工业企业利润增长14.8%",
@@ -2264,22 +2280,6 @@ window.INDUSTRY_DATA = {
      "summary": "学习困难本身会带来失败体验。长期得不到解释和支持时，孩子可能逐渐形成“反正我做不到”的认识，继而减少尝试、逃避任务、对抗要求。",
      "source": "经济观察网",
      "zh": "每天写作业都像一场战争,可能不只是态度问题|识别儿童青少年学习困难的症状表现与评估时机"
-    },
-    {
-     "title": "中证协最新报告！涉及“国家队”持仓",
-     "link": "https://stock.eastmoney.com/news/11215,202612273965161172.html",
-     "pubDate": "Sun, 27 Dec 2026 08:50:29 +0800",
-     "summary": "券商中国记者获悉，中证协最新一期的内部刊物《传导》，发布了《平准基金与央行协同稳市机制研究》（下称文章）。文章由中证协首席经济学家（发展战略）专业委员会供稿。 文章披露了国家队一段时间的持仓情况，截至2025年底，国家队ETF持仓合计约 1.53万亿元 ，直接持股前十大合计约 3.95万亿元 ，央行支持资本市场的两项创新工具总额度 8000亿元 。 文章建议， 综合 指数跌幅、估值分位、波动率、成交流动性、ETF折溢价、两融风险、信用利差、外资流动和赎回压力等指标，设置预期管理、平准基金入市、央行工具支持三层响应机制。此外，完善央行工具配套，支持平准基金稳市能力。未来可进一步完善期限、抵押品范",
-     "source": "东方财富资讯",
-     "zh": "中证协最新报告！涉及“国家队”持仓"
-    },
-    {
-     "title": "一位创业者的效率革命｜我和我的AI搭子",
-     "link": "http://www.eeo.com.cn/2026/1227/1141861.shtml",
-     "pubDate": "Sun, 27 Dec 2026 08:25:00 +0800",
-     "summary": "由由科技的商业模式也在发生变化。过去，该公司主要向设备厂商提供算法授权，如今则开始按年为超市提供服务，利用AI帮助超市门店跟进新商品、排查错认问题、更新设备模型。使用AI逐渐成为零售经营中需要持续维护和迭代的能力。",
-     "source": "经济观察网",
-     "zh": "一位创业者的效率革命｜我和我的AI搭子"
     },
     {
      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
