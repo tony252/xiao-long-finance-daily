@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/29 17:55:41",
+ "generated_at": "2026/12/29 17:58:51",
  "recent_days": 7,
  "industries": [
   {
@@ -1250,6 +1250,14 @@ window.INDUSTRY_DATA = {
      "zh": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration"
     },
     {
+     "title": "Avio’s Vega C launches all-Italian radar constellation",
+     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
+     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Avio’s Vega C launches all-Italian radar constellation"
+    },
+    {
      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
      "pubDate": "Mon, 28 Dec 2026 15:25:51 +0000",
@@ -1322,6 +1330,14 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba"
     },
     {
+     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
+     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
+    },
+    {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
      "link": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
      "pubDate": "Sun, 27 Dec 2026 21:16:14 +0000",
@@ -1362,6 +1378,14 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Lunar"
     },
     {
+     "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+     "link": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+     "pubDate": "Thu, 24 Dec 2026 20:30:53 +0000",
+     "summary": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+    },
+    {
      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
      "pubDate": "Thu, 24 Dec 2026 13:35:32 +0000",
@@ -1386,6 +1410,14 @@ window.INDUSTRY_DATA = {
      "zh": "NASA orders emergency spacewalks to replace space station cooling system pump"
     },
     {
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
+     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Humanity now has its first Fully Recoverable Rocket"
+    },
+    {
      "title": "2026 Wrapped: Funding Boom",
      "link": "https://payloadspace.com/2026-wrapped-funding-boom/",
      "pubDate": "Wed, 23 Dec 2026 13:30:00 +0000",
@@ -1400,6 +1432,14 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both pa",
      "source": "Spaceflight Now",
      "zh": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "pubDate": "Tue, 22 Dec 2026 22:59:33 +0000",
+     "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship"
     },
     {
      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -1424,14 +1464,6 @@ window.INDUSTRY_DATA = {
      "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […] The post Sparkwing is ready for GEO: First geostationary flight wing co",
      "source": "SpaceNews",
      "zh": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat"
-    },
-    {
-     "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
-     "link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
-     "pubDate": "Tue, 22 Dec 2026 13:55:00 +0000",
-     "summary": "Xona recently weathered anomalies on both its first satellite, Pulsar-0, and one of the experimental satellites it launched in October. The post Exclusive: Xona Loses Test Sat, Says Service Still on Track appeared first on Payload .",
-     "source": "Payload",
-     "zh": "Exclusive: Xona Loses Test Sat, Says Service Still on Track"
     }
    ]
   },
@@ -2138,6 +2170,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+     "pubDate": "Tue, 29 Dec 2026 09:55:34 GMT",
+     "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+     "source": "CNBC",
+     "zh": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island"
+    },
+    {
+     "title": "拟不超11亿买房，海思科加码研发成色几何？",
+     "link": "https://finance.eastmoney.com/news/11215,202612293966875347.html",
+     "pubDate": "Tue, 29 Dec 2026 17:50:24 +0800",
+     "summary": "12月27日晚间， 海思科 （002653）披露公告称，拟以自有资金及 银行 贷款， 不超过11亿元 定建购买上海浦东一处房产，用于 创新药 研发业务，打造国际化研发创新中心。在前三季度归属净利润 同比增长超三倍 的背景下，公司斥重金买房加码研发，这笔投入性价比几何值得关注。 据悉，此次拟购买的上海房产，规划作为公司 创新药 研发场地，为 海思科 自用。该房产定位为 海思科 国际化研发创新中心，主要用途涵盖 创新药 早期发现、CMC工艺开发、中试放大及全球商务拓展（BD）。 值得一提的是，海 思科 此次购房资金由自有资金及 银行 贷款组成，而新增的 银行 贷款是否会对公司的资产负债率造成影响，",
+     "source": "东方财富股票",
+     "zh": "拟不超11亿买房，海思科加码研发成色几何？"
+    },
+    {
      "title": "Biggest stock movers Tuesday: IonQ, Aveanna Healthcare climb ahead of S&P index inclusions",
      "link": "https://seekingalpha.com/news/4687074-biggest-stock-movers-tuesday-ionq-aveanna-healthcare-climb-ahead-of-sp-index-inclusions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 29 Dec 2026 04:48:41 -0500",
@@ -2146,52 +2194,44 @@ window.INDUSTRY_DATA = {
      "zh": "Biggest stock movers Tuesday: IonQ, Aveanna Healthcare climb ahead of S&P index inclusions"
     },
     {
+     "title": "腾讯：近百家金融机构接入WorkBuddy，单应用最高调用超6200万次",
+     "link": "https://hk.eastmoney.com/news/1535,202612293966874553.html",
+     "pubDate": "Tue, 29 Dec 2026 17:47:39 +0800",
+     "summary": "腾讯WorkBuddy宣布，易方达、 中信建投 、 广发证券 、 国金证券 、国投证券、通 达信 、 东方财富 、万得、中金财富等近百家金融机构和伙伴上线buddy应用。据悉，通 达信 Buddy应用上线3个月，累计调用量已突破6200万次，已带来30万的新增用户。同时，腾讯金融科技将发布面向AI Agent的金融数据底座AlphaClue，覆盖A股、港股、美股，以及基金、债券、 银行 理财、 期货 、期权、外汇和大宗商品等多类金融数据。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "腾讯：近百家金融机构接入WorkBuddy，单应用最高调用超6200万次"
+    },
+    {
      "title": "深交所正式发布！稳市力量再壮大 带来增量资金 提升市场流动性",
      "link": "https://finance.eastmoney.com/news/1345,202612293966874393.html",
      "pubDate": "Tue, 29 Dec 2026 17:47:35 +0800",
      "summary": "创业板做市商制度正式落地。 12月29日，深交所发布《深圳证券交易所创业板股票做市交易业务细则》（以下简称《做市业务细则》），明确了创业板做市服务申请与终止、做市商权利与义务、监督管理等内容，对创业板股票做市交易业务进行规范管理。 业内人士指出，创业板引入做市商制度，是在深化投资端改革方面，壮大稳市力量、增强市场韧性、提升运行质量的重要机制安排。能够带来增量资金，提升市场流动性，降低价格波动，促进市场稳健运行，提升定价效率，减少买卖价差，提升市场吸引力，服务新质生产力发展。 券商以备案方式申请做市服务 《做市业务细则》明确了做市交易业务的定义和对做市商的基本要求。 在做市服务申请与终止方面，《",
-     "source": "东方财富资讯",
+     "source": "东方财富股票",
      "zh": "深交所正式发布！稳市力量再壮大 带来增量资金 提升市场流动性"
     },
     {
-     "title": "中泰国际首席经济学家李迅雷：2027年中国AI产业出口有望继续增长 机器人有望成为新的经济增长点",
-     "link": "https://finance.eastmoney.com/news/1360,202612293966873554.html",
-     "pubDate": "Tue, 29 Dec 2026 17:46:01 +0800",
-     "summary": "在今日启幕的2026私募数智创新发展大会暨 中泰证券 尚元杯第五届私募优选活动盛典上，中泰国际首席经济学家李 迅雷 表示，AI的发展对全球及中国经济产生了深刻影响，巨额资本开支带动全球贸易繁荣，AI产业链对中国出口贡献显著。考虑到大量已获批及在建项目的投资需求，预计2027年全球AI资本开支仍将保持较大规模，中国AI产业出口量有望继续回升。中国在 机器人 领域具有较强优势，未来一旦 机器人 实现类似 新能源 汽车 的大规模出口，有望成为中国经济新的增长亮点。展望2027年，李 迅雷 认为，财政政策仍有较大发力空间，促进消费的关键在于增加居民收入。资本市场方面，提升上市公司盈利能力、提高投资者风",
+     "title": "兆易创新：拟以募集资金等额置换募投项目预付资金",
+     "link": "https://finance.eastmoney.com/news/11219,202612293966874957.html",
+     "pubDate": "Tue, 29 Dec 2026 17:47:00 +0800",
+     "summary": "兆易创新 （603986/03986）发布公告，公司自12月29日起六个月内，将根据实际情况先行使用自有资金、外汇等方式支付募投项目部分款项，并以A股募集资金进行等额置换，该部分资金视同募投项目使用资金。 2026年前三季度， 兆易创新 实现收入202.97亿元，归母净利润110.66亿元。 （文章来源：财中社）",
      "source": "东方财富股票",
-     "zh": "中泰国际首席经济学家李迅雷：2027年中国AI产业出口有望继续增长 机器人有望成为新的经济增长点"
+     "zh": "兆易创新：拟以募集资金等额置换募投项目预付资金"
     },
     {
-     "title": "水利部召开超强厄尔尼诺防范应对专家座谈会",
-     "link": "https://finance.eastmoney.com/news/11790,202612293966872423.html",
-     "pubDate": "Tue, 29 Dec 2026 17:45:56 +0800",
-     "summary": "12月29日，水利部在京召开超强厄尔尼诺防范应对专家座谈会，听取有关院士和专家对超强厄尔尼诺事件发展态势分析、应对措施建议及有关单位防范应对工作情况汇报。会议强调，要着力提升监测预报预警、水库安全度汛、统一联合调度、薄弱环节防御、极端干旱防范等方面能力，强化南水北调工程安全韧性，完善流域防洪工程体系，健全灾害防御工作体系。立足防大汛、抗大旱、防强台风，早做准备、充分准备，以超常规举措迎接超常态挑战，有力有序有效应对2027年水旱灾害防御“大考”。会议要求，要持续深化超强厄尔尼诺事件影响研究，从演变规律、放大效应、滞后时间、过程阶段、致灾范围等方面加强分析，精准识别不同时段、不同区域风险，为提前",
+     "title": "光明肉业：子公司光明农牧拟剥离生猪养殖业务转型",
+     "link": "https://finance.eastmoney.com/news/11219,202612293966874697.html",
+     "pubDate": "Tue, 29 Dec 2026 17:46:39 +0800",
+     "summary": "光明肉业 (600073.SH)公告称，公司子公司光明农牧拟向实际控制人光明集团下属全资孙公司牛奶集团转让 生猪养殖 相关资产，交易价格暂定为2.41亿元，增值率27.99%；同时将保留猪场 租赁 给牛奶集团，年租金4552.13万元，租期至2030年底。交易完成后，光明农牧不再从事生猪 养殖业 务，仅从事生猪贸易，生猪采购单价不高于同期市场价的95%。预计交易完成后未来12个月，上市公司归母营业利润较2026年同口径减亏约3.0亿元至3.8亿元。本次交易构成关联交易，尚需提交股东会审议。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "水利部召开超强厄尔尼诺防范应对专家座谈会"
+     "zh": "光明肉业：子公司光明农牧拟剥离生猪养殖业务转型"
     },
     {
-     "title": "威高血净：证券简称自2027年1月5日起变更为威高生科",
-     "link": "https://finance.eastmoney.com/news/11215,202612293966872639.html",
-     "pubDate": "Tue, 29 Dec 2026 17:45:40 +0800",
-     "summary": "威高血净 (603014.SH)公告称，公司已完成公司名称、注册资本等工商变更登记，公司名称由“山东威高血液净化制品股份有限公司”变更为“山东威高生命科技股份有限公司”。经上交所办理，公司证券简称将自2027年1月5日起由“ 威高血净 ”变更为“威高生科”，证券代码“603014”保持不变。此次变更系公司完成发行股份购买威高普瑞100%股权后，主营业务新增预灌封给药系统等医药包材业务，新业务在收入和利润中已占重要比重，为契合公司现有主营业务及未来发展方向而变更证券简称。 （文章来源：财联社）",
+     "title": "5只银行股携手新高！招行股价迎来六连阳，这一城商行PB已逼近1倍",
+     "link": "https://finance.eastmoney.com/news/11215,202612293966874876.html",
+     "pubDate": "Tue, 29 Dec 2026 17:46:32 +0800",
+     "summary": "财联社12月29日讯， 今日（12月29日）， 银行 板块再度活跃，截至收盘，中证 银行 指数涨近1%，逼近此前于11月创下的年内最高点。个股方面， 招商银行 、 宁波银行 、 杭州银行 、 沪农商行 、 成都银行 创年内新高。 注：中证 银行 指数近期持续走高（截至12月29日收盘） 万亿招行股价六连阳，融资余额近日再减少 作为四大行之外市值最大的银行股， 招商银行 近期股价连创阶段新高，持续受到市场关注。今日盘中，其股价一度涨至45元，突破2025年7月的前期高点，创下2021年12月以来近五年新高，并录得日线 六连阳 。截至今日收盘， 招商银行 年内涨幅扩大至11.64%，在A股上市银行",
      "source": "东方财富股票",
-     "zh": "威高血净：证券简称自2027年1月5日起变更为威高生科"
-    },
-    {
-     "title": "印度央行拟加强银行业网络安全监管",
-     "link": "https://finance.eastmoney.com/news/1351,202612293966872590.html",
-     "pubDate": "Tue, 29 Dec 2026 17:45:40 +0800",
-     "summary": "据外媒报道，印度央行正研究通过监测和自动化风险评估加强对 银行 业的 网络安全 监管。该行在 银行 业年度报告中对 银行 日益依赖第三方技术供应商表示担忧。印度财政部金融服务司司长桑杰·洛希亚敦促国有银行评估网络攻击防范能力，完善应急响应和恢复预案。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "印度央行拟加强银行业网络安全监管"
-    },
-    {
-     "title": "销量增长近四成的北汽新能源没等到外部投资人",
-     "link": "https://finance.eastmoney.com/news/11215,202612293966873623.html",
-     "pubDate": "Tue, 29 Dec 2026 17:43:56 +0800",
-     "summary": "公开寻求外部投资近一个月，北汽 新能源 始终 没能等到意向投资人 。这家 汽车 公司所需的经营资金仍全部由北汽体系内提供。 今年四季度， 北汽蓝谷 控股子公司北汽 新能源 启动新一轮增资扩股。按照原定方案，除 北汽蓝谷 及其控股股东北汽集团共同出资外，北汽 新能源 还计划通过公开挂牌引入不超过5亿元的外部投资。 日前， 北汽蓝谷 公告称，北汽新能源此次增资扩股项目于11月25日至12月23日在北京产权交易所公开挂牌， 披露期满未征集到意向投资人，本次挂牌终止 。 北汽蓝谷和北汽集团将按原定方案分别出资10亿元和6.37亿元。根据增资协议，这笔资金将用于北汽新能源偿还 银行 贷款，以及日常运营、",
-     "source": "东方财富股票",
-     "zh": "销量增长近四成的北汽新能源没等到外部投资人"
+     "zh": "5只银行股携手新高！招行股价迎来六连阳，这一城商行PB已逼近1倍"
     },
     {
      "title": "Santa leaves a gap: SPY's worst post-Christmas open on record",
@@ -2200,14 +2240,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Santa leaves a gap: SPY's worst post-Christmas open on record"
-    },
-    {
-     "title": "桐昆股份全资控股泰昆石化 深入完善海外产业链布局",
-     "link": "https://finance.eastmoney.com/news/11219,202612293966872929.html",
-     "pubDate": "Tue, 29 Dec 2026 17:43:00 +0800",
-     "summary": "12月29日，桐昆集团股份有限公司（以下简称“ 桐昆股份 ”）披露了关于收购泰昆石化（印尼）有限公司（以下简称“泰昆石化”）20%股权的公告。 公告显示， 桐昆股份 全资孙公司华灿国际有限公司（以下简称“华灿国际”）拟收购泰昆石化20%股权，交易价格合计120.73万美元。本次收购完成后，华灿国际和鹏皓投资发展有限公司（以下简称“鹏皓投资”）将合计持有泰昆石化100%的股权。据悉，鹏皓投资亦为 桐昆股份 全资孙公司，本次交易完成后，桐昆股份将实现对泰昆石化的100%控股。 对此，薪火私募投资基金总裁翟丹向《证券日报》记者表示：“本次交易完成后，桐昆股份将实现对泰昆石化全资控股，审批、融资、EP",
-     "source": "东方财富股票",
-     "zh": "桐昆股份全资控股泰昆石化 深入完善海外产业链布局"
     },
     {
      "title": "深圳市地方金融管理局发布关于警惕企业银企直连业务端口及相关结算账户遭遇入侵的风险提示",
@@ -2306,20 +2338,20 @@ window.INDUSTRY_DATA = {
      "zh": "Skanska wins $57M contract to replace Market Street Bridge in California"
     },
     {
-     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-     "pubDate": "Tue, 29 Dec 2026 09:05:36 GMT",
-     "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-     "source": "CNBC",
-     "zh": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island"
-    },
-    {
      "title": "固态电池产业化渐近 17股未来业绩有望高增长",
      "link": "https://stock.eastmoney.com/news/11134,202612293966840291.html",
      "pubDate": "Tue, 29 Dec 2026 17:01:00 +0800",
      "summary": "固态电池 产业化渐近。 固态电池 产业近期利好频现。近期丰田通过官方媒体披露全 固态电池 最新进展：项目已进入生产筹备和产线工艺搭建阶段，量产目标窗口锁定 2027年至2028年 ，计划在此期间实现首次商业化装车。 宁德时代 也传出大消息，公司 250MWh新型动力 电池 生产项目 已于近期取得环评批复，项目投资约2.61亿元。此外，截至12月27日，开源证券统计了 宁德时代 12月公开的核心固态 电池 专利技术布局共10项（剔除同族重合），集中指向硫化物全固态 电池 在正极界面、电解质膜抗裂、 锂 金属负极及状态监测等环节的工程进步。 开源证券认为10项专利体现 宁德时代 持续推进硫化物路线",
      "source": "东方财富资讯",
      "zh": "固态电池产业化渐近 17股未来业绩有望高增长"
+    },
+    {
+     "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
+     "link": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Tue, 29 Dec 2026 09:00:00 GMT",
+     "summary": "Research from Imperial College London found that a third (34%) of financial services professionals fear their skillsets are falling short amid tech innovations.",
+     "source": "Finextra",
+     "zh": "UK financial services workers are concerned about the AI skills gap - Imperial College London"
     },
     {
      "title": "兴源环境、永泰能源、海航控股收盘价跌破1元",
