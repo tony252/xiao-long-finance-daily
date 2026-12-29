@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/30 01:46:59",
+ "generated_at": "2026/12/30 01:54:35",
  "recent_days": 7,
  "industries": [
   {
@@ -273,6 +273,14 @@
      "zh": "Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate?"
     },
     {
+     "title": "Kitchen Costs",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/kitchen-costs-2026-12/",
+     "pubDate": "Tue, 29 Dec 2026 14:20:13 +0000",
+     "summary": "Over the next 12 months, rising energy prices are seen as the most important external economic factor affecting commercial kitchens. 67% of hotels and restaurants cite them. Inflation and the […] The post Kitchen Costs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Kitchen Costs"
+    },
+    {
      "title": "CEO Interview with Vincent Markus of Menta",
      "link": "https://semiwiki.com/efpga/menta/377570-ceo-interview-with-vincent-markus-of-menta/",
      "pubDate": "Tue, 29 Dec 2026 14:00:43 +0000",
@@ -343,6 +351,46 @@
      "summary": "Moore Threads has outlined a path to AI training clusters of 100,000 GPUs built on a Chinese supply chain, as US export controls restrict Nvidia products in the country. The Beijing-based chip designer introduced a flagship GPU, two supernodes, desktop graphics cards and software at its MUS Develope",
      "source": "DIGITIMES",
      "zh": "Moore Threads unveils S6000 GPU and 100,000-GPU cluster design, with new products yet to bring in revenue"
+    },
+    {
+     "title": "Pentagon takes CXMT off military list",
+     "link": "https://www.electronicsweekly.com/news/business/pentagon-takes-cxmt-off-military-list-2026-12/",
+     "pubDate": "Tue, 29 Dec 2026 06:14:00 +0000",
+     "summary": "Yesterday the Pentagon took CXMT, the Chinese DRAM supplier, off its 1260H list of designated military suppliers. The main consequence is that US federal agencies and defence contractors can now […] The post Pentagon takes CXMT off military list appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Pentagon takes CXMT off military list"
+    },
+    {
+     "title": "Samsung mass producing ISOCELL HPU",
+     "link": "https://www.electronicsweekly.com/news/business/samsung-mass-producing-isocell-hpu-2026-12/",
+     "pubDate": "Tue, 29 Dec 2026 06:11:37 +0000",
+     "summary": "Samsung is in mass production of its largest 200MP mobile camera sensor to date – the ISOCELL HPU. Measuring nearly 1-inch, it is designed to capture substantially more light and […] The post Samsung mass producing ISOCELL HPU appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Samsung mass producing ISOCELL HPU"
+    },
+    {
+     "title": "Elucidating how molecules are accommodated within disordered materials.",
+     "link": "https://www.electronicsweekly.com/news/business/elucidating-how-molecules-are-accommodated-within-disordered-materials-2026-12/",
+     "pubDate": "Tue, 29 Dec 2026 06:05:21 +0000",
+     "summary": "Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp […] The post Elucidating how molecules are accommodated within disordered materials. appeared first ",
+     "source": "Electronics Weekly",
+     "zh": "Elucidating how molecules are accommodated within disordered materials."
+    },
+    {
+     "title": "Gartner’s Tech Trends",
+     "link": "https://www.electronicsweekly.com/news/business/gartners-tech-trends-for-cios-2026-12/",
+     "pubDate": "Tue, 29 Dec 2026 06:01:18 +0000",
+     "summary": "Organisations have spent the past several years experimenting with AI, deploying agents and modernizing digital capabilities. In 2027, the conversation shifts from adoption to governance. The Gartner Top 10 Strategic […] The post Gartner’s Tech Trends appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Gartner’s Tech Trends"
+    },
+    {
+     "title": "New assembly option on Bourns SSD-CANbus and SSD-RS485 Series digital current sensors",
+     "link": "https://www.electronicsweekly.com/news/business/new-assembly-options-on-bourns-ssd-canbus-and-ssd-rs485-series-digital-current-sensors-2026-12/",
+     "pubDate": "Tue, 29 Dec 2026 06:01:11 +0000",
+     "summary": "Bourns has announced a new assembly option for its SSD-CANbus and SSD-RS485 Series digital current sensors, for AEC-Q requirements. The SSD Series sensors are digital DC shunt‑based current sensors that […] The post New assembly option on Bourns SSD-CANbus and SSD-RS485 Series digital current sensor",
+     "source": "Electronics Weekly",
+     "zh": "New assembly option on Bourns SSD-CANbus and SSD-RS485 Series digital current sensors"
     },
     {
      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
@@ -447,54 +495,6 @@
      "summary": "Fraunhofer Institute for Applied Solid State Physics IAF of Freiburg, Germany has developed circuits and modules for terahertz (THz) radio links based on its proprietary indium gallium arsenide (InGaAs) metamorphic high-electron-mobility transistor (mHEMT) technology...",
      "source": "Semiconductor Today",
      "zh": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub"
-    },
-    {
-     "title": "Kara raises $8.2m in seed funding",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/kara-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 09:51:18 GMT",
-     "summary": "Kara Labs Inc of San Francisco, CA, USA — a Y Combinator-backed startup developing diamond wafers — has closed a $8.2m seed funding round led by Initialized Capital, with participation from angel investors including Paul Graham, Matt Bellamy and Jason Miller, as well as other venture funds...",
-     "source": "Semiconductor Today",
-     "zh": "Kara raises $8.2m in seed funding"
-    },
-    {
-     "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
-     "link": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
-     "pubDate": "Mon, 28 Dec 2026 09:15:42 +0000",
-     "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement"
-    },
-    {
-     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-     "link": "https://spectrum.ieee.org/analog-ai-chips",
-     "pubDate": "Sat, 26 Dec 2026 15:00:02 +0000",
-     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "Power-Hungry Data Centers Welcome Analog Chips in 2027"
-    },
-    {
-     "title": "What Do You Want to Build This Holiday?",
-     "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
-     "pubDate": "Thu, 24 Dec 2026 17:16:22 +0000",
-     "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "What Do You Want to Build This Holiday?"
-    },
-    {
-     "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-     "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
-     "pubDate": "Thu, 24 Dec 2026 12:05:53 +0000",
-     "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared",
-     "source": "EE Times",
-     "zh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy"
-    },
-    {
-     "title": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/1au-231226.shtml",
-     "pubDate": "Wed, 23 Dec 2026 20:42:18 GMT",
-     "summary": "1AU Technologies of Austin, TX, USA — a directed energy company building semiconductor-based high-energy laser (HEL) and high-power microwave (HPM) systems — has secured multiple direct prime contracts with the US government designed to “advance national missile defense priorities and US Space Force",
-     "source": "Semiconductor Today",
-     "zh": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense"
     }
    ]
   },
@@ -1233,20 +1233,20 @@
      "zh": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026"
     },
     {
-     "title": "The top 10 astronomical discoveries of 2026",
-     "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
-     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-     "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
-     "source": "Space.com",
-     "zh": "The top 10 astronomical discoveries of 2026"
-    },
-    {
      "title": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today",
      "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
      "summary": "Two astronauts will perform the third in a series of three spacewalks to replace a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
      "source": "Space.com",
      "zh": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today"
+    },
+    {
+     "title": "The top 10 astronomical discoveries of 2026",
+     "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+     "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
+     "source": "Space.com",
+     "zh": "The top 10 astronomical discoveries of 2026"
     },
     {
      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -1633,6 +1633,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg)",
+     "link": "https://www.techmeme.com/261229/p14#a261229p14",
+     "pubDate": "Tue, 29 Dec 2026 12:45:00 -0500",
+     "summary": "Loren Grush / Bloomberg : Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon &nbsp; &mdash;&nbsp; SpaceX is requesting permission from the US government to launch a new satellite network around th",
+     "source": "Techmeme",
+     "zh": "Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg)"
+    },
+    {
      "title": "国企改革的稀缺资源不是资本",
      "link": "https://www.huxiu.com/article/4918228.html?f=rss",
      "pubDate": "Wed, 30 Dec 2026 01:30:32 +0800",
@@ -1644,7 +1652,7 @@
      "title": "I put a 2048 game in front of fake admin routes; bots play it",
      "link": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
      "pubDate": "Tue, 29 Dec 2026 17:03:22 +0000",
-     "summary": "Article URL: https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap Comments URL: https://news.ycombinator.com/item?id=51106526 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap Comments URL: https://news.ycombinator.com/item?id=51106526 Points: 13 # Comments: 8",
      "source": "Hacker News",
      "zh": "I put a 2048 game in front of fake admin routes; bots play it"
     },
@@ -1652,7 +1660,7 @@
      "title": "Europe's Electricity, Live",
      "link": "https://380kv.eu/",
      "pubDate": "Tue, 29 Dec 2026 16:56:17 +0000",
-     "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 28 # Comments: 2",
+     "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 58 # Comments: 8",
      "source": "Hacker News",
      "zh": "Europe's Electricity, Live"
     },
@@ -1668,7 +1676,7 @@
      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
      "pubDate": "Tue, 29 Dec 2026 16:35:56 +0000",
-     "summary": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 5 # Comments: 0",
      "source": "Hacker News",
      "zh": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
     },
@@ -1692,7 +1700,7 @@
      "title": "Building language models from scratch [video]",
      "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
      "pubDate": "Tue, 29 Dec 2026 16:30:26 +0000",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 36 # Comments: 3",
+     "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 49 # Comments: 5",
      "source": "Hacker News",
      "zh": "Building language models from scratch [video]"
     },
@@ -1732,7 +1740,7 @@
      "title": "F/OSS Comics #18: The Birth of 386BSD",
      "link": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
      "pubDate": "Tue, 29 Dec 2026 16:15:51 +0000",
-     "summary": "Article URL: https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/ Comments URL: https://news.ycombinator.com/item?id=51105800 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/ Comments URL: https://news.ycombinator.com/item?id=51105800 Points: 11 # Comments: 0",
      "source": "Hacker News",
      "zh": "F/OSS Comics #18: The Birth of 386BSD"
     },
@@ -1751,6 +1759,14 @@
      "summary": "本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《2027 年国补最全解读：买手机的抓紧，买车的再等等！》 朋友们，如果你最近正打算买手机、换电脑，或者给出租屋更换冰箱洗衣机，那么接下来的这两天，可能就是近期最值得出手的时间点。 但如果你正准备购买人生中第一辆新能源汽车，我们建议再等等，或许就能省下一万多元。 就在刚刚，国家发改委、财政部正式发布了2027年的国补政策。过去几个月里，关于手机国补是否会被取消、汽车补贴会不会退坡的种种猜测，终于有了答案。 简单来说，明年「国补」政策还会继续实施，但享受国补的产品范围和条件都发生了相当大的变化： 手机、平板、电脑、智能",
      "source": "虎嗅",
      "zh": "2027年国补最全解读：买手机的抓紧，买车的再等等"
+    },
+    {
+     "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+     "link": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+     "pubDate": "Tue, 29 Dec 2026 16:08:33 +0000",
+     "summary": "Article URL: https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy Comments URL: https://news.ycombinator.com/item?id=51105698 Points: 27 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Anthropic ignores training opt-out if your account is flagged for safety review"
     },
     {
      "title": "Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时",
@@ -1801,14 +1817,6 @@
      "zh": "Anthropic&apos;s Addy Osmani apologizes for Claude&apos;s \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)"
     },
     {
-     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-     "link": "https://github.com/simeronAI/marlin",
-     "pubDate": "Tue, 29 Dec 2026 15:45:09 +0000",
-     "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 143 # Comments: 43",
-     "source": "Hacker News",
-     "zh": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s"
-    },
-    {
      "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
      "link": "https://www.ithome.com/1/049/436.htm",
      "pubDate": "Tue, 29 Dec 2026 15:43:55 GMT",
@@ -1841,12 +1849,12 @@
      "zh": "发售仅一个多月，《GTA 6》Twitch 直播观众数已远落后于《GTA 5》"
     },
     {
-     "title": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
-     "link": "https://www.techmeme.com/261229/p8#a261229p8",
-     "pubDate": "Tue, 29 Dec 2026 10:15:01 -0500",
-     "summary": "Cecilia Kang / New York Times : The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 &nbsp; &mdash;&nbsp; In the first major hearing before the new Democratic-led House, lawmakers are set to gril",
-     "source": "Techmeme",
-     "zh": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)"
+     "title": "股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解",
+     "link": "https://www.tmtpost.com/8257061.html",
+     "pubDate": "Tue, 29 Dec 2026 23:10:29 +0800",
+     "summary": "难消市场疑虑",
+     "source": "钛媒体",
+     "zh": "股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解"
     },
     {
      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
@@ -1863,14 +1871,6 @@
      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
      "source": "TechCrunch",
      "zh": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield"
-    },
-    {
-     "title": "中国在 2026 年完成 99 次发射",
-     "link": "https://www.solidot.org/story?sid=86290",
-     "pubDate": "Tue, 29 Dec 2026 22:45:10 +0800",
-     "summary": "中国国家航天局称，中国 2026 年航天发射次数达 99 次，写下历史新高。其中商业航天发射达到创纪录的 66 次，占全年航天发射次数的三分之二。中国 2025 年商业航天发射完成 50 次，占全年宇航发射总数的 54%。国家航天局局长单忠德说，中国 2026 年商业航天的发射能力稳步提升、科技创新持续增强、产业体量稳定增长，在重复使用运载火箭实现海上、陆地回收双突破。全年完成11次海上发射，形成了陆地为主、海上为辅，陆海协同的航天发射新局面。单忠德说，中国将加快重复使用运载火箭复用飞行和重型运载火箭研制攻关，完善发射、回收、测控保障体系，预计 2027 年全年航天发射次数将突破 100 次，",
-     "source": "Solidot",
-     "zh": "中国在 2026 年完成 99 次发射"
     }
    ]
   },
@@ -1880,6 +1880,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The meaning behind the little arrow icons on your Android phone",
+     "link": "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/",
+     "pubDate": "Tue, 29 Dec 2026 17:45:00 +0000",
+     "summary": "Understanding the up and down arrows on your Android phone, or an arrow with a phone symbol in the status bar, is easy with a few simple tips",
+     "source": "Engadget",
+     "zh": "The meaning behind the little arrow icons on your Android phone"
+    },
     {
      "title": "Samsung Galaxy S27 Ultra trade records point to Sony for its 5x zoom camera",
      "link": "https://www.gsmarena.com/galaxy_s27_ultra_trade_records_point_to_sony_for_its_5x_zoom_camera-news-76101.php",
@@ -1999,14 +2007,6 @@
      "summary": "Apple is working on a variety of changes for the iPhone’s Home Screen, and leaker pdfu has just uncovered them in iOS 27 code. Here’s what’s in the works. more…",
      "source": "9to5Mac",
      "zh": "New Home Screen changes in the works for iPhone, per leak"
-    },
-    {
-     "title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
-     "link": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
-     "pubDate": "Tue, 29 Dec 2026 16:21:06 +0000",
-     "summary": "Babe wake up!",
-     "source": "Engadget",
-     "zh": "New LG Gram Pro laptops just dropped ahead of CES 2027"
     },
     {
      "title": "This slim but mighty magnetic Qi2 power bank is over $45 off",
@@ -2137,12 +2137,52 @@
      "zh": "VEON returns $306M to shareholders in 2026, exceeding annual target by 53%"
     },
     {
-     "title": "据美国疾控中心报告 截至12月28日今年已有9,934例麻疹确诊病例",
-     "link": "https://finance.eastmoney.com/news/11790,202612303967259940.html",
-     "pubDate": "Wed, 30 Dec 2026 01:35:40 +0800",
-     "summary": "据美国疾控中心报告，截至12月28日今年已有9,934例麻疹确诊病例。 （文章来源：财联社）",
+     "title": "多业态公司抢滩跨年消费“开门红” 多方协同布局拉长假日消费档期",
+     "link": "https://finance.eastmoney.com/news/11219,202612303967261276.html",
+     "pubDate": "Wed, 30 Dec 2026 01:42:03 +0800",
+     "summary": "元旦假期临近，北京、上海、广东等地陆续发布跨年迎 新消费 安排，消费券投放、商圈营业时间与文旅活动排期同步调整。 百联股份 （600827.SH）、 新世界 （600628.SH）、 长白山 （603099.SH）、 招商银行 （600036.SH)等多个业态的上市公司，纷纷发布了最新围绕跨年期间的促消费的活动方案。与往年侧重跨年夜单点活动不同，今年多地普遍 拉长促消费周期 ，统筹安排覆盖元旦、春节和元宵节的消费季活动。出行平台预订数据显示， 跨城与入境需求已成为元旦档期的一大增量 。 从节点刺激转向跨季统筹 今年元旦假期的一个显著特点是，假日消费的带动力不再集中于零点前后，多地的策划活动将元",
      "source": "东方财富股票",
-     "zh": "据美国疾控中心报告 截至12月28日今年已有9,934例麻疹确诊病例"
+     "zh": "多业态公司抢滩跨年消费“开门红” 多方协同布局拉长假日消费档期"
+    },
+    {
+     "title": "海外人工智能数据中心储能订单井喷 国内电芯与电源企业加速全球布局",
+     "link": "https://finance.eastmoney.com/news/11219,202612303967261114.html",
+     "pubDate": "Wed, 30 Dec 2026 01:41:56 +0800",
+     "summary": "随着全球 人工智能 数据中心 （AIDC）建设进入密集投建期， 电力 供应从配套条件变为算力核心基建。AIDC储能成为平滑负荷波动、支撑并网与离网运行的关键环节。2026年以来，AIDC储能订单显著放量，海外市场尤其突出，国内电芯厂、电源设备商与系统集成商密集布局这一新增量赛道。 海外长单密集落地 需求端的变化已体现在一系列长期协议中。今年以来， 亿纬锂能 公告称下属子公司与储能系统集成商Fluence达成框架协议，拟在2027年至2031年向其交付 206GWh 电池 ；远景动力与Prevalon Energy签约，未来三年围绕 公用事业 级储能及AIDC 电力 基础设施供应超10GWh电芯",
+     "source": "东方财富股票",
+     "zh": "海外人工智能数据中心储能订单井喷 国内电芯与电源企业加速全球布局"
+    },
+    {
+     "title": "从郑国渠到科技田 “关中粮仓”产量创新高背后的密码",
+     "link": "https://finance.eastmoney.com/news/1352,202612303967260037.html",
+     "pubDate": "Wed, 30 Dec 2026 01:41:45 +0800",
+     "summary": "深冬，渭北寒风掠过崖塬。陕西省渭南市大荔县朝邑镇，被誉为“天下第一仓”的丰图义仓静静矗立。这座清代义仓坐落于关中平原东端、渭河以北陕西核心粮食产区，如今化作研学打卡点，向游人诉说着“丰年储粮、荒年济民”的农耕智慧。 仓外，郑国渠浸润千年的沃野之上，高标准农田铺向远方。关中，即陕西中部渭河平原，包括西安、宝鸡、咸阳、渭南及杨凌示范区等多地，这片沃土也被人们称作“关中粮仓”。两千年沧海桑田，一个追问穿越时空：“关中粮仓”，凭什么丰稔至今？ 据国家统计局12月上旬公布，2026年陕西粮食总产1405.14万吨，首次迈上1400万吨台阶，较2025年增产58.08万吨， 总产、单产增幅双双居全国第二 ",
+     "source": "东方财富股票",
+     "zh": "从郑国渠到科技田 “关中粮仓”产量创新高背后的密码"
+    },
+    {
+     "title": "大连市甘井子区求解数字政务“九龙治水”难题",
+     "link": "https://finance.eastmoney.com/news/1350,202612303967260175.html",
+     "pubDate": "Wed, 30 Dec 2026 01:41:44 +0800",
+     "summary": "近年来，各地数字政务风起云涌，但办事效果难如预期。各种网络名称如 “云帮办”“线上导办” 等让办事百姓云里雾里，不仅找不到网络入口，实际操作起来更是难上加难。辽宁省大连市甘井子区把各种零散窗口统一打造成 “网络 综合 窗口”，通过微信小程序或支付宝碰一碰就能进入统一的政务网络平台，既能实现线上马上办理，又能通过窗口协调到企业或居民家里线下现场办，不仅破解了数字政务 “九龙治水” 责任不清难题，又实现了政务中心的服务功能，有效优化了营商环境。 一个窗口破解“九龙治水”各管一段难题 数字政务的“百花齐放”，在办事群众眼里常常是一头雾水。记者梳理多地政府网站公开信息发现，同样是远程视频加专员代办，有",
+     "source": "东方财富股票",
+     "zh": "大连市甘井子区求解数字政务“九龙治水”难题"
+    },
+    {
+     "title": "企业稳产保供 医院接力释放惠民红利 ——集采常态化落地一线观察",
+     "link": "https://finance.eastmoney.com/news/11219,202612303967260988.html",
+     "pubDate": "Wed, 30 Dec 2026 01:41:42 +0800",
+     "summary": "第十二批国家组织药品集中采购落地执行已十余天。在广州绿十字制药股份有限公司（以下简称“广州绿十字制药”）氨基酸制剂装配车间，袋装氨基酸生产线正以每分钟60袋的速度稳定运转，企业同步推进包装设备自动化改造，全力保障集采放量后的药品供应。 与此同时，广东省人民 医院 依规与中选企业及配送商签订三方采购协议，加快推进中选药品落地临床，全力保障门诊及住院部的中选药品稳定供应。 近日，记者跟随国家医保局“自信中国药媒体企业行”调研团队，走访药企、耗材企业、三甲 医院 及基层社区卫生机构，探寻集采常态化下企业保供创新、 医院 顺畅衔接的实践路径，促进行业提质升级，让优质优价的集采药品惠及更多患者。 产线协",
+     "source": "东方财富股票",
+     "zh": "企业稳产保供 医院接力释放惠民红利 ——集采常态化落地一线观察"
+    },
+    {
+     "title": "9个1.1类创新中药梯次落地 2026年中药创新供给持续回升",
+     "link": "https://finance.eastmoney.com/news/11215,202612303967260835.html",
+     "pubDate": "Wed, 30 Dec 2026 01:41:41 +0800",
+     "summary": "2026年以来，国家药监局共批准 9个中药1.1类 创新药 上市，全部为中药复方制剂，覆盖失眠、骨科风湿、儿科、呼吸耳鼻喉、精神情志、妇科内分泌等多个临床领域。叠加一批按古代经典名方路径申报的3.1类制剂陆续获批，在审评审批制度改革带动下，中药新药供给持续回暖，传承创新的发展路径更加多元。 万联证券医药分析师黄婧婧在接受《经济参考报》记者采访时表示，从受理数据来看，2026年国家药监局药品审评中心（CDE）受理1.1类中药临床试验申请84个、上市申请9个，2025年分别为79个、12个；同期受理1.2类中药临床试验申请17个、上市申请2个，而2025年分别为21个、1个。从获批节奏看， 1.1",
+     "source": "东方财富股票",
+     "zh": "9个1.1类创新中药梯次落地 2026年中药创新供给持续回升"
     },
     {
      "title": "Cuba clouds Wave season for cruise industry, but opportunities could emerge—Wells Fargo",
@@ -2185,52 +2225,12 @@
      "zh": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off."
     },
     {
-     "title": "联合国秘书长古特雷斯：必须继续将古巴人民置于关注中心",
-     "link": "https://finance.eastmoney.com/news/1351,202612303967258476.html",
-     "pubDate": "Wed, 30 Dec 2026 01:24:56 +0800",
-     "summary": "联合国秘书长古特雷斯：必须继续将古巴人民置于关注中心。他们正遭受严重的经济和人道主义困难。不应让他们现在承受军事对抗升级的后果。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "联合国秘书长古特雷斯：必须继续将古巴人民置于关注中心"
-    },
-    {
-     "title": "巴西国家石油公司表示：梅罗油田的产量已超过每日80万桶",
-     "link": "https://finance.eastmoney.com/news/1416,202612303967257467.html",
-     "pubDate": "Wed, 30 Dec 2026 01:24:12 +0800",
-     "summary": "巴西国家石油公司表示，梅罗油田的产量已超过每日80万桶。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "巴西国家石油公司表示：梅罗油田的产量已超过每日80万桶"
-    },
-    {
-     "title": "胡塞武装称：过去24小时内 沙特对民用设施发动了238次空袭和导弹袭击",
-     "link": "https://finance.eastmoney.com/news/1351,202612303967258528.html",
-     "pubDate": "Wed, 30 Dec 2026 01:23:16 +0800",
-     "summary": "胡塞武装称，过去24小时内，沙特对民用设施发动了238次空袭和导弹袭击。上述袭击已造成数十人伤亡，其中包括妇女和儿童。自冲突升级以来，沙特-美国联军累计发动的空袭和导弹袭击已达10,072次；自2015年侵略开始以来，这一总数为284,374次。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "胡塞武装称：过去24小时内 沙特对民用设施发动了238次空袭和导弹袭击"
-    },
-    {
-     "title": "美国驻联合国代表：我们不会容忍在我们海岸附近存在进攻性军事能力",
-     "link": "https://finance.eastmoney.com/news/1351,202612303967258655.html",
-     "pubDate": "Wed, 30 Dec 2026 01:21:29 +0800",
-     "summary": "美国驻联合国代表：我们不会容忍在我们海岸附近存在进攻性军事能力。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国驻联合国代表：我们不会容忍在我们海岸附近存在进攻性军事能力"
-    },
-    {
      "title": "Procure Space ETF declares $0.0214 dividend",
      "link": "https://seekingalpha.com/news/4687298-procure-space-etf-declares-0_0214-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 29 Dec 2026 12:21:17 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Procure Space ETF declares $0.0214 dividend"
-    },
-    {
-     "title": "翻倍“牛股”000888 紧急提示风险",
-     "link": "https://stock.eastmoney.com/news/11215,202612303967254223.html",
-     "pubDate": "Wed, 30 Dec 2026 01:21:15 +0800",
-     "summary": "近期， 峨眉山A （000888.SZ，股价23.38元，市值123.19亿元）在二级市场上走出强劲上扬行情。12月29日，公司股票以 涨停价收盘 ，全天成交金额达29.09亿元，换手率为24.70%， 股价刷新 历史新高 。 伴随股价短线快速拉升，公司股票交易在2026年12月25日、28日和29日 连续三个交易日内收盘价格涨幅偏离值累计超过20% ，触及股票异常波动标准。为此， 峨眉山A 12月29日披露股票交易异常波动公告，自查并确认目前不存在处于筹划阶段的重大事项，同时向市场提示估值与换手率偏高风险。 股价年内上涨超八成创 历史新高 公司自查确认无重大未披露事项 回顾2026年以来的二",
-     "source": "东方财富股票",
-     "zh": "翻倍“牛股”000888 紧急提示风险"
     },
     {
      "title": "美股三大指数集体下跌 稀土板块走强 金龙指数跌超3%",
