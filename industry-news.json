@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/30 11:39:58",
+ "generated_at": "2026/12/30 11:42:06",
  "recent_days": 7,
  "industries": [
   {
@@ -710,7 +710,7 @@
      "pubDate": "Tue, 29 Dec 2026 18:41:00 +0000",
      "summary": "The NHTSA is looking into whether Tesla's electronic door handles pose a safety risk.",
      "source": "InsideEVs",
-     "zh": "对特斯拉门把手的调查现已涵盖几乎所有在美国销售的特斯拉"
+     "zh": "对特斯拉门把手的调查现已涵盖几乎所有在美国销售的特斯拉汽车"
     },
     {
      "title": "The Tesla Cybercab Won Me Over. But It Still Makes Me Uneasy",
@@ -1390,7 +1390,7 @@
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "人类现在拥有了第一个完全可回收的火箭"
+     "zh": "人类现在拥有第一枚完全可回收火箭"
     },
     {
      "title": "2026 Wrapped: Funding Boom",
@@ -1617,6 +1617,14 @@
    "total": 18,
    "items": [
     {
+     "title": "墨西哥独立站本地支付方式，哪种最适合高退货品类？",
+     "link": "https://www.baijing.cn/question/639764",
+     "pubDate": "Wed, 30 Dec 2026 03:39:26 +0000",
+     "summary": "我们在墨西哥做独立站，主推小家电类目，团队12人，月广告预算约8万美金，用Mercado Pago和OXXO收单。上线三个月发现拒付率偏高，COD订单退货率接近28%，备货压在墨西哥城仓，滞销和逆向物流成本吃掉近一半毛利。试过在结账页加本地分期和电子钱包提示，转化率涨了约6%，但退款流程仍要人工核对，平均处理周期5天。现在卡在选支付方式时，是优先降拒付还是优先控退货？本地分期、便利店现金、电子钱包这几种组合，哪种更适合高客单、高退货的家电品类？",
+     "source": "白鲸出海",
+     "zh": "墨西哥独立站本地支付方式，哪种最适合高退货品类？"
+    },
+    {
      "title": "节日让我们怀念的，究竟是过去，还是过去的自己？",
      "link": "https://www.huxiu.com/article/4918322.html?f=rss",
      "pubDate": "Wed, 30 Dec 2026 11:30:46 +0800",
@@ -1769,14 +1777,6 @@
      "zh": "游戏《愤怒的小鸟：经典归来》开启公测，登陆安卓、iOS 和鸿蒙端"
     },
     {
-     "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-     "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-     "pubDate": "Wed, 30 Dec 2026 02:47:06 +0000",
-     "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 18 # Comments: 12",
-     "source": "Hacker News",
-     "zh": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众"
-    },
-    {
      "title": "印度买量CPI从0.12美元涨到0.31美元，是继续追还是换渠道？",
      "link": "https://www.baijing.cn/question/639762",
      "pubDate": "Wed, 30 Dec 2026 02:36:34 +0000",
@@ -1799,14 +1799,6 @@
      "summary": "菲律宾站点做手机壳，日预算3000比索跑Shopee站内广告，COD订单拒收率从11%涨到18%，单均CPA从85比索涨到130比索，签收率只有62%。已试过把货到付款改预付款、发短信提醒、联系Shopee客服申诉，拒收还是压不下来。现在卡在：继续投COD拉量还是缩预算改纯预付？判断标准该怎么定？",
      "source": "白鲸出海",
      "zh": "Shopee菲律宾COD拒收率飙到18%，投放CPA怎么压下来？"
-    },
-    {
-     "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
-     "link": "https://github.com/Kaiyao-Ge/vg-api",
-     "pubDate": "Wed, 30 Dec 2026 02:00:08 +0000",
-     "summary": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes. At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by ",
-     "source": "Hacker News",
-     "zh": "Show HN：VG – 用于 CPU 和 GPU 的异构并行语言"
     },
     {
      "title": "同样的广告素材，为什么美国站点击率比加拿大站低一半？",
@@ -1833,28 +1825,36 @@
      "zh": "计算图像和人工智能扩散模型的进步如何引发了摄影作为一个拥有 200 年历史的机构的可信度的根本崩溃（Jason Farago/纽约时报）"
     },
     {
-     "title": "ChatGPT is not your friend",
-     "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-     "pubDate": "Wed, 30 Dec 2026 01:09:28 +0000",
-     "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 100 # Comments: 104",
-     "source": "Hacker News",
-     "zh": "ChatGPT 不是你的朋友"
-    },
-    {
-     "title": "北美B2B SaaS冷启动，先备货还是先跑付费线索？",
-     "link": "https://www.baijing.cn/question/639758",
-     "pubDate": "Wed, 30 Dec 2026 01:00:11 +0000",
-     "summary": "我们把仓储作业管理SaaS刚推北美，目标客户是中型3PL和区域配送商。7人团队，前4个月靠LinkedIn外呼和两场美国本地物流展拿到37个有效Demo，但试用转付费只有1家。为配合“硬件+软件”打包演示，提前备了120套手持扫码终端，走美西海外仓，结果退货率18%，单套退货处理成本约45美元，占首年订阅毛利近三成。现在卡在：继续备货支撑Demo转化，还是先关掉硬件搭售、纯软件冷启动？判断标准该看Demo到付费的哪一段漏斗？",
-     "source": "白鲸出海",
-     "zh": "北美B2B SaaS冷启动，先备货还是先跑付费线索？"
-    },
-    {
      "title": "Smugglers detail schemes to get Nvidia chips into China, including a seller&apos;s pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
      "link": "https://www.techmeme.com/261229/p25#a261229p25",
      "pubDate": "Tue, 29 Dec 2026 19:20:00 -0500",
      "summary": "The Information : Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed &nbsp; &mdash;&nbsp; Last year, two chip smugglers in China got an unusual pitch from an overseas seller.&nbsp; The seller cl",
      "source": "Techmeme",
      "zh": "走私者详细介绍了将 Nvidia 芯片带入中国的计划，其中包括一名卖家声称纵火焚烧韩国数据中心并报告芯片已被销毁（The Information）"
+    },
+    {
+     "title": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)",
+     "link": "https://www.techmeme.com/261229/p24#a261229p24",
+     "pubDate": "Tue, 29 Dec 2026 19:05:00 -0500",
+     "summary": "Laura Bratton / The Information : Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies &nbsp; &mdash;&nbsp; Anthropic is already under fire from some users over limits it introduced with its newe",
+     "source": "Techmeme",
+     "zh": "在广泛为 Opus 提供零数据保留后，Anthropic 现在默认保留 Opus 5.6 API 使用数据 30 天，引发了一些公司的强烈反对（Laura Bratton/The Information）"
+    },
+    {
+     "title": "An analysis of Claude Desktop&apos;s Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn&apos;t resemble spyware (Patrick Wardle/Objective-See&apos;s Blog)",
+     "link": "https://www.techmeme.com/261229/p23#a261229p23",
+     "pubDate": "Tue, 29 Dec 2026 18:50:01 -0500",
+     "summary": "Patrick Wardle / Objective-See's Blog : An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware &nbsp; &mdash;&nbsp; Reverse engineering Claude Desktop's anti-fraud code on macOS &hellip; Background&n",
+     "source": "Techmeme",
+     "zh": "对 Claude Desktop 的 Umber Finch 测试的分析发现，它可以收集 37 个设备字段并将 Mac 与 Secure Enclave 密钥绑定，但与间谍软件不同（Patrick Wardle/Objective-See 的博客）"
+    },
+    {
+     "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+     "link": "https://www.techmeme.com/261229/p22#a261229p22",
+     "pubDate": "Tue, 29 Dec 2026 17:25:02 -0500",
+     "summary": "Financial Times : Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be &ldquo;hard&rdquo; to recreate from the stolen copies &nbsp; &mdash;&nbsp; A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber sec",
+     "source": "Techmeme",
+     "zh": "谷歌正在与 FBI 合作调查 Gemini 4 碳氢代码被盗事件；消息人士称，这些模型“很难”从被盗的副本中重新创建（金融时报）"
     }
    ]
   },
@@ -2030,7 +2030,7 @@
      "pubDate": "Tue, 29 Dec 2026 21:31:02 +0100",
      "summary": "A recent leak suggested that the iPhone 18e would feature Apple's Camera Control button, and now a well-known tipster has backed up that claim. If true, the iPhone 18e will be the first model in Apple's \"e\" lineup to get Camera Control, which debuted with the iPhone 16 series. Tipster Digital Chat S",
      "source": "GSMArena",
-     "zh": "另一份泄密称 iPhone 18e 可能获得相机控制功能"
+     "zh": "另一则泄密称 iPhone 18e 可能获得相机控制功能"
     },
     {
      "title": "HomeView is getting a new wall mount option with one key advantage",
@@ -2078,7 +2078,7 @@
      "pubDate": "Tue, 29 Dec 2026 20:02:02 +0100",
      "summary": "The Motorola Razr Flex 27, Moto’s first wide foldable, will debut at CES 2027. In the meantime, the phone has leaked numerous times – we can add another mark to the tally as the Flex just appeared on eBay Italy. The listing is for a 12/512GB Moto Razr Flex 27 and is priced at €1,796. Of course, this",
      "source": "GSMArena",
-     "zh": "摩托罗拉 Razr Flex 27 提前在 eBay 上架"
+     "zh": "摩托罗拉 Razr Flex 27 提前在 eBay 上上市"
     },
     {
      "title": "These 5 MacBook Pro settings can help boost your productivity",
@@ -2112,6 +2112,54 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "“确定性大机会”！华为定调AI基建：资源争夺白热化 三个环节持续紧张",
+     "link": "https://stock.eastmoney.com/news/11215,202612303967821240.html",
+     "pubDate": "Wed, 30 Dec 2026 11:36:11 +0800",
+     "summary": "今日，华为轮值董事长徐直军发布2027年新年致辞，多处强调AI及算力供应。 其表示，展望未来， 算力基础设施是确定性的大机会 。2027年是迈向发展的关键一年。 一方面， 要把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来 。同时，各产业都要面向AI时代提升竞争力，抓住智能化机会。 联接产业要抓住AI带动 数据中心 网络建设的机会，终端要追求AI体验领先，AIDC供电解决方案部要构筑AIDC供电解决方案竞争力， 云计算 要将可获取的算力资源转换为价值。 我们要以商业价值和市场需求为导向，加强战略聚焦和商业闭环， 该投入的投足，该收缩的收缩，该关闭的关闭。 另一方",
+     "source": "东方财富股票",
+     "zh": "“确定性大机会”！华为定调AI基建：资源争夺白热化 三个环节持续紧张"
+    },
+    {
+     "title": "美国今年麻疹确诊病例逼近1万例 死亡人数升至23人",
+     "link": "https://finance.eastmoney.com/news/11790,202612303967823279.html",
+     "pubDate": "Wed, 30 Dec 2026 11:34:10 +0800",
+     "summary": "当地时间12月29日，美国疾病控制与预防中心（CDC）将今年麻疹相关死亡人数从12月18日公布的22人上调至23人。美国正经历35年来最严重的麻疹疫情。截至12月28日，美国累计报告9934例麻疹确诊病例，1025人因麻疹住院。（央视新闻） （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "美国今年麻疹确诊病例逼近1万例 死亡人数升至23人"
+    },
+    {
+     "title": "英国海事贸易组织：收到有关沙特阿拉伯吉赞炼油厂发生事件的报告",
+     "link": "https://finance.eastmoney.com/news/1356,202612303967823381.html",
+     "pubDate": "Wed, 30 Dec 2026 11:33:57 +0800",
+     "summary": "英国海事贸易组织称，收到有关沙特阿拉伯吉赞炼油厂发生事件的报告。经核实的消息来源报道，一艘油轮被不明抛射物击中。船员报告安全，未发现环境影响。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "英国海事贸易组织：收到有关沙特阿拉伯吉赞炼油厂发生事件的报告"
+    },
+    {
+     "title": "机构：2035年全球物理AI设备出货量预计突破3500万台",
+     "link": "https://finance.eastmoney.com/news/1360,202612303967822840.html",
+     "pubDate": "Wed, 30 Dec 2026 11:33:54 +0800",
+     "summary": "根据Counterpoint Research的 物理AI 研究，全球 物理AI 设备出货量预计将从2025年的280万台增长至2035年的3,500万台以上，年复合增长率为29%。目前， 无人机 、工业 机器人 和服务 机器人 占据市场出货量的主要份额；未来，人形 机器人 和自动驾驶 汽车 预计将在出货量及市场价值方面成为重要增长 驱动力 。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "机构：2035年全球物理AI设备出货量预计突破3500万台"
+    },
+    {
+     "title": "ETF午盘：锂电池ETF工银领涨2.2% 机器人ETF华安领跌4.37%",
+     "link": "https://stock.eastmoney.com/news/11622,202612303967823119.html",
+     "pubDate": "Wed, 30 Dec 2026 11:32:24 +0800",
+     "summary": "数据显示，ETF午间收盘， 锂 电池 ETF工银领涨2.2%， 电池 ETF建信涨2.14%， 电池 ETF广发涨2.08%； 机器人 ETF华安领跌4.37%， 机器人 ETF易方达跌4.2%， 机器人 ETF广发跌4.14%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "ETF午盘：锂电池ETF工银领涨2.2% 机器人ETF华安领跌4.37%"
+    },
+    {
+     "title": "ETF两市成交额2616.95亿 同比减少354.88亿",
+     "link": "https://fund.eastmoney.com/news/11794,202612303967823047.html",
+     "pubDate": "Wed, 30 Dec 2026 11:32:16 +0800",
+     "summary": "数据显示，截至午间收盘，ETF两市成交额报2616.95亿元，较昨日此时减少354.88亿元。 分类型来看，股票型ETF成交额752.21亿元，减少42.10亿元；债券型ETF成交额1343.43亿元，减少223.14亿元；货币型ETF成交额152.89亿元，减少61.64亿元；商品型ETF成交额41.28亿元，增加8.68亿元；QDII型ETF成交额275.13亿元，减少33.44亿元。 其中，成交额最高的股票型ETF分别是创业板ETF易方达、科创 半导体 ETF华夏、科创50ETF华夏，成交额分别为42.10亿元、41.00亿元、38.43亿元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "ETF两市成交额2616.95亿 同比减少354.88亿"
+    },
     {
      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
@@ -2303,54 +2351,6 @@
      "summary": "“He has given them until March 2027 to move out.”",
      "source": "MarketWatch",
      "zh": "我哥哥好心地收留了我们的父亲，但现在他要把我的姐妹们赶出我们家。我能做些什么？"
-    },
-    {
-     "title": "China&apos;s stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-     "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-     "pubDate": "Tue, 29 Dec 2026 23:59:49 GMT",
-     "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-     "source": "CNBC",
-     "zh": "中国股市将迎来2022年以来最糟糕的一年。以下是2027年的预期"
-    },
-    {
-     "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-     "pubDate": "Tue, 29 Dec 2026 23:45:00 GMT",
-     "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-     "source": "MarketWatch",
-     "zh": "退休人员担心他们的 401(k) 计划会耗尽。那么为什么我们其他人将我们的薪水视为无限呢？"
-    },
-    {
-     "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-     "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-     "pubDate": "Tue, 29 Dec 2026 23:11:00 GMT",
-     "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
-     "source": "MarketWatch",
-     "zh": "人工智能的最高首席执行官将与民主党领导的新国会对峙。为什么更多的安全规则可以使大型科技公司受益。"
-    },
-    {
-     "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
-     "link": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
-     "pubDate": "Tue, 29 Dec 2026 22:53:18 GMT",
-     "summary": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’",
-     "source": "Financial Times",
-     "zh": "与特朗普有联系的投资者的加拿大矿商寻求重启在古巴的业务"
-    },
-    {
-     "title": "Arbutus, Genevant threaten full appellate court review following favorable Moderna ruling",
-     "link": "https://seekingalpha.com/news/4687359-arbutus-genevant-threaten-full-appellate-court-review-following-favorable-moderna-ruling?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 17:48:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Arbutus、Genevant 在 Moderna 做出有利裁决后威胁要对上诉法院进行全面审查"
-    },
-    {
-     "title": "Local Bounti faces NYSE delisting, plans to appeal",
-     "link": "https://seekingalpha.com/news/4687370-local-bounti-faces-nyse-delisting-plans-to-appeal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 29 Dec 2026 17:32:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "本地 Bounti 面临纽交所退市，计划上诉"
     }
    ]
   },
