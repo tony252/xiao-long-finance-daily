@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/30 11:42:06",
+ "generated_at": "2026/12/30 11:47:45",
  "recent_days": 7,
  "industries": [
   {
@@ -711,7 +711,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 18:41:00 +0000",
      "summary": "The NHTSA is looking into whether Tesla's electronic door handles pose a safety risk.",
      "source": "InsideEVs",
-     "zh": "对特斯拉门把手的调查现已涵盖几乎所有在美国销售的特斯拉汽车"
+     "zh": "对特斯拉门把手的调查现已涵盖几乎所有在美国销售的特斯拉"
     },
     {
      "title": "The Tesla Cybercab Won Me Over. But It Still Makes Me Uneasy",
@@ -1391,7 +1391,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 23 Dec 2026 22:36:15 +0000",
      "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "人类现在拥有第一枚完全可回收火箭"
+     "zh": "人类现在拥有了第一个完全可回收的火箭"
     },
     {
      "title": "2026 Wrapped: Funding Boom",
@@ -1618,6 +1618,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "人人都在造软件却没人用了，2026年底硅谷为什么集体疲惫？",
+     "link": "https://www.huxiu.com/article/4918325.html?f=rss",
+     "pubDate": "Wed, 30 Dec 2026 11:39:28 +0800",
+     "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《人人都在造软件却没人用了，2026 年底硅谷为什么集体疲惫？》 2026年最后一周，硅谷技术圈讨论最热的不是新模型发布，也不是大额融资，而是一位写了15年代码的工程师在Hacker News上发的一篇短文。标题只有两个词：I'm Exhausted，我精疲力竭了。不到两天，这篇没有任何技术干货的帖子就冲上了2000多个赞、840多条评论。 同一周，社区里还有两场吵得很凶的讨论，一场说“人人都在造软件，却根本没人用”，另一场争论“工程师还要不要继续读代码”。差不多时候，日本词典出版社公布的2026年度新词也指向了类似的情绪，三省堂选了“被",
+     "source": "虎嗅",
+     "zh": "人人都在造软件却没人用了，2026年底硅谷为什么集体疲惫？"
+    },
+    {
      "title": "墨西哥独立站本地支付方式，哪种最适合高退货品类？",
      "link": "https://www.baijing.cn/question/639764",
      "pubDate": "Wed, 30 Dec 2026 03:39:26 +0000",
@@ -1658,14 +1666,6 @@ window.INDUSTRY_DATA = {
      "zh": "华为新年致辞：战略聚焦，激发活力，全力以赴抓住时代机遇"
     },
     {
-     "title": "爱美客3.3亿赎回童颜针，但医美行业的牌照红利到期了",
-     "link": "https://www.tmtpost.com/8257472.html",
-     "pubDate": "Wed, 30 Dec 2026 11:25:00 +0800",
-     "summary": "赔钱拿回代理权，市场已翻了天。",
-     "source": "钛媒体",
-     "zh": "爱美客3.3亿赎回童颜针，但医美行业的牌照红利到期了"
-    },
-    {
      "title": "我走访匈牙利和中国后，发现西方对“和谐”的警惕是一种偏见",
      "link": "https://www.huxiu.com/article/4918320.html?f=rss",
      "pubDate": "Wed, 30 Dec 2026 11:24:02 +0800",
@@ -1682,44 +1682,12 @@ window.INDUSTRY_DATA = {
      "zh": "国家发改委五次调控砍下六成涨幅，2027年油价预测：先降后涨、高波动还没完"
     },
     {
-     "title": "基金市场概况与资产配置观点（12.21—12.27）",
-     "link": "https://www.tmtpost.com/8257584.html",
-     "pubDate": "Wed, 30 Dec 2026 11:18:55 +0800",
-     "summary": "在基金市场，新发基金募集份额合计257.27亿份，其中纯债型基金占比七成，22只基金产品发生清盘。权益市场震荡回落，汽车等板块领涨，混合型、股票型等主流权益类基金中仅两成实现正收益。债市整体震荡上行，受市场环境影响，八成纯债型基金实现正收益。",
-     "source": "钛媒体",
-     "zh": "基金市场概况与资产配置观点（12.21—12.27）"
-    },
-    {
      "title": "一代人的青春，要退市了",
      "link": "https://www.huxiu.com/article/4918317.html?f=rss",
      "pubDate": "Wed, 30 Dec 2026 11:18:43 +0800",
      "summary": "本文来自微信公众号： 投中网 ，作者：陶辉东，编辑：王庆武 曾是中国商业街上最具统治力的国民符号之一。 2026年12月29日，美邦服饰的K线图再次被死死按在跌停板上，股价定格在0.45元。这是自12月18日跌破1元面值以来，它吞下的连续第8个跌停。近10万户中小股东被深埋其中，动弹不得。 美邦服饰，也就是大名鼎鼎的美特斯邦威，曾经的“步行街之王”、“A股休闲服饰第一股”，80后、90后共同的青春记忆，巅峰时期坐拥5220家门店。 而按照深交所的交易类强制退市规则，若股票收盘价连续20个交易日低于1元，公司将被直接摘牌。留给美特斯邦威的时间窗口，只剩下最后12个交易日。 12月27日晚间与28",
      "source": "虎嗅",
      "zh": "一代人的青春，要退市了"
-    },
-    {
-     "title": "上市公司TOP5济安评估（12月21日至12月27日）",
-     "link": "https://www.tmtpost.com/8257573.html",
-     "pubDate": "Wed, 30 Dec 2026 11:18:41 +0800",
-     "summary": "本周机构调研热度较上周相比有所降温，单家公司接待的机构数量也同步下滑，头部标的的扎堆调研效应有所减弱。调研数据不仅反映了资金关注方向，也折射出当前行业景气度的变化趋势。谁是本周最受机构青睐的公司？",
-     "source": "钛媒体",
-     "zh": "上市公司TOP5济安评估（12月21日至12月27日）"
-    },
-    {
-     "title": "互联网大厂，全面重资产化",
-     "link": "https://www.tmtpost.com/8257444.html",
-     "pubDate": "Wed, 30 Dec 2026 11:16:00 +0800",
-     "summary": "大厂换骨，算力入表。",
-     "source": "钛媒体",
-     "zh": "互联网大厂，全面重资产化"
-    },
-    {
-     "title": "美军空袭之前，被陈志搅乱的古巴雪茄生意",
-     "link": "https://www.huxiu.com/article/4918315.html?f=rss",
-     "pubDate": "Wed, 30 Dec 2026 11:15:20 +0800",
-     "summary": "本文来自微信公众号： 深潮 TechFlow ，作者：值得关注的 12月28日凌晨，美军空袭了哈瓦那港。 古巴当天宣布与美国断交，加勒比海的紧张局势骤然升级，全球资本市场也随之动荡。 每逢一个地方燃起战火，大家总会下意识地盘点世界有什么东西离不开它。中东是石油，乌克兰是粮食。轮到古巴这个被封锁了六十多年的岛国，早已很难左右哪一种大宗商品的价格。 想来想去，只剩下雪茄。 于是空袭消息传开后，社媒上最有流量效果的感叹是：「完了，古巴雪茄要涨价了。」 这份担心并非没有来由。不过就目前的公开信息看，这次空袭的目标是港口的军事设施和船厂，还没有烟田或雪茄工厂受损的报道。 但一个冷知识是，古巴雪茄的短缺，",
-     "source": "虎嗅",
-     "zh": "美军空袭之前，被陈志搅乱的古巴雪茄生意"
     },
     {
      "title": "某厂子系阔直板曝光：测试 6.3 英寸-6.4 英寸左右阔屏，预计为小米 REDMI 旗下",
@@ -1738,14 +1706,6 @@ window.INDUSTRY_DATA = {
      "zh": "“硬核”应对新年假期网络安全威胁：日本金融巨头瑞穗银行将暂时关闭网银等线上服务"
     },
     {
-     "title": "“耐用五年”成新卖点，手机厂商为何自断财路？",
-     "link": "https://www.tmtpost.com/8257329.html",
-     "pubDate": "Wed, 30 Dec 2026 11:12:00 +0800",
-     "summary": "智能手机，告别“快消时代”。",
-     "source": "钛媒体",
-     "zh": "“耐用五年”成新卖点，手机厂商为何自断财路？"
-    },
-    {
      "title": "Gemini 代码被盗和 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉”",
      "link": "https://www.ithome.com/1/049/568.htm",
      "pubDate": "Wed, 30 Dec 2026 03:09:48 GMT",
@@ -1762,20 +1722,20 @@ window.INDUSTRY_DATA = {
      "zh": "日本 App Store 买量起量后，ASO 与投放排期怎么排才不打架？"
     },
     {
-     "title": "专利悬崖冲击波，第一个“掉队”的MNC出现了",
-     "link": "https://www.tmtpost.com/8257313.html",
-     "pubDate": "Wed, 30 Dec 2026 11:04:00 +0800",
-     "summary": "利好中国资产？",
-     "source": "钛媒体",
-     "zh": "专利悬崖冲击波，第一个“掉队”的MNC出现了"
-    },
-    {
      "title": "游戏《愤怒的小鸟：经典归来》开启公测，登陆安卓、iOS 和鸿蒙端",
      "link": "https://www.ithome.com/1/049/563.htm",
      "pubDate": "Wed, 30 Dec 2026 03:03:51 GMT",
      "summary": "IT之家 12 月 30 日消息，游戏《愤怒的小鸟：经典归来》今日正式开启公测，面向中国大陆玩家全面上线，登陆安卓、iOS 和鸿蒙端。 IT之家了解到，本作由 Rovio 正版授权、金山世游发行，在保留系列标志性物理弹射玩法的基础上，带来超多丰富的趣味关卡、全新 3D 动态场景、捣蛋工坊及升级版绿猪 Boss 等丰富内容，进一步拓展经典玩法的趣味性和策略性。 本作的战斗模式全面升级，玩家可以自由选择小鸟的出战顺序，制定个性化的攻击策略，填满破坏蓄力计还能额外获得小鸟，新增暴风雪、辣椒、金色鸭鸭及其它酷炫魔法，助您一臂之力对抗猪猪。",
      "source": "IT之家",
      "zh": "游戏《愤怒的小鸟：经典归来》开启公测，登陆安卓、iOS 和鸿蒙端"
+    },
+    {
+     "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+     "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+     "pubDate": "Wed, 30 Dec 2026 02:47:06 +0000",
+     "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 24 # Comments: 18",
+     "source": "Hacker News",
+     "zh": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众"
     },
     {
      "title": "印度买量CPI从0.12美元涨到0.31美元，是继续追还是换渠道？",
@@ -1802,6 +1762,14 @@ window.INDUSTRY_DATA = {
      "zh": "Shopee菲律宾COD拒收率飙到18%，投放CPA怎么压下来？"
     },
     {
+     "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+     "link": "https://github.com/Kaiyao-Ge/vg-api",
+     "pubDate": "Wed, 30 Dec 2026 02:00:08 +0000",
+     "summary": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes. At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by ",
+     "source": "Hacker News",
+     "zh": "Show HN：VG – 用于 CPU 和 GPU 的异构并行语言"
+    },
+    {
      "title": "同样的广告素材，为什么美国站点击率比加拿大站低一半？",
      "link": "https://www.baijing.cn/question/639760",
      "pubDate": "Wed, 30 Dec 2026 01:50:45 +0000",
@@ -1824,6 +1792,14 @@ window.INDUSTRY_DATA = {
      "summary": "Jason Farago / New York Times : How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution &nbsp; &mdash;&nbsp; Pictures produced by artificial intelligence may be stupid, trite, dubious.&nbsp; Do no",
      "source": "Techmeme",
      "zh": "计算图像和人工智能扩散模型的进步如何引发了摄影作为一个拥有 200 年历史的机构的可信度的根本崩溃（Jason Farago/纽约时报）"
+    },
+    {
+     "title": "ChatGPT is not your friend",
+     "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+     "pubDate": "Wed, 30 Dec 2026 01:09:28 +0000",
+     "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 105 # Comments: 114",
+     "source": "Hacker News",
+     "zh": "ChatGPT 不是你的朋友"
     },
     {
      "title": "Smugglers detail schemes to get Nvidia chips into China, including a seller&apos;s pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
@@ -1850,12 +1826,36 @@ window.INDUSTRY_DATA = {
      "zh": "对 Claude Desktop 的 Umber Finch 测试的分析发现，它可以收集 37 个设备字段并将 Mac 与 Secure Enclave 密钥绑定，但与间谍软件不同（Patrick Wardle/Objective-See 的博客）"
     },
     {
+     "title": "Happy 17th Birthday to Krebsonsecurity.com",
+     "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+     "pubDate": "Tue, 29 Dec 2026 23:33:38 +0000",
+     "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 171 # Comments: 13",
+     "source": "Hacker News",
+     "zh": "祝 Krebsonsecurity.com 17 岁生日快乐"
+    },
+    {
      "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
      "link": "https://www.techmeme.com/261229/p22#a261229p22",
      "pubDate": "Tue, 29 Dec 2026 17:25:02 -0500",
      "summary": "Financial Times : Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be &ldquo;hard&rdquo; to recreate from the stolen copies &nbsp; &mdash;&nbsp; A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber sec",
      "source": "Techmeme",
      "zh": "谷歌正在与 FBI 合作调查 Gemini 4 碳氢代码被盗事件；消息人士称，这些模型“很难”从被盗的副本中重新创建（金融时报）"
+    },
+    {
+     "title": "Why is everyone making the same game?",
+     "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+     "pubDate": "Tue, 29 Dec 2026 22:09:08 +0000",
+     "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 365 # Comments: 249",
+     "source": "Hacker News",
+     "zh": "为什么每个人都制作同样的游戏？"
+    },
+    {
+     "title": "String operations are evil",
+     "link": "https://boppreh.com/strings",
+     "pubDate": "Tue, 29 Dec 2026 21:29:12 +0000",
+     "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 102 # Comments: 50",
+     "source": "Hacker News",
+     "zh": "字符串操作是邪恶的"
     }
    ]
   },
@@ -2031,7 +2031,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 21:31:02 +0100",
      "summary": "A recent leak suggested that the iPhone 18e would feature Apple's Camera Control button, and now a well-known tipster has backed up that claim. If true, the iPhone 18e will be the first model in Apple's \"e\" lineup to get Camera Control, which debuted with the iPhone 16 series. Tipster Digital Chat S",
      "source": "GSMArena",
-     "zh": "另一则泄密称 iPhone 18e 可能获得相机控制功能"
+     "zh": "另一份泄密称 iPhone 18e 可能获得相机控制功能"
     },
     {
      "title": "HomeView is getting a new wall mount option with one key advantage",
@@ -2079,7 +2079,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 20:02:02 +0100",
      "summary": "The Motorola Razr Flex 27, Moto’s first wide foldable, will debut at CES 2027. In the meantime, the phone has leaked numerous times – we can add another mark to the tally as the Flex just appeared on eBay Italy. The listing is for a 12/512GB Moto Razr Flex 27 and is priced at €1,796. Of course, this",
      "source": "GSMArena",
-     "zh": "摩托罗拉 Razr Flex 27 提前在 eBay 上上市"
+     "zh": "摩托罗拉 Razr Flex 27 提前在 eBay 上架"
     },
     {
      "title": "These 5 MacBook Pro settings can help boost your productivity",
@@ -2114,12 +2114,36 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "香港金管局人工智能生成网络风险专责小组发布公共资源加强网络防卫韧性",
+     "link": "https://finance.eastmoney.com/news/1350,202612303967823633.html",
+     "pubDate": "Wed, 30 Dec 2026 11:40:28 +0800",
+     "summary": "12月30日，香港金管局牵头成立的 人工智能 生成网络风险专责小组今日发布两份刊物，共同协助香港金融业及早部署A.I.迅速发展带来的网络风险，提升应对能力。两份刊物为： 一、《应对 人工智能 相关网络风险的实务指引》，把专责小组成员的专业知识和经验整合成良好做法，供金融机构在管理网络风险的各阶段采用。 二、《A.I.网络防卫用例集》，透过例子展示金融机构如何安全和负责任地采用以A.I. 对抗A.I.策略，加强网络防卫。 专责小组将考虑把当中具潜力的用例纳入生成式 人工智能 (GenA.I.)沙盒++下新设的网络专用通道，并于2027年进行实际测试。香港金管局将继续通过专责小组和其他渠道，监察A",
+     "source": "东方财富股票",
+     "zh": "香港金管局人工智能生成网络风险专责小组发布公共资源加强网络防卫韧性"
+    },
+    {
+     "title": "珈伟新能：深圳坪山区野宝1.3MW分布式光伏项目开工",
+     "link": "https://finance.eastmoney.com/news/11219,202612303967823478.html",
+     "pubDate": "Wed, 30 Dec 2026 11:37:00 +0800",
+     "summary": "据 珈伟新能 消息，12月29日，由 珈伟新能 旗下子公司珈伟绿能承建的深圳坪山野宝1.3MW分布式光伏项目正式开工。经计算，电站建成后预计25年总发电量可达2992.36万kWh，25年运营期年均发电量约119.69万kWh。可有效降低园区企业用电成本，提升园区绿色 电力 使用比例。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "珈伟新能：深圳坪山区野宝1.3MW分布式光伏项目开工"
+    },
+    {
      "title": "“确定性大机会”！华为定调AI基建：资源争夺白热化 三个环节持续紧张",
      "link": "https://stock.eastmoney.com/news/11215,202612303967821240.html",
      "pubDate": "Wed, 30 Dec 2026 11:36:11 +0800",
      "summary": "今日，华为轮值董事长徐直军发布2027年新年致辞，多处强调AI及算力供应。 其表示，展望未来， 算力基础设施是确定性的大机会 。2027年是迈向发展的关键一年。 一方面， 要把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来 。同时，各产业都要面向AI时代提升竞争力，抓住智能化机会。 联接产业要抓住AI带动 数据中心 网络建设的机会，终端要追求AI体验领先，AIDC供电解决方案部要构筑AIDC供电解决方案竞争力， 云计算 要将可获取的算力资源转换为价值。 我们要以商业价值和市场需求为导向，加强战略聚焦和商业闭环， 该投入的投足，该收缩的收缩，该关闭的关闭。 另一方",
      "source": "东方财富股票",
      "zh": "“确定性大机会”！华为定调AI基建：资源争夺白热化 三个环节持续紧张"
+    },
+    {
+     "title": "阿里发布新一代语音模型Qwen-Audio-4",
+     "link": "https://finance.eastmoney.com/news/11231,202612303967823597.html",
+     "pubDate": "Wed, 30 Dec 2026 11:36:00 +0800",
+     "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列，包括实时交互(Live)、语音合成(TTS)及语音识别(ASR)三款专项模型。据了解，Qwen-Audio-4部分后训练在阿里自研的平头哥真武 AI芯片 上完成。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "阿里发布新一代语音模型Qwen-Audio-4"
     },
     {
      "title": "美国今年麻疹确诊病例逼近1万例 死亡人数升至23人",
@@ -2138,28 +2162,12 @@ window.INDUSTRY_DATA = {
      "zh": "英国海事贸易组织：收到有关沙特阿拉伯吉赞炼油厂发生事件的报告"
     },
     {
-     "title": "机构：2035年全球物理AI设备出货量预计突破3500万台",
-     "link": "https://finance.eastmoney.com/news/1360,202612303967822840.html",
-     "pubDate": "Wed, 30 Dec 2026 11:33:54 +0800",
-     "summary": "根据Counterpoint Research的 物理AI 研究，全球 物理AI 设备出货量预计将从2025年的280万台增长至2035年的3,500万台以上，年复合增长率为29%。目前， 无人机 、工业 机器人 和服务 机器人 占据市场出货量的主要份额；未来，人形 机器人 和自动驾驶 汽车 预计将在出货量及市场价值方面成为重要增长 驱动力 。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "机构：2035年全球物理AI设备出货量预计突破3500万台"
-    },
-    {
-     "title": "ETF午盘：锂电池ETF工银领涨2.2% 机器人ETF华安领跌4.37%",
-     "link": "https://stock.eastmoney.com/news/11622,202612303967823119.html",
-     "pubDate": "Wed, 30 Dec 2026 11:32:24 +0800",
-     "summary": "数据显示，ETF午间收盘， 锂 电池 ETF工银领涨2.2%， 电池 ETF建信涨2.14%， 电池 ETF广发涨2.08%； 机器人 ETF华安领跌4.37%， 机器人 ETF易方达跌4.2%， 机器人 ETF广发跌4.14%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "ETF午盘：锂电池ETF工银领涨2.2% 机器人ETF华安领跌4.37%"
-    },
-    {
-     "title": "ETF两市成交额2616.95亿 同比减少354.88亿",
-     "link": "https://fund.eastmoney.com/news/11794,202612303967823047.html",
-     "pubDate": "Wed, 30 Dec 2026 11:32:16 +0800",
-     "summary": "数据显示，截至午间收盘，ETF两市成交额报2616.95亿元，较昨日此时减少354.88亿元。 分类型来看，股票型ETF成交额752.21亿元，减少42.10亿元；债券型ETF成交额1343.43亿元，减少223.14亿元；货币型ETF成交额152.89亿元，减少61.64亿元；商品型ETF成交额41.28亿元，增加8.68亿元；QDII型ETF成交额275.13亿元，减少33.44亿元。 其中，成交额最高的股票型ETF分别是创业板ETF易方达、科创 半导体 ETF华夏、科创50ETF华夏，成交额分别为42.10亿元、41.00亿元、38.43亿元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "ETF两市成交额2616.95亿 同比减少354.88亿"
+     "title": "平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？",
+     "link": "https://wallstreetcn.com/articles/3789192",
+     "pubDate": "Wed, 30 Dec 2026 11:30:57 +0800",
+     "summary": "平安夜、圣诞节，谷歌被“偷家”了。 12月29日，谷歌发布一篇安全公告，承认两款闭源大模型代码在平安夜和圣诞节两天遭外部复制，母公司Alphabet已向美国证券交易委员会申报重大网络安全事件。公告只用了“代码”一词，没有交代模型权重是否外流。 公告称，攻击者利用涉及员工凭证的漏洞，进入一个独立的云端测试环境， 复制了Gemini 4 Hydrogen和Gemini 4 Carbon相关版本的代码 。安全团队已阻断访问，正在配合执法部门调查。 按路透社的说法， 这是硅谷科技巨头最早公开承认的AI技术失窃案之一。 黑色幽默的地方在于，“闭源模型被盗”，有人调侃谷歌终于开始“引领开源”。更有节目效果",
+     "source": "华尔街见闻",
+     "zh": "平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？"
     },
     {
      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -2170,12 +2178,12 @@ window.INDUSTRY_DATA = {
      "zh": "Claude Desktop 隐私强烈反对考验 Anthropic 的安全宣传"
     },
     {
-     "title": "贴息政策延续！银行板块指数盘中创历史新高 14只银行股年内涨幅已超20%(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612303967813019.html",
-     "pubDate": "Wed, 30 Dec 2026 11:12:39 +0800",
-     "summary": "12月30日， 银行 板块指数 创 历史新高 ，多只 银行 股同步刷新年内新高。 四项贷款贴息政策延续至2027年底， 14只 银行 股年内涨幅已超20% 。 贷款贴息新政：延长期限、扩大机构、拓展范围 12月29日，财政部、国家发展改革委等六部门联合发布《关于延续并优化实施财政金融协同促内需政策有关工作的通知》，明确中小微企业、设备更新、服务业经营主体、个人消费四项贷款贴息政策统一 延续实施至2027年12月31日 ，到期后可视情研究延长。 通知同时扩大经办机构范围，开展相关信贷业务的银行均可按规定办理中小微企业、服务业经营主体贷款贴息业务，银行、消费金融公司、 汽车 金融公司均可办理个人消",
-     "source": "东方财富资讯",
-     "zh": "贴息政策延续！银行板块指数盘中创历史新高 14只银行股年内涨幅已超20%(名单)"
+     "title": "2022年7月首次！人民币中间价升破6.70，明年升值势头能否延续？",
+     "link": "https://wallstreetcn.com/articles/3789194",
+     "pubDate": "Wed, 30 Dec 2026 11:25:44 +0800",
+     "summary": "人民币中间价升破6.7关口，释放出升值趋势延续的信号，汇率正成为影响国内资产定价和A股风格的关键变量。 周三最新公布的人民币兑美元中间价报6.6998，较前一交易日的6.7002上调4个基点，为2022年7月以来首次强于6.70。 前一交易日，人民币官方收盘价报6.6722，夜盘收报6.6723。 沧海一土狗分析认为，这一突破可视为政策层面继续维持人民币升值趋势的信号。其影响可能延伸至楼市和股市，内需、价值和低波动资产相对受益，外需链、成长股和小市值股票则可能承压。 招商宏观认为，央行目前并未释放希望人民币贬值的明确信号。尽管政策层面已着手调节升值节奏， 人民币明年仍可能保持震荡升值。 汇率成",
+     "source": "华尔街见闻",
+     "zh": "2022年7月首次！人民币中间价升破6.70，明年升值势头能否延续？"
     },
     {
      "title": "2027年1月1日起实施！组合驾驶辅助系统首项强制性国家标准将实施",
@@ -2200,14 +2208,6 @@ window.INDUSTRY_DATA = {
      "summary": "经历了下半年的市场调整，多家公募机构对2027年权益市场的投资机会持相对积极的态度。不过，对于推动下一轮行情的力量究竟来自哪里，基金经理们给出了不同的答案。",
      "source": "经济观察网",
      "zh": "公募问策2027：科技之外，谁将接棒？"
-    },
-    {
-     "title": "多国呼吁民众备好现金？华尔街力荐八大“网络瘫痪投资组合”！",
-     "link": "https://stock.eastmoney.com/news/11215,202612303967803546.html",
-     "pubDate": "Wed, 30 Dec 2026 10:57:21 +0800",
-     "summary": "随着 人工智能 驱动下的 网络安全 风险持续攀升，一场前所未有的“物理回归”正在全球范围内上演—— 多国政府罕见呼吁民众储备实物现金与应急物资 。而最新迹象显示，嗅觉敏锐的华尔街也开始将目光从高高在上的 网络安全 概念股，转向那些主营现金处理、纸笔文具和实体零售的“传统线下”防御型标的。 在过去几周里，全球多国已罕见地将数字系统瘫痪纳入民事应急范畴，直接提醒民众未雨绸缪。 本月中旬以来，新西兰、加拿大及英国官方与政界人士先后发出预警，建议家庭储备小面额实物现金、纸质重要单据及数日生活物资，以防 电子 支付、ATM机及网银系统在突发故障中陷入停摆。 与此同时， 美国金融 与地方政务系统的防御警报",
-     "source": "东方财富资讯",
-     "zh": "多国呼吁民众备好现金？华尔街力荐八大“网络瘫痪投资组合”！"
     },
     {
      "title": "OpenAI销售人员秋季称，一半潜在客户只考虑Anthropic的模型",
@@ -2242,22 +2242,6 @@ window.INDUSTRY_DATA = {
      "zh": "华为2027年新年致辞：将聚焦AI算力基建，先进半导体供应或长期紧张（附全文）"
     },
     {
-     "title": "贵州茅台涨超1%创26个月新高 下半年累计上涨超33%",
-     "link": "https://stock.eastmoney.com/news/11215,202612303967807055.html",
-     "pubDate": "Wed, 30 Dec 2026 10:50:30 +0800",
-     "summary": "“股王” 贵州茅台 日内涨超1%，股价创2024年10月以来新高，下半年累计涨幅超33%，现总市值超1.94万亿元。 延伸阅读 主动ETF最新持仓：贵州茅台稳居首位，银行股获大幅增持 12月30日，共18只主动ETF披露申购赎回清单（PCF）。根据上述ETF申赎清单整理，12月29日，主动ETF十大重仓股较上期未变；持仓变动个股中，366只获增持、11只新进、466只遭减持。 主动ETF十大重仓股名单较上期未变，无个股进出，也无位次互换。 持股市值前三位是 贵州茅台 、 美的集团 、 招商银行 ，市值分别为4.37亿元、3.49亿元、2.79亿元。 药明康德 、 长江电力 、 宁德时代 、 中",
-     "source": "东方财富资讯",
-     "zh": "贵州茅台涨超1%创26个月新高 下半年累计上涨超33%"
-    },
-    {
-     "title": "华硕、宏碁和微星库存同比激增140% 存货爆仓仍不打算降价出清",
-     "link": "https://finance.eastmoney.com/news/11158,202612303967799978.html",
-     "pubDate": "Wed, 30 Dec 2026 10:43:27 +0800",
-     "summary": "由于需求疲软，中国台湾地区三大个人电脑品牌正面临严峻的库存压力，华硕、宏碁和微星的财报显示，截至今年第三季度末，三家公司的 库存总额同比增长近140% ，达到6454亿新台币。 其中，华硕的库存占到三家公司总库存的近四分之三，截至第三季度末，其 库存价值同比增长189.3%至4829.8亿新台币 ，相当于总资产的45%。原材料和成品库存分别同比增长超过380%和760.8%。 华硕还在其财报电话会议上披露，该公司的 平均库存周转天数同比翻番至196天 ，而现金周转周期则从102天延长至159天。 与此同时，宏碁今年第三季度末 库存同比增长81%至972.7亿新台币 ，库存周转天数从66天增至1",
-     "source": "东方财富资讯",
-     "zh": "华硕、宏碁和微星库存同比激增140% 存货爆仓仍不打算降价出清"
-    },
-    {
      "title": "“十五五”时期我国妇幼健康将推动中西医协同发展",
      "link": "http://www.eeo.com.cn/2026/1230/1145308.shtml",
      "pubDate": "Wed, 30 Dec 2026 10:37:28 +0800",
@@ -2274,44 +2258,12 @@ window.INDUSTRY_DATA = {
      "zh": "A股三大股指早盘冲高回落，双创指数齐跌，中字头央企走强，网络安全再涨，恒指、恒科指均涨1%，半导体股调整"
     },
     {
-     "title": "利好突袭！直线拉升！“中字头”赛道彻底引爆",
-     "link": "https://stock.eastmoney.com/news/11215,202612303967786952.html",
-     "pubDate": "Wed, 30 Dec 2026 10:20:16 +0800",
-     "summary": "中字头 概念股集体走强！ 今日（12月30日）盘中，A股 中字头 概念股集体异动， 中铁装配 直线拉升至20%涨停 ， 中铝国际 、 中国海诚 、 中成股份 、 中国一重 等直线拉升至10%涨停， 中国交建 、 中建环能 、 中储股份 、 中远海能 、 中国核建 、 中国铁建 、 中国中铁 、 中国建筑 等纷纷冲高。截至发稿， 中字头 概念板块获得 主力资金净流入超10亿元 。其中， 中铁装配 的涨停板封单高达18.888万手。 消息面上，国务院国资委昨晚释放大利好。据新华社报道，国务院国资委12月29日提出 健全中央企业常态化稳市机制 ，将指导中央企业进一步深化落实《关于支持中央企业控股上市",
-     "source": "东方财富资讯",
-     "zh": "利好突袭！直线拉升！“中字头”赛道彻底引爆"
-    },
-    {
-     "title": "油市过于冷静？美国石油大亨：古巴冲突风险被严重低估 关键在航运！",
-     "link": "https://futures.eastmoney.com/news/11233,202612303967783871.html",
-     "pubDate": "Wed, 30 Dec 2026 10:15:15 +0800",
-     "summary": "本周一（12月28日），美国空袭古巴的消息一度推升油价，但市场很快回归基本面。布伦特原油当天收跌0.7%，报每桶90.15美元。但石油大亨最新警告称， 古巴冲突风险可能被严重低估了 。 石油交易员的判断是，古巴并非主要产油国，直接供应冲击有限。美国能源信息署数据显示，古巴8月原油日产量约为2.2万桶；此前美国已大幅限制其燃料进口。大宗商品追踪公司Kpler的分析师Sumit Ritolia认为，目前来看，此次军事打击对市场的影响微乎其微。 但德州石油公司Double Eagle Energy联合创始人兼联席CEO科迪·坎贝尔（Cody Campbell）在社交平台X上发文称， 市场可能严重低估",
-     "source": "东方财富资讯",
-     "zh": "油市过于冷静？美国石油大亨：古巴冲突风险被严重低估 关键在航运！"
-    },
-    {
-     "title": "年末的海外市场：抛售一切，只买美元？",
-     "link": "https://wallstreetcn.com/articles/3789185",
-     "pubDate": "Wed, 30 Dec 2026 10:13:28 +0800",
-     "summary": "年末海外市场的主线很清晰：流动性稀薄，风险偏好降温，多类资产同步承压，美元成为少数上涨资产。传统上偏弱的季节性窗口内，美元逆势走强，凸显投资者对利率、避险和相对增长优势的重新定价。 隔夜交易中，美股、美债、黄金、比特币和部分大宗商品均遭抛售。标普500指数跌回200日均线下方并触发“死亡交叉”，科技股和半导体板块表现落后；美债收益率突然上行，5年期收益率升破5.10%，市场对财政支出和通胀的担忧升温。油价回落，古巴相关冲突带来的初始冲击消退，供应过剩担忧仍在。 美元则延续强势。美元兑欧元升至22个月高位，美元指数上涨0.36%至106.76，今年以来涨幅有望达到8.6%， 将创2015年以来最",
-     "source": "华尔街见闻",
-     "zh": "年末的海外市场：抛售一切，只买美元？"
-    },
-    {
      "title": "Trump says US in ‘extremely good talks’ with Cuba",
      "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
      "pubDate": "Wed, 30 Dec 2026 02:07:42 GMT",
      "summary": "President gathers Latin American allies in a show of defiance against global criticism of air strikes",
      "source": "Financial Times",
      "zh": "特朗普称美国与古巴的谈判“非常顺利”"
-    },
-    {
-     "title": "美股年末还有钱进场吗？高盛：养老金买盘缩水八成，CTA量化资金或接棒",
-     "link": "https://wallstreetcn.com/articles/3789177",
-     "pubDate": "Wed, 30 Dec 2026 10:04:07 +0800",
-     "summary": "原本被寄予厚望的养老金年末买盘，只剩下不到两成。高盛最新估算，美国养老金在12月31日前需买入120亿美元美股，较12月15日的630亿美元下降约81%。 据高盛衍生品团队Shayna Peart在12月28日月末报告中写道：买盘缩水的主要原因是美股自月中低点反弹，养老金对股票与债券的配置缺口大幅收窄。而120亿美元这一数字是估算的潜在买入需求，并非已经成交的金额。 接下来的买盘，高盛模型指向趋势跟踪基金（CTA），随着标普500指数突破关键点位，CTA预计转为买入。但这类资金追涨杀跌，一旦市场转跌，买盘可能迅速逆转。 买盘为何自己消失 高盛分析师Shayna Peart在发给专业客户的年底展",
-     "source": "华尔街见闻",
-     "zh": "美股年末还有钱进场吗？高盛：养老金买盘缩水八成，CTA量化资金或接棒"
     },
     {
      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
@@ -2352,6 +2304,54 @@ window.INDUSTRY_DATA = {
      "summary": "“He has given them until March 2027 to move out.”",
      "source": "MarketWatch",
      "zh": "我哥哥好心地收留了我们的父亲，但现在他要把我的姐妹们赶出我们家。我能做些什么？"
+    },
+    {
+     "title": "China&apos;s stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+     "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+     "pubDate": "Tue, 29 Dec 2026 23:59:49 GMT",
+     "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+     "source": "CNBC",
+     "zh": "中国股市将迎来2022年以来最糟糕的一年。以下是2027年的预期"
+    },
+    {
+     "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+     "pubDate": "Tue, 29 Dec 2026 23:45:00 GMT",
+     "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+     "source": "MarketWatch",
+     "zh": "退休人员担心他们的 401(k) 计划会耗尽。那么为什么我们其他人将我们的薪水视为无限呢？"
+    },
+    {
+     "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+     "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+     "pubDate": "Tue, 29 Dec 2026 23:11:00 GMT",
+     "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+     "source": "MarketWatch",
+     "zh": "人工智能的最高首席执行官将与民主党领导的新国会对峙。为什么更多的安全规则可以使大型科技公司受益。"
+    },
+    {
+     "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+     "link": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
+     "pubDate": "Tue, 29 Dec 2026 22:53:18 GMT",
+     "summary": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’",
+     "source": "Financial Times",
+     "zh": "与特朗普有联系的投资者的加拿大矿商寻求重启在古巴的业务"
+    },
+    {
+     "title": "Arbutus, Genevant threaten full appellate court review following favorable Moderna ruling",
+     "link": "https://seekingalpha.com/news/4687359-arbutus-genevant-threaten-full-appellate-court-review-following-favorable-moderna-ruling?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 17:48:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Arbutus、Genevant 在 Moderna 做出有利裁决后威胁要对上诉法院进行全面审查"
+    },
+    {
+     "title": "Local Bounti faces NYSE delisting, plans to appeal",
+     "link": "https://seekingalpha.com/news/4687370-local-bounti-faces-nyse-delisting-plans-to-appeal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 29 Dec 2026 17:32:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "本地 Bounti 面临纽交所退市，计划上诉"
     }
    ]
   },
