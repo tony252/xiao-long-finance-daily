@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/30 19:36:01",
+ "generated_at": "2026/12/30 19:44:56",
  "recent_days": 7,
  "industries": [
   {
@@ -1281,12 +1281,12 @@
      "zh": "SpaceX 变成了什么？埃隆·马斯克 (Elon Musk) 的公司在 2026 年发生了怎样的变革"
     },
     {
-     "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
-     "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+     "title": "The top 10 astronomical discoveries of 2026",
+     "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-     "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
+     "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
      "source": "Space.com",
-     "zh": "宇航员在国际空间站 3 次太空行走中的第 3 次成功完成冷却系统修复"
+     "zh": "2026年十大天文发现"
     },
     {
      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -1665,12 +1665,12 @@
      "zh": "跨年夜，你去看沙丘3还是五月天？"
     },
     {
-     "title": "中国科学院研发自进化元求解器：用 AI 大语言模型智能体自主设计和优化算法，一套算法解决多个问题",
+     "title": "中国科学院研发自进化元求解器：引入 AI 大语言模型智能体自主设计和优化算法，用一套算法解决多个问题",
      "link": "https://www.ithome.com/1/049/998.htm",
      "pubDate": "Wed, 30 Dec 2026 11:10:31 GMT",
      "summary": "IT之家 12 月 30 日消息，据新华社今日报道，中国科学院软件研究所团队自主研发出自进化元求解器 Yuan-Solver，通过大语言模型智能体自主设计算法、优化求解器，实现不同类型约束与优化问题的协同求解。 中国科学院软件研究所约束求解与决策智能研究中心蔡少伟团队与晞德求索公司联合研发了这一系统。该求解器在布尔可满足性（SAT）、伪布尔问题（PBS）和混合整数规划（MIP）多个标准测试集上实现全部实例求解。 IT之家注：求解器是指用于求解数学问题或优化问题的计算机软件或算法模块，长期发展相对独立。不同问题的数学结构存在内在联系，但相关算法和技术难以充分共享。 针对这一问题，研究团队提出了基",
      "source": "IT之家",
-     "zh": "中国科学院研发自进化元求解器：用 AI 大语言模型智能体自主设计和优化算法，一套算法解决多个问题"
+     "zh": "中国科学院研发自进化元求解器：引入 AI 大语言模型智能体自主设计和优化算法，用一套算法解决多个问题"
     },
     {
      "title": "Sources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines (Wall Street Journal)",
@@ -1772,7 +1772,7 @@
      "title": "Show HN: Websites that closed for the holidays for security reasons",
      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
      "pubDate": "Wed, 30 Dec 2026 10:37:45 +0000",
-     "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 29 # Comments: 11",
+     "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 46 # Comments: 17",
      "source": "Hacker News",
      "zh": "显示 HN：出于安全原因在假期期间关闭的网站"
     },
@@ -2105,6 +2105,54 @@
    "total": 13,
    "items": [
     {
+     "title": "Aptus Drawdown Managed Equity ETF declares $0.0566 dividend",
+     "link": "https://seekingalpha.com/news/4687438-aptus-drawdown-managed-equity-etf-declares-00566-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 06:42:56 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Aptus Drawdown 管理股票 ETF 宣布股息 0.0566 美元"
+    },
+    {
+     "title": "Abacus FCF Leaders ETF declares $0.1733 dividend",
+     "link": "https://seekingalpha.com/news/4687437-abacus-fcf-leaders-etf-declares-0_1733-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 06:42:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Abacus FCF Leaders ETF 宣布股息 0.1733 美元"
+    },
+    {
+     "title": "Abacus FCF International Leaders ETF declares $0.1802 dividend",
+     "link": "https://seekingalpha.com/news/4687435-abacus-fcf-international-leaders-etf-declares-0_1802-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 06:42:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Abacus FCF International Leaders ETF 宣布股息 0.1802 美元"
+    },
+    {
+     "title": "Aptus Collared Income Opportunity ETF declares $0.0471 dividend",
+     "link": "https://seekingalpha.com/news/4687436-aptus-collared-income-opportunity-etf-declares-00471-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 06:42:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Aptus Collared Income Opportunity ETF 宣布股息 0.0471 美元"
+    },
+    {
+     "title": "Abacus FCF Small Cap Leaders ETF declares $0.0304 dividend",
+     "link": "https://seekingalpha.com/news/4687434-abacus-fcf-small-cap-leaders-etf-declares-0_0304-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 06:41:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Abacus FCF Small Cap Leaders ETF 宣布股息 0.0304 美元"
+    },
+    {
+     "title": "Brandes U.S. Value ETF declares $0.1301 dividend",
+     "link": "https://seekingalpha.com/news/4687432-brandes-u-s-value-etf-declares-0_1301-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 30 Dec 2026 06:38:43 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Brandes 美国价值 ETF 宣布股息 0.1301 美元"
+    },
+    {
      "title": "苹果接受三星报价！移动DRAM采购价上调约30%，AI服务器挤占产能",
      "link": "https://wallstreetcn.com/articles/3789232",
      "pubDate": "Wed, 30 Dec 2026 19:32:50 +0800",
@@ -2113,28 +2161,52 @@
      "zh": "苹果接受三星报价！移动DRAM采购价上调约30%，AI服务器挤占产能"
     },
     {
-     "title": "Year-end momentum check: These 10 financial stocks have the highest RSI",
-     "link": "https://seekingalpha.com/news/4687427-year-end-momentum-check-these-10-financial-stocks-have-the-highest-rsi?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 06:30:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "年终动力检查：这10只金融股RSI最高"
-    },
-    {
-     "title": "What investors can expect with Comcast's NBCUniversal spinoff in 2027",
-     "link": "https://seekingalpha.com/news/4687317-what-investors-can-expect-with-comcasts-nbcuniversal-spinoff-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 06:30:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "投资者对康卡斯特 2027 年分拆 NBCUniversal 有何期待"
-    },
-    {
-     "title": "【调研快报】炬光科技接待安联资产等29家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612303968171285.html",
-     "pubDate": "Wed, 30 Dec 2026 19:28:11 +0800",
-     "summary": "炬光科技 12月30日公告称， 12月1日至12月30日 接待安联资产 等29家机构 调研。 接待人员包括董事、董事会秘书、市场总监 张雪峰。 公司就以下问题进行了回复： 问:公司光 通信 业务今年增长较快,目前相关产品的实际发货、在手订单及客户需求情况如何? 答:2026年前三季度,公司光 通信 应用市场实现收入10,570万元,同比增长166%。 如公司本次向特定对象发行股票审核问询回复内容,2026年7月1日至11月16日,本次募投相关产品累计发货约6,955万元;... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内",
+     "title": "新钢股份：拟1亿元-2亿元回购公司股份 回购价不超3.63元/股",
+     "link": "https://finance.eastmoney.com/news/11215,202612303968182890.html",
+     "pubDate": "Wed, 30 Dec 2026 19:32:46 +0800",
+     "summary": "新钢股份 12月30日公告，拟以集中竞价交易方式回购公司股份，回购总金额不低于1亿元且不超过2亿元。回购价格不超过3.63元/股。回购股份将用于注销并减少注册资本。回购期限为自股东会审议通过回购股份方案之日起12个月内。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "【调研快报】炬光科技接待安联资产等29家机构调研"
+     "zh": "新钢股份：拟1亿元-2亿元回购公司股份 回购价不超3.63元/股"
+    },
+    {
+     "title": "快手直播持续拓展AI应用边界，推出“AI万妙”探索智能化经营新路径",
+     "link": "https://finance.eastmoney.com/news/11362,202612303968181812.html",
+     "pubDate": "Wed, 30 Dec 2026 19:32:34 +0800",
+     "summary": "AI正加速融入直播行业，从丰富用户互动体验进一步延伸至直播经营各环节。近日，快手直播上线公会经营智能体“ AI万妙 ”，面向行业公会及直播运营团队，覆盖直播复盘、活动筹备等多个场景，提供指标查询、归因分析、互动玩法生成、物料制作及数据推送等能力。数据显示，行业公会借助“ AI万妙 ”数据洞察优化内容创意后， 单条短视频互动率提升2倍、涨粉提升5倍，直播引流曝光量提升3倍 。 依托快手在直播场景中持续沉淀的AI实践经验，以及平台积累的企业级经营数据，“AI万妙”将经过真实业务验证的AI能力融入公会经营现场， 推动AI从单点应用走向直播经营全链路 。通过数据洞察、内容创意与经营动作的联动，“AI万",
+     "source": "东方财富股票",
+     "zh": "快手直播持续拓展AI应用边界，推出“AI万妙”探索智能化经营新路径"
+    },
+    {
+     "title": "亚马逊超越Verizon和AT&T登顶美国企业债务榜 AI支出激增推高债务至2719亿美元",
+     "link": "https://finance.eastmoney.com/news/11228,202612303968185369.html",
+     "pubDate": "Wed, 30 Dec 2026 19:32:14 +0800",
+     "summary": "随着 人工智能 基础设施支出大幅膨胀， 亚马逊 (AMZN.US)已超越电信巨头Verizon(VZ.US)和美国电话电报公司(T.US)，位居美国企业债务榜首位。这家科技巨头的总债务达到2719亿美元，远超Verizon的1890亿美元和AT&T的1781亿美元。 数据显示， 亚马逊 2719亿美元的债务由长期借款和近990亿美元 租赁 负债构成，规模已超过Verizon的1890亿美元和AT&T的1781亿美元。 多年来，资本密集的 电信运营商 几乎垄断了企业债务榜前列；到了2026年，超大规模云厂商的AI支出改写了这一格局。 亚马逊 的债务负担，反映出公司为支持2026年2200亿美元资",
+     "source": "东方财富股票",
+     "zh": "亚马逊超越Verizon和AT&T登顶美国企业债务榜 AI支出激增推高债务至2719亿美元"
+    },
+    {
+     "title": "吉视传媒：董事长等拟增持30万股—60万股公司股份",
+     "link": "https://finance.eastmoney.com/news/11215,202612303968183981.html",
+     "pubDate": "Wed, 30 Dec 2026 19:32:00 +0800",
+     "summary": "吉视传媒 (601929)12月30日公告，公司董事长由志强，董事兼总经理麻卫东，副总经理徐阳、程树文、孙波，董事会秘书王培舒计划增持30万股—60万股公司股份。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "吉视传媒：董事长等拟增持30万股—60万股公司股份"
+    },
+    {
+     "title": "凌钢股份：控股股东凌钢集团拟增持1500万元至3000万元公司股份",
+     "link": "https://finance.eastmoney.com/news/11215,202612303968184282.html",
+     "pubDate": "Wed, 30 Dec 2026 19:31:37 +0800",
+     "summary": "凌钢股份 (600231.SH)公告称，公司控股股东凌源 钢铁 集团有限责任公司计划自公告披露之日起12个月内，通过集中竞价交易方式增持公司A股股份，增持金额不低于1500万元、不高于3000万元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "凌钢股份：控股股东凌钢集团拟增持1500万元至3000万元公司股份"
+    },
+    {
+     "title": "石药集团：SYH2078注射液在美国获临床试验批准",
+     "link": "https://finance.eastmoney.com/news/11223,202612303968184198.html",
+     "pubDate": "Wed, 30 Dec 2026 19:29:44 +0800",
+     "summary": "石药集团 (01093.HK)公告，自主研发的化学1类新药SYH2078注射液已获美国食品药品监督管理局（FDA）批准在美国开展临床试验。该产品为N-乙酰半乳糖胺修饰的肝脏靶向siRNA，经皮下给药旨在抑制凝血因子XI表达，拟用于治疗或预防血栓栓塞性疾病。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "石药集团：SYH2078注射液在美国获临床试验批准"
     },
     {
      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
@@ -2145,28 +2217,12 @@
      "zh": "人工智能的最高首席执行官将与民主党领导的新国会对峙。为什么更多的安全规则可以使大型科技公司受益。"
     },
     {
-     "title": "乌克兰部长：目前尚无黑海恢复通航的时间表",
-     "link": "https://finance.eastmoney.com/news/1351,202612303968171182.html",
-     "pubDate": "Wed, 30 Dec 2026 19:26:51 +0800",
-     "summary": "乌克兰部长：目前尚无黑海恢复通航的时间表。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "乌克兰部长：目前尚无黑海恢复通航的时间表"
-    },
-    {
      "title": "视涯科技：将于2027年1月19日召开2027年第一次临时股东会",
      "link": "http://www.eeo.com.cn/2026/1230/1146574.shtml",
      "pubDate": "Wed, 30 Dec 2026 19:26:32 +0800",
      "summary": "证券日报网讯12月30日，视涯科技发布公告称，公司将于2027年1月19日召开2027年第一次临时股东会。 （编辑 赵思卓）",
      "source": "经济观察网",
      "zh": "视涯科技：将于2027年1月19日召开2027年第一次临时股东会"
-    },
-    {
-     "title": "武汉天源：子公司签订3.49亿元生活垃圾焚烧发电项目特许经营协议",
-     "link": "https://finance.eastmoney.com/news/11219,202612303968171324.html",
-     "pubDate": "Wed, 30 Dec 2026 19:24:54 +0800",
-     "summary": "武汉天源 (301127.SZ)公告称，公司全资子公司塔城宝润 环保 电力 有限公司与额敏县住房和城乡建设局签订《额敏县生活垃圾焚烧发电项目特许经营协议》，项目总投资3.49亿元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "武汉天源：子公司签订3.49亿元生活垃圾焚烧发电项目特许经营协议"
     },
     {
      "title": "视涯科技：董事会审议通过《关于以集中竞价交易方式回购股份方案的议案》等议案",
@@ -2185,36 +2241,12 @@
      "zh": "“萨姆规则”创始人警告：2027年，美国经济数据的可信度将面临三大考验"
     },
     {
-     "title": "伦敦证券交易所集团初步数据显示，2026年俄罗斯液化天然气出口量增长12.5%，至3410万吨",
-     "link": "https://finance.eastmoney.com/news/1351,202612303968169569.html",
-     "pubDate": "Wed, 30 Dec 2026 19:20:51 +0800",
-     "summary": "伦敦证券交易所 集团初步数据显示，2026年俄罗斯液化 天然气 出口量增长12.5%，至3410万吨。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "伦敦证券交易所集团初步数据显示，2026年俄罗斯液化天然气出口量增长12.5%，至3410万吨"
-    },
-    {
-     "title": "【长三角日报】德清到杭州，40分钟一票直达",
-     "link": "https://finance.eastmoney.com/news/11219,202612303968170773.html",
-     "pubDate": "Wed, 30 Dec 2026 19:20:32 +0800",
-     "summary": "1、德清到杭州，40分钟一票直达 12月30日上午10点，杭州地铁10号线北延段和杭德市域铁路同步开通试运营。从德清主城区到杭州主城区， 约40分钟，一卡直达，不用换乘 。 杭德市域铁路起自余杭区启航路站，终到德清 高铁 站，全长25.6公里、设9座车站，由杭州地铁运营公司代运营。这是杭州地铁运营服务品牌第一次对外输出，问询、指引、爱心预约等服务标准都与杭州一致。 10号线二期、三期南起逸盛路站，北至启航路站，全长约9.3公里，设双陈、云会、东山漾、仁和4站。在启航路，两条线贯通运营。列车采用四节、六节编组一比一混跑：四节编组可从黄龙体育中心直达德清 高铁 站；六节编组到东山漾站后，同站换乘后",
-     "source": "东方财富股票",
-     "zh": "【长三角日报】德清到杭州，40分钟一票直达"
-    },
-    {
      "title": "脑机接口这门生意 接通了没？",
      "link": "https://finance.eastmoney.com/news/1345,202612303968162279.html",
      "pubDate": "Wed, 30 Dec 2026 19:20:29 +0800",
      "summary": "2026年， 脑机接口 赛道热度持续攀升。资本密集投注下，产业链资源丰富程度明显提升。从个人“手搓” 脑机接口 轮椅，到头部企业注册临床进入收尾阶段，再到工业场景实现规模化出货， 脑机接口 正从实验室加速走向产业现场。 但热闹之外，产业的估值泡沫风险也有待关注。业内人士在接受财联社记者采访时表示，脑机接口融资热度与临床落地的落差明显，收入兑现慢于估值节奏；但泡沫更偏结构性、阶段性，风险集中在临床数据未读出却已定价的项目以及非侵入消费级的同质化竞争。 在受访从业者与投资人看来，2027年将是脑机接口的“商业化元年”与“适应症拓展元年”，脑机接口“拿证”只是入场券，产品能否规模化放量，取决于支付体",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "脑机接口这门生意 接通了没？"
-    },
-    {
-     "title": "ChipMOS secures NT$24B credit facility",
-     "link": "https://seekingalpha.com/news/4687426-chipmos-secures-nt24b-credit-facility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 06:15:44 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "ChipMOS 获得 NT$24B 信贷额度"
     },
     {
      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
@@ -2225,36 +2257,12 @@
      "zh": "我已故的兄弟将 70% 的遗产留给了他最喜欢的慈善机构。我怎样才能撤消这个操作？"
     },
     {
-     "title": "Microsoft, Palantir, Apple, CrowdStrike and Amazon are Dan Ives’ top tech picks for 2027",
-     "link": "https://seekingalpha.com/news/4687425-microsoft-palantir-apple-crowdstrike-and-amazon-are-dan-ives-top-tech-picks-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 06:10:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "微软、Palantir、苹果、CrowdStrike 和亚马逊是 Dan Ives 2027 年的首选科技公司"
-    },
-    {
      "title": "抖音系再调AI剧分账，提高版权及首发合作收益",
      "link": "https://wallstreetcn.com/articles/3789229",
      "pubDate": "Wed, 30 Dec 2026 19:09:36 +0800",
      "summary": "12月30日，抖音集团短剧版权中心宣布调整AI剧分成系数，提高部分全版权作品及非全版权首发作品的分成收益。 根据现行规则，单部AI剧的免费分成由当月新增有效时长、时长单价、AI剧类型系数及版权系数共同决定。本次调整主要涉及版权系数。 其中，单部有效时长为60至120分钟的全版权作品，版权系数由1.2上调至1.5，120分钟以上的全版权作品维持最高档系数2。 7月底，抖音集团短剧版权中心曾将AI剧全版权合作的时长门槛从120分钟降至60分钟。 此次调整进一步缩小两个时长档位的分成差距，减少制作方为获得更高分成而人为拉长剧集的动力。 与此同时，60分钟以上非全版权首发作品的版权系数由1上调至1.2",
      "source": "华尔街见闻",
      "zh": "抖音系再调AI剧分账，提高版权及首发合作收益"
-    },
-    {
-     "title": "AM Markets: Nvidia's China channel, Naver deal blocked, and more",
-     "link": "https://seekingalpha.com/news/4687424-am-markets-nvidias-china-channel-naver-deal-blocked-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 06:05:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AM Markets：Nvidia 的中国渠道、Naver 交易受阻等"
-    },
-    {
-     "title": "Cybersecurity stocks rise after Google AI code breach",
-     "link": "https://seekingalpha.com/news/4687422-cybersecurity-stocks-rise-after-google-ai-code-breach?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 30 Dec 2026 05:57:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "谷歌人工智能代码泄露后网络安全股上涨"
     },
     {
      "title": "五家科技巨头明年资本开支预计达1.2万亿美元，超过标普500其余公司总和",
@@ -2335,14 +2343,6 @@
      "summary": "2026年A股交易临近年末，全年行情在分化中走向尾声。盘面起伏之间，价格、涨幅、成交、新股盈利与涨停数各有领先者；市值、分红、募资、回购与增持等指标上，也各自排出了年内靠前的公司。 股价最高的是 贵州茅台 ，据 东方财富 Choice数据，截至12月30日，茅台收盘价高达 1568.00元 ，是当前唯一站上千元的A股。 剔除2026年上市的新股后，今年涨幅前三的股票是科创板的 九州一轨 （+256.00%） ，以及创业板的 田中精机 （+213.84%）、 行云科技 （+203.30%）。 成交方面， 中际旭创 年内日均成交251.67亿元、 新易盛 197.42亿元、 兆易创新 153.87",
      "source": "东方财富资讯",
      "zh": "工行包揽双冠！2026A股“十大王者”一览"
-    },
-    {
-     "title": "中国国新：已累计运用股票回购增持专项再贷款及自有资金增持近700亿元",
-     "link": "https://finance.eastmoney.com/news/1345,202612303968101659.html",
-     "pubDate": "Wed, 30 Dec 2026 18:09:40 +0800",
-     "summary": "中国国新控股有限责任公司（以下简称中国国新）坚定看好中国资本市场发展前景，坚决当好长期资本、耐心资本、战略资本，坚定支持央企科技创新和产业创新，助力央企高质量发展。2025年4月以来，中国国新旗下国新投资有限公司相关主体已累计运用股票回购增持专项再贷款及自有资金增持近700亿元，重点投向战略性新兴产业和战略安全领域关键环节的央企上市公司。 下一步，中国国新将坚决贯彻落实党中央、国务院关于完善资本市场稳市机制的决策部署，按照国务院国资委健全中央企业常态化稳市机制工作要求，持续发挥国有资本运营公司功能作用，用好用足股票回购增持专项再贷款政策工具，积极开展有关股票增持，更大力度支持科技类央企上市公司",
-     "source": "东方财富资讯",
-     "zh": "中国国新：已累计运用股票回购增持专项再贷款及自有资金增持近700亿元"
     }
    ]
   },
