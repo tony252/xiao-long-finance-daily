@@ -34,14 +34,6 @@ window.INDUSTRY_DATA = {
      "zh": "How to get the AI pop-ups in your Google Docs to go away"
     },
     {
-     "title": "The 2027 Tech Stack for Vibe Coding",
-     "link": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
-     "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000",
-     "summary": "Learn what vibe coding really means, what changed in 2026, and how the nine layers of a modern stack fit together, with tools to pick for each layer and two starter stacks for developers and non-developers.",
-     "source": "KDnuggets",
-     "zh": "The 2027 Tech Stack for Vibe Coding"
-    },
-    {
      "title": "王虹和Levent Alpoge是男女朋友？？",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753487&idx=1&sn=d8276e2b60b7fc78462fc4ff6ae17af4",
      "pubDate": "Wed, 30 Dec 2026 22:55:00 +0800",
@@ -56,14 +48,6 @@ window.INDUSTRY_DATA = {
      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
      "source": "量子位",
      "zh": "这款空间相机抢先打入硅谷供应链，数据荒有解了！"
-    },
-    {
-     "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
-     "link": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
-     "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
-     "summary": "From zero-shot basics to production-grade techniques, here’s how to get consistent, reliable results from large language models in your data science work.",
-     "source": "KDnuggets",
-     "zh": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026"
     },
     {
      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
@@ -248,6 +232,22 @@ window.INDUSTRY_DATA = {
      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
      "source": "TechCrunch AI",
      "zh": "XPeng CEO says humanoid robots could become more profitable than its cars"
+    },
+    {
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "pubDate": "Tue, 29 Dec 2026 16:05:00 +0000",
+     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+     "source": "TechCrunch AI",
+     "zh": "Nvidia’s biggest startup bets since 2023, from AI labs to robots"
+    },
+    {
+     "title": "AI will get cheaper to use, and pricier to build, in 2027",
+     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+     "pubDate": "Tue, 29 Dec 2026 15:45:00 +0000",
+     "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+     "source": "TechCrunch AI",
+     "zh": "AI will get cheaper to use, and pricier to build, in 2027"
     }
    ]
   },
@@ -935,7 +935,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 11:01:00 +0000",
      "summary": "India commissioned 20.2 GWh of battery energy storage system (BESS) capacity in 2026, including 17.7 GWh from merchant-led projects, taking cumulative commissioned capacity to 21 GWh, according to the India Energy Storage Alliance (IESA). The post India’s commissioned grid-scale battery storage reac",
      "source": "pv magazine",
-     "zh": "印度投产电网规模电池存储量达到21 GWh"
+     "zh": "India’s commissioned grid-scale battery storage reaches 21 GWh"
     },
     {
      "title": "RIP: The clean energy companies that bit the dust in 2026",
@@ -1039,7 +1039,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 09:30:00 +0000",
      "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
      "source": "STAT News",
-     "zh": "STAT+：2027 年 FDA 需要关注的 3 个关键问题"
+     "zh": "STAT+: 3 key issues to watch at the FDA in 2027"
     },
     {
      "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
@@ -1439,7 +1439,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 09:06:43 +0000",
      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "奥斯卡健康数据泄露影响 810 万人"
+     "zh": "Oscar Health Data Breaches Impact 8.1 Million People"
     },
     {
      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
@@ -1455,7 +1455,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 08:22:42 +0000",
      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "字节跳动人工智能代理严重漏洞被利用"
+     "zh": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks"
     },
     {
      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
@@ -1479,7 +1479,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 10:48:45 +0530",
      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are ",
      "source": "The Hacker News",
-     "zh": "CISA 标记了 GLPI、CAREL 和 Nu.Validator 中 4 个被主动利用的漏洞，导致 W3C 违规"
+     "zh": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach"
     },
     {
      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
@@ -1487,7 +1487,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 08:08:42 +0530",
      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the int",
      "source": "The Hacker News",
-     "zh": "Apache 软件基金会通过公共 Syncope 演示遭到破坏，暴露了备份和凭证"
+     "zh": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials"
     },
     {
      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
@@ -1495,7 +1495,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 02:00:00 GMT",
      "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
      "source": "Dark Reading",
-     "zh": "为什么一刀切的人工智能治理在亚太地区失败了"
+     "zh": "Why One-Size-Fits-All AI Governance Fails in APAC"
     },
     {
      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -1511,7 +1511,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 29 Dec 2026 17:58:28 +0000",
      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "谷歌正在努力识别窃取 Gemini AI 代码的黑客"
+     "zh": "Google Working to Identify Hacker Who Stole Gemini AI Code"
     },
     {
      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
@@ -1535,7 +1535,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 28 Dec 2026 14:30:00 GMT",
      "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
      "source": "Dark Reading",
-     "zh": "美国黑客行动主义之旅"
+     "zh": "A Tour of Hacktivism in the United States"
     },
     {
      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
@@ -1640,14 +1640,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 31 日消息，当地时间 29 日，微软首席开发者布道师伯克 · 霍兰德发表了一篇题为《我对软件彻底失去兴趣了》的博文。在他看来，有 Anthropic 的 Claude Opus 等工具代写代码，做什么软件都不过是一句提示词的事。 “我就不信有什么东西你能做出来，我开口让 AI 做却做不出来。我不需要你开发的工具。真要用到什么工具，我随时可以让 Opus 现做一个。用完这一次，也许我这辈子都不会再碰它了。那又怎样？” 霍兰德曾参与推出微软旗下 AI 编程助手 GitHub Copilot 的多项功能。在他看来，面对 AI 的冲击，恐怕连帮助人们使用 AI 的软件都难以幸免。",
      "source": "IT之家",
      "zh": "微软首席开发者布道师称对软件彻底失去兴趣：AI 时代敲几句提示词就能做出应用"
-    },
-    {
-     "title": "隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”",
-     "link": "https://www.ithome.com/1/050/077.htm",
-     "pubDate": "Wed, 30 Dec 2026 23:50:33 GMT",
-     "summary": "IT之家 12 月 31 日消息，开发者 @marcthecreatorr 今天（12 月 31 日）在 X 平台发布推文，分享了一段对比视频， 展示了 2026 年 12 月 18 日和 12 月 30 日（相隔 12 天）完成同一任务时的两组输出，从而质疑 GPT-6.3 Astra 模型被“降智”。 该开发者于 12 月 18 日发布测试视频，对比 GPT-6.3 Astra 和 Claude Fable 5.2 模型。使用完全相同的提示词，他于 12 月 30 日再次测试 GPT-6.3 Astra，发现效果明显变差，因此怀疑模型能力被调低。IT之家附上相关截图如下： 视频涉及火车、图",
-     "source": "IT之家",
-     "zh": "隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”"
     },
     {
      "title": "A US federal judge rejects Google, Meta, and TikTok&apos;s bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters)",
@@ -1759,7 +1751,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 16:00:12 -0500",
      "summary": "Sangmi Cha / Bloomberg : Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 &nbsp; &mdash;&nbsp; Two Chinese chip suppliers capped Hong Kong's biggest year for initial public offerings since",
      "source": "Techmeme",
-     "zh": "中国存储芯片制造商 XTX 股价飙升 114%，人工智能芯片设计公司 CVA Innovation 在香港上市首日股价飙升 110%，为该市自 2010 年以来 IPO 规模最大的一年画上句号（Sangmi Cha/彭博社）"
+     "zh": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city&apos;s biggest year for IPOs since 2010 (Sangmi Cha/Bloomberg)"
     },
     {
      "title": "The Trump Administration doesn't have a science policy; it has four",
@@ -1823,7 +1815,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 23:04:48 +0000",
      "summary": "TV makers are doubling down on Micro RGB ahead of CES 2027.",
      "source": "Engadget",
-     "zh": "迄今为止已发布的 CES 2027 电视"
+     "zh": "The TVs from CES 2027 that have been announced so far"
     },
     {
      "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
@@ -1879,7 +1871,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 20:59:58 +0000",
      "summary": "YouTube's auto scroll feature likely isn't to blame.",
      "source": "Android Authority",
-     "zh": "YouTube Shorts 错误是在视频播放完之前就跳过视频"
+     "zh": "YouTube Shorts bug is skipping videos before they’ve even finished playing"
     },
     {
      "title": "Apple TV to face new Brazilian content requirements starting in 2027",
@@ -1911,7 +1903,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 19:45:59 +0000",
      "summary": "iOS 28’s unveiling will happen in early June at WWDC, a little over five months from now. Here are three new iPhone features to expect in iOS 28 per early rumors. more…",
      "source": "9to5Mac",
-     "zh": "iOS 28：传闻明年将推出三项 iPhone 新功能"
+     "zh": "iOS 28: Three new iPhone features rumored for next year"
     },
     {
      "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
@@ -1943,7 +1935,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 30 Dec 2026 18:29:05 +0000",
      "summary": "The refresh is hidden behind a flag.",
      "source": "Android Authority",
-     "zh": "Chrome 多彩的设置重新设计已准备好供您尝试，无需 Canary"
+     "zh": "Chrome’s colorful Settings redesign is ready for you to try, no Canary required"
     },
     {
      "title": "Apple Wallet’s Digital ID feature now more useful in these US states",
