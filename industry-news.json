@@ -1,5 +1,5 @@
 {
- "generated_at": "2027/1/1 05:28:22",
+ "generated_at": "2027/1/1 05:51:17",
  "recent_days": 7,
  "industries": [
   {
@@ -1553,12 +1553,28 @@
    "total": 18,
    "items": [
     {
+     "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+     "link": "https://www.techmeme.com/261231/p22#a261231p22",
+     "pubDate": "Thu, 31 Dec 2026 16:40:01 -0500",
+     "summary": "Artificial Analysis : Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon &nbsp; &mdash;&nbsp; Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agent",
+     "source": "Techmeme",
+     "zh": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)"
+    },
+    {
      "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
      "link": "https://www.techmeme.com/261231/p21#a261231p21",
      "pubDate": "Thu, 31 Dec 2026 16:20:01 -0500",
      "summary": "Zac Hall / 9to5Mac : Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta &nbsp; &mdash;&nbsp; SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers.&nbsp; The company sa",
      "source": "Techmeme",
      "zh": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)"
+    },
+    {
+     "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+     "link": "https://twitter.com/thdxr/status/2138493207973376212",
+     "pubDate": "Thu, 31 Dec 2026 21:12:35 +0000",
+     "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 12 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
     },
     {
      "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
@@ -1569,10 +1585,18 @@
      "zh": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)"
     },
     {
+     "title": "全球第二大智能戒指公司，如何把三星挤下去？",
+     "link": "https://www.huxiu.com/article/4918969.html?f=rss",
+     "pubDate": "Fri, 01 Jan 2027 05:00:02 +0800",
+     "summary": "出品 | 虎嗅科技组 作者 | 梁卡尔 编辑 | 苗正卿 头图 | 虎嗅拍摄 两年内，它的全球市场份额从2%涨到14%，扩大了七倍。 这家公司叫玖治科技，产品叫RingConn。Omdia数据显示，2026年上半年全球智能戒指出货量中，它占到14%，排名第二，仅次于做了十三年戒指的芬兰公司Oura的77%。在国内，它是出货量最大的智能戒指品牌。知道这件事的人并不多。 在与这家公司多位业务负责人见面前一周，我在机场的数码店见过一个展示台。一圈戒指插在上面，路过的时候，伸手摘了一枚试试，看自己戴几号。当时没多想。 在深圳，我又见到了它。和机场柜台上一样的展板，排着几十枚戒指，官方把这个称为&ldq",
+     "source": "虎嗅",
+     "zh": "全球第二大智能戒指公司，如何把三星挤下去？"
+    },
+    {
      "title": "Grok 5",
      "link": "https://spacexsi.com/news/grok-5",
      "pubDate": "Thu, 31 Dec 2026 20:43:39 +0000",
-     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 166 # Comments: 123",
+     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 223 # Comments: 173",
      "source": "Hacker News",
      "zh": "Grok 5"
     },
@@ -1580,7 +1604,7 @@
      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
      "pubDate": "Thu, 31 Dec 2026 20:11:10 +0000",
-     "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 16 # Comments: 4",
+     "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 20 # Comments: 4",
      "source": "Hacker News",
      "zh": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]"
     },
@@ -1612,7 +1636,7 @@
      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
      "pubDate": "Thu, 31 Dec 2026 19:27:22 +0000",
-     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 56 # Comments: 24",
+     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 62 # Comments: 26",
      "source": "Hacker News",
      "zh": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation"
     },
@@ -1620,7 +1644,7 @@
      "title": "Humans will walk on the Moon again before HS2 is finished",
      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
      "pubDate": "Thu, 31 Dec 2026 19:26:24 +0000",
-     "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 38 # Comments: 23",
+     "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 49 # Comments: 32",
      "source": "Hacker News",
      "zh": "Humans will walk on the Moon again before HS2 is finished"
     },
@@ -1628,25 +1652,9 @@
      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
      "link": "https://orlp.net/blog/anchorsort/",
      "pubDate": "Thu, 31 Dec 2026 19:20:25 +0000",
-     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 45 # Comments: 7",
+     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 51 # Comments: 7",
      "source": "Hacker News",
      "zh": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
-    },
-    {
-     "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
-     "link": "https://www.techmeme.com/261231/p16#a261231p16",
-     "pubDate": "Thu, 31 Dec 2026 14:15:03 -0500",
-     "summary": "Tibo / @thsottiaux : OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature &nbsp; &mdash;&nbsp; On https://github.com/... First, if you have training turned off in Codex, we don't use your data ",
-     "source": "Techmeme",
-     "zh": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)"
-    },
-    {
-     "title": "River-1-Base: 2.66T-parameter open-weight model",
-     "link": "https://river.ai/river-1-base",
-     "pubDate": "Thu, 31 Dec 2026 18:35:42 +0000",
-     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 226 # Comments: 48",
-     "source": "Hacker News",
-     "zh": "River-1-Base: 2.66T-parameter open-weight model"
     },
     {
      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
@@ -1705,20 +1713,12 @@
      "zh": "0.34元的股票，有人1.18元收购"
     },
     {
-     "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+     "title": "The next wave of fusion power startups promises to do it cheaper and faster",
      "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
      "pubDate": "Thu, 31 Dec 2026 16:10:00 +0000",
      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
      "source": "TechCrunch",
-     "zh": "The next wave of fusion power startups promise to do it cheaper and faster"
-    },
-    {
-     "title": "别再做时间的朋友了，AI时代“空间”才是你致富的朋友",
-     "link": "https://www.huxiu.com/article/4918991.html?f=rss",
-     "pubDate": "Fri, 01 Jan 2027 00:08:35 +0800",
-     "summary": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust 一、AI压缩的正是时间 中文互联网流行一句话：做时间的朋友。 这句话之所以能流行，是因为它确实曾经说中了一个时代的真相。 在那个时代，时间意味着积累，意味着复利，意味着壁垒，意味着只要你熬得够久、做得够深、守得够稳，优势就会慢慢站到你这一边。 公司如此，个人也是如此。 企业可以靠时间建立品牌、渠道、规模和客户关系；个人可以靠时间积累经验、资历、信用和职业位置。资本市场也默认这一点：一家公司只要护城河够深，未来十年、二十年的现金流都值得提前定价。 现代资本市场长期建立在一个核心假设上：竞争优势会随着时间复利，护城河会持续存在，品牌会延续",
-     "source": "虎嗅",
-     "zh": "别再做时间的朋友了，AI时代“空间”才是你致富的朋友"
+     "zh": "The next wave of fusion power startups promises to do it cheaper and faster"
     },
     {
      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
@@ -2073,11 +2073,91 @@
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "富时A50期指连续夜盘收跌0.38% 报12826点",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969618022.html",
+     "pubDate": "Fri, 01 Jan 2027 05:39:50 +0800",
+     "summary": "富时A50期指连续夜盘收跌0.38%，报12826点。",
+     "source": "东方财富股票",
+     "zh": "富时A50期指连续夜盘收跌0.38% 报12826点"
+    },
+    {
+     "title": "美国至12月30日当周外国央行持有美国国债减少19.79亿美元 前值50.86亿美元",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969617629.html",
+     "pubDate": "Fri, 01 Jan 2027 05:39:29 +0800",
+     "summary": "美国至12月30日当周外国央行持有美国国债减少19.79亿美元，前值50.86亿美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国至12月30日当周外国央行持有美国国债减少19.79亿美元 前值50.86亿美元"
+    },
+    {
+     "title": "白宫发布修订版汽车关税公告 删除此前35%加拿大汽车关税内容",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969617117.html",
+     "pubDate": "Fri, 01 Jan 2027 05:34:02 +0800",
+     "summary": "白宫发布修订版 汽车 关税公告，删除此前将加拿大 乘用车 及核心 汽车零部件 关税提高至35%的内容，改为通过投资激励鼓励企业扩大美国本土 汽车 及发动机产能。承诺增加本土产能的企业可获得关税优惠，包括将 综合 税率降至10%，或对符合美墨加协定（USMCA）条件车辆的非美国含量部分征收20%关税。此前包含35%关税表述的公告页面目前已显示404错误。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "白宫发布修订版汽车关税公告 删除此前35%加拿大汽车关税内容"
+    },
+    {
+     "title": "早知天下事〔2027.01.01〕",
+     "link": "https://stock.eastmoney.com/news/1406,202701013969617058.html",
+     "pubDate": "Fri, 01 Jan 2027 05:32:04 +0800",
+     "summary": "国家主席习近平发表二〇二七年新年贺词。 全国政协举行新年茶话会。习近平发表重要讲话。 习近平致信祝贺中国国际电视台开播10周年强调，加强国际传播能力建设创新传播载体和方式，展现可信可爱可敬的中国形象。 《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》。 国家主席习近平和俄罗斯总统普京互致新年贺电。 应国家主席习近平邀请，刚果共和国总统德尼·萨苏-恩格索将于2027年1月5日至11日对中国进行国事访问。 2027年全国两会召开时间公布。 美国数万民众走上街头，反对美国政府对古巴发动军事打击，呼吁结束对古巴的全面封锁，限制美国总统滥用行政权力发动海外战争。 俄罗斯国防部宣",
+     "source": "东方财富股票",
+     "zh": "早知天下事〔2027.01.01〕"
+    },
+    {
+     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+     "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+     "pubDate": "Thu, 31 Dec 2026 21:31:54 GMT",
+     "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+     "source": "Financial Times",
+     "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
+    },
+    {
+     "title": "挪威将担任2027年欧安组织轮值主席国",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969617230.html",
+     "pubDate": "Fri, 01 Jan 2027 05:31:11 +0800",
+     "summary": "挪威外交部12月31日发表声明说，欧洲安全与合作组织（欧安组织）57个成员国当天达成共识，同意由挪威担任2027年轮值主席国。声明说，挪威将于2027年1月1日正式接任欧安组织轮值主席国，挪威外交大臣艾德将担任该组织轮值主席。阿塞拜疆、奥地利和亚美尼亚将分别担任2028年、2029年和2030年该组织轮值主席国。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "挪威将担任2027年欧安组织轮值主席国"
+    },
+    {
+     "title": "厄瓜多尔多地将实行宵禁",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969616940.html",
+     "pubDate": "Fri, 01 Jan 2027 05:30:57 +0800",
+     "summary": "当地时间2026年12月31日，厄瓜多尔总统诺沃亚签署行政令，宣布自2027年1月4日至10日，在该国埃尔奥罗省、埃斯梅拉达斯省、瓜亚斯省、洛斯里奥斯省、马纳维省和圣埃伦娜省实施宵禁，宵禁时间为每日凌晨0时至5时。 该行政令规定，因必要事由或紧急情况可予以豁免，同时明确宵禁措施不得影响与厄尔尼诺现象相关的紧急救援和应急处置工作。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "厄瓜多尔多地将实行宵禁"
+    },
+    {
+     "title": "Ensysce Biosciences stockholders approve reverse stock split proposal",
+     "link": "https://seekingalpha.com/news/4687876-ensysce-biosciences-stockholders-approve-reverse-stock-split-proposal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 16:30:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ensysce Biosciences stockholders approve reverse stock split proposal"
+    },
+    {
+     "title": "哈塞特：特朗普相信沃什能“驾驭美联储内部各方”，2027年美国经济有望延续近3%增长",
+     "link": "https://wallstreetcn.com/articles/3789346",
+     "pubDate": "Fri, 01 Jan 2027 05:29:20 +0800",
+     "summary": "尽管特朗普刚刚将美联储称为美国“最危险的敌人”，但据白宫首席经济顾问透露，他对亲自选定的美联储主席沃什依然信心十足。 美东时间12月31日，美国白宫国家经济委员会主任凯文·哈塞特在接受CNBC采访时表示，特朗普相信沃什有能力协调美联储内部的政策分歧，即便总统未必认同美联储的每一项决定，美联储犯下重大错误的可能性也微乎其微。 面对美联储持续加息以及油价、铜价上涨带来的通胀压力，哈塞特依然看好2027年美国经济前景。他预计，随着大批新建工厂投入运营，以及企业赶在税收优惠到期前加快投资，美国经济有望延续今年前三季度接近3%的增长表现。 哈塞特还谈及近期备受市场关注的AI网络安全风险。他认为，随着政府",
+     "source": "华尔街见闻",
+     "zh": "哈塞特：特朗普相信沃什能“驾驭美联储内部各方”，2027年美国经济有望延续近3%增长"
+    },
+    {
+     "title": "Financial markets 2026 review: stocks' surge damped, bitcoin melted, and Treasury yields climbed",
+     "link": "https://seekingalpha.com/news/4687864-financial-markets-2026-review-stocks-surge-damped-bitcoin-melted-treasury-yields-climbed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 16:23:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Financial markets 2026 review: stocks' surge damped, bitcoin melted, and Treasury yields climbed"
+    },
+    {
      "title": "美国总统特朗普将加拿大汽车关税设定为35%",
      "link": "https://finance.eastmoney.com/news/1345,202701013969615378.html",
      "pubDate": "Fri, 01 Jan 2027 05:21:20 +0800",
      "summary": "美国总统特朗普将加拿大 汽车 关税设定为35%。 （文章来源：新浪财经）",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "美国总统特朗普将加拿大汽车关税设定为35%"
     },
     {
@@ -2105,22 +2185,6 @@
      "zh": "S&P 500 logs weekly decline as broad-based sector weakness weighs"
     },
     {
-     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-     "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-     "pubDate": "Thu, 31 Dec 2026 21:09:42 GMT",
-     "summary": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
-     "source": "Financial Times",
-     "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
-    },
-    {
-     "title": "美国证监会文件显示 英特尔任命 Vishnu Gangaswamy Venkatesh 担任企业副总裁",
-     "link": "https://stock.eastmoney.com/news/1611,202701013969613355.html",
-     "pubDate": "Fri, 01 Jan 2027 05:09:13 +0800",
-     "summary": "美国证监会文件显示， 英特尔 任命 Vishnu Gangaswamy Venkatesh 担任企业副总裁、首席会计官，自 2027 年 2 月 1 日起生效。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国证监会文件显示 英特尔任命 Vishnu Gangaswamy Venkatesh 担任企业副总裁"
-    },
-    {
      "title": "SpaceX rises as it gives update on its Grok 5 AI model",
      "link": "https://seekingalpha.com/news/4687871-spacex-rises-as-it-gives-update-on-its-grok-5-ai-model?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 16:07:49 -0500",
@@ -2129,60 +2193,20 @@
      "zh": "SpaceX rises as it gives update on its Grok 5 AI model"
     },
     {
-     "title": "美国总统特朗普表示 李·泽尔丁将出任美国常驻联合国代理大使",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969613470.html",
-     "pubDate": "Fri, 01 Jan 2027 05:06:29 +0800",
-     "summary": "美国总统特朗普表示，李·泽尔丁将出任美国常驻联合国代理大使，即刻生效。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普表示 李·泽尔丁将出任美国常驻联合国代理大使"
-    },
-    {
-     "title": "U.S. equities finish in the red on the last 2026 trading day",
-     "link": "https://seekingalpha.com/news/4687869-us-equities-finish-in-the-red-on-the-last-2026-trading-day?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 16:06:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "U.S. equities finish in the red on the last 2026 trading day"
-    },
-    {
-     "title": "美国弗吉尼亚州因网络攻击宣布进入紧急状态",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969612383.html",
-     "pubDate": "Fri, 01 Jan 2027 05:05:10 +0800",
-     "summary": "记者 当地时间12月31日获悉，弗吉尼亚州成为美国本月第五个宣布进入紧急状态的州。 在近期发生一系列针对弗吉尼亚州政府机构的网络攻击后，该州州长斯潘伯格于当日签署了一项行政命令。斯潘伯格在签署该命令时发表声明称：“我们州所面临的网络威胁，无论是在频率还是在复杂程度上都在不断增加，我们正以紧迫的态度采取应对措施。” （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "美国弗吉尼亚州因网络攻击宣布进入紧急状态"
-    },
-    {
-     "title": "纳斯达克100指数下跌1.1%",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969613548.html",
-     "pubDate": "Fri, 01 Jan 2027 05:04:55 +0800",
-     "summary": "纳斯达克 100指数下跌1.1%，2026年的涨幅收窄至8%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "纳斯达克100指数下跌1.1%"
-    },
-    {
-     "title": "纳斯达克中国金龙指数收涨0.36%",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969612252.html",
-     "pubDate": "Fri, 01 Jan 2027 05:03:57 +0800",
-     "summary": "天演药业 涨5.00%， 金山云 涨5.53%， 万物新生 涨5.08%， 震坤行 涨4.31%，AIFU涨4.13%。",
-     "source": "东方财富股票",
-     "zh": "纳斯达克中国金龙指数收涨0.36%"
-    },
-    {
-     "title": "SA analyst: Higher-for-longer rates set the stage for 2027",
-     "link": "https://seekingalpha.com/news/4687870-sa-analyst-higher-for-longer-rates-set-the-stage-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 16:03:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SA analyst: Higher-for-longer rates set the stage for 2027"
-    },
-    {
-     "title": "Wall Street stocks post slim gains in worst year since 2022",
+     "title": "US stocks post slim gains in worst year since 2022",
      "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
      "pubDate": "Thu, 31 Dec 2026 21:03:17 GMT",
      "summary": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
      "source": "Financial Times",
-     "zh": "Wall Street stocks post slim gains in worst year since 2022"
+     "zh": "US stocks post slim gains in worst year since 2022"
+    },
+    {
+     "title": "美股三大指数集体收跌 Anthropic跌超5%",
+     "link": "https://finance.eastmoney.com/news/1345,202612313969517236.html",
+     "pubDate": "Fri, 01 Jan 2027 05:00:11 +0800",
+     "summary": "美东时间周四，美股三大指数集体下跌，截至收盘，道指跌0.89%，纳指跌0.96%，标普500指数跌0.9%，今年标普500指数上涨6.13%，纳指升0.96%，道指涨3.03%。 热门科技股普跌， Anthropic 跌超5%， 美光科技 、Arm、 闪迪 跌超2%， 微软 、 英伟达 、 博通 跌超1%。 贵金属 、金属与采矿涨幅居前，航空服务、邮轮、旅游服务跌幅居前， 捷蓝航空 跌超13%， 挪威邮轮 跌超5%， 嘉年华邮轮 跌4%， 美国航空 、 达美航空 、美国 西南航空 跌超3%。 纳斯达克 中国金龙指数收涨0.36%， 天演药业 涨5.00%， 金山云 涨5.53%， 万物新生 涨",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数集体收跌 Anthropic跌超5%"
     },
     {
      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
@@ -2217,20 +2241,12 @@
      "zh": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半"
     },
     {
-     "title": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨",
-     "link": "https://finance.eastmoney.com/news/1345,202612313969517236.html",
-     "pubDate": "Fri, 01 Jan 2027 04:35:11 +0800",
-     "summary": "美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌0.94%， 纳斯达克 综合 指数跌1.01%，标普500指数跌0.95%。 航空股走低， 美国航空 、 联合航空 跌超4%， 达美航空 跌超3%。 美股“科技七巨头”普跌， 苹果 股价下跌1.26%， 微软 股价下跌1.89%， 谷歌-C 股价下跌1.10%， 英伟达 股价下跌1.71%， 亚马逊 股价下跌1.27%，Meta股价下跌1.53%， 特斯拉 股价下跌0.42%。 美股矿业及金属股走高， 南方铜业 涨超5%， 泰克资源 涨超4%， 力拓 涨超1%。 国际油价大涨，美、布两油 期货 涨幅均超过6%，消息面上，特朗普正在考虑对",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨"
-    },
-    {
-     "title": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback",
+     "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
      "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
      "pubDate": "Thu, 31 Dec 2026 20:35:00 GMT",
-     "summary": "The chip maker has been weighed down by concerns over competition and a national security scandal, but Nvidia’s recent moves have given investors reason to be optimistic.",
+     "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
      "source": "MarketWatch",
-     "zh": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback"
+     "zh": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback."
     },
     {
      "title": "Copper surges after Trump imposes new tariff",
@@ -2271,22 +2287,6 @@
      "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
      "source": "MarketWatch",
      "zh": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better."
-    },
-    {
-     "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
-     "link": "https://wallstreetcn.com/articles/3789342",
-     "pubDate": "Fri, 01 Jan 2027 02:45:29 +0800",
-     "summary": "美股迎来2026年最后一个交易日，恰逢期权市场的“减震器”失灵，地缘政治和通胀风险却再度升温。 12月31日，彭博分析师Michael Ball撰文指出，随着负Gamma敞口扩大，美股对宏观风险的敏感性正在上升，年末最后一个交易日或将迎来剧烈震荡。 一方面，美国铜关税政策落地引发铜价飙升，美联储会议纪要进一步强化鹰派立场，叠加美国可能再次军事打击伊朗的担忧，市场风险偏好面临多重考验。另一方面，标普500指数净Gamma敞口已于周三转负，做市商的对冲行为正从抑制波动转向放大波动。 眼下，7300点成为标普500指数的关键防线。一旦有效跌破这一水平并向7250点靠拢，美股可能面临一场更为无序的年末",
-     "source": "华尔街见闻",
-     "zh": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售"
-    },
-    {
-     "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-     "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 18:43:00 GMT",
-     "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-     "source": "MarketWatch",
-     "zh": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027"
     }
    ]
   },
