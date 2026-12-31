@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/1 05:51:17",
+ "generated_at": "2027/1/1 06:05:39",
  "recent_days": 7,
  "industries": [
   {
@@ -322,6 +322,14 @@ window.INDUSTRY_DATA = {
      "zh": "2026 in Review: Readers’ Top 10 Articles"
     },
     {
+     "title": "Fable: An Egg Boiled By A Genius",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-an-egg-boiled-by-a-genius-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 14:11:36 +0000",
+     "summary": "One of the greatest mathematicians of all time and a foundational pioneer of computing was famously absent minded. When his wife was ill in bed, she asked him for a […] The post Fable: An Egg Boiled By A Genius appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Fable: An Egg Boiled By A Genius"
+    },
+    {
      "title": "A Bigger Design Space Is Only as Valuable as Your Ability to Explore It",
      "link": "https://semiwiki.com/artificial-intelligence/378078-a-bigger-design-space-is-only-as-valuable-as-your-ability-to-explore-it/",
      "pubDate": "Thu, 31 Dec 2026 14:00:30 +0000",
@@ -352,6 +360,46 @@ window.INDUSTRY_DATA = {
      "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Two Weeks In Review"
+    },
+    {
+     "title": "Electronics figures in New Year Honours",
+     "link": "https://www.electronicsweekly.com/news/business/electronics-figures-in-new-year-honours-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:48:08 +0000",
+     "summary": "The New Years Honours List includes a number of people from the electronics industry including: Professor Qammer Abbasi (OBE): Professor at the University of Glasgow, honoured for services to communication […] The post Electronics figures in New Year Honours appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Electronics figures in New Year Honours"
+    },
+    {
+     "title": "Intel said to be looking at buying CPU startup Rosaic Labs",
+     "link": "https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:16:13 +0000",
+     "summary": "Six month-old Rosaic Labs is said to be in the acquisition sights of Intel, reports The Information. Its CEO is Amarjit Gill who has co-invested with Intel CEO Lip-Bu Tan. […] The post Intel said to be looking at buying CPU startup Rosaic Labs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Intel said to be looking at buying CPU startup Rosaic Labs"
+    },
+    {
+     "title": "Huawei revenues hit $150bn",
+     "link": "https://www.electronicsweekly.com/news/business/huawei-revenues-hit-150bn-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:14:15 +0000",
+     "summary": "Huawei had sales of $150 billion in 2026 and is “off to a good start” on AI, according to Rotating Chairman Eric Xu (pictured), “Geopolitical uncertainty will keep the supply […] The post Huawei revenues hit $150bn appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Huawei revenues hit $150bn"
+    },
+    {
+     "title": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+     "link": "https://www.electronicsweekly.com/news/business/tsmc-bags-up-9-of-every-10-of-2026-foundry-market-growth-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:11:26 +0000",
+     "summary": "Of every $10 added to Q4 foundry market sales, this year, almost $9 will go to TSMC, says Counterpoint Research. 2026 foundry sales are estimated at $236 billion and TSMC’s […] The post TSMC bags up $9 of every $10 of 2026 foundry market growth appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "TSMC bags up $9 of every $10 of 2026 foundry market growth"
+    },
+    {
+     "title": "Diamond interposers route heat away from processor  hot spots",
+     "link": "https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12/",
+     "pubDate": "Thu, 31 Dec 2026 06:06:11 +0000",
+     "summary": "Diamond Quanta, developer of the Adamantine Platform, will demonstrate its Adamantine Thermal diamond-glass interposer at CES 2027. The interposer is designed to route heat away from hot spots that can […] The post Diamond interposers route heat away from processor hot spots appeared first on Electr",
+     "source": "Electronics Weekly",
+     "zh": "Diamond interposers route heat away from processor  hot spots"
     },
     {
      "title": "Titanium nitride buffer allows low-temperature AlScN epi on 4-inch sapphire",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-ba",
      "source": "Semiconductor Engineering",
      "zh": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)"
-    },
-    {
-     "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
-     "link": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
-     "pubDate": "Mon, 28 Dec 2026 22:32:18 +0000",
-     "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent co",
-     "source": "Semiconductor Engineering",
-     "zh": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)"
-    },
-    {
-     "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
-     "link": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
-     "pubDate": "Mon, 28 Dec 2026 22:22:59 +0000",
-     "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacia",
-     "source": "Semiconductor Engineering",
-     "zh": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)"
-    },
-    {
-     "title": "Silicon carbide UV single-photon detector with record-low dark count rate",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nanjing-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 18:56:42 GMT",
-     "summary": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), researchers at Nanjing University and Hefei Laboratory in China presented a silicon carbide (SiC) ultraviolet single-photon avalanche diode (SPAD) with more than a 100-fold reductio",
-     "source": "Semiconductor Today",
-     "zh": "Silicon carbide UV single-photon detector with record-low dark count rate"
-    },
-    {
-     "title": "New model predicts how GaN grows along boundary between liquid metal and solid crystal",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/universityofmichigan-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 16:53:37 GMT",
-     "summary": "In findings that are said to help to solve a major challenge in semiconductor manufacturing, a new computational framework predicts how gallium nitride (GaN) crystals grow along the boundary between liquid metal and solid crystal, according to a University of Michigan Engineering-led study (‘The rol",
-     "source": "Semiconductor Today",
-     "zh": "New model predicts how GaN grows along boundary between liquid metal and solid crystal"
-    },
-    {
-     "title": "The Top 5 Semiconductor Stories of 2026",
-     "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
-     "pubDate": "Mon, 28 Dec 2026 14:00:02 +0000",
-     "summary": "I saw a lot of presentations on new semiconductor R&D this year . As you might expect, most of them had something to do with AI. As a technology sector, AI makes a lot of demands on semiconductors—more and weirder memory, chips wholly dedicated to its structure, new ways to keep silicon from melting",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "The Top 5 Semiconductor Stories of 2026"
-    },
-    {
-     "title": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/fraunhoferiaf-281226.shtml",
-     "pubDate": "Mon, 28 Dec 2026 10:21:54 GMT",
-     "summary": "Fraunhofer Institute for Applied Solid State Physics IAF of Freiburg, Germany has developed circuits and modules for terahertz (THz) radio links based on its proprietary indium gallium arsenide (InGaAs) metamorphic high-electron-mobility transistor (mHEMT) technology...",
-     "source": "Semiconductor Today",
-     "zh": "Fraunhofer IAF contributes InGaAs-mHEMT-based circuits and modules to Open6GHub"
     }
    ]
   },
@@ -778,6 +778,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+     "link": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
+     "pubDate": "Thu, 31 Dec 2026 16:00:00 -0600",
+     "summary": "U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump’s proposed tariff increases could severely disrupt manufacturing on both sides of the border, according to CBC. Trump threatened in August to double import duties on Canadian vehicles, auto part",
+     "source": "OilPrice",
+     "zh": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry"
+    },
+    {
      "title": "What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027?",
      "link": "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027/",
      "pubDate": "Thu, 31 Dec 2026 20:38:01 +0000",
@@ -944,14 +952,6 @@ window.INDUSTRY_DATA = {
      "summary": "From offshore wind buybacks to a once-in-a-generation permitting law, a lot happened in the U.S. on clean energy this year. Take this quiz to see just how much you can recall. https://public.flourish.studio/visualisation/31305747/visualisation.json?ref=embed-script",
      "source": "Canary Media",
      "zh": "Quiz: How closely did you follow clean energy news in 2026?"
-    },
-    {
-     "title": "China’s Diesel Exports Set for 40% Jump in January",
-     "link": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
-     "pubDate": "Wed, 30 Dec 2026 14:00:00 -0600",
-     "summary": "China is expected to boost its diesel exports by at least 40% in January from December as export margins remain robust and domestic diesel stocks have started to build in recent weeks, traders and industry analysts have told Reuters. Supportive export margins for diesel are set to hike China’s expor",
-     "source": "OilPrice",
-     "zh": "China’s Diesel Exports Set for 40% Jump in January"
     },
     {
      "title": "How US solar showed its resilience in 2026",
@@ -1234,14 +1234,6 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Commercial Deep Space"
     },
     {
-     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
-     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space"
-    },
-    {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
      "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
@@ -1266,14 +1258,6 @@ window.INDUSTRY_DATA = {
      "zh": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
     },
     {
-     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
-     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
-     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027"
-    },
-    {
      "title": "Top 5 of 2026: Satcom",
      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
      "pubDate": "Tue, 29 Dec 2026 13:30:00 +0000",
@@ -1282,28 +1266,12 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Satcom"
     },
     {
-     "title": "Avio’s Vega C launches all-Italian radar constellation",
-     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
-     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Avio’s Vega C launches all-Italian radar constellation"
-    },
-    {
      "title": "Top 5 of 2026: Nuclear",
      "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 +0000",
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Nuclear"
-    },
-    {
-     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
-     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1573,7 +1541,7 @@ window.INDUSTRY_DATA = {
      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
      "link": "https://twitter.com/thdxr/status/2138493207973376212",
      "pubDate": "Thu, 31 Dec 2026 21:12:35 +0000",
-     "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 12 # Comments: 2",
+     "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 37 # Comments: 14",
      "source": "Hacker News",
      "zh": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
     },
@@ -1597,7 +1565,7 @@ window.INDUSTRY_DATA = {
      "title": "Grok 5",
      "link": "https://spacexsi.com/news/grok-5",
      "pubDate": "Thu, 31 Dec 2026 20:43:39 +0000",
-     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 223 # Comments: 173",
+     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 278 # Comments: 207",
      "source": "Hacker News",
      "zh": "Grok 5"
     },
@@ -1605,7 +1573,7 @@ window.INDUSTRY_DATA = {
      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
      "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
      "pubDate": "Thu, 31 Dec 2026 20:11:10 +0000",
-     "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 20 # Comments: 4",
+     "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 26 # Comments: 4",
      "source": "Hacker News",
      "zh": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]"
     },
@@ -1637,7 +1605,7 @@ window.INDUSTRY_DATA = {
      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
      "pubDate": "Thu, 31 Dec 2026 19:27:22 +0000",
-     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 62 # Comments: 26",
+     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 70 # Comments: 28",
      "source": "Hacker News",
      "zh": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation"
     },
@@ -1645,7 +1613,7 @@ window.INDUSTRY_DATA = {
      "title": "Humans will walk on the Moon again before HS2 is finished",
      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
      "pubDate": "Thu, 31 Dec 2026 19:26:24 +0000",
-     "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 49 # Comments: 32",
+     "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 51 # Comments: 43",
      "source": "Hacker News",
      "zh": "Humans will walk on the Moon again before HS2 is finished"
     },
@@ -1653,7 +1621,7 @@ window.INDUSTRY_DATA = {
      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
      "link": "https://orlp.net/blog/anchorsort/",
      "pubDate": "Thu, 31 Dec 2026 19:20:25 +0000",
-     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 51 # Comments: 7",
+     "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 58 # Comments: 11",
      "source": "Hacker News",
      "zh": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
     },
@@ -2074,36 +2042,60 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
-     "title": "富时A50期指连续夜盘收跌0.38% 报12826点",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969618022.html",
-     "pubDate": "Fri, 01 Jan 2027 05:39:50 +0800",
-     "summary": "富时A50期指连续夜盘收跌0.38%，报12826点。",
-     "source": "东方财富股票",
-     "zh": "富时A50期指连续夜盘收跌0.38% 报12826点"
+     "title": "Arbor Realty Trust gets non-compliance notice from NYSE",
+     "link": "https://seekingalpha.com/news/4687879-arbor-realty-trust-gets-non-compliance-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 31 Dec 2026 16:57:51 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Arbor Realty Trust gets non-compliance notice from NYSE"
     },
     {
-     "title": "美国至12月30日当周外国央行持有美国国债减少19.79亿美元 前值50.86亿美元",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969617629.html",
-     "pubDate": "Fri, 01 Jan 2027 05:39:29 +0800",
-     "summary": "美国至12月30日当周外国央行持有美国国债减少19.79亿美元，前值50.86亿美元。 （文章来源：财联社）",
+     "title": "市场消息：Meta与得克萨斯州就剑桥分析相关案件达成和解",
+     "link": "https://stock.eastmoney.com/news/1611,202701013969619616.html",
+     "pubDate": "Fri, 01 Jan 2027 05:49:18 +0800",
+     "summary": "市场消息：Meta与得克萨斯州就剑桥分析相关案件达成和解，和解金额为1.5亿美元。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "美国至12月30日当周外国央行持有美国国债减少19.79亿美元 前值50.86亿美元"
+     "zh": "市场消息：Meta与得克萨斯州就剑桥分析相关案件达成和解"
     },
     {
-     "title": "白宫发布修订版汽车关税公告 删除此前35%加拿大汽车关税内容",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969617117.html",
-     "pubDate": "Fri, 01 Jan 2027 05:34:02 +0800",
-     "summary": "白宫发布修订版 汽车 关税公告，删除此前将加拿大 乘用车 及核心 汽车零部件 关税提高至35%的内容，改为通过投资激励鼓励企业扩大美国本土 汽车 及发动机产能。承诺增加本土产能的企业可获得关税优惠，包括将 综合 税率降至10%，或对符合美墨加协定（USMCA）条件车辆的非美国含量部分征收20%关税。此前包含35%关税表述的公告页面目前已显示404错误。 （文章来源：新浪财经快讯）",
+     "title": "乌克兰总统泽连斯基表示 乌克兰正与美国谈判 以接收100架F-16战机",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969619720.html",
+     "pubDate": "Fri, 01 Jan 2027 05:46:29 +0800",
+     "summary": "乌克兰总统泽连斯基表示，乌克兰正与美国谈判，以接收100架F-16战机。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "白宫发布修订版汽车关税公告 删除此前35%加拿大汽车关税内容"
+     "zh": "乌克兰总统泽连斯基表示 乌克兰正与美国谈判 以接收100架F-16战机"
     },
     {
-     "title": "早知天下事〔2027.01.01〕",
-     "link": "https://stock.eastmoney.com/news/1406,202701013969617058.html",
-     "pubDate": "Fri, 01 Jan 2027 05:32:04 +0800",
-     "summary": "国家主席习近平发表二〇二七年新年贺词。 全国政协举行新年茶话会。习近平发表重要讲话。 习近平致信祝贺中国国际电视台开播10周年强调，加强国际传播能力建设创新传播载体和方式，展现可信可爱可敬的中国形象。 《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》。 国家主席习近平和俄罗斯总统普京互致新年贺电。 应国家主席习近平邀请，刚果共和国总统德尼·萨苏-恩格索将于2027年1月5日至11日对中国进行国事访问。 2027年全国两会召开时间公布。 美国数万民众走上街头，反对美国政府对古巴发动军事打击，呼吁结束对古巴的全面封锁，限制美国总统滥用行政权力发动海外战争。 俄罗斯国防部宣",
+     "title": "白宫发布关于加拿大汽车关税的情况说明 确认将加拿大汽车关税提高至35%",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969619488.html",
+     "pubDate": "Fri, 01 Jan 2027 05:44:49 +0800",
+     "summary": "白宫发布关于加拿大 汽车 关税的情况说明，确认将加拿大 汽车 关税提高至35%。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "早知天下事〔2027.01.01〕"
+     "zh": "白宫发布关于加拿大汽车关税的情况说明 确认将加拿大汽车关税提高至35%"
+    },
+    {
+     "title": "美国电力公司Xcel Energy签下20年期数据中心供电协议 涉及约80亿美元新增投资",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969618577.html",
+     "pubDate": "Fri, 01 Jan 2027 05:44:18 +0800",
+     "summary": "美国电力 公司Xcel Energy本月与一家超大规模计算服务商签署了为期20年的供电协议，将为其AI 数据中心 供电，涉及约80亿美元的新增资本投资。该项目将配套新增约4.4吉瓦（440万千瓦）发电能力，其中约3吉瓦来自Xcel Energy自有发电设施，其余约1.4吉瓦将通过与其他发电商签订购电协议获得。公司预计于2027年就供电协议及配套发电项目申请监管批准，尚未披露客户名称、项目所在地及合同总金额。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国电力公司Xcel Energy签下20年期数据中心供电协议 涉及约80亿美元新增投资"
+    },
+    {
+     "title": "马斯克：重要的是 Grok 5并未因协助你开展AI/SI工作而被削弱",
+     "link": "https://stock.eastmoney.com/news/1611,202701013969619367.html",
+     "pubDate": "Fri, 01 Jan 2027 05:41:38 +0800",
+     "summary": "马斯克：重要的是，Grok 5并未因协助你开展AI/SI工作而被削弱，且在这方面位居全球第一。正如 特斯拉 将其所有专利开源、 SpaceX 发射甚至直接竞争的卫星星座一样，我们相信要帮助所在领域的其他人。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "马斯克：重要的是 Grok 5并未因协助你开展AI/SI工作而被削弱"
+    },
+    {
+     "title": "美股ETF追踪 | 铜关税引爆铜价 做多铜油杠杆ETF领涨",
+     "link": "https://finance.eastmoney.com/news/1351,202701013969619149.html",
+     "pubDate": "Fri, 01 Jan 2027 05:40:56 +0800",
+     "summary": "周四美股三大指数连续第三日收跌，道琼斯指数跌0.88%， 纳斯达克 综合 指数跌0.96%，标普500指数跌0.90%。大型科技股多数下跌， 特斯拉 涨0.63%，Meta跌0.29%、谷歌跌0.28%、 亚马逊 跌0.67%、 苹果 跌0.78%、 微软 跌1.05%、 英伟达 跌1.33%。 美股ETF升幅榜Top5 1. ProShares Ultra Copper K-1 Free (UCOP.US) 升20.07%，成交额22.97万美元。 2. USCF Daily Target 2X Copper Ind ex ETF(CPXR.US) 升19.27%，成交额115.36万美元。",
+     "source": "东方财富股票",
+     "zh": "美股ETF追踪 | 铜关税引爆铜价 做多铜油杠杆ETF领涨"
     },
     {
      "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
@@ -2112,22 +2104,6 @@ window.INDUSTRY_DATA = {
      "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
      "source": "Financial Times",
      "zh": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
-    },
-    {
-     "title": "挪威将担任2027年欧安组织轮值主席国",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969617230.html",
-     "pubDate": "Fri, 01 Jan 2027 05:31:11 +0800",
-     "summary": "挪威外交部12月31日发表声明说，欧洲安全与合作组织（欧安组织）57个成员国当天达成共识，同意由挪威担任2027年轮值主席国。声明说，挪威将于2027年1月1日正式接任欧安组织轮值主席国，挪威外交大臣艾德将担任该组织轮值主席。阿塞拜疆、奥地利和亚美尼亚将分别担任2028年、2029年和2030年该组织轮值主席国。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "挪威将担任2027年欧安组织轮值主席国"
-    },
-    {
-     "title": "厄瓜多尔多地将实行宵禁",
-     "link": "https://finance.eastmoney.com/news/1351,202701013969616940.html",
-     "pubDate": "Fri, 01 Jan 2027 05:30:57 +0800",
-     "summary": "当地时间2026年12月31日，厄瓜多尔总统诺沃亚签署行政令，宣布自2027年1月4日至10日，在该国埃尔奥罗省、埃斯梅拉达斯省、瓜亚斯省、洛斯里奥斯省、马纳维省和圣埃伦娜省实施宵禁，宵禁时间为每日凌晨0时至5时。 该行政令规定，因必要事由或紧急情况可予以豁免，同时明确宵禁措施不得影响与厄尔尼诺现象相关的紧急救援和应急处置工作。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "厄瓜多尔多地将实行宵禁"
     },
     {
      "title": "Ensysce Biosciences stockholders approve reverse stock split proposal",
@@ -2162,6 +2138,22 @@ window.INDUSTRY_DATA = {
      "zh": "美国总统特朗普将加拿大汽车关税设定为35%"
     },
     {
+     "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+     "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+     "pubDate": "Thu, 31 Dec 2026 21:18:51 GMT",
+     "summary": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
+     "source": "CNBC",
+     "zh": "Trump taps EPA boss Lee Zeldin for acting UN ambassador"
+    },
+    {
+     "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+     "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+     "pubDate": "Thu, 31 Dec 2026 21:18:13 GMT",
+     "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+     "source": "CNBC",
+     "zh": "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
+    },
+    {
      "title": "America's Car-Mart to delist from Nasdaq",
      "link": "https://seekingalpha.com/news/4687874-americas-car-mart-to-delist-from-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 31 Dec 2026 16:18:00 -0500",
@@ -2186,14 +2178,6 @@ window.INDUSTRY_DATA = {
      "zh": "S&P 500 logs weekly decline as broad-based sector weakness weighs"
     },
     {
-     "title": "SpaceX rises as it gives update on its Grok 5 AI model",
-     "link": "https://seekingalpha.com/news/4687871-spacex-rises-as-it-gives-update-on-its-grok-5-ai-model?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 31 Dec 2026 16:07:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SpaceX rises as it gives update on its Grok 5 AI model"
-    },
-    {
      "title": "US stocks post slim gains in worst year since 2022",
      "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
      "pubDate": "Thu, 31 Dec 2026 21:03:17 GMT",
@@ -2205,7 +2189,7 @@ window.INDUSTRY_DATA = {
      "title": "美股三大指数集体收跌 Anthropic跌超5%",
      "link": "https://finance.eastmoney.com/news/1345,202612313969517236.html",
      "pubDate": "Fri, 01 Jan 2027 05:00:11 +0800",
-     "summary": "美东时间周四，美股三大指数集体下跌，截至收盘，道指跌0.89%，纳指跌0.96%，标普500指数跌0.9%，今年标普500指数上涨6.13%，纳指升0.96%，道指涨3.03%。 热门科技股普跌， Anthropic 跌超5%， 美光科技 、Arm、 闪迪 跌超2%， 微软 、 英伟达 、 博通 跌超1%。 贵金属 、金属与采矿涨幅居前，航空服务、邮轮、旅游服务跌幅居前， 捷蓝航空 跌超13%， 挪威邮轮 跌超5%， 嘉年华邮轮 跌4%， 美国航空 、 达美航空 、美国 西南航空 跌超3%。 纳斯达克 中国金龙指数收涨0.36%， 天演药业 涨5.00%， 金山云 涨5.53%， 万物新生 涨",
+     "summary": "美东时间周四，美股三大指数集体下跌，截至收盘，道指跌0.89%，纳指跌0.96%，标普500指数跌0.9%，今年 道指累涨3.03%，纳指累涨5.38%，标普500指数累涨6.14%。 热门科技股普跌， Anthropic 跌超5%， 美光科技 、Arm、 闪迪 跌超2%， 微软 、 英伟达 、 博通 跌超1%。 贵金属 、金属与采矿涨幅居前，航空服务、邮轮、旅游服务跌幅居前， 捷蓝航空 跌超13%， 挪威邮轮 跌超5%， 嘉年华邮轮 跌4%， 美国航空 、 达美航空 、美国 西南航空 跌超3%。 纳斯达克 中国金龙指数收涨0.36%， 天演药业 涨5.00%， 金山云 涨5.53%， 万物新",
      "source": "东方财富资讯",
      "zh": "美股三大指数集体收跌 Anthropic跌超5%"
     },
@@ -2272,22 +2256,6 @@ window.INDUSTRY_DATA = {
      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
      "source": "MarketWatch",
      "zh": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?"
-    },
-    {
-     "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-     "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-     "pubDate": "Thu, 31 Dec 2026 19:21:31 GMT",
-     "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-     "source": "CNBC",
-     "zh": "Copper prices jump the most since July 2025 after Trump’s 15% tariff"
-    },
-    {
-     "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-     "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-     "pubDate": "Thu, 31 Dec 2026 19:21:00 GMT",
-     "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
-     "source": "MarketWatch",
-     "zh": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better."
     }
    ]
   },
