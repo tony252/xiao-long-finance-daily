@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2027/1/2 02:19:19",
+ "generated_at": "2027/1/2 02:29:59",
  "recent_days": 7,
  "industries": [
   {
@@ -1194,14 +1194,6 @@ window.INDUSTRY_DATA = {
      "zh": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act"
     },
     {
-     "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
-     "pubDate": "Thu, 31 Dec 2026 22:26:38 +0000",
-     "summary": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,… The post Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December"
-    },
-    {
      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
      "pubDate": "Thu, 31 Dec 2026 17:00:05 +0000",
@@ -1250,14 +1242,6 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Commercial Deep Space"
     },
     {
-     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-     "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-     "pubDate": "Tue, 29 Dec 2026 22:41:56 +0000",
-     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space"
-    },
-    {
      "title": "Successful spacewalk complete; replacement coolant pump up and running",
      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
      "pubDate": "Tue, 29 Dec 2026 22:00:53 +0000",
@@ -1282,14 +1266,6 @@ window.INDUSTRY_DATA = {
      "zh": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
     },
     {
-     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
-     "pubDate": "Tue, 29 Dec 2026 17:03:20 +0000",
-     "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027"
-    },
-    {
      "title": "Top 5 of 2026: Satcom",
      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
      "pubDate": "Tue, 29 Dec 2026 13:30:00 +0000",
@@ -1298,28 +1274,12 @@ window.INDUSTRY_DATA = {
      "zh": "Top 5 of 2026: Satcom"
     },
     {
-     "title": "Avio’s Vega C launches all-Italian radar constellation",
-     "link": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-     "pubDate": "Mon, 28 Dec 2026 16:38:40 +0000",
-     "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Avio’s Vega C launches all-Italian radar constellation"
-    },
-    {
      "title": "Top 5 of 2026: Nuclear",
      "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
      "pubDate": "Mon, 28 Dec 2026 13:30:00 +0000",
      "summary": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .",
      "source": "Payload",
      "zh": "Top 5 of 2026: Nuclear"
-    },
-    {
-     "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-     "link": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-     "pubDate": "Mon, 28 Dec 2026 04:44:00 +0000",
-     "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "SLS Short Stack primed for 39B testing ahead of Artemis III"
     },
     {
      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -1586,18 +1546,10 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)"
     },
     {
-     "title": "I Built an Image Forensics Tool. Then It Lost a Boat",
-     "link": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/",
-     "pubDate": "Fri, 01 Jan 2027 17:17:01 +0000",
-     "summary": "Article URL: https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/ Comments URL: https://news.ycombinator.com/item?id=51149053 Points: 6 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "I Built an Image Forensics Tool. Then It Lost a Boat"
-    },
-    {
      "title": "TRELLIS.3",
      "link": "https://microsoft.github.io/TRELLIS.3/",
      "pubDate": "Fri, 01 Jan 2027 17:06:58 +0000",
-     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 91 # Comments: 33",
+     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 133 # Comments: 48",
      "source": "Hacker News",
      "zh": "TRELLIS.3"
     },
@@ -1605,7 +1557,7 @@ window.INDUSTRY_DATA = {
      "title": "A list of disposable email domains",
      "link": "https://github.com/disposable-email-domains/disposable-email-domains",
      "pubDate": "Fri, 01 Jan 2027 17:06:39 +0000",
-     "summary": "Article URL: https://github.com/disposable-email-domains/disposable-email-domains Comments URL: https://news.ycombinator.com/item?id=51148908 Points: 17 # Comments: 7",
+     "summary": "Article URL: https://github.com/disposable-email-domains/disposable-email-domains Comments URL: https://news.ycombinator.com/item?id=51148908 Points: 20 # Comments: 10",
      "source": "Hacker News",
      "zh": "A list of disposable email domains"
     },
@@ -1637,7 +1589,7 @@ window.INDUSTRY_DATA = {
      "title": "Newer Claude seems more willing to implement user tracking",
      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
      "pubDate": "Fri, 01 Jan 2027 16:38:30 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 29 # Comments: 9",
+     "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 53 # Comments: 18",
      "source": "Hacker News",
      "zh": "Newer Claude seems more willing to implement user tracking"
     },
@@ -1645,7 +1597,7 @@ window.INDUSTRY_DATA = {
      "title": "Chongqing on Cyberpunk 35mm",
      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
      "pubDate": "Fri, 01 Jan 2027 16:32:13 +0000",
-     "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 65 # Comments: 15",
+     "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 76 # Comments: 16",
      "source": "Hacker News",
      "zh": "Chongqing on Cyberpunk 35mm"
     },
@@ -1664,6 +1616,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 1827年，西班牙殖民当局在古巴做了一次全岛经济普查。 普查结果和今天大多数人的印象完全相反。那一年，古巴全岛有1000座甘蔗糖厂、5534座烟草农场，以及2067座咖啡种植园。咖啡种植园的数量，是糖厂的两倍还多。 十九世纪二十年代末，古巴是全球数得上的咖啡出口地。哈瓦那以西的平原上，成片连着法式风格的咖啡庄园。 道路两旁栽着果树和棕榈，庄园主在石砌的晒豆场边上盖起宽敞的宅子。当时路过古巴的欧洲旅行家，常把这座岛写成一个富足的咖啡王国。 三十五年过去，1862年的全岛普查拿出了一组截然不同的数字：咖啡种植园从2067座掉到了782",
      "source": "虎嗅",
      "zh": "古巴的咖啡产业，为什么输给了蔗糖？"
+    },
+    {
+     "title": "Crusader Kings III and AI Use",
+     "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+     "pubDate": "Fri, 01 Jan 2027 16:24:32 +0000",
+     "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 60 # Comments: 50",
+     "source": "Hacker News",
+     "zh": "Crusader Kings III and AI Use"
     },
     {
      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
@@ -2082,6 +2042,14 @@ window.INDUSTRY_DATA = {
      "zh": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust"
     },
     {
+     "title": "Meta租用谷歌TPU，替掉了多少英伟达订单？",
+     "link": "https://wallstreetcn.com/articles/3789380",
+     "pubDate": "Sat, 02 Jan 2027 02:11:54 +0800",
+     "summary": "Meta大举租用谷歌AI芯片，正在给英伟达的AI芯片霸权带来新的竞争压力。但这是否意味着英伟达已经丢失了Meta的订单？ 目前公开信息尚不足以得出这一结论。Meta已同意租用谷歌与黑石支持的合资企业Crux AI明年大部分TPU算力，另有与谷歌云的算力租赁安排正在推进。相关交易规模可能达到数百亿美元，显示Meta正加快AI算力供应多元化。 但关键问题在于：这些新增TPU算力究竟用于训练下一代大模型，还是承担现有模型的推理任务？更重要的是，Meta是否因此取消或推迟了原本计划采购的英伟达GPU？ 目前能够确认的是，Meta已经在生产环境中使用谷歌TPU执行推理任务，同时仍在推进与英伟达覆盖数百万",
+     "source": "华尔街见闻",
+     "zh": "Meta租用谷歌TPU，替掉了多少英伟达订单？"
+    },
+    {
      "title": "‘Get ready for Monday’ as data point to New Year’s swings - Jim Bianco",
      "link": "https://seekingalpha.com/news/4687873-get-ready-for-monday-as-data-point-to-new-year-s-swings-jim-bianco?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 01 Jan 2027 13:10:25 -0500",
@@ -2144,6 +2112,14 @@ window.INDUSTRY_DATA = {
      "summary": "印控克什米尔地区近日发生多起雪崩，截至目前已造成72人死亡。 据印控克什米尔警方1月1日晚通报，印控克什米尔北部本迪博拉地区近日发生的雪崩掩埋了附近多个村庄，随着救援行动的推进，已累计找到72名遇难者遗体，仍有10人报告失踪。 （文章来源：央视新闻）",
      "source": "东方财富股票",
      "zh": "印控克什米尔地区雪崩已累计造成72人死亡"
+    },
+    {
+     "title": "中国移动万卡集采点名平头哥：两档显存对应四种整机配置，交付责任压向整机厂",
+     "link": "https://wallstreetcn.com/articles/3789379",
+     "pubDate": "Sat, 02 Jan 2027 01:23:21 +0800",
+     "summary": "中国移动启动平头哥八卡服务器资格预审，1375台订单不仅考验整机厂的芯片适配能力，也将检验其从硬件组装到机房交付的全链条能力。 此前公布的配置表显示，两档显存对应四种风冷、液冷及卡间互联组合，部分带宽要求甚至出现反差；交付文件还明确了液冷接口改装、现场调试的责任归属。与此同时，过往服务器销售记录在技术评分草案中最高占18分，可能拉开厂商竞争差距。 据中国移动采购与招标网，2026年12月30日，中国移动启动2027年至2028年人工智能服务器（类CUDA生态）集中采购项目资格预审，拟采购1375台搭载平头哥PPU 1.5加速卡的八卡服务器。其中，96GB显存版本1000台、144GB版本375",
+     "source": "华尔街见闻",
+     "zh": "中国移动万卡集采点名平头哥：两档显存对应四种整机配置，交付责任压向整机厂"
     },
     {
      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&apos;s RAISE Act, which goes into effect Jan. 1",
@@ -2210,14 +2186,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态"
     },
     {
-     "title": "2027年的第一站 广东人先吃为敬",
-     "link": "http://www.eeo.com.cn/2027/0101/1149487.shtml",
-     "pubDate": "Fri, 01 Jan 2027 23:52:11 +0800",
-     "summary": "2027年的第一天，老城这条街的队伍比闹钟还准时。雪糕配油炸、糖画配钵仔糕，一路吃过去，手上就没停过。假期的第一天，先把胃安排好。",
-     "source": "经济观察网",
-     "zh": "2027年的第一站 广东人先吃为敬"
-    },
-    {
      "title": "Hakeem Jeffries calls for pause of advanced AI models",
      "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
      "pubDate": "Fri, 01 Jan 2027 15:45:08 GMT",
@@ -2242,44 +2210,12 @@ window.INDUSTRY_DATA = {
      "zh": "Future Mineral appoints new CFO"
     },
     {
-     "title": "Trump, Cuba and a recipe for global conflict",
-     "link": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
-     "pubDate": "Fri, 01 Jan 2027 14:19:19 GMT",
-     "summary": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
-     "source": "Financial Times",
-     "zh": "Trump, Cuba and a recipe for global conflict"
-    },
-    {
      "title": "Stocks are a cushion, not a spending spree, Fed economist finds",
      "link": "https://seekingalpha.com/news/4687834-stocks-are-a-cushion-not-a-spending-spree-fed-economist-finds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 01 Jan 2027 09:00:43 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Stocks are a cushion, not a spending spree, Fed economist finds"
-    },
-    {
-     "title": "经济观察报 第1303期",
-     "link": "http://www.eeo.com.cn/2027/0101/1149474.shtml",
-     "pubDate": "Fri, 01 Jan 2027 21:29:16 +0800",
-     "summary": "经济观察报 第1303期",
-     "source": "经济观察网",
-     "zh": "经济观察报 第1303期"
-    },
-    {
-     "title": "iPhone遭恶意攻击！苹果回应",
-     "link": "http://www.eeo.com.cn/2027/0101/1149464.shtml",
-     "pubDate": "Fri, 01 Jan 2027 21:26:12 +0800",
-     "summary": "据央视财经，近日，网络安全机构ReconX发布公告称，其发现全球超过2000个网站存在针对苹果iPhone手机的恶意代码或可加载相关代码的脚本，其中超过500个网站属于银行、政府、医院和学校等多种公共机构，且调查发现被植入恶意代码的网页数量还在增加。 在运行部分旧版iOS的iPhone上，即便用户不点击广告、不下载任何应用程序，仅打开相关网页，就可能遭受网络攻击。 根据ReconX的调查，此次发现的恶意代码主要与两款...",
-     "source": "经济观察网",
-     "zh": "iPhone遭恶意攻击！苹果回应"
-    },
-    {
-     "title": "主持人、演员、观众都是AI！安徽卫视跨年晚会冲上热搜第一，部分画面还出现撞脸",
-     "link": "http://www.eeo.com.cn/2027/0101/1149435.shtml",
-     "pubDate": "Fri, 01 Jan 2027 20:52:22 +0800",
-     "summary": "2026年12月31日晚，各大平台的跨年晚会受到广泛关注，其中，安徽卫视跨年晚会因全程使用AI引发热议。 1月1日，话题“安徽卫视跨年主持人演员观众都是AI”登上微博热搜。 社交平台上，不少网友发布晚会片段：AI主持人报幕、AI演员表演节目，还有AI古人的形象亮相，甚至连观众都是AI生成...",
-     "source": "经济观察网",
-     "zh": "主持人、演员、观众都是AI！安徽卫视跨年晚会冲上热搜第一，部分画面还出现撞脸"
     },
     {
      "title": "Geely Auto sets full-year sales target of 3.5M vehicles for FY 2027",
@@ -2290,12 +2226,36 @@ window.INDUSTRY_DATA = {
      "zh": "Geely Auto sets full-year sales target of 3.5M vehicles for FY 2027"
     },
     {
+     "title": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
+     "link": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
+     "pubDate": "Fri, 01 Jan 2027 12:30:09 GMT",
+     "summary": "The star of stage and screen on how Mike Leigh transformed her career — and the ‘gut and instinct’ behind her upcoming performance in ‘August: Osage County’",
+     "source": "Financial Times",
+     "zh": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’"
+    },
+    {
      "title": "1月1日晚间央视新闻联播要闻集锦",
      "link": "https://finance.eastmoney.com/news/1345,202701013969879180.html",
      "pubDate": "Fri, 01 Jan 2027 20:20:26 +0800",
      "summary": "今日摘要 1、《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》。 2、习近平向瑞士新任联邦主席致贺电。 3、习近平主席二〇二七年新年贺词引发广大干部群众热烈反响。大家表示，新征程上，要更加紧密地团结在以习近平同志为核心的党中央周围，扎扎实实做好各项工作，奋力将中国式现代化宏伟蓝图变成美好现实。 4、习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响。 5、各地举行丰富多彩的活动共迎新年。 6、国际人士高度评价习近平主席二〇二七年新年贺词。 内容速览 《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》 1月1日 出版 的第1期《求是》杂志",
      "source": "东方财富资讯",
      "zh": "1月1日晚间央视新闻联播要闻集锦"
+    },
+    {
+     "title": "“黑马”大涨超51% 33家上涨！工、农、建、中总市值合计突破10万亿元！2026银行股“战报”来袭",
+     "link": "https://stock.eastmoney.com/news/11215,202701013969876918.html",
+     "pubDate": "Fri, 01 Jan 2027 19:51:36 +0800",
+     "summary": "2026年A股 银行 板块收官！ 2026年12月31日，尽管最后一个交易日 银行 板块逆势下跌，2026年仍有 33家A股上市 银行 股价上涨 ，中证银行指数累计上涨7.94%，大幅跑赢沪深300指数；工、农、建、中四大行 总市值合计突破10万亿元 。 伴随股价修复，银行股估值整体上移，5家银行市净率已升至0.9倍以上，不过仍有42家银行处于破净状态。 近日多家券商发布2027年度策略，预计银行业盈利增速或将放缓，净息差仍有下行压力。在经营“降速提质”的背景下，高股息、稳健盈利与资产质量仍是机构筛选银行股的主要标准。 青岛银行 2026年累计上涨51.44%居首 2026年12月31日，A股",
+     "source": "东方财富资讯",
+     "zh": "“黑马”大涨超51% 33家上涨！工、农、建、中总市值合计突破10万亿元！2026银行股“战报”来袭"
+    },
+    {
+     "title": "2026年A股资金画像：万亿成交常态化 融资退潮 宽基ETF“越跌越买”",
+     "link": "https://stock.eastmoney.com/news/11134,202701013969873858.html",
+     "pubDate": "Fri, 01 Jan 2027 19:31:09 +0800",
+     "summary": "2026年，A股市场走出一轮“抛物线”行情。沪指5月中旬触及4258.86点十年高点，随后在AI叙事降温与全球流动性收紧的共振下深度回撤。与回撤形成鲜明反差的，是流动性的空前扩张，“万亿成交”成为常态。证券时报·数据宝从融资、宽基ETF、龙虎榜三大维度，勾勒2026年资金画像。 融资画像 2026年，A股市场融资余额从2.52万亿元起步，一路攀升至6月末的 3.01万亿元 。随后，融资余额持续回落，最新为21510.17亿元（截至12月30日），处于年内较低水平。融资资金整体呈现 净偿还态势 ，金额合计约3722.60亿元。 一、12个申万一级行业融资偿还额超百亿元 12个申万一级行业遭到融资",
+     "source": "东方财富资讯",
+     "zh": "2026年A股资金画像：万亿成交常态化 融资退潮 宽基ETF“越跌越买”"
     }
    ]
   },
