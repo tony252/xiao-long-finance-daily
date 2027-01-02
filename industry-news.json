@@ -1,5 +1,5 @@
 {
- "generated_at": "2027/1/3 03:05:00",
+ "generated_at": "2027/1/3 03:30:22",
  "recent_days": 7,
  "industries": [
   {
@@ -537,14 +537,6 @@
      "zh": "Agibot 的 NORA 人形机器人探索机器人新业务：娱乐"
     },
     {
-     "title": "Robotic lab sets up and runs optics experiments on demand",
-     "link": "https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/",
-     "pubDate": "Wed, 30 Dec 2026 16:59:57 +0000",
-     "summary": "The autonomous system could speed up testing of high-tech materials for applications such as solar cells, sensors, video displays, and quantum technologies.",
-     "source": "Robohub",
-     "zh": "机器人实验室按需设置并运行光学实验"
-    },
-    {
      "title": "How police reports and witness statements can shape a car accident claim",
      "link": "https://roboticsandautomationnews.com/2026/12/30/how-police-reports-and-witness-statements-can-shape-a-car-accident-claim/109575/",
      "pubDate": "Wed, 30 Dec 2026 14:35:41 +0000",
@@ -558,7 +550,7 @@
      "pubDate": "Wed, 30 Dec 2026 14:33:51 +0000",
      "summary": "Finding a specific aging barrel should take a quick record lookup, not a walk through rows of racks. Yet many distilleries still depend on handwritten maps, spreadsheet notes, or staff memory to match a barrel’s identity with its location and history. Every move creates another chance for records to",
      "source": "Robotics & Automation",
-     "zh": "还在里克屋里走来走去只是为了找到一个陈年桶吗？"
+     "zh": "还在里克屋里走来走去只是为了找到一个陈年的木桶吗？"
     },
     {
      "title": "What a mobile robot platform has to survive before it reaches an inspection site",
@@ -599,14 +591,6 @@
      "summary": "The Robotics Summit & Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more. The post Robotics Summit 2027 call for speakers ends Dec. 30 appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "2027 年机器人峰会演讲嘉宾征集将于 12 月 30 日结束"
-    },
-    {
-     "title": "Robotics roadmaps from around the world spotlight of the month: European Union",
-     "link": "https://robohub.org/robotics-roadmaps-from-around-the-world-spotlight-of-the-month-european-union/",
-     "pubDate": "Mon, 28 Dec 2026 09:57:47 +0000",
-     "summary": "The EU considers a power-through-numbers coordinated robotics strategy. By Ellen H Rumley and Allison Okamura Many cooks in the robo-kitchen In September 2026 at a showcase in the European Parliament, kitchen robots built by French, German, and Portuguese teams worked together to clear a table and l",
-     "source": "Robohub",
-     "zh": "来自世界各地的机器人路线图成为本月的焦点：欧盟"
     }
    ]
   },
@@ -694,7 +678,7 @@
      "pubDate": "Fri, 01 Jan 2027 13:02:55 +0000",
      "summary": "December NEV sales reached 125,040 units, accounting for more than half of Chery Group's monthly volume for the first time. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "奇瑞12月销量达246,154辆，2026年销量首次突破300万辆"
+     "zh": "奇瑞12月销量246,154辆，2026年销量首次突破300万辆"
     },
     {
      "title": "BMW's iX3 Won This EV Range Test. But The Mercedes GLC  Came Surprisingly Close",
@@ -710,7 +694,7 @@
      "pubDate": "Fri, 01 Jan 2027 11:00:18 +0000",
      "summary": "The third-generation Nio ES6 will launch in 2027, and Onvo will roll out a new SUV in the second quarter of 2027. Read the full article on CnEVPost .",
      "source": "CnEVPost",
-     "zh": "蔚来CEO在新年信中警告2027年竞争将更加激烈，称智能电动汽车是最大的物理人工智能产品"
+     "zh": "蔚来首席执行官在新年信中警告2027年竞争将更加激烈，称智能电动汽车是最大的物理人工智能产品"
     },
     {
      "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
@@ -1198,7 +1182,7 @@
      "pubDate": "Fri, 01 Jan 2027 05:05:00 +0000",
      "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
      "source": "NASA",
-     "zh": "APOD – 2027 年 1 月 1 日：南方夏季天空图集"
+     "zh": "APOD – 2027 年 1 月 1 日：南方夏季天空地图集"
     },
     {
      "title": "2027 and Still Counting",
@@ -1438,7 +1422,7 @@
      "pubDate": "Thu, 31 Dec 2026 11:14:11 -0500",
      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
      "source": "BleepingComputer",
-     "zh": "Anthropic 确认谷歌 AI 漏洞导致网络攻击失败"
+     "zh": "Anthropic 证实谷歌 AI 漏洞导致网络攻击失败"
     },
     {
      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
@@ -1561,6 +1545,30 @@
    "total": 18,
    "items": [
     {
+     "title": "Andrew Kensler's permute(): stateless, constant-time shuffled iteration (2021)",
+     "link": "https://andrew-helmer.github.io/permute/",
+     "pubDate": "Sat, 02 Jan 2027 19:14:09 +0000",
+     "summary": "See also: Improving Andrew Kensler's permute() - https://github.com/camel-cdr/cauldron/blob/main/tools/random... Comments URL: https://news.ycombinator.com/item?id=51163910 Points: 4 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Andrew Kensler 的 permute()：无状态、恒定时间混洗迭代 (2021)"
+    },
+    {
+     "title": "Starcloud 先拿到的，是研发钱，不是云收入",
+     "link": "https://www.huxiu.com/article/4919303.html?f=rss",
+     "pubDate": "Sun, 03 Jan 2027 02:59:50 +0800",
+     "summary": "本文来自微信公众号： 路演时间 ，作者：马建伟 FCC批准Starcloud最多部署8.8万颗卫星后，中文报道很快把它理解成“太空算力星座”的正式开闸。 但牌照、卫星数量和客户收入，仍然是三件不同的事。FCC解决的是轨道、频谱和部署期限问题；Starcloud现阶段真正需要回答的，是第一批钱从哪里来、对应什么交付物、能否持续，以及未来的通用算力租赁是否已经形成合同。 从目前公开材料看，Starcloud已经有政府研发项目、航天器任务处理和商业合作线索，但还没有证据表明，它已经获得一份按运营轨道算力容量长期付费的通用云合同。更准确地说，公司早期收入更接近研发经费、特定任务计算和边缘处理服务，而不",
+     "source": "虎嗅",
+     "zh": "Starcloud 先拿到的，是研发钱，不是云收入"
+    },
+    {
+     "title": "We do open source, and how that is changing in ubiquitous AI",
+     "link": "https://www.pushing-pixels.org/2026/12/31/why-we-do-open-source-and-how-that-is-changing-in-the-world-of-ubiquitous-ai.html",
+     "pubDate": "Sat, 02 Jan 2027 18:52:20 +0000",
+     "summary": "Article URL: https://www.pushing-pixels.org/2026/12/31/why-we-do-open-source-and-how-that-is-changing-in-the-world-of-ubiquitous-ai.html Comments URL: https://news.ycombinator.com/item?id=51163652 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "我们进行开源，以及这在无处不在的人工智能中发生了怎样的变化"
+    },
+    {
      "title": "Dario Amodei welcomes the new chip export laws, arguing they should make those worried about competing with China more comfortable with strong AI safety laws (Dario Amodei/@darioamodei)",
      "link": "https://www.techmeme.com/270102/p8#a270102p8",
      "pubDate": "Sat, 02 Jan 2027 13:25:01 -0500",
@@ -1572,17 +1580,17 @@
      "title": "ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted",
      "link": "https://elbowsapp.ca/",
      "pubDate": "Sat, 02 Jan 2027 17:43:10 +0000",
-     "summary": "Article URL: https://elbowsapp.ca/ Comments URL: https://news.ycombinator.com/item?id=51162751 Points: 38 # Comments: 6",
+     "summary": "Article URL: https://elbowsapp.ca/ Comments URL: https://news.ycombinator.com/item?id=51162751 Points: 137 # Comments: 34",
      "source": "Hacker News",
      "zh": "ElbowsApp：专为加拿大打造。没有任何内容被加密，也没有任何内容被删除"
     },
     {
-     "title": "'Dracula,' 'Frankenstein,' and More Classics Enter the Public Domain in 2027",
+     "title": "Classic 1931 films of 'Dracula' and 'Frankenstein' enter the public domain",
      "link": "https://www.polygon.com/public-domain-list-2027/",
      "pubDate": "Sat, 02 Jan 2027 17:01:50 +0000",
-     "summary": "Article URL: https://www.polygon.com/public-domain-list-2027/ Comments URL: https://news.ycombinator.com/item?id=51162146 Points: 130 # Comments: 36",
+     "summary": "Article URL: https://www.polygon.com/public-domain-list-2027/ Comments URL: https://news.ycombinator.com/item?id=51162146 Points: 152 # Comments: 41",
      "source": "Hacker News",
-     "zh": "《德古拉》、《弗兰肯斯坦》和更多经典作品将于 2027 年进入公共领域"
+     "zh": "1931 年经典电影《德古拉》和《弗兰肯斯坦》进入公共领域"
     },
     {
      "title": "Tell HN: Going back to hand coding feels great in 2027",
@@ -1609,20 +1617,12 @@
      "zh": "Xbox 的 Asha Sharma 表示人工智能工具正在降低制作游戏的障碍，游戏“继续推进超级智能”，并且硬件可能会变得更便宜（Dean Takahashi/GamesBeat）"
     },
     {
-     "title": "Secret Messages in the New York Times",
+     "title": "Secret messages in the New York Times",
      "link": "https://glthr.com/secret-messages-in-the-new-york-times",
      "pubDate": "Sat, 02 Jan 2027 16:34:03 +0000",
-     "summary": "Article URL: https://glthr.com/secret-messages-in-the-new-york-times Comments URL: https://news.ycombinator.com/item?id=51161788 Points: 104 # Comments: 23",
+     "summary": "Article URL: https://glthr.com/secret-messages-in-the-new-york-times Comments URL: https://news.ycombinator.com/item?id=51161788 Points: 118 # Comments: 31",
      "source": "Hacker News",
      "zh": "纽约时报的秘密消息"
-    },
-    {
-     "title": "AI doesn't seem to have lifted productivity",
-     "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
-     "pubDate": "Sat, 02 Jan 2027 16:32:42 +0000",
-     "summary": "Article URL: https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity Comments URL: https://news.ycombinator.com/item?id=51161766 Points: 247 # Comments: 313",
-     "source": "Hacker News",
-     "zh": "人工智能似乎并没有提高生产力"
     },
     {
      "title": "王传福开年第一件事：近10亿红包，稳住经销商",
@@ -1655,14 +1655,6 @@
      "summary": "IT之家 1 月 2 日消息，据《纽约时报》当地时间 2026 年 12 月 31 日报道，OpenAI 在 2026 年秋季改变了其 AI 智能体的科研方式。在 9 月宣布“解决”纳维-斯托克斯千禧年难题之后，研究人员不再给 AI 智能体指定具体的数学或计算机科学难题，而是让其在不同领域自主“漫游”、自由探索、自行寻找取得突破的机会。 长期以来，学术界一直在争论 AI 究竟能否产生自己的想法。2026 年 1 月，著名数学家陶哲轩曾将当时先进 AI 模型的数学能力比作“一名非常聪明的学生，为了考试把所有东西都背了下来，却没有深入理解其中的概念”。 如今，一些长期持怀疑态度的学者已经改变了看法",
      "source": "IT之家",
      "zh": "科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学"
-    },
-    {
-     "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
-     "link": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
-     "pubDate": "Sat, 02 Jan 2027 15:42:35 +0000",
-     "summary": "Article URL: https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks Comments URL: https://news.ycombinator.com/item?id=51161166 Points: 329 # Comments: 103",
-     "source": "Hacker News",
-     "zh": "法国希望进行更多身份检查。其身份识别机构刚刚遭到黑客攻击。再次"
     },
     {
      "title": "只是想改个耳机设置都做不到：雷蛇用户吐槽 Win11 雷云吃掉约 17GB 内存、一度卡死、体验极差",
@@ -1791,14 +1783,6 @@
      "summary": "I’ve tested laptops for more than a decade, and here’s my advice for finding the right laptop for you.",
      "source": "WIRED",
      "zh": "最佳笔记本电脑（2027 年）：经过数百次测试后我的首要推荐"
-    },
-    {
-     "title": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
-     "link": "https://www.wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade/",
-     "pubDate": "Sat, 02 Jan 2027 10:30:00 +0000",
-     "summary": "Recognizing that most patients were victims of wildlife trafficking, these veterinarians decided that caring for animals that “nobody gives a shit about” meant catching the perpetrators.",
-     "source": "WIRED",
-     "zh": "认识打击非法野生动物贸易的兽医"
     }
    ]
   },
@@ -1808,6 +1792,38 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "5 things you should never do on a public computer",
+     "link": "https://www.engadget.com/2357217/things-not-to-do-on-public-computer/",
+     "pubDate": "Sat, 02 Jan 2027 19:15:00 +0000",
+     "summary": "Public computers are convenient, but there are precautions to take when you're using a computer that's open to everyone else.",
+     "source": "Engadget",
+     "zh": "永远不要在公共计算机上做的 5 件事"
+    },
+    {
+     "title": "The hidden keyboard feature on Android and iPhones that makes typing easier",
+     "link": "https://www.engadget.com/2347331/hidden-keyboard-feature-android-iphone-makes-typing-easier/",
+     "pubDate": "Sat, 02 Jan 2027 19:15:00 +0000",
+     "summary": "After all these years with iPhones and Androids, there are typing hacks you might not know about. Give your thumbs a break with these easy tricks.",
+     "source": "Engadget",
+     "zh": "Android 和 iPhone 上的隐藏键盘功能使打字更加轻松"
+    },
+    {
+     "title": "OLED iPad Air is launching soon: Here’s what’s rumored",
+     "link": "https://9to5mac.com/2027/01/02/oled-ipad-air-is-launching-soon-heres-whats-rumored/",
+     "pubDate": "Sat, 02 Jan 2027 19:11:15 +0000",
+     "summary": "The iPad Air has remained rather unchanged since its debut in 2020, barring chip upgrades, the introduction of a 13-inch model , and the front-facing camera moving to the landscape side of the device. That, however, should be changing as soon as March – and the iPad Air should be getting a major ove",
+     "source": "9to5Mac",
+     "zh": "OLED iPad Air 即将推出：传闻如下"
+    },
+    {
+     "title": "How much would it cost to subscribe to the whole Apple ecosystem?",
+     "link": "https://www.engadget.com/2357764/how-much-it-would-cost-subscribe-whole-apple-ecosystem/",
+     "pubDate": "Sat, 02 Jan 2027 19:00:00 +0000",
+     "summary": "Going all in on Apple means more than buying a few gadgets. See how much the services and coverage cost each month and how that compares to the gear itself.",
+     "source": "Engadget",
+     "zh": "订阅整个苹果生态系统需要多少钱？"
+    },
     {
      "title": "This household item can be a last-minute replacement for 3D printing filament",
      "link": "https://www.engadget.com/2345331/3d-printer-filament-weed-eater-line/",
@@ -1833,14 +1849,6 @@
      "zh": "在 Costco 购买电脑有一些无人谈论的福利"
     },
     {
-     "title": "Are there any downsides to switching from an Xbox to a PS5?",
-     "link": "https://www.engadget.com/2357215/switching-from-xbox-to-ps5-downsides/",
-     "pubDate": "Sat, 02 Jan 2027 18:15:00 +0000",
-     "summary": "The PS5 has a lot to offer, but you should know what you're giving up before you jump ship from your Xbox.",
-     "source": "Engadget",
-     "zh": "从 Xbox 切换到 PS5 有什么缺点吗？"
-    },
-    {
      "title": "Nvidia officially confirms new Shield TV ‘2’ is coming next week",
      "link": "https://9to5google.com/2027/01/02/nvidia-officially-confirms-new-shield-tv-2-is-coming-next-week/",
      "pubDate": "Sat, 02 Jan 2027 18:04:12 +0000",
@@ -1857,28 +1865,12 @@
      "zh": "首款智能手表尚未出现在认证列表中"
     },
     {
-     "title": "Here's what happens when you delay your PS5 updates",
-     "link": "https://www.engadget.com/2345282/ps5-delay-updates-what-happens/",
-     "pubDate": "Sat, 02 Jan 2027 18:00:00 +0000",
-     "summary": "Like the ones for your phone, software updates for the PlayStation 5 often add security fixes and sometimes new features. It's best not to skip them.",
-     "source": "Engadget",
-     "zh": "当您延迟 PS5 更新时会发生以下情况"
-    },
-    {
      "title": "My favorite connected home tech in 2027",
      "link": "https://9to5mac.com/2027/01/02/favorite-tech-for-a-connected-home-2027/",
      "pubDate": "Sat, 02 Jan 2027 17:59:51 +0000",
      "summary": "I’ve been writing about HomeKit on 9to5Mac for over a decade now, and while I still appreciate when a product works with Apple’s Home app, some of my favorite pieces of technology around the house these days have very little to do with HomeKit. With that in mind, I thought it would be fun to share s",
      "source": "9to5Mac",
      "zh": "2027 年我最喜欢的互联家居技术"
-    },
-    {
-     "title": "What to do if your smart lock stops responding",
-     "link": "https://www.engadget.com/2345305/what-should-do-if-smart-lock-stops-responding/",
-     "pubDate": "Sat, 02 Jan 2027 17:45:00 +0000",
-     "summary": "Here's what to try before calling a locksmith.",
-     "source": "Engadget",
-     "zh": "如果您的智能锁停止响应该怎么办"
     },
     {
      "title": "It’s going to be a rough year for tech and smartphones [Video]",
@@ -1926,7 +1918,7 @@
      "pubDate": "Sat, 02 Jan 2027 14:30:00 +0000",
      "summary": "Android-based laptops have arrived courtesy of Googlebook, but it seems that won’t be alone as Samsung is working on its own Android-based laptop which has now leaked with One UI instead of Google’s offering. more…",
      "source": "9to5Google",
-     "zh": "三星泄密事件显示基于 Android 的笔记本电脑采用 One UI 而不是 Googlebook、新的 DeX [图库]"
+     "zh": "三星泄密显示基于 Android 的笔记本电脑采用 One UI 而不是 Googlebook、新 DeX [图库]"
     },
     {
      "title": "Apple @ Work: Apple should rebuild its USB-C multiport adapter to simplify IT deployments",
@@ -1983,14 +1975,6 @@
      "summary": "Honor confirmed the Power3 at its Global Creator Festival in Shenzhen last month, but a hands-on photo has now surfaced, giving a much clearer look at the phone in a definitely-not-iPhone-inspired burgundy color. It has a full-width camera plateau (coincidentally, of course) housing three lenses and",
      "source": "GSMArena",
      "zh": "荣耀Power3上手图片泄露，展示其酒红色设计"
-    },
-    {
-     "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
-     "link": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/",
-     "pubDate": "Sat, 02 Jan 2027 04:32:46 +0000",
-     "summary": "GymKit has been one of Apple Watch’s smartest fitness features since it launched in 2017. Tap your watch to compatible gym equipment, and Apple Watch shares your heart rate while the machine sends back metrics like distance, incline, pace, and calories. With iOS 27, Apple is expanding that idea beyo",
-     "source": "9to5Mac",
-     "zh": "iOS 27 基本上将你的 iPhone 和 AirPods 变成了健身房里的 Apple Watch"
     },
     {
      "title": "2026 Winners and losers: Xiaomi",
@@ -2089,14 +2073,6 @@
      "zh": "美国已经存在通货膨胀问题。对伊朗的新打击让美联储更难解决。"
     },
     {
-     "title": "伊朗称发射500多枚导弹和无人机",
-     "link": "https://finance.eastmoney.com/news/11233,202701033970030869.html",
-     "pubDate": "Sun, 03 Jan 2027 02:59:01 +0800",
-     "summary": "据伊朗法尔斯通讯社援引伊朗军方消息人士报道称，自当地时间1月2日黎明以来，伊朗已向以色列、美国和其他报复打击的目标发射了500多枚导弹和 无人机 。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "伊朗称发射500多枚导弹和无人机"
-    },
-    {
      "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
      "link": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
      "pubDate": "Sat, 02 Jan 2027 18:59:00 GMT",
@@ -2105,36 +2081,12 @@
      "zh": "医疗保险表示，它正在通过人工智能支持的事先授权来“粉碎”浪费、欺诈和滥用行为"
     },
     {
-     "title": "伊媒：伊朗多处核设施和石化设施遭美以打击",
-     "link": "https://finance.eastmoney.com/news/1351,202701033970030775.html",
-     "pubDate": "Sun, 03 Jan 2027 02:58:19 +0800",
-     "summary": "据伊朗迈赫尔通讯社2日报道，美国和以色列当天对伊朗多处核设施和石化设施发动军事袭击。 据报道，伊朗原子能组织当天发表声明说，伊朗纳坦兹铀浓缩设施遭到袭击。此次袭击违反《不扩散核武器条约》等国际法以及有关核安全与核安保的规定。伊朗原子能组织当天早些时候已证实福尔多核设施遭袭。 报道说，位于伊朗南部的阿巴丹石化厂、伊玛目霍梅尼石化厂和马龙石化厂，以及位于伊朗中部阿拉克地区的沙赞德石化厂均遭到袭击。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "伊媒：伊朗多处核设施和石化设施遭美以打击"
-    },
-    {
-     "title": "伊朗德黑兰至马什哈德铁路遭袭后恢复运行",
-     "link": "https://finance.eastmoney.com/news/11790,202701033970030613.html",
-     "pubDate": "Sun, 03 Jan 2027 02:56:50 +0800",
-     "summary": "据伊朗方面2日消息，在当天凌晨美以军事袭击中受损的德黑兰至马什哈德铁路已恢复运行，修复工作用时不到18小时。 当天早些时候，伊朗铁路公司发言人表示，德黑兰至马什哈德铁路靠近马什哈德市的部分路段在美以军事袭击中受损。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "伊朗德黑兰至马什哈德铁路遭袭后恢复运行"
-    },
-    {
-     "title": "外媒：联合国安理会将于4日就伊朗局势召开紧急会议",
-     "link": "https://finance.eastmoney.com/news/11790,202701033970030353.html",
-     "pubDate": "Sun, 03 Jan 2027 02:51:53 +0800",
-     "summary": "据外媒2日报道，联合国安理会将于4日就伊朗局势召开紧急会议。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "外媒：联合国安理会将于4日就伊朗局势召开紧急会议"
-    },
-    {
-     "title": "伊朗革命卫队打击一系列美以目标",
-     "link": "https://finance.eastmoney.com/news/1959,202701033970030431.html",
-     "pubDate": "Sun, 03 Jan 2027 02:50:22 +0800",
-     "summary": "当地时间1月2日晚，伊朗伊斯兰革命卫队公共关系部发表声明表示，革命卫队当天又对美国和以色列在地区的一系列目标实施了打击。声明称，革命卫队摧毁了美军位于阿联酋明哈德空军基地的一个燃油泵站、位于阿联酋沙迦的一套雷达系统以及位于阿曼的一套预警雷达系统。此外，沙特的塔努拉角炼油厂、朱拜勒炼油厂和阿联酋的鲁韦斯炼油厂均遭到伊朗方面的打击并受损严重。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "伊朗革命卫队打击一系列美以目标"
+     "title": "Iran’s elusive supreme leader becomes a target",
+     "link": "https://www.ft.com/content/761a8590-05ec-467a-ba8c-9edf282261ce?syn-25a6b1a6=1",
+     "pubDate": "Sat, 02 Jan 2027 18:56:29 GMT",
+     "summary": "Mojtaba Khamenei governed from the shadows. Now Iranians are waiting to learn his fate",
+     "source": "Financial Times",
+     "zh": "伊朗难以捉摸的最高领袖成为目标"
     },
     {
      "title": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
@@ -2143,14 +2095,6 @@
      "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
      "source": "MarketWatch",
      "zh": "由于伊朗威胁海湾石油码头，油价在周末交易中短暂触及 100 美元"
-    },
-    {
-     "title": "美以袭击伊朗或持续一周",
-     "link": "https://finance.eastmoney.com/news/11233,202701033970030530.html",
-     "pubDate": "Sun, 03 Jan 2027 02:49:52 +0800",
-     "summary": "当地时间1月2日晚，以色列军方称，以色列空军已开始对伊朗境内多个军事目标发动新一轮空袭。另据以色列第13频道电视台报道，以色列政府部长级官员已被通知针对伊朗的本轮军事行动“可能持续一周”。报道还称，部长们已经被告知“军事行动大部分目标已实现，其中包括刺杀伊朗最高领袖穆杰塔巴·哈梅内伊”。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美以袭击伊朗或持续一周"
     },
     {
      "title": "Trump is doubling down on a poor Iran bet",
@@ -2167,6 +2111,14 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "特朗普称伊朗最高领袖在袭击中丧生"
+    },
+    {
+     "title": "Iran&apos;s Supreme Leader Mojtaba Khamenei killed in U.S.-Israeli strike, Trump announces",
+     "link": "https://www.cnbc.com/2027/01/02/trump-says-irans-supreme-leader-mojtaba-khamenei-killed-in-us-israeli-strike-.html",
+     "pubDate": "Sat, 02 Jan 2027 18:14:54 GMT",
+     "summary": "The U.S. president confirmed the death of the Ayatollah in a Truth Social post.",
+     "source": "CNBC",
+     "zh": "特朗普宣布伊朗最高领袖哈梅内伊在美以袭击中丧生"
     },
     {
      "title": "Energy sector tops S&P 500 in 2026: Top gainers, biggest losers and 2027 outlook",
@@ -2201,28 +2153,20 @@
      "zh": "为什么艾森科特让以色列重新与伊朗交战"
     },
     {
-     "title": "Iran’s elusive supreme leader becomes a target",
-     "link": "https://www.ft.com/content/761a8590-05ec-467a-ba8c-9edf282261ce?syn-25a6b1a6=1",
-     "pubDate": "Sat, 02 Jan 2027 17:42:25 GMT",
-     "summary": "Mojtaba Khamenei governed from the shadows. Now Iranians are waiting to learn his fate",
-     "source": "Financial Times",
-     "zh": "伊朗难以捉摸的最高领袖成为目标"
-    },
-    {
-     "title": "特朗普称伊朗最高领袖穆杰塔巴身亡",
-     "link": "https://finance.eastmoney.com/news/1351,202701033970029491.html",
-     "pubDate": "Sun, 03 Jan 2027 01:30:29 +0800",
-     "summary": "美国总统特朗普在社交媒体说，伊朗最高领袖穆杰塔巴·哈梅内伊已身亡。 相关报道 以色列总理称伊朗最高领袖身亡 当地时间1月2日，以色列总理办公室发布声明称，以总理埃森科特与美国总统特朗普通话。埃森科特确认，伊朗最高领袖穆杰塔巴·哈梅内伊在美以重启大规模空袭首轮行动中遇袭身亡。 以官员称与伊朗的军事冲突将持续至少一周 当地时间1月2日，两名以色列官员表示，以色列评估与伊朗的军事冲突将持续至少一周。 伊朗军方称最高领袖指示不得停止对敌打击 总台记者当地时间1月2日获悉，伊朗哈塔姆·安比亚中央司令部发言人代表伊朗武装部队总参谋长阿卜杜拉希发表声明称，美国和以色列再次对伊朗作出错误判断，试图考验伊朗民众",
-     "source": "东方财富资讯",
-     "zh": "特朗普称伊朗最高领袖穆杰塔巴身亡"
-    },
-    {
      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
      "pubDate": "Sat, 02 Jan 2027 17:30:00 GMT",
      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
      "source": "MarketWatch",
      "zh": "今年最受欢迎的金钱主义信件来自一位 70 多岁的沃尔玛员工"
+    },
+    {
+     "title": "Oil prices poised to rise to $100 a barrel, say analysts",
+     "link": "https://www.ft.com/content/32152138-c1ff-4e6a-ab8b-721b7742223d?syn-25a6b1a6=1",
+     "pubDate": "Sat, 02 Jan 2027 17:20:04 GMT",
+     "summary": "Renewed US-Israeli strikes and Iranian retaliation threaten to disrupt oil and gas exports from the region",
+     "source": "Financial Times",
+     "zh": "分析师称油价有望升至每桶100美元"
     },
     {
      "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
@@ -2257,14 +2201,6 @@
      "zh": "特朗普称伊朗哈梅内伊在美以袭击中丧生"
     },
     {
-     "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
-     "link": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
-     "pubDate": "Sat, 02 Jan 2027 16:47:40 GMT",
-     "summary": "\"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago.",
-     "source": "CNBC",
-     "zh": "特朗普称伊朗战争将持续到美国取得“全面胜利”"
-    },
-    {
      "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
      "link": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
      "pubDate": "Sat, 02 Jan 2027 16:18:39 GMT",
@@ -2295,6 +2231,54 @@
      "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
      "source": "CNBC",
      "zh": "美国和以色列恢复对伊朗的打击后，中东各地的航班中断"
+    },
+    {
+     "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+     "link": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+     "pubDate": "Sat, 02 Jan 2027 14:44:45 GMT",
+     "summary": "Tesla's stock is coming off its first annual drop since 2022 as EV competition continues to intensify, particularly in China.",
+     "source": "CNBC",
+     "zh": "特斯拉报告第四季度交付量为 511,000 辆，2026 年交付量为 184 万辆"
+    },
+    {
+     "title": "国际油价暗盘狂飙11%，布油逼近99美元",
+     "link": "http://www.eeo.com.cn/2027/0102/1150414.shtml",
+     "pubDate": "Sat, 02 Jan 2027 20:26:14 +0800",
+     "summary": "北京时间1月2日，国际原油暗盘飙涨，主要加密货币全线大跌。 截至19:18，纽约原油暗盘涨超11%，逼近90美元/桶；布油暗盘涨近10%，逼近99美元/桶。 暗盘黄金、白银短线下跌，分别下跌0.44%和0.8%。 全球主要加密货币全线大跌，比特币一度跌破4.7万美元，目前跌近5%；以太坊、SOL、HYPE跌约5%，ZEC跌超11%。近24小时全球加密货币市场超11万人被爆仓，其中近87%为多单爆仓。 在经历数月僵持后，美国和以色...",
+     "source": "经济观察网",
+     "zh": "国际油价暗盘狂飙11%，布油逼近99美元"
+    },
+    {
+     "title": "始祖鸟羊年限定冲锋衣开售即抢光",
+     "link": "http://www.eeo.com.cn/2027/0102/1150413.shtml",
+     "pubDate": "Sat, 02 Jan 2027 20:26:12 +0800",
+     "summary": "1月1日，始祖鸟羊年限定冲锋衣正式发售，衣身内外藏有三只山羊图案，寓意“三羊开泰”，单件售价8200元。开售后不久，页面便显示“商品已售罄”。 值得注意的是，官方渠道购买还有门槛，其发售页面注明，该款冲锋衣仅限GAMMA及以上等级会员购买，每人限购一件。据悉，消费者需在一年内累计消费满6000元，方可升级为GAMMA会员。 得物显示，该款冲锋衣在平台上的现货市场成交价最高已涨至15999元，单件较发售价上涨77...",
+     "source": "经济观察网",
+     "zh": "始祖鸟羊年限定冲锋衣开售即抢光"
+    },
+    {
+     "title": "能源专家解读伊朗局势影响：若没完全切断霍尔木兹海峡，不会对油价有很大冲击｜宅男财经",
+     "link": "http://www.eeo.com.cn/2027/0102/1150392.shtml",
+     "pubDate": "Sat, 02 Jan 2027 19:26:11 +0800",
+     "summary": "【宅男财经｜专家面对面】厦门大学中国能源政策研究院院长林伯强2日接受中新经纬采访时表示，若美伊冲突再次升级，油价容易快速抬升。 具体可分为两种情况：若仅发生局部摩擦，霍尔木兹海峡未被完全切断，油价更多表现为风险溢价上行，不会形成较大冲击，市场对此已有一定适应。若冲突扩大，海峡通航完全受阻，特别是中东石油基础设施遭到严重破坏，石油产量和出口将明显受损；结合当前库存缺口，可能再次引发全球能源危...",
+     "source": "经济观察网",
+     "zh": "能源专家解读伊朗局势影响：若没完全切断霍尔木兹海峡，不会对油价有很大冲击｜宅男财经"
+    },
+    {
+     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Sat, 02 Jan 2027 19:09:54 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！"
+    },
+    {
+     "title": "美军暂停过境安全支持，霍尔木兹“替代航运网”骤然承压！",
+     "link": "https://wallstreetcn.com/articles/3789433",
+     "pubDate": "Sat, 02 Jan 2027 18:58:51 +0800",
+     "summary": "国际油市开年遭遇暴击，随着美以重启对伊朗的新一轮军事打击，美军宣布暂停为穿越霍尔木兹海峡的船只提供安全支持。这令近月来耗时搭建的海湾原油“替代航运网”骤然面临中断风险。全球原油交易员正屏息紧盯周一正规盘的开盘走势。 据彭博报道，美方已通知船东，目前不建议穿越霍尔木兹海峡，军方无法保证船员和船只的安全，且未说明何时恢复相关支持。面对伊朗誓言打击油轮和港口的威胁，多名匿名船东证实已取消当日航次，霍尔木兹海峡外包括阿曼苏哈尔港（Sohar）与阿联酋富查伊拉港（Fujairah）在内的关键中转港，装船作业似乎也已暂停。 对本就紧绷的原油市场而言，眼下的缓冲空间极为有限。2026年，持续十个月的冲突损毁",
+     "source": "华尔街见闻",
+     "zh": "美军暂停过境安全支持，霍尔木兹“替代航运网”骤然承压！"
     }
    ]
   },
